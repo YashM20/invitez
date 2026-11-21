@@ -2,6 +2,11 @@
   "name": "invitez",
   "version": "0.1.0",
   "private": true,
+  "description": "Animated wedding-invite templates: pixel-exact recreations and originals, built with Vite and React",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YashM20/invitez.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
