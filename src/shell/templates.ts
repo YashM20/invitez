@@ -48,7 +48,7 @@ export function getCoverSources(slug: string): CoverSources {
 export const TEMPLATES: readonly TemplateMeta[] = [
   { slug: "ayodhya", name: "Ayodhya", category: "Hindu", family: "Standalone", implemented: false },
   { slug: "beach", name: "Beach", category: "Hindu", family: "Beach", implemented: false },
-  { slug: "city", name: "City", category: "Hindu", family: "City", implemented: false },
+  { slug: "city", name: "City", category: "Hindu", family: "City", implemented: true },
   { slug: "city-2", name: "City 2", category: "Hindu", family: "City", implemented: false },
   { slug: "city-3", name: "City 3", category: "Hindu", family: "City", implemented: false },
   { slug: "laavan", name: "Laavan", category: "Sikh", family: "Beach", implemented: false },

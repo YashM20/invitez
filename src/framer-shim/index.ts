@@ -1,2 +1,40 @@
-// Framer runtime shim placeholder — full implementation in Phase 2.
-export const SHIM_VERSION = "0.0.1";
+// Framer runtime shim implementing all 37 template-used APIs from API.md
+export { animate, MotionValue, motionValue } from "motion/react";
+
+export {
+  ComponentViewportProvider,
+  Container,
+  CycleVariantState,
+  GeneratedComponentContext,
+  PropertyOverrides,
+  SmartComponentScopedContainer,
+  useComponentViewport,
+  useHydratedBreakpointVariants,
+  useVariantState,
+  withCodeBoundaryForOverrides,
+} from "./breakpoints";
+
+export {
+  addFonts,
+  addPropertyControls,
+  Color,
+  ControlType,
+  cx,
+  fontStore,
+  forwardLoader,
+  getFonts,
+  getFontsFromSharedStyle,
+  RenderTarget,
+  runTasksWithYield,
+  useCustomCursors,
+  useIsInCurrentNavigationTarget,
+  useIsOnFramerCanvas,
+  useIsStaticRenderer,
+  useLocaleInfo,
+  useMetadata,
+  withCSS,
+} from "./css";
+
+export { getLoadingLazyAtYPosition, Image, Link, RichText } from "./media";
+export { FramerTemplateRoot, useRouteElementId } from "./template-root";
+export { withFX, withOptimizedAppearEffect } from "./withFX";

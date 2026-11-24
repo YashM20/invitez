@@ -1,4 +1,5 @@
 import {
+  lazy,
   useCallback,
   useEffect,
   useState,
@@ -8,7 +9,9 @@ import {
 import { Gallery } from "./shell/Gallery";
 import { TemplateFrame } from "./shell/TemplateFrame";
 
-const TEMPLATE_LOADERS: Record<string, LazyExoticComponent<ComponentType>> = {};
+const TEMPLATE_LOADERS: Record<string, LazyExoticComponent<ComponentType>> = {
+  city: lazy(() => import("./templates/city")),
+};
 
 function parseRoute(pathname: string): { kind: "gallery" } | { kind: "template"; slug: string } {
   const clean = pathname.replace(/\/+$/, "") || "/";
