@@ -164,7 +164,10 @@ async function processTemplateAssets(slug: string, force: boolean): Promise<void
     const fileName = path.basename(srcAbs);
     const stem = path.basename(fileName, path.extname(fileName));
 
-    if (entry.type === "images" && isRasterImage(srcAbs)) {
+    if (
+      ((entry.type as string) === "images" || (entry.type as string) === "image") &&
+      isRasterImage(srcAbs)
+    ) {
       const dims = entry.local_dimensions ?? entry.source_declared_dimensions;
       const fullWebpName = `${stem}.webp`;
       const fullAvifName = `${stem}.avif`;
@@ -218,7 +221,7 @@ async function processTemplateAssets(slug: string, force: boolean): Promise<void
         height: dims?.height,
         variants: variants.length > 0 ? variants : undefined,
       };
-    } else if (entry.type === "images") {
+    } else if ((entry.type as string) === "images" || (entry.type as string) === "image") {
       const dstAbs = path.join(pubBase, "images", fileName);
       if (force || !(await fileExists(dstAbs))) {
         await fs.copyFile(srcAbs, dstAbs);
