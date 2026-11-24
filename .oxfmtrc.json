@@ -1,0 +1,12 @@
+{
+  "ignorePatterns": [
+    "dist/**",
+    "node_modules/**",
+    "public/**",
+    "research/**",
+    "verify-reports/**",
+    "src/framer-modules/**",
+    "src/templates/**",
+    "src/base.css"
+  ]
+}
