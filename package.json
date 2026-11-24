@@ -17,10 +17,13 @@
     "verify": "bun run scripts/verify.ts"
   },
   "dependencies": {
+    "@ui-sdk/core": "^0.1.0-beta.16",
+    "@ui-sdk/react": "^0.1.0-beta.16",
     "lenis": "1.1.9",
     "motion": "latest",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
+    "typegpu": "^0.12.11",
     "zustand": "^5.0.0"
   },
   "devDependencies": {
@@ -29,6 +32,7 @@
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "@vitejs/plugin-react": "^4.5.0",
+    "@webgpu/types": "^0.1.74",
     "oxfmt": "latest",
     "oxlint": "latest",
     "sharp": "latest",
