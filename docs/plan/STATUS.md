@@ -15,3 +15,5 @@
 | template | claimed by | 390     | 1024    | 1440    | intro   | interactions |
 | -------- | ---------- | ------- | ------- | ------- | ------- | ------------ |
 | city     | build-lead | pending | pending | pending | pending | pending      |
+
+Prep for 13 templates: see 05-prep-report.md
