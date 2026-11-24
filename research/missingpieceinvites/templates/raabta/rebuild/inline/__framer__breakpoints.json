@@ -1,0 +1,14 @@
+[
+  {
+    "hash": "x53egn",
+    "mediaQuery": "(min-width: 1200px)"
+  },
+  {
+    "hash": "18cnkkz",
+    "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+  },
+  {
+    "hash": "1ou80ls",
+    "mediaQuery": "(max-width: 809.98px)"
+  }
+]

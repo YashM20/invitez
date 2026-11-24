@@ -1,0 +1,13 @@
+/* Extracted from templates/mountain/raw/demo.html
+ * <style data-framer-html-style>
+ */
+
+html body {
+  background: rgb(255, 255, 255);
+}
+
+@media (max-width: 809.98px) {
+  html body {
+    background: linear-gradient(180deg, rgb(2, 41, 56) 0%, rgb(136, 178, 160) 98%);
+  }
+}

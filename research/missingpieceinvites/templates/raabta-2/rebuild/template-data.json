@@ -1,0 +1,321 @@
+{
+  "template": "raabta-2",
+  "template_name": "Raabta 2",
+  "category": "Muslim wedding (product card: \"Perfect for Muslim weddings\")",
+  "price_inr": 3999,
+  "checkout_url": "https://rzp.io/rzp/raabta2",
+  "language": "en+ar",
+  "_language_note": "English throughout; only the Bismillah line is Arabic (with Latin transliteration).",
+  "couple": {
+    "bride": {
+      "name": "Yalina",
+      "parents": "Mrs. Nida Khan & Mr. Arshad Hussain",
+      "grandparents": null
+    },
+    "groom": {
+      "name": "Naeem",
+      "parents": "Mrs. Shabana Khan & Mr. Rehan Malik",
+      "grandparents": "Mrs. Fatima Begum & Mr. Zafar Ahmed"
+    },
+    "_note": "Only the bride's parents are labelled ('Daughter of'). Groom-side mapping inferred from reading order ('With the heavenly blessings of <Fatima Begum & Zafar Ahmed> —— <Shabana Khan & Rehan Malik> INVITE You to join us…'); the template never says 'son of'. Family names are identical to raabta.",
+    "display_names": {
+      "hero": {
+        "first": "Naeem",
+        "joiner": "weds",
+        "second": "Yalina",
+        "_component": "Couple's names (Phone / Desktop + Tablet variants)"
+      },
+      "invite": {
+        "first": "Naeem",
+        "joiner": "&",
+        "second": "Yalina"
+      }
+    },
+    "hashtag": "#abkan"
+  },
+  "invocation": {
+    "deity_image": null,
+    "mantra": null,
+    "bismillah": {
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْم",
+      "transliteration": "Bismillahir Rahmanir Rahee",
+      "font": "Gotu 15px",
+      "_note": "demo copy reads 'Rahee' (final 'm' missing; raabta has 'Raheem')"
+    },
+    "dua": null,
+    "_note": "Framer component 'Mantra' (text layer still named 'ॐ श्री गणेशाय नम'). No dua / Urdu / nikah-specific wording beyond an event called 'Nikah'."
+  },
+  "invite_text": {
+    "blessings_line": "With the heavenly blessings of",
+    "blessings_names": "Mrs. Fatima Begum & Mr. Zafar Ahmed",
+    "separator": "——",
+    "host_line": "Mrs. Shabana Khan & Mr. Rehan Malik",
+    "request_line": "INVITE",
+    "request_line_2": "You to join us in the wedding celebrations of",
+    "relation_line_bride": "Daughter of",
+    "bride_parents_line": "Mrs. Nida Khan & Mr. Arshad Hussain",
+    "relation_line_groom": null,
+    "events_intro": "On the following events"
+  },
+  "nikah": null,
+  "events": [
+    {
+      "name": "Mehendi",
+      "date": "Monday, 4th Feb 2026",
+      "time": "9pm Onwards",
+      "venue": "W Resort, Goa",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/RQlJb9VoT7LLFzjgUAygHHEPzA.png",
+      "cover": null,
+      "dress_code": null
+    },
+    {
+      "name": "Manjha",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Taj Exotica Resort, Goa",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/hHAEcQU41PiyGFhYJfqPIK9Ta8.png",
+      "cover": null,
+      "dress_code": null
+    },
+    {
+      "name": "Sangeet",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "JW Mariott, Mussoorie",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/oeATf8AQHLmpFH0hOuCWxjsHKSU.png",
+      "cover": null,
+      "dress_code": null
+    },
+    {
+      "name": "Engagement",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Taj Exotica Resort, Goa",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/MNE4c7TJVUnV5BLi9ycfNB6TRU.png",
+      "cover": null,
+      "dress_code": null
+    },
+    {
+      "name": "Nikah",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Taj Exotica Resort, Goa",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/7Q0pK07iaVYyZHlR5D1han8Rs.png",
+      "cover": null,
+      "dress_code": null
+    },
+    {
+      "name": "Walima",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Taj Exotica Resort, Goa",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/XyTTUYvLl3B4sPMSDKH4xpts.png",
+      "cover": null,
+      "dress_code": null
+    }
+  ],
+  "_events_note": "Framer 'Event Card' props: event, date, venue, time, location (link), image. 'image' is the sepia painting shown inside the fixed gilded oval frame (assets/images/gQNlj5JR5f5BrB8LTJVqQ1qxgk.png); each card has its own. 'location' is unset on every card (no href). Demo weekday labels don't match the dates; 'JW Mariott' typo is in the demo copy.",
+  "location_cta": {
+    "title": "See the route",
+    "subtitle": "Click to open the map",
+    "url": "https://www.missingpieceinvites.com/",
+    "_note": "demo placeholder; real invites use a Google Maps link"
+  },
+  "story": {
+    "eyebrow": "meet the",
+    "title": "bride and groom",
+    "message": "We are both so delighted that you will be joining us to celebrate what we hope will be one of the happiest days of our lives. The love and warmth shown to us by so many people since our Mangni has been incredibly moving and has touched us deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness and prayers. We are truly looking forward to seeing you at the wedding functions."
+  },
+  "thank_you": null,
+  "gallery": [
+    {
+      "layer": "Wedding shoot 1",
+      "image": "assets/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 2",
+      "image": "assets/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 3",
+      "image": "assets/images/qHgHJGkX2jaNNoyQgK7oKCf8Kw.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 4",
+      "image": "assets/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 5",
+      "image": "assets/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 6",
+      "image": "assets/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.jpeg"
+    }
+  ],
+  "gallery_settings": {
+    "type": "SlideShow",
+    "autoplay": true,
+    "interval_s": 2,
+    "direction": "left",
+    "draggable": false,
+    "frame": "silver baroque mirror frame assets/images/fjBCUxg8Qw1hIeGsRaw4sjwus.png; slide borderRadius 39",
+    "dots": true,
+    "arrows": true,
+    "transition": {
+      "type": "spring",
+      "stiffness": 200,
+      "damping": 40,
+      "mass": 1
+    }
+  },
+  "rsvp": {
+    "type": "whatsapp",
+    "title": "Please rsvp",
+    "subtitle": "Click to message on WhatsApp",
+    "whatsapp": "91XXXXXXXXXX",
+    "url": "https://wa.me/91XXXXXXXXXX"
+  },
+  "things_to_know": {
+    "title": "Things to know",
+    "intro": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+    "items": [
+      {
+        "title": "Hashtag",
+        "text": "While posting photos on social media please use the hashtag - #abkan",
+        "icon": "assets/images/4t1aa7PACXoKhBZnZQ7i0Sc2aLo.png"
+      },
+      {
+        "title": "Weather",
+        "text": "It will be mostly sunny with temperature reaching up to 28 degrees at the venue",
+        "icon": "assets/images/ziIA5B1Flh5GuKzvgM5tqUhZejc.png"
+      },
+      {
+        "title": "Staff",
+        "text": "We recommend the nearby hotel called Bhola Bhawan near the venue for the staff members",
+        "icon": "assets/images/iOVJURPvq6iKJsMidYeq6YUYB8Q.png"
+      },
+      {
+        "title": "Parking",
+        "text": "Valet parking for all our guests will be available at the venue",
+        "icon": "assets/images/E9bu9f7YkQujVXJLXvbfR8M391c.png"
+      }
+    ],
+    "header_icon": null
+  },
+  "social": {
+    "instagram": "https://missingpieceinvites.com/",
+    "title": "Follow the action",
+    "subtitle": "Click to open our Instagram page",
+    "_note": "demo link points to the shop homepage, not an Instagram profile"
+  },
+  "countdown": {
+    "title": "The countdown begins",
+    "target_iso": "2026-03-10T00:00:00.000Z",
+    "utc_hour": 0,
+    "format": "DD:HH:MM (labels off, seconds hidden, tabular nums) — renders 00:00:00:00 once past"
+  },
+  "music": {
+    "src": "assets/audio/kY6M0obZkyuh7pFgV0uVgg9FfU.mp3",
+    "autoplay": true,
+    "loop": true,
+    "volume": 100,
+    "toggle_bg": "rgb(255, 0, 94)"
+  },
+  "closing_text": "Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.",
+  "footer": {
+    "copyright": "© Missing Piece 2026",
+    "credit": {
+      "text": "Get your wedding invite from missingpieceinvites.com",
+      "url": "https://www.missingpieceinvites.com",
+      "_note": "shop branding — demo/vendor only"
+    }
+  },
+  "effects": {
+    "falling_petals": {
+      "component": "DO NOT EDIT | CHANGES IRREVERSIBLE (canvas 2D particle code component)",
+      "petal_image": "assets/images/0TbeToJpZ0axXLhIwO9c4AInc8.png",
+      "particle_count": 60,
+      "particle_count_phone": 30,
+      "particle_size": 4,
+      "density": 3,
+      "speed": 0.5,
+      "rotation_speed_deg_s": 5,
+      "fade_in_s": 1,
+      "background": "rgba(0, 0, 0, 0)",
+      "area": "over the hero 'Structure' layer (mobile 390×1467, desktop 1440×3088)"
+    }
+  },
+  "theme": {
+    "fonts": {
+      "hero_names": "Cormorant Infant",
+      "display": "Cormorant Upright",
+      "invite_word": "Cormorant Infant",
+      "event_name": "Cormorant Infant",
+      "body_serif": "Cormorant",
+      "caps_display": "Aboreto",
+      "body": "Yaldevi",
+      "invocation": "Gotu",
+      "ui": "Manrope"
+    },
+    "colors": {
+      "hero_names": "#dace9d",
+      "invite_text": "#000000",
+      "light_text": "#ffffff",
+      "link_container": "#e6d3ff",
+      "music_toggle": "rgb(255, 0, 94)",
+      "page_bg": "rgb(35, 113, 138)"
+    },
+    "art": {
+      "sky_sunset": {
+        "mobile": "assets/images/BGhiW7ukYAmosRooefPOMhxFF8.png",
+        "desktop": "assets/images/gKsY2P8sUeXBBBzdDqRJVpTculc.png"
+      },
+      "sky_twilight": {
+        "mobile": "assets/images/TnJ60ySg1EuEaU2hwWvaj9Yyg.png",
+        "desktop": "assets/images/qUuqco2TPJUjr5uWkN006wLOfI.png"
+      },
+      "fort_garden": {
+        "mobile": "assets/images/lxBK3jzh6Y5ZMhiwX2Su3x6FOAg.png",
+        "desktop": "assets/images/J2r4aVMfKUOZD2KYdUAFMfBRaw.png"
+      },
+      "section1_bg": {
+        "mobile": "assets/images/LljbLnxztfDEk4wvH2TWjuuBovA.png",
+        "desktop": "assets/images/IAX16zUfGQTloBuJOM0fcz3v7k.png"
+      },
+      "event_frame": "assets/images/gQNlj5JR5f5BrB8LTJVqQ1qxgk.png",
+      "section2_bg": "assets/images/cpPypiM3PFYQnzrnBmK66Dq7ro.png",
+      "section3_bg": {
+        "mobile": "assets/images/CCUriLl6obCoLtFumGECw3RDySo.png",
+        "desktop": "assets/images/20GbrZ6LNaT0KlWFdWrLMFNdQ.png"
+      },
+      "footer_bg": {
+        "mobile": "assets/images/7UG4mzP82kFUrdlWFyPbEdIqVy0.png",
+        "desktop": "assets/images/z0aDoWhbHrkZy3vlCeavJxqXns.png"
+      },
+      "breakers": [
+        "assets/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png",
+        "assets/images/TVSK54fqggGzN89RsJ8aYh1izU.png",
+        "assets/images/sGHqwQkhigAeUfsA2LlVMrxjE48.png"
+      ]
+    }
+  }
+}

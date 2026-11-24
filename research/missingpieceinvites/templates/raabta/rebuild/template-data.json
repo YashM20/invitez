@@ -1,0 +1,289 @@
+{
+  "template": "raabta",
+  "template_name": "Raabta",
+  "category": "Muslim wedding (product card: \"Perfect for Muslim weddings\")",
+  "price_inr": 3999,
+  "checkout_url": "https://rzp.io/rzp/raabta",
+  "language": "en+ar",
+  "_language_note": "English throughout; only the Bismillah line is Arabic (with Latin transliteration).",
+  "couple": {
+    "bride": {
+      "name": "Zoya",
+      "parents": "Mrs. Nida Khan & Mr. Arshad Hussain",
+      "grandparents": null
+    },
+    "groom": {
+      "name": "Imran",
+      "parents": "Mrs. Shabana Khan & Mr. Rehan Malik",
+      "grandparents": "Mrs. Fatima Begum & Mr. Zafar Ahmed"
+    },
+    "_note": "Only the bride's parents are labelled ('Daughter of'). The groom-side mapping is inferred from reading order: 'With the heavenly blessings of <Fatima Begum & Zafar Ahmed> —— <Shabana Khan & Rehan Malik> INVITE You to join us…' — the second pair is the inviting (host) couple, the first pair the elders whose blessings are invoked. The template never says 'son of'.",
+    "display_names": {
+      "hero": {
+        "first": "Imran",
+        "joiner": "WEDS",
+        "second": "Zoya",
+        "_text_transform": "uppercase (names typed as 'Imran'/'Zoya', rendered IMRAN/ZOYA)"
+      },
+      "invite": {
+        "first": "Imran",
+        "joiner": "&",
+        "second": "Zoya"
+      }
+    },
+    "hashtag": "#abkan"
+  },
+  "invocation": {
+    "deity_image": null,
+    "mantra": null,
+    "bismillah": {
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْم",
+      "transliteration": "Bismillahir Rahmanir Raheem",
+      "font": "Gotu 15px"
+    },
+    "dua": null,
+    "_note": "Bismillah line replaces the Hindu templates' mantra slot (Framer component 'Blessing of', text layer still named 'ॐ श्री गणेशाय नम'). No dua, no Urdu text, no nikah-specific wording beyond an event called 'Nikah'."
+  },
+  "invite_text": {
+    "blessings_line": "With the heavenly blessings of",
+    "blessings_names": "Mrs. Fatima Begum & Mr. Zafar Ahmed",
+    "separator": "——",
+    "host_line": "Mrs. Shabana Khan & Mr. Rehan Malik",
+    "request_line": "INVITE",
+    "request_line_2": "You to join us in the wedding celebrations of",
+    "relation_line_bride": "Daughter of",
+    "bride_parents_line": "Mrs. Nida Khan & Mr. Arshad Hussain",
+    "relation_line_groom": null,
+    "events_intro": "On the following events"
+  },
+  "nikah": null,
+  "events": [
+    {
+      "name": "Mehendi",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Atlantis The Royal, Dubai",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": null,
+      "cover": "assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png",
+      "dress_code": null
+    },
+    {
+      "name": "Manjha",
+      "date": "Friday, March 10th 2026",
+      "time": "6pm Onwards",
+      "venue": "Atlantis The Royal, Dubai",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": null,
+      "cover": "assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png",
+      "dress_code": null
+    },
+    {
+      "name": "Sangeet",
+      "date": "Friday, March 10th 2026",
+      "time": "6pm Onwards",
+      "venue": "Atlantis The Royal, Dubai",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": null,
+      "cover": "assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png",
+      "dress_code": null
+    },
+    {
+      "name": "Engagement",
+      "date": "Friday, March 11th 2026",
+      "time": "6pm Onwards",
+      "venue": "Atlantis The Royal, Dubai",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": null,
+      "cover": "assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png",
+      "dress_code": null
+    },
+    {
+      "name": "Nikah",
+      "date": "Friday, March 12th 2026",
+      "time": "6pm Onwards",
+      "venue": "Atlantis The Royal, Dubai",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": null,
+      "cover": "assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png",
+      "dress_code": null
+    },
+    {
+      "name": "Walima",
+      "date": "Friday, March 17th 2026",
+      "time": "6pm Onwards",
+      "venue": "Jumeirah Burj Al Arab, Dubai",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": null,
+      "cover": "assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png",
+      "dress_code": null
+    }
+  ],
+  "_events_note": "Framer 'Event Card' props: event, date, venue, time, location (link), cover (image). All 6 cards use the component default cover (pale-green arch, z8fNGgEf83GUW8GN7ddabomNq0.png); magnolia stickers (FLSOOveTOLX34LMuvOegzZoZ2eo.png top-right, ndc7VHWOkcPiELsDteUplHBg.png bottom-left) are fixed decoration. 'location' is not set on any card, so 'See the route' has no href. Weekday 'Friday' is repeated for every date in the demo copy.",
+  "location_cta": {
+    "title": "See the route",
+    "subtitle": "Click to open the map",
+    "url": "https://missingpiecevites.com/",
+    "_note": "demo placeholder with a misspelt domain; real invites use a Google Maps link"
+  },
+  "story": {
+    "eyebrow": "meet the",
+    "title": "bride and groom",
+    "message": "We are both so delighted that you will be joining us to celebrate what we hope will be one of the happiest days of our lives. The love and warmth shown to us by so many people since our Mangni has been incredibly moving and has touched us deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness and prayers. We are truly looking forward to seeing you at the wedding functions."
+  },
+  "thank_you": null,
+  "gallery": [
+    {
+      "layer": "Wedding shoot 1",
+      "image": "assets/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 2",
+      "image": "assets/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 3",
+      "image": "assets/images/qHgHJGkX2jaNNoyQgK7oKCf8Kw.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 4",
+      "image": "assets/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 5",
+      "image": "assets/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.jpeg"
+    },
+    {
+      "layer": "Wedding shoot 6",
+      "image": "assets/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.jpeg"
+    }
+  ],
+  "gallery_settings": {
+    "type": "SlideShow",
+    "autoplay": true,
+    "interval_s": 2,
+    "direction": "left",
+    "draggable": false,
+    "frame": "cream carved-plaster frame assets/images/54JwjUrKR8txnFhN4dFmme3FzoQ.png; slide borderRadius 39",
+    "dots": true,
+    "arrows": true,
+    "transition": {
+      "type": "spring",
+      "stiffness": 200,
+      "damping": 40,
+      "mass": 1
+    }
+  },
+  "rsvp": {
+    "type": "whatsapp",
+    "title": "Please rsvp",
+    "subtitle": "Click to message on WhatsApp",
+    "whatsapp": "91XXXXXXXXXX",
+    "url": "https://wa.me/91XXXXXXXXXX"
+  },
+  "things_to_know": {
+    "title": "Things to know",
+    "intro": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+    "items": [
+      {
+        "title": "Hashtag",
+        "text": "While posting photos on social media please use the hashtag - #abkan",
+        "icon": "assets/images/5y8vl5sZQRnq3EHTA5uUoYOFwI.png"
+      },
+      {
+        "title": "Weather",
+        "text": "It will be mostly sunny with temperature reaching up to 28 degrees at the venue",
+        "icon": "assets/images/ySjcx5lvJ1tclhTZAudrTerk.png"
+      },
+      {
+        "title": "Staff",
+        "text": "We recommend the nearby hotel called Bhola Bhawan near the venue for the staff members",
+        "icon": "assets/images/fYRKGxDRZ6jYoWaWFqoL0kvBV2M.png"
+      },
+      {
+        "title": "Parking",
+        "text": "Valet parking for all our guests will be available at the venue",
+        "icon": "assets/images/a6hem7eXgySxttf4hkfazX1KQg.png"
+      }
+    ],
+    "header_icon": null
+  },
+  "social": {
+    "instagram": "https://missingpieceinvites.com/",
+    "title": "Follow the action",
+    "subtitle": "Click to open our Instagram page",
+    "_note": "demo link points to the shop homepage, not an Instagram profile"
+  },
+  "countdown": {
+    "title": "The countdown begins",
+    "target_iso": "2026-03-10T00:00:00.000Z",
+    "utc_hour": 0,
+    "format": "DD:HH:MM (labels off, seconds hidden, tabular nums) — renders 00:00:00:00 once past"
+  },
+  "music": {
+    "src": "assets/audio/7dqA8jlZHij9fuyhj602jarV4eg.mp3",
+    "autoplay": true,
+    "loop": true,
+    "volume": 100,
+    "toggle_bg": "rgb(248, 104, 0)"
+  },
+  "closing_text": "Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.",
+  "footer": {
+    "copyright": "© Missing Piece 2025"
+  },
+  "theme": {
+    "fonts": {
+      "hero_names": "Cormorant",
+      "display": "Cormorant Upright",
+      "invite_word": "Cormorant Infant",
+      "caps_display": "Aboreto",
+      "body": "Yaldevi",
+      "invocation": "Gotu",
+      "ui": "Manrope"
+    },
+    "colors": {
+      "cream_text": "#f3ecba",
+      "event_teal": "#45a086",
+      "map_cta": "#dcdda6",
+      "map_cta_sub": "#dadca3",
+      "blush_text": "#fbede2",
+      "olive_text": "#696b36",
+      "amber_footer": "#e79300",
+      "link_container": "#e6d3ff",
+      "music_toggle": "rgb(248, 104, 0)",
+      "page_bg": "#ffffff"
+    },
+    "art": {
+      "sky": "assets/images/j3yL0WY8Jp0Fudn00prE6XsVACw.png",
+      "chhatri_strip_phone": "assets/images/nRmnaYmQ2bBU9tW5cfw8IPRDLw4.png",
+      "section1_desktop": "assets/images/uBiouh876wupNLU2FX6v6If8tHQ.png",
+      "lantern": "assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png",
+      "section2_bg": "assets/images/CxMq9eNVYFWeipRkOH7L6BF7EV4.png",
+      "section3_bg": {
+        "mobile": "assets/images/2dFaPNHiZWIx3VvP26NqORM2vMY.png",
+        "desktop": "assets/images/munXckNtNDlAiOMLLgrVsV1o.png"
+      },
+      "footer_bg": {
+        "mobile": "assets/images/eel80jhNw27NiwQJozHWWRMaEs.png",
+        "desktop": "assets/images/ySQ0SbzHWfVo1ClVjS303cCa9E.png"
+      },
+      "breakers": [
+        "assets/images/T1dORVl8kMLXNd7ShMJWzCpoHtM.png",
+        "assets/images/O07fRruEj5em3moPWz2blxIGqRI.png",
+        "assets/images/22xXcSSm9sQYXLb74vUWOaNwXY.png"
+      ]
+    }
+  }
+}

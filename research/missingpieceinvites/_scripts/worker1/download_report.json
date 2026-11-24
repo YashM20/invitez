@@ -1,0 +1,14 @@
+{
+  "attempted_downloads": 48,
+  "succeeded_downloads": 47,
+  "failed_downloads": [
+    {
+      "url": "https://framerusercontent.com/images/pGiXYozQ3mE4cilNOItfe2L2fUA.svg",
+      "status": 404,
+      "error": "HTTP 404, 9 bytes"
+    }
+  ],
+  "template_manifest_entries_from_download": 152,
+  "extra_files_saved": 26,
+  "copied_from_existing_captures": 6
+}

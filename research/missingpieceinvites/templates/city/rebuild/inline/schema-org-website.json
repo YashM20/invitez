@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Missing Piece",
+  "url": "https://www.missingpieceinvites.com",
+  "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}

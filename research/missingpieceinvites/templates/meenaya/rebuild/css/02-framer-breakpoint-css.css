@@ -1,0 +1,21 @@
+/* Extracted from templates/meenaya/raw/demo.html
+ * <style data-framer-breakpoint-css>
+ */
+
+@media(min-width: 1200px) {
+  .hidden-1y2hfxk {
+    display: none !important
+  }
+}
+
+@media(min-width: 810px) and (max-width: 1199.98px) {
+  .hidden-1ix6lmh {
+    display: none !important
+  }
+}
+
+@media(max-width: 809.98px) {
+  .hidden-rw19y8 {
+    display: none !important
+  }
+}

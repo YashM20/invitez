@@ -1,0 +1,1069 @@
+# city — Framer layer tree
+
+Demo: https://www.missingpieceinvites.com/demos/city · page source: `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/z69gQnewZjFMj5K6KulB/b3qSxA1rTqgUNk49TXDd/F0lWk6MJJ.js`
+
+Breakpoints: **Tablet** `(min-width: 810px) and (max-width: 1199.98px)` (`.framer-v-4tov0q`), **Phone** `(max-width: 809.98px)` (`.framer-v-111y3eh`), **Desktop** `(min-width: 1200px)` (`.framer-v-faqwma`)
+
+Page height: mobile 15233px · desktop 13266px
+
+Legend: `M`/`D` = measured box on mobile (390w) / desktop (1440w) as `x,y w×h` in document px; `css` = authored Framer CSS (Desktop base → `Phone:` overrides); trivial unnamed wrappers are collapsed. Full data incl. computed styles: `layer-tree.json`.
+
+## Page
+- **(unnamed)** _frame_ `.framer-faqwma` — M 0,0 390×15233 · D 0,0 1440×13266
+  - css: background-color:#29639e; display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:1200px; · Phone: width:390px
+  - computed(M): overflow:clip; backgroundColor:rgb(41, 99, 158)
+  - **Smooth Scroll** _code-component: Smooth Scroll_ `.framer-1ym97lb-container` — M hidden · D hidden
+    - css: height:auto; position:relative; width:auto
+    - props: Intensity=10
+  - **Main Container** _frame_ `.framer-pmdlb0` — M 0,0 390×15233 · D 0,0 1440×13266
+    - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:100%
+    - computed(M): overflow:clip
+    - **Music** _frame_ `.framer-pqdohn` — M 195,620 1×1 · D 720,10 1×1
+      - css: display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:10px; width:min-content; z-index:10; · Phone: top:620px
+      - computed(M): position:sticky; top:620px; zIndex:10
+      - **Add your music file** _code-component: Audio_ `.framer-mt57a8-container` — M 320,637 43×43 · D 1249,110 1×29
+        - css: height:29px; position:absolute; right:-530px; top:100px; width:1px; z-index:10; · Phone: height:39px; right:-165px; top:19px; width:39px
+        - computed(M): position:absolute; top:19px; zIndex:10; transform:matrix(1.09342, 0, 0, 1.09342, 0, 0)
+        - fx: loop: to {scale:1.1} [type=spring duration=1 bounce=0.15 delay=0] repeatType=mirror repeatDelay=0 pauseOffscreen=False
+        - props: Player=rgb(248, 104, 0); borderRadius=8; bottomLeftRadius=8; bottomRightRadius=8; Font={}; gap=15; isMixedBorderRadius=False; Loop=True; padding=14; paddingBottom=14; paddingLeft=14; paddingPerSide=False; paddingRight=14; paddingTop=14; On Leave=True; Playing=False; Progress=0; Progress=rgb(255, 255, 255); Play/Pause=True; Time=False; Track=False; srcFile=https://framerusercontent.com/assets/q8x7MYVF61gOLfkcxdG7dlXjxw.mp3; Source=Upload; srcUrl=https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3; topLeftRadius=8; topRightRadius=8; Track=rgb(255, 255, 255); volume=100
+        - props by breakpoint: {"Phone": {"borderRadius": 20, "bottomLeftRadius": 20, "bottomRightRadius": 20, "onPlayGlobalPauseOption": "pause", "padding": 10, "paddingBottom": 10, "paddingLeft": 10, "paddingRight": 10, "paddingTop": 10, "playing": true, "srcUrl": "", "topLeftRadius": 20, "topRightRadius": 20}}
+    - **Buy button stack** _frame_ `.framer-ise8hm` — M 0,620 390×1 · D 0,1 1440×1
+      - css: bottom:10px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:0px; width:100%; z-index:10; · Phone: gap:10px; top:620px
+      - computed(M): position:sticky; top:620px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Floating button** _component: Floating button_ `.framer-qjndc-container` — M 72,636 246×48 · D 1154,28 246×48
+        - css: height:48px; position:absolute; right:40px; top:27px; width:auto; z-index:3; · Phone: left:50%; right:unset; top:16px
+        - computed(M): position:absolute; top:16px; zIndex:3; transform:matrix(1, 0, 0, 1, -123, 0)
+        - fx: in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+        - fx on Phone: in-view: enter {opacity:0} -> visible [type=spring duration=2 bounce=0.2 delay=2]; exit {opacity:0}; once=False threshold=0 | transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+        - props: Link=https://rzp.io/rzp/city; Variant=Variant 1
+        - props by breakpoint: {"Phone": {"transformTemplate": {"$ref": "transformTemplate1", "$expr": "(_,t)=>`translateX(-50%) ${t}`"}}}
+    - **Watermark** _frame_ `.framer-1js350o` — M 0,10 390×1 · D 0,130 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:130px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-1clvl5f-container` — M 24,502 343×77 · D 991,439 327×73
+        - css: height:73px; left:calc(80.16666666666669% - 327px / 2); position:absolute; top:calc(34500% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(53000% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:491.5px; zIndex:3; opacity:0.37
+      - **Trans** _image_ `.framer-1848j2x` — M 0,10 392×850 · D – · hidden on Desktop,Tablet
+        - css: aspect-ratio:0.4612676056338028 / 1; height:auto; left:0px; position:absolute; right:-2px; top:0px; z-index:9
+        - computed(M): position:absolute; top:0px; zIndex:9
+        - asset: `assets/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png` (393×852, fit fill)
+    - **Watermark** _frame_ `.framer-1x5ulp2` — M 0,10 390×1 · D 0,130 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:130px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-1c0wi92-container` — M 24,502 343×77 · D 991,589 327×73
+        - css: height:73px; left:calc(80.16666666666669% - 327px / 2); position:absolute; top:calc(49500% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(53000% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:491.5px; zIndex:3; opacity:0.37
+      - **Trans** _image_ `.framer-1wm5gl8` — M 0,10 392×850 · D – · hidden on Desktop,Tablet
+        - css: aspect-ratio:0.4612676056338028 / 1; height:auto; left:0px; position:absolute; right:-2px; top:0px; z-index:9
+        - computed(M): position:absolute; top:0px; zIndex:9
+        - asset: `assets/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png` (393×852, fit fill)
+    - **Watermark** _frame_ `.framer-4jy5nc` — M 0,10 390×1 · D 0,130 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:130px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-1ecyhfz-container` — M – · D 991,299 327×73 · hidden on Tablet,Phone
+        - css: height:73px; left:calc(80.16666666666669% - 327px / 2); position:absolute; top:calc(20500% - 73px / 2); width:327px; z-index:3
+      - **Trans** _image_ `.framer-l17olf` — M 0,10 392×850 · D – · hidden on Desktop,Tablet
+        - css: aspect-ratio:0.4612676056338028 / 1; height:auto; left:0px; position:absolute; right:-2px; top:0px; z-index:9
+        - computed(M): position:absolute; top:0px; zIndex:9
+        - asset: `assets/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png` (393×852, fit fill)
+    - **Watermark** _frame_ `.framer-1wsqbdk` — M 0,10 390×1 · D – · hidden on Desktop,Tablet
+      - css: bottom:0px; display:flex; flex-direction:row; gap:10px; height:1px; padding:0px; position:sticky; top:10px; width:100%; z-index:10
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-f2k848-container` — M 24,682 343×77 · D –
+        - css: height:77px; left:calc(50.00000000000002% - 343px / 2); position:absolute; top:calc(71000% - 77px / 2); width:343px; z-index:3
+        - computed(M): position:absolute; top:671.5px; zIndex:3; opacity:0.37
+    - **Watermark** _frame_ `.framer-eaa7zg` — M 0,10 390×1 · D 0,130 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:130px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-98jeug-container` — M 24,335 343×77 · D 167,438 327×73
+        - css: height:73px; left:calc(22.91666666666669% - 327px / 2); position:absolute; top:calc(34400% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(36300% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:324.5px; zIndex:3; opacity:0.37
+    - **Watermark** _frame_ `.framer-1h1kx49` — M 0,10 390×1 · D 0,130 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:130px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-1uolwb9-container` — M 24,335 343×77 · D 167,598 327×73
+        - css: height:73px; left:calc(22.91666666666669% - 327px / 2); position:absolute; top:calc(50400% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(36300% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:324.5px; zIndex:3; opacity:0.37
+    - **Watermark** _frame_ `.framer-5jxo2n` — M 0,10 390×1 · D 0,130 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:130px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-9f61tn-container` — M – · D 167,298 327×73 · hidden on Tablet,Phone
+        - css: height:73px; left:calc(22.91666666666669% - 327px / 2); position:absolute; top:calc(20400% - 73px / 2); width:327px; z-index:3
+    - **Watermark** _frame_ `.framer-1lyzvr1` — M 0,10 390×1 · D 0,100 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:100px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-18nayl9-container` — M 24,193 343×77 · D 557,208 327×73
+        - css: height:73px; left:calc(50.00000000000002% - 327px / 2); position:absolute; top:calc(14400% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(22100% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:182.5px; zIndex:3; opacity:0.37
+    - **Watermark** _frame_ `.framer-1h6htic` — M 0,10 390×1 · D 0,100 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:100px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-1ieiqy4-container` — M 24,193 343×77 · D 557,318 327×73
+        - css: height:73px; left:calc(50.00000000000002% - 327px / 2); position:absolute; top:calc(25400% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(22100% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:182.5px; zIndex:3; opacity:0.37
+    - **Watermark** _frame_ `.framer-zrp01p` — M 0,11 390×1 · D 0,100 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:100px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-k91jd5-container` — M – · D 557,508 327×73 · hidden on Tablet,Phone
+        - css: height:73px; left:calc(50.00000000000002% - 327px / 2); position:absolute; top:calc(44400% - 73px / 2); width:327px; z-index:3
+    - **Watermark** _frame_ `.framer-4ygosz` — M 0,12 390×1 · D 0,150 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:150px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Watermark** _component: Watermark_ `.framer-ryzuuq-container` — M 24,51 343×77 · D 557,670 327×73
+        - css: height:73px; left:calc(50.00000000000002% - 327px / 2); position:absolute; top:calc(55600% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(7700% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:38.5px; zIndex:3; opacity:0.37
+    - **Section 1** _frame_ `.framer-1fokm58` — M 0,13 390×7834 · D 0,12 1440×6619
+      - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:100%; · Phone: padding:0px 0px 150px 0px
+      - **Content** _image_ `.framer-1dw7z3p` — M 0,13 390×7684 · D 0,12 1440×6619
+        - css: display:flex; flex-direction:column; gap:36px; height:min-content; padding:0px; position:relative; width:100%; · Phone: gap:0px
+        - asset: `assets/images/zB6koVKqO70HPnGHzeeNgMHgrUw.png` (1386×7106, fit fill, pos 51.1% 24.8%)
+        - **Tomb** _image_ `.framer-wva5fq` — M -201,377 792×7322 · D – · hidden on Desktop,Tablet
+          - css: bottom:-2px; left:-201px; position:absolute; right:-201px; top:364px; z-index:2
+          - computed(M): position:absolute; top:364px; zIndex:2
+          - asset: `assets/images/jJZW7uwTksfHCLIrIzPYHn8sk.png` (1151×10259, fit fill, pos center top)
+          - fx: appear(on load, optimized): {y:400} -> {identity} [type=spring duration=5.6 bounce=0 delay=0]
+        - **Sky** _image_ `.framer-111cpxi` — M 0,13 390×1108 · D – · hidden on Desktop,Tablet
+          - css: height:1108px; left:0px; position:absolute; right:0px; top:0px; z-index:0
+          - computed(M): position:absolute; top:0px; zIndex:0
+          - asset: `assets/images/j3yL0WY8Jp0Fudn00prE6XsVACw.png` (596×1514, fit fill)
+          - fx: parallax: speed=70% offset=0 adjustPosition=False
+        - **Lanterns 1** _frame_ `.framer-1p316bm` — M 0,13 390×124 · D 0,12 1440×172
+          - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px; position:relative; width:100%; · Phone: height:124px; z-index:2
+          - computed(M): zIndex:2; mixBlendMode:hard-light
+          - **Lanter stack** _frame_ `.framer-1tvtiex` — M 0,-11 190×172 · D 0,12 740×172
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px 0px 0px 150px; position:relative; width:1px; · Phone: height:172px; padding:0px 0px 0px 10px; z-index:2
+            - computed(M): zIndex:2; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-1ak0zde` — M 38,1 101×148 · D 145,55 60×87
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:50px; · Phone: width:85px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:20, y:300} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=70% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-1hbfj74` — M 129,56 27×38 · D 193,41 79×114
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:65px; · Phone: width:22px
+              - computed(M): transform:matrix(0.990268, -0.139173, 0.139173, 0.990268, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:-20, y:500} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=30% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-1arji9y` — M 154,0 37×150 · D 265,12 475×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px; · Phone: height:150px
+              - **Lantern** _image_ `.framer-xuqq1b` — M 151,91 41×60 · D 482,10 42×61
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:35px
+                - computed(M): transform:matrix(0.994522, 0.104528, -0.104528, 0.994522, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:30, y:300} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=30% offset=0 adjustPosition=False
+                - fx on Phone: appear(on load, optimized): {rotate:30, y:300} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=30% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-10pj877` — M 10,-11 37×172 · D – · hidden on Desktop,Tablet
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px
+              - **Lantern** _image_ `.framer-1yyi2x3` — M 13,-12 30×47 · D –
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:28px
+                - computed(M): transform:matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-20, y:300} -> {rotate:-3} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=30% offset=0 adjustPosition=False
+          - **Lanter stack** _frame_ `.framer-5guctf` — M 200,-11 190×172 · D 750,12 690×172
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px 0px 0px 100px; position:relative; width:1px; · Phone: padding:0px 0px 0px 10px; z-index:2
+            - computed(M): zIndex:2; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-o9z8tt` — M 240,25 69×101 · D 845,52 63×92
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:58px
+              - computed(M): transform:matrix(0.992546, -0.121869, 0.121869, 0.992546, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:10, y:600} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=50% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-50erps` — M 207,44 43×62 · D 897,42 76×111
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:64px; · Phone: width:36px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:-20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=40% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-160a0m1` — M 304,-11 86×172 · D 967,12 473×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px; · Phone: padding:20px 0px 0px 0px
+              - **Lantern** _image_ `.framer-kyhxib` — M 324,7 45×66 · D 1149,7 108×158
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:91px; · Phone: width:38px
+                - computed(M): transform:matrix(0.992546, -0.121869, 0.121869, 0.992546, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:30, y:300} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=60% offset=0 adjustPosition=False
+        - **Names + Lanterns 2** _frame_ `.framer-107xkoc` — M 0,137 390×216 · D 0,220 1440×200
+          - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px; position:relative; width:100%; · Phone: z-index:1
+          - computed(M): zIndex:1; mixBlendMode:hard-light
+          - **Lantern stack** _frame_ `.framer-j1v15` — M 0,137 120×216 · D 0,234 473×172
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px; position:relative; width:1px; · Phone: padding:44px 0px 0px 0px; z-index:2
+            - computed(M): zIndex:2; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-1pc6wy9` — M -7,205 86×125 · D -10,228 126×184
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:106px; · Phone: width:72px; z-index:1
+              - computed(M): zIndex:1; transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=70% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=50% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-1tbuayd` — M 67,229 52×75 · D 99,263 79×114
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:65px; · Phone: width:43px
+              - computed(M): transform:matrix(0.990268, -0.139173, 0.139173, 0.990268, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=40% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-12jal2p` — M 118,242 3×50 · D 171,295 151×50
+              - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:relative; width:1px
+              - computed(M): overflow:clip
+            - **(unnamed)** _frame_ `.framer-877afi` — M 115,181 3×172 · D 322,234 151×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px; · Phone: z-index:10
+              - computed(M): zIndex:10
+              - **Lantern** _image_ `.framer-f6wktl` — M 100,179 33×46 · D 364,230 67×94
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:26px; z-index:10
+                - computed(M): zIndex:10; transform:matrix(0.984808, 0.173648, -0.173648, 0.984808, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+          - **Couple's names** _component: Couple's names_ `.framer-1n4pw8h-container` — M 130,172 120×147 · D 483,220 473×200
+            - css: height:auto; position:relative; width:1px
+            - props: Name 2=KANIKA; Name 1=ABHISHEK; Variant=Desktop
+            - props by breakpoint: {"Phone": {"variant": "Phone"}}
+          - **Lantern stack** _frame_ `.framer-we69nc` — M 260,159 130×172 · D 967,234 473×172
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px; position:relative; width:1px; · Phone: padding:0px 0px 0px 10px; z-index:2
+            - computed(M): zIndex:2; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-199qulj` — M 267,276 38×57 · D 962,274 63×92
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:33px; z-index:-1
+              - computed(M): zIndex:-1; transform:matrix(0.994522, 0.104528, -0.104528, 0.994522, 0, 0); mixBlendMode:hard-light
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=60% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=60% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-1e4tenx` — M 294,238 72×98 · D 1008,271 76×98
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:54px
+              - computed(M): transform:matrix(0.97437, -0.224951, 0.224951, 0.97437, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=70% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=70% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-17j9dw8` — M 357,159 16×172 · D 1073,234 261×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px
+              - **Lantern** _image_ `.framer-7d35t5` — M 347,157 36×52 · D 1172,231 63×92
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:30px
+                - computed(M): transform:matrix(0.992546, -0.121869, 0.121869, 0.992546, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=70% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-x378ko` — M 371,302 20×29 · D 1324,228 126×184
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:106px; · Phone: width:17px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=50% offset=0 adjustPosition=False
+        - **Lanterns 3** _frame_ `.framer-1437rsm` — M 0,353 390×172 · D 0,456 1440×218
+          - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px; position:relative; width:100%; · Phone: z-index:2
+          - computed(M): zIndex:2; mixBlendMode:hard-light
+          - **Lantern stack** _frame_ `.framer-pdc6lx` — M 0,353 195×172 · D 0,456 615×218
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px; position:relative; width:1px; · Phone: padding:0px 0px 0px 10px; z-index:2
+            - computed(M): zIndex:2; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-1m18c8t` — M 7,470 38×57 · D -5,519 63×92
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:33px
+              - computed(M): transform:matrix(0.994522, 0.104528, -0.104528, 0.994522, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=60% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=60% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-20prp2` — M 39,412 76×115 · D 42,516 76×98
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:68px
+              - computed(M): transform:matrix(0.997564, -0.0697565, 0.0697565, 0.997564, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=70% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:12, y:300} -> {rotate:-4} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=70% offset=0 adjustPosition=False
+            - **Lantern** _frame_ `.framer-17u3nc6` — M 109,496 20×29 · D 96,473 126×184
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:106px; · Phone: width:17px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - fx: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=50% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-1whqstz` — M 126,496 20×29 · D 199,449 160×233
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:134px; · Phone: width:17px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=50% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-12irids` — M 145,353 50×172 · D 346,479 269×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px
+              - **Lantern** _image_ `.framer-1g5acad` — M 162,351 36×52 · D 557,476 63×92
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:30px
+                - computed(M): transform:matrix(0.992546, -0.121869, 0.121869, 0.992546, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-10, y:500} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=70% offset=0 adjustPosition=False
+          - **Lantern stack** _frame_ `.framer-hljuie` — M 205,353 185×172 · D 625,479 815×172
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px 0px 0px 200px; position:relative; width:1px; · Phone: padding:0px; z-index:2
+            - computed(M): zIndex:2; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-14j3nhh` — M 201,407 44×64 · D 817,496 94×137
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:79px; · Phone: width:37px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=70% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=50% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-lwm8ju` — M 240,425 19×28 · D 899,526 55×79
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:45px; · Phone: width:16px
+              - computed(M): transform:matrix(0.990268, -0.139173, 0.139173, 0.990268, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=40% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=52% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-1fgc6ku` — M 258,353 132×172 · D 949,479 491×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px; · Phone: 
+              - **Lantern** _image_ `.framer-1opgdr0` — M – · D 1054,475 67×94 · hidden on Phone
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+              - **Lantern** _frame_ `.framer-1p469tn` — M 251,416 33×46 · D 1117,475 67×94
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:26px
+                - computed(M): transform:matrix(0.984808, 0.173648, -0.173648, 0.984808, 0, 0)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+              - **Lantern** _image_ `.framer-163pcbd` — M 288,391 62×96 · D 1184,477 99×153
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:91px; · Phone: width:57px
+                - computed(M): transform:matrix(0.99863, 0.052336, -0.052336, 0.99863, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+              - **Lantern** _image_ `.framer-qp1jrc` — M 351,406 50×67 · D 1282,475 52×71
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:39px; · Phone: width:37px
+                - computed(M): transform:matrix(0.97437, -0.224951, 0.224951, 0.97437, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+        - **Lanterns 4** _frame_ `.framer-1d45sjl` — M 0,525 390×172 · D 0,710 1440×343
+          - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px; position:relative; width:100%; · Phone: z-index:2
+          - computed(M): zIndex:2; mixBlendMode:hard-light
+          - **Lantern stack** _frame_ `.framer-1py0fii` — M 0,525 195×172 · D 0,710 715×343
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px; position:relative; width:1px; · Phone: padding:0px 0px 0px 10px; z-index:2
+            - computed(M): zIndex:2; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-1vgospw` — M 8,668 20×29 · D -20,698 251×366
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:211px; · Phone: width:17px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0); mixBlendMode:hard-light
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=55% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-feb0eg` — M 24,642 38×57 · D 206,835 63×92
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:33px
+              - computed(M): transform:matrix(0.994522, 0.104528, -0.104528, 0.994522, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=60% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=60% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-114bgo8` — M 48,575 95×128 · D 253,832 76×98
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:71px
+              - computed(M): transform:matrix(0.97437, -0.224951, 0.224951, 0.97437, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=47% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=47% offset=0 adjustPosition=False
+            - **Lantern** _frame_ `.framer-19ygfpp` — M 129,668 20×29 · D 307,789 126×184
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:106px; · Phone: width:17px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - fx: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=50% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-5lofj7` — M 148,525 47×172 · D 423,795 292×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px 0px 0px 30px; position:relative; width:1px
+              - **Lantern** _image_ `.framer-vrw1na` — M 174,523 44×64 · D 448,792 63×92
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:37px
+                - computed(M): transform:matrix(0.992546, -0.121869, 0.121869, 0.992546, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=70% offset=0 adjustPosition=False
+                - fx on Phone: appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=50% offset=0 adjustPosition=False
+          - **Lantern stack** _frame_ `.framer-tpvw6s` — M 205,525 185×172 · D 725,795 715×172
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px; position:relative; width:1px; · Phone: z-index:2
+            - computed(M): zIndex:2; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-16sgcy9` — M 200,569 57×83 · D 717,813 94×137
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:79px; · Phone: width:48px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0); mixBlendMode:hard-light
+              - fx: appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=70% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=55% offset=0 adjustPosition=False
+            - **Lantern** _frame_ `.framer-1wg7n3d` — M 248,573 52×75 · D 799,842 55×79
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:45px; · Phone: width:43px
+              - computed(M): transform:matrix(0.990268, -0.139173, 0.139173, 0.990268, 0, 0)
+              - fx: appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=40% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-1dgkt3b` — M 296,525 94×172 · D 849,795 591×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px
+              - **Lantern** _image_ `.framer-q7rpcg` — M 242,523 35×48 · D 951,791 67×94
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:27px
+                - computed(M): transform:matrix(0.981627, 0.190809, -0.190809, 0.981627, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-10} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=70% offset=0 adjustPosition=False
+                - fx on Phone: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:11} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=60% offset=0 adjustPosition=False
+              - **Lantern** _frame_ `.framer-hth86r` — M 279,523 33×46 · D 1014,791 67×94
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:26px
+                - computed(M): transform:matrix(0.984808, 0.173648, -0.173648, 0.984808, 0, 0)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+              - **Lantern** _image_ `.framer-z8ojs5` — M 315,523 93×144 · D 1081,793 94×146
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:87px; · Phone: width:86px
+                - computed(M): transform:matrix(0.99863, 0.052336, -0.052336, 0.99863, 0, 0); mixBlendMode:hard-light
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=50% offset=0 adjustPosition=False
+              - **Lantern** _image_ `.framer-ghgrgo` — M 410,523 35×47 · D 1156,782 200×270
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:149px; · Phone: width:26px
+                - computed(M): transform:matrix(0.97437, -0.224951, 0.224951, 0.97437, 0, 0)
+                - asset: `assets/images/RXBpca6GqTplpajDfA7doITJQA.png` (323×506, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=45% offset=0 adjustPosition=False
+        - **Lanterns 5** _frame_ `.framer-ex9vgc` — M 0,697 390×172 · D 0,1089 1440×218
+          - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px; position:relative; width:100%; · Phone: z-index:2
+          - computed(M): zIndex:2; mixBlendMode:hard-light
+          - **Lantern stack** _frame_ `.framer-1i94li0` — M 0,697 195×172 · D 0,1089 715×218
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px; position:relative; width:1px; · Phone: padding:0px 0px 0px 10px; z-index:0
+            - computed(M): zIndex:0; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-1mr8vfd` — M 7,814 38×57 · D -5,1152 63×92
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:33px
+              - computed(M): transform:matrix(0.994522, 0.104528, -0.104528, 0.994522, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=70% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=65% offset=0 adjustPosition=False
+            - **Lantern** _frame_ `.framer-10zq97a` — M 41,840 20×29 · D 43,1106 126×184
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:106px; · Phone: width:17px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - fx: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=50% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-1m2uah7` — M 58,840 20×29 · D 146,1082 160×233
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:134px; · Phone: width:17px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0); mixBlendMode:hard-light
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=40% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=50% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-154j5h` — M 68,776 72×98 · D 282,1149 76×98
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:54px
+              - computed(M): transform:matrix(0.97437, -0.224951, 0.224951, 0.97437, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=55% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=55% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-16cj1vw` — M 131,697 64×172 · D 346,1112 369×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px
+              - **Lantern** _image_ `.framer-849tzw` — M 152,696 23×33 · D 499,1109 63×92
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:19px
+                - computed(M): transform:matrix(0.992546, -0.121869, 0.121869, 0.992546, 0, 0); mixBlendMode:hard-light
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=58% offset=0 adjustPosition=False
+          - **Lantern stack** _frame_ `.framer-h0aylx` — M 205,697 185×172 · D 725,1112 715×172
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px; position:relative; width:1px; · Phone: 
+            - computed(M): mixBlendMode:hard-light
+            - **Lantern** _frame_ `.framer-jderb3` — M 198,721 86×125 · D 717,1129 94×137
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:79px; · Phone: width:72px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - fx: appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=70% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=50% offset=0 adjustPosition=False
+            - **Lantern** _frame_ `.framer-1fnwk9s` — M 272,745 52×75 · D 799,1158 55×79
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:45px; · Phone: width:43px
+              - computed(M): transform:matrix(0.990268, -0.139173, 0.139173, 0.990268, 0, 0)
+              - fx: appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=40% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-x7drwi` — M 320,697 70×172 · D 849,1112 591×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px
+              - **Lantern** _image_ `.framer-2n9txg` — M 262,692 79×110 · D 1004,1108 67×94
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:62px
+                - computed(M): transform:matrix(0.984808, 0.173648, -0.173648, 0.984808, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=55% offset=0 adjustPosition=False
+              - **Lantern** _frame_ `.framer-1swi1w6` — M 339,695 33×46 · D 1067,1108 67×94
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:26px
+                - computed(M): transform:matrix(0.984808, 0.173648, -0.173648, 0.984808, 0, 0)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+              - **Lantern** _image_ `.framer-f5e28u` — M 375,695 33×46 · D 1125,1105 115×162
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:91px; · Phone: width:26px
+                - computed(M): transform:matrix(0.984808, -0.173648, 0.173648, 0.984808, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-10} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=65% offset=0 adjustPosition=False
+                - fx on Tablet: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:8} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=65% offset=0 adjustPosition=False
+              - **Lantern** _image_ `.framer-1hqi0so` — M 410,695 35×47 · D 1232,1108 52×71
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:39px; · Phone: width:26px
+                - computed(M): transform:matrix(0.97437, -0.224951, 0.224951, 0.97437, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+        - **Lanterns 6** _frame_ `.framer-i0hhnh` — M 0,869 390×172 · D 0,1343 1440×172
+          - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px; position:relative; width:100%; · Phone: z-index:2
+          - computed(M): zIndex:2; mixBlendMode:hard-light
+          - **Lantern stack** _frame_ `.framer-1uq6k3j` — M 0,869 225×172 · D 0,1343 715×172
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px; position:relative; width:1px; · Phone: padding:0px 70px 0px 0px; z-index:0
+            - computed(M): zIndex:0; mixBlendMode:hard-light
+            - **Lantern** _image_ `.framer-7txx8` — M -3,986 38×57 · D -5,1383 63×92
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:33px
+              - computed(M): transform:matrix(0.994522, 0.104528, -0.104528, 0.994522, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=65% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=70% offset=0 adjustPosition=False
+            - **Lantern** _frame_ `.framer-1o8sb77` — M 31,1012 20×29 · D 43,1337 126×184
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:106px; · Phone: width:17px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - fx: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=50% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-f0f2o3` — M 48,1012 20×29 · D 155,1397 44×64
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:37px; · Phone: width:17px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=60% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:20, y:200} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=70% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-1r4o346` — M 67,869 57×172 · D 196,1343 466×172
+              - css: display:flex; flex-direction:row; gap:10px; height:172px; padding:0px; position:relative; width:1px
+              - **Lantern** _image_ `.framer-1kaqcp6` — M 78,867 36×52 · D 397,1340 63×92
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:30px
+                - computed(M): transform:matrix(0.992546, -0.121869, 0.121869, 0.992546, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=44% offset=0 adjustPosition=False
+                - fx on Phone: appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=58% offset=0 adjustPosition=False
+            - **Lantern** _image_ `.framer-1t6k7te` — M 119,988 42×56 · D 651,1380 76×98
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:31px
+              - computed(M): transform:matrix(0.97437, -0.224951, 0.224951, 0.97437, 0, 0)
+              - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+              - fx: appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=48% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=60% offset=0 adjustPosition=False
+          - **Lantern stack** _frame_ `.framer-e6jed9` — M 235,869 155×172 · D 725,1343 715×172
+            - css: display:flex; flex-direction:row; gap:0px; height:min-content; padding:0px; position:relative; width:1px; · Phone: 
+            - computed(M): mixBlendMode:hard-light
+            - **Lantern** _frame_ `.framer-165s7h3` — M 228,865 86×125 · D 717,1339 94×137
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:79px; · Phone: width:72px
+              - computed(M): transform:matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)
+              - fx: appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=70% offset=0 adjustPosition=False
+              - fx on Phone: appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=50% offset=0 adjustPosition=False
+            - **Lantern** _frame_ `.framer-so8iwg` — M 302,866 52×75 · D 799,1340 55×79
+              - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:45px; · Phone: width:43px
+              - computed(M): transform:matrix(0.990268, -0.139173, 0.139173, 0.990268, 0, 0)
+              - fx: appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]
+              - fx: parallax: speed=40% offset=0 adjustPosition=False
+            - **(unnamed)** _frame_ `.framer-rblriu` — M 350,869 40×172 · D 849,1343 591×172
+              - css: display:flex; flex-direction:row; gap:46px; height:172px; padding:0px; position:relative; width:1px
+              - **Lantern** _image_ `.framer-cv0b5v` — M 224,866 37×48 · D 958,1337 75×97
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:26px
+                - computed(M): transform:matrix(0.961262, -0.275637, 0.275637, 0.961262, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-16} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=57% offset=0 adjustPosition=False
+              - **Lantern** _frame_ `.framer-y8e1b6` — M 154,867 33×46 · D 1060,1339 67×94
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:53px; · Phone: width:26px
+                - computed(M): transform:matrix(0.984808, 0.173648, -0.173648, 0.984808, 0, 0)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+              - **Lantern** _image_ `.framer-1hv316e` — M 271,852 270×373 · D 1160,1340 39×49
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:26px; · Phone: width:209px
+                - computed(M): transform:matrix(0.981627, 0.190809, -0.190809, 0.981627, 0, 0); mixBlendMode:hard-light
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:21} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=40% offset=0 adjustPosition=False
+                - fx on Phone: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:11} [type=spring duration=5.2 bounce=0.2 delay=0] | parallax: speed=70% offset=0 adjustPosition=False
+              - **Lantern** _image_ `.framer-14dehe1` — M 554,868 30×45 · D 1232,1339 95×141
+                - css: aspect-ratio:0.6150537306262601 / 1; height:auto; position:relative; width:82px; · Phone: width:26px
+                - computed(M): transform:matrix(0.994522, 0.104528, -0.104528, 0.994522, 0, 0)
+                - asset: `assets/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png` (240×382, fit fill)
+                - fx: appear(on load, optimized): {rotate:-17, y:100} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]
+                - fx: parallax: speed=65% offset=0 adjustPosition=False
+        - **Invite** _frame_ `.framer-1c97cg7` — M 0,1041 390×1556 · D 0,1551 1440×2198
+          - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:671px 0px 100px 0px; position:relative; width:100%; · Phone: padding:514px 0px 0px 0px; z-index:2
+          - computed(M): zIndex:2; overflow:clip
+          - **Mantra 2** _component: Mantra 2_ `.framer-kb210z-container` — M 133,1555 124×23 · D 658,2222 124×23
+            - css: height:auto; position:relative; width:124px
+            - props: Mantra=ॐ श्री गणेशाय नम
+          - **Ganesha ji** _image_ `.framer-he9sl` — M 128,1588 134×134 · D 637,2255 166×166
+            - css: aspect-ratio:1 / 1; height:auto; position:relative; width:166px; · Phone: width:134px
+            - asset: `assets/images/tjsmDC8g305SmMs98B3ABqR5QE.png` (279×296, fit fill)
+          - **Groom's family names** _component: Groom's family names_ `.framer-1l7801t-container` — M 0,1732 390×206 · D 0,2431 1440×256
+            - css: height:auto; position:relative; width:100%
+            - props: Grandparents=Smt. Lata Devi & Sm. Kamal Kapoor; Blessing of=With the heavenly blessings of ; Parents=Mrs. Reena & Mr. Rajiv Kapoor; Variant=Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Phone"}}
+          - **Middle text** _frame_ `.framer-1fbxd0b` — M 0,1948 390×163 · D 0,2697 1440×116
+            - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:100%; · Phone: height:163px
+            - computed(M): overflow:clip
+            - **INVITE** _text_ `.framer-fupxb5` — M 66,1971 258×116 · D 559,2697 323×116
+              - css: height:116px; position:relative; width:auto
+              - text: “INVITE” — font(M): Cormorant Infant 80px/96px w400 ls normal #f3ecba — font(D): Cormorant Infant 100px/70px w400 ls normal #f3ecba
+          - **You to join us in the wedding celebrations of** _text_ `.framer-11kvrnh` — M -27,2121 445×20 · D 498,2823 445×30
+            - css: height:auto; position:relative; width:445px
+            - text: “You to join us in the wedding celebrations of” — font(M): Cormorant Upright 20px/20px w400 ls -1px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -1.5px #f3ecba
+          - **Bride & Groom** _component: Bride & Groom_ `.framer-2pqxm4-container` — M 0,2151 390×257 · D 0,2863 1440×568
+            - css: height:auto; position:relative; width:100%
+            - props: Name 2=Kanika; Name 1=Abhishek; Variant=Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Phone"}}
+          - **Bride's family names** _component: Bride's family names_ `.framer-19cf4rv-container` — M 0,2418 390×179 · D 0,3440 1440×209
+            - css: height:auto; position:relative; width:100%
+            - props: Parents=Mrs. Shalini & Mr. Aakash Mittal,; Relation=Daughter of; Variant=Desktop
+            - props by breakpoint: {"Phone": {"variant": "Phone"}}
+        - **Events** _frame_ `.framer-1m5wzlt` — M 0,3725 390×3972 · D 0,3785 1440×1650
+          - css: display:flex; flex-direction:row; gap:180px 10px; height:min-content; padding:0px 0px 90px 0px; position:relative; width:100%; · Phone: gap:210px 0px
+          - **Card 1** _component: Event Card_ `.framer-1q4vlsf-container` — M -93,3725 577×472 · D 235,3785 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Event=Mehendi; Time=6pm Onwards; Date=Friday, March 9th 2026; Venue=Rambagh, Jaipur; Variant=Event Card - Desktop; Cover=assets/images/CNV6TocAsqo6UUj7gdvty3taNis.png
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 2** _component: Event Card_ `.framer-li0be2-container` — M -93,4407 577×472 · D 725,3785 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Event=Haldi; Time=6pm Onwards; Date=Friday, March 10th 2026; Venue=Rambagh, Jaipur; Variant=Event Card - Desktop; Cover=assets/images/ilKKBhhoD0X40ZA48v6MUD0xHTQ.png
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 3** _component: Event Card_ `.framer-1q3ggg7-container` — M -93,5089 577×472 · D 235,4365 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Event=Cocktail; Time=6pm Onwards; Date=Friday, March 10th 2026; Venue=Rambagh, Jaipur; Variant=Event Card - Desktop; Cover=assets/images/htQi0piLzHvxkwFwbPxlEETcA.png
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 4** _component: Event Card_ `.framer-1xbx3ci-container` — M -93,5771 577×472 · D 725,4365 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Event=Engagement; Time=6pm Onwards; Date=Friday, March 11th 2026; Venue=Rambagh, Jaipur; Variant=Event Card - Desktop; Cover=assets/images/8Nc49Xc8QbB3fF9mx1UviUwNeQ.png
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 5** _component: Event Card_ `.framer-9nogtl-container` — M -93,6453 577×472 · D 235,4945 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Event=Shaadi; Time=6pm Onwards; Date=Friday, March 12th 2026; Venue=Rambagh, Jaipur; Variant=Event Card - Desktop; Cover=assets/images/34SrI1zlhLkfkozzxLlLm8PLms.png
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 6** _component: Event Card_ `.framer-g9wmb1-container` — M -93,7135 577×472 · D 725,4945 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Event=Reception; Time=6pm Onwards; Date=Friday, March 17th 2026; Venue=Rambagh, Jaipur; Variant=Event Card - Desktop; Cover=assets/images/pFKy8iRQp3lncy4CEbWSxa5yE3g.png
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+        - **CTA - Location** _frame_ `.framer-1j9tghe` — M 0,2597 390×828 · D 0,5471 1440×577
+          - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:99px 0px 100px 0px; position:sticky; top:10px; width:100%; z-index:2; · Phone: padding:0px 0px 300px 0px; z-index:3
+          - computed(M): position:sticky; top:10px; zIndex:3
+          - fx: scroll-transform (trigger=onScrollTarget, viewportThreshold=1): @start {identity} -> @ref {y:80}
+          - fx on Phone: scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}
+          - **(unnamed)** _frame_ `.framer-1hf1odt` — M 0,2597 390×528 · D 0,5570 1440×378
+            - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:relative; width:100%; z-index:1; · Phone: height:528px; position:sticky; top:50px; z-index:2
+            - computed(M): position:sticky; top:50px; zIndex:2
+            - **CTA - Maps** _component: CTA - 1_ `.framer-ivpnos-container` — M 0,2596 390×420 · D 0,5570 1440×269
+              - css: height:auto; position:relative; width:100%; · Phone: z-index:2
+              - computed(M): zIndex:2
+              - props: Variant=Desktop
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+            - **Button** _component: Button_ `.framer-c1ybed-container` — M 0,3026 390×99 · D 0,5849 1440×99
+              - css: height:auto; position:relative; width:100%; · Phone: z-index:2
+              - computed(M): zIndex:2
+              - props: Link=https://missingpiecedesign.com; Variant=Section 1
+        - **Spacer** _frame_ `.framer-q17vbr` — M 0,3425 390×300 · D 0,6084 1440×547
+          - css: display:flex; flex-direction:column; gap:10px; height:547px; padding:0px; position:relative; width:100%; z-index:2; · Phone: height:239px; padding:0px 0px 300px 0px; z-index:3
+          - computed(M): zIndex:3
+          - fx on Phone: scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}
+    - **Section 2** _image_ `.framer-1lew6c4` — M 0,7847 390×2755 · D 0,6631 1440×3252
+      - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px 0px 700px 0px; position:relative; width:100%; z-index:2; · Phone: z-index:3
+      - computed(M): zIndex:3
+      - asset: `assets/images/CxMq9eNVYFWeipRkOH7L6BF7EV4.png` (1350×3716, fit fill)
+      - **Breaker** _frame_ `.framer-u4cwez` — M 0,7847 390×12 · D 0,6631 1440×26
+        - css: display:flex; flex-direction:column; gap:10px; height:26px; padding:0px; position:relative; width:100%; z-index:4; · Phone: height:12px; z-index:2
+        - computed(M): zIndex:2
+        - **Vintage car** _image_ `.framer-1okdoe3` — M -79,7559 548×365 · D 226,6139 988×658
+          - css: aspect-ratio:1.5011600928074247 / 1; height:auto; left:50%; position:absolute; top:-492px; width:988px; z-index:2; · Phone: top:-288px; width:548px
+          - computed(M): position:absolute; top:-288px; zIndex:2; transform:matrix(1, 0, 0, 1, -274, 0)
+          - asset: `assets/images/T1dORVl8kMLXNd7ShMJWzCpoHtM.png` (629×431, fit fill)
+          - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+          - fx on Tablet: transformTemplate: None
+      - **Meet the bride and groom** _frame_ `.framer-qt0921` — M 0,7869 390×1557 · D 0,6667 1440×2095
+        - css: display:flex; flex-direction:column; gap:97px; height:min-content; padding:300px 0px 200px 0px; position:relative; width:100%; z-index:2; · Phone: padding:125px 30px 200px 30px
+        - computed(M): zIndex:2
+        - **Content** _frame_ `.framer-11qrzzs` — M 30,7994 330×552 · D 0,6967 1440×463
+          - css: display:flex; flex-direction:column; gap:57px; height:min-content; padding:0px 300px 0px 300px; position:relative; width:100%; · Phone: gap:45px; padding:0px 30px 0px 30px
+          - computed(M): overflow:clip
+          - **Heading** _frame_ `.framer-14qyw1k` — M 60,7994 270×143 · D 300,6967 840×214
+            - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:relative; width:100%
+            - computed(M): overflow:clip
+            - **meet the** _text_ `.framer-qzt986` — M 60,7994 270×25 · D 481,6967 479×36
+              - css: height:auto; position:relative; width:479px; · Phone: width:100%
+              - text: “meet the” — font(M): Aboreto 21px/25.2px w400 ls normal #fbede2 — font(D): Aboreto 30px/36px w400 ls normal #fbede2
+            - **bride and groom** _text_ `.framer-1wgh81x` — M 60,8029 270×108 · D 481,7013 479×168
+              - css: height:auto; position:relative; width:479px; · Phone: width:100%
+              - text: “ bride and groom” — font(M): Aboreto 45px/54px w400 ls normal #fbede2 — font(D): Aboreto 70px/84px w400 ls normal #fbede2
+          - **Couple's message** _component: Couple's message_ `.framer-1nr7fzo-container` — M 60,8182 270×364 · D 300,7238 840×192
+            - css: height:192px; position:relative; width:100%; · Phone: height:auto
+            - props: Message=We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness.We are looking forward to see you at the wedding.; Variant=Variant 1
+        - **Mirror** _component: Mirror_ `.framer-rifffs-container` — M 30,8643 330×583 · D 0,7527 1440×1035
+          - css: height:auto; position:relative; width:100%
+          - props: Variant=Desktop
+          - props by breakpoint: {"Phone": {"variant": "Phone"}}
+      - **CTA - RSVP** _frame_ `.framer-rsjser` — M 0,9436 390×466 · D 0,8772 1440×411
+        - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:sticky; top:10px; width:100%; z-index:1; · Phone: padding:0px 0px 55px 0px; top:50px
+        - computed(M): position:sticky; top:50px; zIndex:1
+        - fx: scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:600}
+        - fx on Phone: scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:850}
+        - **Stack** _frame_ `.framer-12faent` — M 0,9436 390×411 · D 0,8772 1440×411
+          - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:sticky; top:10px; width:100%; z-index:1
+          - computed(M): position:sticky; top:10px; zIndex:1
+          - **CTA - RSVP** _component: CTA - Instagram_ `.framer-hw9qw5-container` — M 0,9436 390×302 · D 0,8772 1440×302
+            - css: height:auto; position:relative; width:100%; z-index:1
+            - computed(M): zIndex:1
+          - **Button** _component: Button_ `.framer-1xcfkmu-container` — M 0,9748 390×99 · D 0,9084 1440×99
+            - css: height:auto; position:relative; width:100%; z-index:1
+            - computed(M): zIndex:1
+            - props: Link=https://wa.me/91XXXXXXXXXX; Variant=Section 2
+    - **Section 3** _image_ `.framer-1dnsgee` — M 0,10602 390×3363 · D 0,9883 1440×2153
+      - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px 0px 700px 0px; position:relative; width:100%; z-index:3
+      - computed(M): zIndex:3
+      - asset: `assets/images/munXckNtNDlAiOMLLgrVsV1o.png` (1350×2048, fit fill)
+      - **Breaker** _frame_ `.framer-ayrbel` — M 0,10602 390×76 · D 0,9883 1440×200
+        - css: display:flex; flex-direction:column; gap:10px; height:100px; padding:160px 0px 40px 0px; position:relative; width:100%; z-index:4; · Phone: height:76px; padding:0px; z-index:3
+        - computed(M): zIndex:3
+        - **Vintage car** _image_ `.framer-xecmds` — M -335,10153 1060×706 · D -175,9104 1790×1192
+          - css: aspect-ratio:1.5011600928074247 / 1; height:auto; left:50%; position:absolute; top:-779px; width:1790px; z-index:2; · Phone: top:-449px; width:1060px; z-index:5
+          - computed(M): position:absolute; top:-449px; zIndex:5; transform:matrix(1, 0, 0, 1, -530, 0)
+          - asset: `assets/images/O07fRruEj5em3moPWz2blxIGqRI.png` (520×779, fit fit, pos center center)
+          - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+      - **Things to know section** _frame_ `.framer-1j1sems` — M 0,10688 390×2027 · D 0,10093 1440×822
+        - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:relative; width:100%; z-index:2; · Phone: padding:0px 0px 100px 0px
+        - computed(M): zIndex:2
+        - **Combined** _frame_ `.framer-1iqfo5o` — M 0,10688 390×1927 · D 0,10093 1440×822
+          - css: display:flex; flex-direction:column; gap:97px; height:min-content; padding:64px 0px 0px 0px; position:relative; width:100%; z-index:2; · Phone: height:1927px; padding:160px 30px 0px 30px
+          - computed(M): zIndex:2
+          - **Heading** _frame_ `.framer-1x762ok` — M 30,10848 330×249 · D 0,10157 1440×273
+            - css: display:flex; flex-direction:column; gap:57px; height:min-content; padding:0px 300px 0px 300px; position:relative; width:100%; · Phone: padding:0px 30px 0px 30px
+            - **Things to know** _text_ `.framer-1adc76j` — M 60,10848 270×120 · D 481,10157 479×168
+              - css: height:auto; position:relative; width:479px; · Phone: width:100%
+              - text: “Things to know” — font(M): Aboreto 50px/60px w400 ls normal #696b36 — font(D): Aboreto 70px/84px w400 ls normal #696b36
+            - **We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding.** _text_ `.framer-32wbfp` — M 60,11025 270×72 · D 300,10382 840×48
+              - css: height:auto; position:relative; width:100%
+              - text: “To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.” — font(M): Yaldevi 15px/18px w400 ls normal #696b36 — font(D): Yaldevi 20px/24px w400 ls normal #696b36
+          - **Information** _frame_ `.framer-1q28ybr` — M 30,11194 330×817 · D 0,10527 1440×388
+            - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px 0px 200px 0px; position:relative; width:100%; · Phone: flex-direction:column; gap:204px; height:817px; padding:80px 0px 200px 0px; z-index:2
+            - computed(M): zIndex:2
+            - **Hashtag** _component: Thing to know - Info_ `.framer-1wq5nfy-container` — M 79,11274 233×141 · D 239,10551 233×141
+              - css: height:141px; position:relative; width:233px
+              - props: Info=While posting photos on social media please use the hashtag - #abkan; Title=Hashtag; Icon=assets/images/5y8vl5sZQRnq3EHTA5uUoYOFwI.png; Variant=Desktop
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+            - **Weather** _component: Thing to know - Info_ `.framer-17sez5h-container` — M 79,11619 233×141 · D 482,10551 233×141
+              - css: height:141px; position:relative; width:233px
+              - props: Info=It will be mostly sunny with temperature reaching up to 28 degrees at the venue; Title=Weather; Icon=assets/images/ySjcx5lvJ1tclhTZAudrTerk.png; Variant=Desktop
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+            - **Staff** _component: Thing to know - Info_ `.framer-zs2qxm-container` — M 79,11964 233×141 · D 725,10551 233×141
+              - css: height:141px; position:relative; width:233px
+              - props: Info=We recommend the nearby hotel called Bhola Bhawan near the venue for the staff members; Title=Staff; Icon=assets/images/fYRKGxDRZ6jYoWaWFqoL0kvBV2M.png; Variant=Desktop
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+            - **Parking** _component: Thing to know - Info_ `.framer-165ckrq-container` — M 79,12309 233×188 · D 968,10527 233×188
+              - css: height:188px; position:relative; width:233px
+              - props: Info=Valet parking for all our guests will be available at the venue; Title=Parking; Icon=assets/images/a6hem7eXgySxttf4hkfazX1KQg.png; Variant=Desktop
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+      - **CTA - Instagram** _frame_ `.framer-1da0w34` — M 0,12725 390×540 · D 0,10925 1440×411
+        - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px; position:sticky; top:10px; width:100%; z-index:1; · Phone: padding:0px 0px 50px 0px; top:50px
+        - computed(M): position:sticky; top:50px; zIndex:1
+        - fx: scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}
+        - fx on Phone: scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:1100}
+        - **Stack** _frame_ `.framer-k4528q` — M 0,12725 390×490 · D 0,10925 1440×411
+          - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:relative; width:1px; z-index:1; · Phone: position:sticky; top:10px
+          - computed(M): position:sticky; top:10px; zIndex:1
+          - **CTA - Instagram** _component: CTA - 3_ `.framer-mnrw2l-container` — M 0,12725 390×381 · D 0,10925 1440×302
+            - css: height:auto; position:relative; width:100%; z-index:1; · Phone: height:381px
+            - computed(M): zIndex:1
+            - props: Variant=Desktop
+            - props by breakpoint: {"Phone": {"variant": "Phone"}}
+          - **Button** _component: Button_ `.framer-b3ixcs-container` — M 0,13116 390×99 · D 0,11237 1440×99
+            - css: height:auto; position:relative; width:100%; z-index:1; · Phone: position:sticky; top:10px
+            - computed(M): position:sticky; top:10px; zIndex:1
+            - props: Link=missingpiecedesign.com; Variant=Section 3
+    - **Footer** _image_ `.framer-yu00m3` — M 0,13965 390×1268 · D 0,12036 1440×1229
+      - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px 0px 700px 0px; position:relative; width:100%; z-index:3; · Phone: z-index:4
+      - computed(M): zIndex:4
+      - asset: `assets/images/ySQ0SbzHWfVo1ClVjS303cCa9E.png` (1536×1620, fit fill)
+      - **(unnamed)** _frame_ `.framer-10gdk3b` — M 0,13965 390×10 · D 0,12036 1440×200
+        - css: display:flex; flex-direction:column; gap:10px; height:58px; padding:160px 0px 40px 0px; position:relative; width:100%; z-index:4; · Phone: height:10px; padding:0px; z-index:3
+        - computed(M): zIndex:3
+        - **Vintage car** _image_ `.framer-1h9vu7t` — M -199,13619 788×525 · D 102,11476 1236×823
+          - css: aspect-ratio:1.5011600928074247 / 1; height:auto; left:50%; position:absolute; top:-560px; width:1236px; z-index:2; · Phone: top:-346px; width:788px; z-index:5
+          - computed(M): position:absolute; top:-346px; zIndex:5; transform:matrix(1, 0, 0, 1, -394, 0)
+          - asset: `assets/images/22xXcSSm9sQYXLb74vUWOaNwXY.png` (738×738, fit fit, pos center center)
+          - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+      - **Content** _frame_ `.framer-19v9d9a` — M 0,13985 390×548 · D 0,12246 1440×319
+        - css: display:flex; flex-direction:column; gap:67px; height:min-content; padding:19px 300px 95px 300px; position:relative; width:100%; z-index:2; · Phone: padding:149px 40px 73px 40px
+        - computed(M): zIndex:2
+        - **(unnamed)** _frame_ `.framer-19dt1y` — M 40,14134 310×326 · D 300,12265 840×205
+          - css: display:flex; flex-direction:column; gap:39px; height:min-content; padding:0px; position:relative; width:100%; z-index:1
+          - computed(M): zIndex:1; mixBlendMode:multiply
+          - **Heading and countdown** _frame_ `.framer-fb5zsc` — M 40,14134 310×181 · D 300,12265 840×77
+            - css: display:flex; flex-direction:column; gap:3px; height:min-content; padding:0px; position:relative; width:100%; · Phone: gap:41px
+            - **Title** _text_ `.framer-28tn6q` — M 40,14134 310×106 · D 300,12265 840×40
+              - css: height:auto; position:relative; width:100%
+              - text: “The countdown begins” — font(M): Cormorant Upright 53px/53.053px w400 ls normal #e79300 — font(D): Cormorant Upright 40px/40.04px w400 ls normal #e79300
+            - **Countdown** _code-component: Countdown_ `.framer-1exouvu-container` — M 118,14281 155×34 · D 643,12308 155×34
+              - css: height:auto; position:relative; width:auto
+              - props: color=rgb(231, 147, 0); Date=2026-03-10T00:00:00.000Z; Style={"dayLabel": "D", "digitCount": false, "hourLabel": "H", "labelSpace": true, "labelType": false, "minuteLabel": "M", "numberSpace": false, "…; font={"fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif", "fontSize": "34px", "fontStyle": "normal", "fontWeight": 5…; Label=rgb(231, 147, 0); UTC=0
+          - **Family message** _component: Family message_ `.framer-1qbwt8e-container` — M 40,14354 310×50 · D 511,12381 418×34
+            - css: height:auto; position:relative; width:418px; · Phone: width:100%
+            - props: Message=Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. ; Variant=Desktop
+          - **(unnamed)** _frame_ `.framer-1gpx0qk` — M 40,14443 310×17 · D 300,12454 840×17
+            - css: display:flex; flex-direction:row; gap:44px; height:min-content; padding:0px; position:relative; width:100%
+            - computed(M): overflow:clip
+            - **Copyright** _text_ `.framer-zq88nu` — M 140,14443 110×17 · D 665,12454 110×17
+              - css: height:auto; position:relative; width:auto
+              - text: “© Missing Piece 2025” — font(M): Cormorant Upright 14px/16.8px w400 ls normal #e79300
+
+## Components used (internal layer trees)
+
+### withoutFramerUI1 — code · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/0Q4jpKmUMX7yUfqh6Se8/bwW6LfUD28LjIvlMJKbC/Combined.js`
+- `withoutFramerUI` code override (HOC): injects a <style> hiding `#__framer-badge-container` and the Framer editor bar. Not needed in a rebuild.
+
+### withoutFramerUI — code · `../../framer-source/src/Combined/framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js`
+- `withoutFramerUI` code override (HOC): injects a <style> hiding `#__framer-badge-container` and the Framer editor bar. Not needed in a rebuild.
+
+### Bride's family names — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/BN48kMn1XWPb30CS9IWC/lRqIYmPNGf7cv39WGbfl/ATw0jP31y.js`
+- variants: Desktop (`wkFtyVQ7o`), Tablet (`xegNn3FSd`), Phone (`L0bJxYHja`)
+- editable props: Relation: String = “Daughter of”; Parents: String = “Mrs. Reena & Mr. Kamal Mittal,”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-yerj29` — M 0,2418 390×179 · D 0,3440 1440×209
+    - computed(M): overflow:clip
+    - **(unnamed)** _frame_ `.framer-f11cs3` — M 0,2450 390×49 · D 0,3472 1440×69
+      - **You to join us in the wedding celebrations of** _text_ `.framer-fsyar` — M 0,2450 390×20 · D 0,3472 1440×30
+        - text: “Daughter of / Daughter of” — font(M): Cormorant Upright 20px/20px w400 ls -1px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -1.5px #f3ecba
+      - **You to join us in the wedding celebrations of** _text_ `.framer-10pnu1m` — M 0,2479 390×20 · D 0,3511 1440×30
+        - text: “Mrs. Reena & Mr. Kamal Mittal, / Mrs. Reena & Mr. Kamal Mittal,” — font(M): Cormorant Upright 20px/20px w400 ls -1px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -1.5px #f3ecba
+    - **You to join us in the wedding celebrations of** _text_ `.framer-12rhqe6` — M 0,2545 390×20 · D 0,3587 1440×30
+      - text: “On the following events / On the following events” — font(M): Cormorant Upright 20px/20px w400 ls -1px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -1.5px #f3ecba
+
+### Event Card — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/brUFgZnbkTu8PCM2qDTG/SHyYbAt3SHMgTUDTQ8e7/WI5oxQl6s.js`
+- variants: Event Card - Desktop (`tsVqQQAfI`), Event Card - Phone (`AIjz9vwh9`), Tablet (`w9qUKjynT`)
+- editable props: Event: String = “Mehendi”; Date: String = “Thursday, January 25th ”; Venue: String = “JW Mariott, Mussoorie”; Time: String = “6pm Onwards”; Cover: ResponsiveImage; Location: Link
+- uses: sharedStyle
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Event Card - Desktop ** _frame_ `.framer-1m1xn83` — M -93,3725 577×472 · D 235,3785 480×400
+    - fx: presence: {opacity:0.001} -> {identity} [type=spring duration=0.4 bounce=0.2 delay=0]
+    - **All elements** _frame_ `.framer-1ykmldp` — M -79,3770 548×427 · D 235,3798 480×374
+      - **Event card** _frame_ `.framer-1v6so7i` — M -79,3770 549×427 · D 235,3798 480×374
+        - **Cane border** _image_ `.framer-1bxsn5c` — M 31,3770 328×431 · D 328,3798 295×377
+          - computed(M): borderTopLeftRadius:158.24px
+          - **Flower** _image_ `.framer-1hwc4m2` — M 210,3705 198×211 · D 503,3768 155×165
+            - computed(M): position:absolute; top:-65px
+            - asset: `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png` (1094×1166, fit fill)
+        - **Flower 2** _image_ `.framer-j2vp8w` — M -4,4050 194×201 · D 299,4037 127×135
+          - computed(M): position:absolute; top:380.016px; transform:matrix(0.970296, -0.241922, 0.241922, 0.970296, 0, -84.0781)
+          - asset: `assets/images/ndc7VHWOkcPiELsDteUplHBg.png` (1103×1174, fit fill)
+          - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateY(-50%) ${t}`'}
+      - **(unnamed)** _frame_ `.framer-1jdcvq6` — M -79,4170 548×245 · D 235,4184 480×141
+        - computed(M): position:absolute; top:400px; zIndex:1
+        - **Event name** _text_ `.framer-d9o4fp` — M 124,4220 142×45 · D 404,4196 142×45
+          - text: “Mehendi / Mehendi” — font(M): Aboreto 30px/45px w400 ls normal #f3ecba
+        - **(unnamed)** _frame_ `.framer-6bsqeg` — M -79,4265 548×101 · D 235,4241 480×72
+          - **(unnamed)** _frame_ `.framer-1ag4aq` — M -79,4265 548×88 · D 235,4241 480×58
+            - **Date and day** _text_ `.framer-inj5oz` — M -79,4283 548×17 · D 404,4248 142×14
+              - text: “Thursday, January 25th  / Thursday, January 25th ” — font(M): Cormorant 17px/17px w400 ls normal #f3ecba — font(D): Cormorant 14px/14px w400 ls normal #f3ecba
+            - **Venue** _text_ `.framer-1lwecf7` — M -79,4301 548×17 · D 404,4263 142×14
+              - text: “JW Mariott, Mussoorie / JW Mariott, Mussoorie” — font(M): Cormorant 17px/17px w400 ls normal #f3ecba — font(D): Cormorant 14px/14px w400 ls normal #f3ecba
+            - **Time** _text_ `.framer-g4ggot` — M -79,4318 548×17 · D 404,4278 142×14
+              - text: “6pm Onwards / 6pm Onwards” — font(M): Cormorant 17px/17px w400 ls normal #f3ecba — font(D): Cormorant 14px/14px w400 ls normal #f3ecba
+          - **Location** _frame_ `.framer-udt5ln` — M -79,4353 548×13 · D 235,4299 480×14
+            - **Map link** _text_ `.framer-1hdt68x` — M -79,4353 548×13 · D 235,4299 480×14
+              - text: “See the route / See the route” — font(M): Cormorant 13px/13px w700 ls normal #e6d3ff — font(D): Cormorant 14px/14px w700 ls normal #e6d3ff
+
+### sharedStyle — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/oujaBZAKzhTq9rh4WOvX/vsNLRuc1dzh79Eff5Aty/LLOdYO6e3.js`
+
+### Couple's message — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/cdZ5Sdzt92f4U1sgbRuC/ujZDDGjyRQKBfiZCKafW/EwMieS7LX.js`
+- variants: Variant 1 (`VM9yIq6SY`), Variant 2 (`CaaLAiDVm`), Variant 3 (`wnBX45izL`)
+- editable props: Message: String = “We are both so delighted that you are able to join us in cel”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Variant 1** _frame_ `.framer-s06v3h` — M 60,8182 270×364 · D 300,7238 840×192
+    - computed(M): overflow:clip
+    - **We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding.** _text_ `.framer-ijl5j3` — M 60,8182 270×364 · D 300,7269 840×130
+      - text: “We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and ” — font(M): Yaldevi 20px/26px w400 ls normal #fbede2
+
+### CTA - 3 — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/ESR8Oo84NVAzYfXC6SGv/stzcLiforN3r60DOsprq/uLaYJJx25.js`
+- variants: Desktop (`rfiMFH_Cu`), Phone (`ajdNH6oKk`)
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-12yuojt` — M 0,12725 390×381 · D 0,10925 1440×302
+    - **CTA - 1** _frame_ `.framer-ajbebj` — M -118,12744 627×343 · D 407,10925 627×302
+      - computed(M): overflow:clip
+      - **join our journey** _text_ `.framer-1lynk1q` — M -118,12754 627×243 · D 407,10975 627×162
+        - text: “Follow  / the action / Follow  / the  / action” — font(M): Aboreto 70px/81.018px w400 ls normal #696b36
+      - **Click to open the map** _text_ `.framer-1tv2weq` — M -44,13033 479×24 · D 481,11173 479×24
+        - text: “Click to open our Instagram page” — font(M): Yaldevi 20px/24px w400 ls normal #696b36
+
+### Family message — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/fJZ6CkMVkwvOMQoG9OwM/J18QqvQ4QlQArr3PN8Eg/XAS76Wlzw.js`
+- variants: Desktop (`sOk3qbz4s`), Tablet (`jOLXNds8a`), Phone (`BOfIK4rF3`)
+- editable props: Message: String = “Mittal family is excited that you are able to join us in cel”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1v45h18` — M 40,14354 310×50 · D 511,12381 418×34
+    - computed(M): overflow:clip
+    - **Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.** _text_ `.framer-9dn961` — M 40,14354 310×50 · D 511,12381 418×34
+      - text: “Mittal family is excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. ” — font(M): Cormorant Upright 14px/16.8px w400 ls normal #e79300
+
+### Mirror — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/H8w2035B5WSFYKVXU2Qi/RQZQW5pv9EmNk5kicPSa/a_Q6oz22n.js`
+- variants: Desktop (`BVwCBy1TJ`), Phone (`rJHfDYEwg`)
+- uses: Slideshow
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-m9xna6` — M 30,8643 330×583 · D 0,7527 1440×1035
+    - **(unnamed)** _frame_ `.framer-1b8vhu9` — M 30,8642 330×584 · D 0,7527 1440×1035
+      - **The frame** _image_ `.framer-4rlk9i` — M 0,8642 390×584 · D 375,7527 691×1035
+        - computed(M): zIndex:1
+        - asset: `assets/images/54JwjUrKR8txnFhN4dFmme3FzoQ.png` (506×758, fit fill)
+      - **Slideshow** _code-component: Slideshow_ `` — M – · D –
+        - props: Align=center; Arrows={"arrowFill": "rgba(0, 0, 0, 0.2)", "arrowGap": 10, "arrowPadding": 20, "arrowPaddingBottom": 0, "arrowPaddingLeft": 0, "arrowPaddingRight":…; Auto Play=True; Radius=39; Direction=left; Draggable=False; Effects={"effectsHover": true, "effectsOpacity": 1, "effectsPerspective": 1200, "effectsRotate": 0, "effectsScale": 1, "playOffscreen": false}; Clipping={"fadeAlpha": 0, "fadeContent": false, "fadeInset": 0, "fadeWidth": 25, "overflow": false}; Gap=0; Interval=2; Items=1; Padding=0; paddingBottom=0; paddingLeft=0; paddingPerSide=False; paddingRight=0; paddingTop=0; Dots={"dotsActiveOpacity": 1, "dotsBackground": "rgba(0, 0, 0, 0.2)", "dotsBlur": 0, "dotsFill": "rgb(255, 255, 255)", "dotsGap": 7, "dotsInset":…; Content=[{"$expr": "_jsx(Image,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1349,pixelWidth:1080,sizes:\"26…; Current=0
+
+### Slideshow — code · `../../framer-source/src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js`
+- editable props: Content: Array; Direction: Enum = “{'$expr': 'Slideshow.defaultProps.direction'}”; Auto Play: Boolean = “True”; Interval: Number = “1.5”; Draggable: Boolean = “False”; Current: Number = “{'$expr': 'Slideshow.defaultProps.startFrom'}”; Effects: Object; Align: Enum = “center”; Items: Number = “{'$expr': 'Slideshow.defaultProps.itemAmount'}”; Gap: Number; Padding: FusedNumber = “0”; Radius: Number = “0”; Transition: Transition = “{'$expr': 'Slideshow.defaultProps.transitionControl'}”; Clipping: Object; Arrows: Object; Dots: Object
+- Framer's stock Slideshow (v2) code component: infinite looping carousel of slot children with autoplay every `intervalControl` seconds, spring transition (`transitionControl`), optional drag, arrows (arrowOptions), progress dots (progressOptions), fade/clipping (fadeOptions), 3D effects (effectsOptions: scale/rotate/opacity/perspective for non-active slides), pauses when off-screen unless playOffscreen. Rebuild: Embla/Swiper/Keen with loop+autoplay, or a small custom Motion carousel.
+
+### CTA - 1 — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/Ha3lXmQqY0rJU7cfZD5V/PSTQqmlpJdP8XfNo7osu/LaZ7mwlwJ.js`
+- variants: Desktop (`lr8le1kO5`), Phone (`XUwHzQMHS`)
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1x9ovf3` — M 0,2596 390×420 · D 0,5570 1440×269
+    - computed(M): overflow:clip
+    - **join our journey** _text_ `.framer-78j2p3` — M 17,2796 357×116 · D 481,5587 479×162
+      - text: “See the route / See the route” — font(M): Aboreto 50px/57.87px w400 ls normal #dcdda6 — font(D): Aboreto 70px/81.018px w400 ls normal #dcdda6
+    - **Click to open the map** _text_ `.framer-131sa28` — M -44,2948 479×24 · D 481,5785 479×24
+      - text: “Click to open the map” — font(M): Yaldevi 20px/24px w400 ls normal #dadca3
+
+### Mantra 2 — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/HeV83KyWePEoDT7geuDk/2MVSH6qJvZA8WgBSQZ2m/YR50a2vE3.js`
+- editable props: Mantra: String = “ॐ श्री गणेशाय नम”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Variant 1** _frame_ `.framer-1xvuffd` — M 133,1555 124×23 · D 658,2222 124×23
+    - computed(M): overflow:clip
+    - **ॐ श्री गणेशाय नम** _text_ `.framer-q8es40` — M 133,1555 124×23 · D 658,2222 124×23
+      - text: “ॐ श्री गणेशाय नम” — font(M): Gotu 15px/22.5px w400 ls normal #f3ecba
+
+### Bride & Groom — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/i22s5ayFQn0qk5Nxrt77/TzUQLn4NxM5EDHiOFSWs/zy6YBh8Kk.js`
+- variants: Desktop (`Y6unreR3_`), Tablet (`p1zFxwbGv`), Phone (`uByGehVIJ`)
+- editable props: Name 1: String = “Abhishek”; Name 2: String = “Kanika”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1p3qhwc` — M 0,2151 390×257 · D 0,2863 1440×568
+    - **Aaditya** _text_ `.framer-11ag0sw` — M 73,2151 243×104 · D 459,2863 521×210
+      - text: “Abhishek / Abhishek” — font(M): Cormorant Upright 70px/133.07px w400 ls normal #f3ecba — font(D): Cormorant Upright 150px/285.15px w400 ls normal #f3ecba
+    - **&** _text_ `.framer-rtadh1` — M 169,2255 53×77 · D 661,3073 117×172
+      - text: “& / &” — font(M): Cormorant Upright 70px/77px w400 ls normal #f3ecba — font(D): Cormorant Upright 156px/171.6px w400 ls normal #f3ecba
+    - **Veera** _text_ `.framer-13k4cyv` — M 98,2332 193×76 · D 513,3244 414×186
+      - text: “Kanika / Kanika” — font(M): Cormorant 70px/42.07px w400 ls normal #f3ecba — font(D): Cormorant 150px/90.15px w400 ls normal #f3ecba
+
+### Audio — code · `../../framer-source/src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js`
+- editable props: Source: Enum;  : String;  : File; Playing: Boolean; Loop: Boolean; Progress: Number; volume: Number; Progress: Color = “{'$expr': 'Audio.defaultProps.progressColor'}”; Track: Color = “{'$expr': 'Audio.defaultProps.trackColor'}”; Player: Color = “{'$expr': 'Audio.defaultProps.background'}”; Font: None; gap: Number; Play/Pause: Boolean; Track: Boolean; Time: Boolean; On Leave: Boolean; On Play: Enum; onPlay: EventHandler; onPause: EventHandler; onEnd: EventHandler; onTimeUpdate: EventHandler
+- Framer's stock Audio player (default-utils). Renders a <div> (background colour, padding, radius) containing `<audio class='framer-audio' preload='metadata' loop>` and a 16px play/pause SVG icon (no track/time in these templates: showTrack=false, showTime=false). Starts paused (`playing:false`; autoplay is blocked anyway); clicking the icon toggles `audio.play()`/`pause()`; `pauseOnExit:true` pauses it when the player scrolls out of view (the player sits in a sticky 'Music' frame so it stays in view); `onPlayGlobalPauseOption` 'continue'. Rebuild: a fixed round button toggling a looping <audio>.
+
+### CTA - Instagram — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/oInpOSi1nXLuOAwjP2j6/a7KXUikLaVuECEFKI9xY/zqB219G43.js`
+- uses: CTA - 2
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Variant 1** _frame_ `.framer-zhx63x` — M 0,9436 390×302 · D 0,8772 1440×302
+    - **CTA - 2** _component: CTA - 2_ `` — M – · D –
+      - props: Variant=kDcaosY36
+
+### CTA - 2 — generated · `../../framer-source/src/bMSELzOfJ/framerusercontent.com/modules/CAYlJEtsdIJh39cSI95x/9npA7VwvCKleSurPfUCE/bMSELzOfJ.js`
+- variants: Desktop (`kDcaosY36`), Phone (`rlzkd_xq1`)
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1jww7zj` — M 0,9436 390×302 · D 0,8772 1440×302
+    - **CTA - 1** _frame_ `.framer-1qcl0cs` — M 0,9436 390×302 · D 0,8772 1440×302
+      - computed(M): overflow:clip
+      - **join our journey** _text_ `.framer-gkvj1z` — M -44,9486 479×162 · D 481,8822 479×162
+        - text: “Please / rsvp” — font(M): Aboreto 70px/81.018px w400 ls normal #fbede2
+      - **Click to open the map** _text_ `.framer-1oxcjh8` — M -44,9684 479×24 · D 481,9020 479×24
+        - text: “Click to message on WhatsApp” — font(M): Yaldevi 20px/24px w400 ls normal #fbede2
+
+### Button — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/Px3e6tyv6LsJ09vXvc2G/Zj9aHcmxTXwIFtOJQ7ps/EZuXxhgL1.js`
+- variants: Section 1 (`FJ46gfTZ2`), Section 2 (`MeE7LEOpP`), Section 3 (`JbnpMq1o9`)
+- editable props: Link: Link
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Section 1** _frame_ `.framer-10bgcqa` — M 0,3026 390×99 · D 0,5849 1440×99
+    - link: {'$ref': 'i9HrUZDnv'}
+    - **Ellipse 2** _frame_ `.framer-1vsrqv2` — M 129,3009 132×132 · D 649,5827 143×143
+      - computed(M): position:absolute; top:0px; zIndex:1; borderTopLeftRadius:100%; transform:matrix(-0.98275, 0.353812, -0.353812, -0.98275, 0, 0)
+      - fx: loop: to {rotate:360, scale:1.1} [type=tween duration=1 delay=0 ease=[0, 0, 1, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=False
+    - **Ellipse 1** _frame_ `.framer-stgyg9` — M 162,3043 66×66 · D 687,5866 66×66
+      - computed(M): position:absolute; top:17px; zIndex:1; borderTopLeftRadius:100%; transform:matrix(1, 0, 0, 1, -33, 0)
+      - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+
+### withoutFramerBadge — code · `../../framer-source/src/Badge/framerusercontent.com/modules/VYwjUw0JbT5Xc6oJafh8/AoLWWVDKeyme3FruyPQ5/Badge.js`
+- `withoutFramerBadge` code override: injects CSS hiding the 'Made in Framer' badge. Not needed in a rebuild.
+
+### Thing to know - Info — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/X2HSxUlBXDJXrvwdkzuT/p0g4J0D7ITW3ofM7i2wW/OsVK1nfP_.js`
+- variants: Desktop (`RKg0uWW9B`), Phone (`Qt4zKMLat`)
+- editable props: Icon: ResponsiveImage; Title: String = “Hashtag”; Info: String = “While posting photos on social media please use the hashtag ”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1ar8i4h` — M 79,11274 233×141 · D 239,10551 233×141
+    - **(unnamed)** _frame_ `.framer-1x8nr7w` — M 95,11274 200×141 · D 256,10551 200×141
+      - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _image_ `.framer-1jzdh0c` — M 136,11218 119×119 · D 320,10544 71×71
+      - **Hashtag** _text_ `.framer-v0c8nb` — M 32,11353 327×48 · D 239,10623 234×38
+        - text: “Hashtag / Hashtag” — font(M): Aboreto 40px/48px w400 ls normal #696b36 — font(D): Aboreto 32px/38.4px w400 ls normal #696b36
+      - **#BadriKiDulhania** _text_ `.framer-1ilsgfh` — M 95,11417 200×54 · D 256,10670 200×29
+        - text: “While posting photos on social media please use the hashtag - #BadriKiDulhania / While posting photos on social media please use the hashtag - #BadriKiDulhania” — font(M): Yaldevi 15px/18px w400 ls normal #696b36 — font(D): Yaldevi 12px/14.4px w400 ls normal #696b36
+
+### Countdown — code · `../../framer-source/src/SlideShow/framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js`
+- editable props: Date: Date = “{'$expr': 'defaultDate.toISOString()'}”; UTC: Number = “0”; Style: Object; font: Font; color: Color = “#999”; Label: Color = “rgba(153,153,153,0.5)”; onComplete: EventHandler
+- Benjamin den Boer's Countdown. `difference = new Date(date).setUTCHours(pickTime) - now`; re-renders every second (setTimeout aligned to the next whole second); renders `<p>` with days/hours/minutes(/seconds) and either ':' separators (labelType=true) or custom labels D/H/M/S (labelType=false) coloured with labelColor; tabular-nums; when the date has passed it renders the literal string `00:00:00:00`. Hidden (visibility) until first client render.
+
+### Smooth Scroll — code · `../../framer-source/src/SmoothScroll_Prod/framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js`
+- editable props: Intensity: Number = “10”
+- Framer-University 'Smooth Scroll' code component. Instantiates Lenis 1.1.9 (`new Lenis({duration: intensity/10})`, so intensity 10 -> duration 1.0s), drives it with a requestAnimationFrame loop, scrolls to top on mount, stops Lenis when any element has `data-frameruni-stop-scroll` or <html> has overflow:hidden (MutationObserver), adds `data-lenis-prevent` to every element with overflow:auto, and hijacks same-page #anchor links to `lenis.scrollTo(hash, {offset: -scrollMarginTop})`. Injects CSS: `html.lenis{height:auto}`, `.lenis.lenis-smooth{scroll-behavior:auto!important}`, `.lenis.lenis-stopped{overflow:hidden}`. Rebuild: `new Lenis({ duration: 1 })` + rAF loop (or lenis/react).
+
+### Groom's family names — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/Y5NRqhRb7lyT59dzrh3Z/C5Jr2gKhsuuGfBdqm0Om/BclWdeL5p.js`
+- variants: Desktop (`u_OwJ_KJZ`), Tablet (`TP32pa6Tp`), Phone (`ese_XgCml`)
+- editable props: Blessing of: String = “With the heavenly blessings of ”; Grandparents: String = “Smt. Lata Devi & Sm. Kamal Kapoor”; Parents: String = “Mrs. Reena & Mr. Rajiv Kapoor”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1hwr6l` — M 0,1732 390×206 · D 0,2431 1440×256
+    - computed(M): overflow:clip
+    - **With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri** _text_ `.framer-1q5qjjn` — M 40,1770 310×20 · D 0,2469 1440×30
+      - text: “With the heavenly blessings of  / With the heavenly blessings of ” — font(M): Cormorant Upright 20px/20px w400 ls -0.6px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -0.9px #f3ecba
+    - **With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri** _text_ `.framer-brlbuf` — M 40,1800 310×20 · D 0,2509 1440×30
+      - text: “Smt. Sita Devi & Sm. Kamal Mittal / Smt. Sita Devi & Sm. Kamal Mittal” — font(M): Cormorant Upright 20px/20px w400 ls -0.6px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -0.9px #f3ecba
+    - **and** _text_ `.framer-plt45e` — M 179,1830 32×30 · D 696,2549 48×45
+      - text: “—— / ——” — font(M): Cormorant Upright 20px/30px w400 ls -0.6px #f3ecba — font(D): Cormorant Upright 30px/45px w400 ls -0.9px #f3ecba
+    - **Mrs. Lata & Mr. Kishore Kapoor** _text_ `.framer-13rgofk` — M 83,1870 225×30 · D 551,2604 337×45
+      - text: “Mrs. Lata & Mr. Kishore Kapoor / Mrs. Lata & Mr. Kishore Kapoor” — font(M): Cormorant Upright 20px/30px w400 ls -0.6px #f3ecba — font(D): Cormorant Upright 30px/45px w400 ls -0.9px #f3ecba
+
+### Watermark — generated · `../../framer-source/src/KHQgVYK_f/framerusercontent.com/modules/9385S7VAUetG1ggUmXL4/hGAkpfybG30whn3MqLVP/KHQgVYK_f.js`
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Variant 1** _frame_ `.framer-15br9zz` — M 24,502 343×77 · D 991,439 327×73
+    - computed(M): borderTopLeftRadius:38.81px
+    - fx: in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+    - **Missing Piece Logo** _image_ `.framer-1ecq5nh` — M -30,502 446×77 · D 940,439 423×73
+      - computed(M): mixBlendMode:exclusion
+      - asset: `assets/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png` (1024×1024, fit fill)
+
+### Floating button — generated · `../../framer-source/src/LpQMHSxlP/framerusercontent.com/modules/EKd50zxPNo2T6wjYZo90/9v2Dq260MavxErwySvDN/LpQMHSxlP.js`
+- variants: Variant 1 (`PeCAeFQ05`), Buy button - 1999 (`L2SppujR3`)
+- editable props: Link: Link
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Variant 1** _text-fragment_ `.framer-149jzij` — M 72,636 246×48 · D 1154,28 246×48
+    - computed(M): backgroundColor:rgba(255, 255, 255, 0.73); borderTopLeftRadius:38.81px
+    - text: “Buy Now  / INR 3999 / INR 1999” — font(M): Manrope 22px/26.4px w600 ls -0.44px #000000
+    - link: {'$ref': 'oYsZVBOnc', '$expr': 'undefined'}
+    - **₹ 5999** _text_ `.framer-z9wsth` — M 106,647 91×26 · D 1188,39 91×26
+      - text: “Buy Now ” — font(M): Manrope 22px/26.4px w600 ls -0.44px #000000
+    - **₹ 5999** _text_ `.framer-1uyt5ek` — M 229,649 74×22 · D 1311,41 74×22
+      - text: “INR 3999 / INR 1999” — font(M): Manrope 18px/21.6px w600 ls -0.36px #ffffff
+
+### Couple's names — generated · `../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/leNXHEkANBc8SmusuxDN/hQH6u7Y2QRfdOZaYNAom/zvIaNCbKi.js`
+- variants: Desktop (`CkWceEO6q`), Tablet (`o5GdfVjcl`), Phone (`u0L7308Q8`)
+- editable props: Name 1: String = “ABHISHEK”; Name 2: String = “KANIKA”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1ye14in` — M 130,172 120×147 · D 483,220 473×200
+    - fx: parallax: speed=70% offset=0 adjustPosition=False
+    - **(unnamed)** _frame_ `.framer-1o4ssdi` — M 49,172 282×60 · D 485,220 471×60
+      - fx: appear(on load, optimized): {rotate:12, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “ABHISHEK”
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “ABHISHEK”
+    - **(unnamed)** _frame_ `.framer-1hhl4i8` — M 136,232 108×27 · D 629,290 182×60
+      - fx: appear(on load, optimized): {rotate:15, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “WEDS”
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “WEDS”
+    - **(unnamed)** _frame_ `.framer-1gkd8xc` — M 79,259 222×60 · D 535,360 370×60
+      - fx: appear(on load, optimized): {rotate:-10, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “KANIKA”
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “KANIKA”

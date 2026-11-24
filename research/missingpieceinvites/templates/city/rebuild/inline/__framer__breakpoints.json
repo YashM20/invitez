@@ -1,0 +1,14 @@
+[
+  {
+    "hash": "faqwma",
+    "mediaQuery": "(min-width: 1200px)"
+  },
+  {
+    "hash": "4tov0q",
+    "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+  },
+  {
+    "hash": "111y3eh",
+    "mediaQuery": "(max-width: 809.98px)"
+  }
+]

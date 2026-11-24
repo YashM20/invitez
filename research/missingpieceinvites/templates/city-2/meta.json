@@ -1,0 +1,382 @@
+{
+ "slug": "city-2",
+ "template_name": "City 2",
+ "demo_url": "https://www.missingpieceinvites.com/demos/city-2",
+ "product_card_url": "https://www.missingpieceinvites.com/product-cards/product-card-city-2",
+ "page_title": "City 2 – Indian Wedding Invitation Website Template",
+ "meta_description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+ "og_demo": {
+  "og:url": "https://www.missingpieceinvites.com/demos/city-2",
+  "og:type": "website",
+  "og:title": "City 2 – Indian Wedding Invitation Website Template",
+  "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "City 2 – Indian Wedding Invitation Website Template",
+  "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+ },
+ "product_card_title": "City 2 - Hindu Wedding Invitation Website Template",
+ "product_card_meta_description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+ "og_product_card": {
+  "og:url": "https://www.missingpieceinvites.com/product-cards/product-card-city-2",
+  "og:type": "website",
+  "og:title": "City 2 - Hindu Wedding Invitation Website Template",
+  "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "City 2 - Hindu Wedding Invitation Website Template",
+  "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+ },
+ "html_lang": null,
+ "json_ld_demo": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "json_ld_product_card": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "price": [
+  "INR 3999"
+ ],
+ "strikethrough_price_hint": [
+  "₹ 5999"
+ ],
+ "buy_links": [
+  "https://rzp.io/rzp/city2"
+ ],
+ "category_description": "Perfect for Hindu weddings, Easy to edit, share, and make uniquely yours.",
+ "fonts_used_demo": [
+  {
+   "family": "Yaldevi",
+   "chars": 919
+  },
+  {
+   "family": "Cormorant",
+   "chars": 395
+  },
+  {
+   "family": "Cormorant Upright",
+   "chars": 246
+  },
+  {
+   "family": "Aboreto",
+   "chars": 147
+  },
+  {
+   "family": "Gotu",
+   "chars": 16
+  },
+  {
+   "family": "Manrope",
+   "chars": 15
+  },
+  {
+   "family": "Cormorant Infant",
+   "chars": 6
+  }
+ ],
+ "fonts_used_product_card": [
+  {
+   "family": "Manrope",
+   "chars": 7195
+  }
+ ],
+ "palette_css_background_demo": [
+  {
+   "hex": "#7b8eaa",
+   "share": 0.983
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.012
+  },
+  {
+   "hex": "#000000",
+   "share": 0.004
+  },
+  {
+   "hex": "#f76700",
+   "share": 0.002
+  }
+ ],
+ "palette_css_text_demo": [
+  {
+   "hex": "#696b36",
+   "share": 0.305
+  },
+  {
+   "hex": "#fbede2",
+   "share": 0.255
+  },
+  {
+   "hex": "#45a086",
+   "share": 0.237
+  },
+  {
+   "hex": "#f3ecba",
+   "share": 0.166
+  },
+  {
+   "hex": "#dadca3",
+   "share": 0.012
+  },
+  {
+   "hex": "#dcdda6",
+   "share": 0.007
+  },
+  {
+   "hex": "#000000",
+   "share": 0.007
+  },
+  {
+   "hex": "#343434",
+   "share": 0.006
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.005
+  }
+ ],
+ "palette_screenshot_demo_mobile": [
+  {
+   "hex": "#47a186",
+   "share": 0.256
+  },
+  {
+   "hex": "#bcc26b",
+   "share": 0.252
+  },
+  {
+   "hex": "#cfb8a8",
+   "share": 0.183
+  },
+  {
+   "hex": "#dfdea7",
+   "share": 0.115
+  },
+  {
+   "hex": "#3a363a",
+   "share": 0.11
+  },
+  {
+   "hex": "#80867d",
+   "share": 0.05
+  },
+  {
+   "hex": "#97a2a2",
+   "share": 0.024
+  },
+  {
+   "hex": "#6fad84",
+   "share": 0.008
+  }
+ ],
+ "sections_demo_mobile": [
+  "Buy button stack › Variant 1 › ₹ 5999",
+  "Section 1 › Content › Names + Lanterns 2",
+  "Section 1 › Content › Invite",
+  "Section 1 › Content › Events",
+  "Section 1 › Content › CTA - Location",
+  "Section 2 › Meet the bride and groom › Content",
+  "Section 2 › CTA - RSVP › Stack",
+  "Section 3 › Things to know section › Combined",
+  "Section 3 › CTA - Instagram › Stack",
+  "Footer › Footer › Content"
+ ],
+ "has_music": true,
+ "has_countdown": true,
+ "has_rsvp": true,
+ "has_map": true,
+ "has_gallery": true,
+ "has_video": false,
+ "has_watermark_overlay": true,
+ "scripts_used_demo": {
+  "Latin": 2770,
+  "Devanagari": 26
+ },
+ "page_height_px": {
+  "demo_mobile": 12983,
+  "demo_desktop": 11288,
+  "product_card_mobile": 10154,
+  "product_card_desktop": 8118
+ },
+ "demo_external_links": [
+  "https://missingpieceinvites.com/",
+  "https://missingpiecevites.com/",
+  "https://rzp.io/rzp/city2",
+  "https://wa.me/91XXXXXXXXXX"
+ ],
+ "framer_site_modules_loaded": [
+  "AnimatedLiquidBackground_Prod",
+  "Badge",
+  "GsFmABblP",
+  "KHQgVYK_f",
+  "LLOdYO6e3",
+  "LpQMHSxlP",
+  "OIjZRBmWDcIE2B6qgG1j",
+  "S31szeQ8U",
+  "SlideShow",
+  "SmoothScroll_Prod",
+  "WCpNorLVw",
+  "ZesZMpwC0",
+  "a_8M4N26a",
+  "bMSELzOfJ",
+  "framer",
+  "iMNzue0EMCyXv7wz2X9rWp0-yPdwwNymT3Yz5g5VUME",
+  "index",
+  "lPJHaqiBB",
+  "motion",
+  "p2XfxrXvx",
+  "react",
+  "rnnTUOxVq8PHuNJnW02Z-QNi-QQMH82osuPTQxAKcn0",
+  "rolldown-runtime",
+  "rwZOO6yQ4",
+  "script_main",
+  "siteMetadata",
+  "toplevel-deps",
+  "uPJGykgEo"
+ ],
+ "third_party_scripts": [
+  "https://app.framerstatic.com/chunk-42WXH4JZ.mjs",
+  "https://app.framerstatic.com/chunk-5QSN7R54.mjs",
+  "https://app.framerstatic.com/chunk-MXNP2GM4.mjs",
+  "https://app.framerstatic.com/chunk-RYY4FSEL.mjs",
+  "https://app.framerstatic.com/chunk-WLHSDIGQ.mjs",
+  "https://app.framerstatic.com/editorbar.YBGK7A4L.mjs",
+  "https://framer.com/bootstrap.0d9ff52aacfb7b20c8f88f2b5de5bb21be3eb433.js",
+  "https://framer.com/edit/init.mjs",
+  "https://slrgkgulru.pixelflow.so/pfm.js",
+  "https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js",
+  "https://t.contentsquare.net/uxa/ce8a8d35ab051.js"
+ ],
+ "framer_layer_names_demo_mobile": {
+  "Main Container": 1,
+  "Buy button stack": 1,
+  "Variant 1": 9,
+  "₹ 5999": 2,
+  "Watermark": 5,
+  "Missing Piece Logo": 5,
+  "Trans": 1,
+  "Music": 1,
+  "Add your music file": 1,
+  "Section 1": 3,
+  "Content": 4,
+  "CAR": 2,
+  "SKY": 2,
+  "Names + Lanterns 2": 2,
+  "Phone": 12,
+  "Invite": 1,
+  "ॐ श्री गणेशाय नम": 1,
+  "Ganesha ji": 1,
+  "With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri": 2,
+  "and": 1,
+  "Mrs. Lata & Mr. Kishore Kapoor": 1,
+  "Middle text": 1,
+  "INVITE": 1,
+  "You to join us in the wedding celebrations of": 4,
+  "Aaditya": 1,
+  "&": 1,
+  "Veera": 1,
+  "Events": 1,
+  "Card 1": 1,
+  "Event Card - Phone": 6,
+  "All elements": 6,
+  "Event card": 6,
+  "Cane border": 6,
+  "Flower": 6,
+  "Flower 2": 6,
+  "Event name": 6,
+  "Date and day": 6,
+  "Venue": 6,
+  "Time": 6,
+  "Location": 6,
+  "Map link": 6,
+  "Card 2": 1,
+  "Card 3": 1,
+  "Card 4": 1,
+  "Card 5": 1,
+  "Card 6": 1,
+  "CTA - Location": 1,
+  "CTA - Maps": 1,
+  "join our journey": 3,
+  "Click to open the map": 3,
+  "Ellipse 2": 3,
+  "Ellipse 1": 3,
+  "Spacer": 1,
+  "Section 2": 2,
+  "Breaker": 2,
+  "Vintage car": 2,
+  "Meet the bride and groom": 1,
+  "Heading": 2,
+  "meet the": 1,
+  "bride and groom": 1,
+  "We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding.": 2,
+  "The frame": 1,
+  "Wedding shoot 5": 1,
+  "Wedding shoot 6": 1,
+  "Wedding shoot 1": 1,
+  "Wedding shoot 2": 1,
+  "Wedding shoot 3": 1,
+  "CTA - RSVP": 2,
+  "Stack": 2,
+  "Desktop": 1,
+  "CTA - 1": 2,
+  "Section 3": 2,
+  "Things to know section": 1,
+  "Combined": 1,
+  "Things to know": 1,
+  "Information": 1,
+  "Hashtag": 5,
+  "ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1": 4,
+  "#BadriKiDulhania": 4,
+  "Weather": 1,
+  "Staff": 1,
+  "Parking": 1,
+  "CTA - Instagram": 2,
+  "Footer": 2,
+  "Heading and countdown": 1,
+  "Title": 1
+ },
+ "assets": {
+  "count": 165,
+  "bytes": 24122721,
+  "by_type": {
+   "audio": {
+    "count": 1,
+    "bytes": 1448344
+   },
+   "fonts": {
+    "count": 100,
+    "bytes": 1669356
+   },
+   "images": {
+    "count": 64,
+    "bytes": 21005021
+   }
+  },
+  "errors": []
+ }
+}

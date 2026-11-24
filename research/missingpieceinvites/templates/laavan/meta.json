@@ -1,0 +1,379 @@
+{
+ "slug": "laavan",
+ "template_name": "Laavan",
+ "demo_url": "https://www.missingpieceinvites.com/demos/laavan",
+ "product_card_url": "https://www.missingpieceinvites.com/product-cards/product-card-laavan",
+ "page_title": "Laavan – Indian Wedding Invitation Website Template",
+ "meta_description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+ "og_demo": {
+  "og:url": "https://www.missingpieceinvites.com/demos/laavan",
+  "og:type": "website",
+  "og:title": "Laavan – Indian Wedding Invitation Website Template",
+  "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Laavan – Indian Wedding Invitation Website Template",
+  "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+ },
+ "product_card_title": "Lavaan – Indian Wedding Invitation Website Template",
+ "product_card_meta_description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+ "og_product_card": {
+  "og:url": "https://www.missingpieceinvites.com/product-cards/product-card-laavan",
+  "og:type": "website",
+  "og:title": "Lavaan – Indian Wedding Invitation Website Template",
+  "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Lavaan – Indian Wedding Invitation Website Template",
+  "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+ },
+ "html_lang": null,
+ "json_ld_demo": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "json_ld_product_card": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "price": [
+  "INR 3999"
+ ],
+ "strikethrough_price_hint": [
+  "₹ 5999"
+ ],
+ "buy_links": [
+  "https://rzp.io/rzp/laavan"
+ ],
+ "category_description": "Perfect for Anand Karaj-Sikh weddings, Easy to edit, share, and make uniquely yours",
+ "fonts_used_demo": [
+  {
+   "family": "Cormorant Upright",
+   "chars": 917
+  },
+  {
+   "family": "Cormorant",
+   "chars": 787
+  },
+  {
+   "family": "Cormorant Infant",
+   "chars": 225
+  },
+  {
+   "family": "Gotu",
+   "chars": 36
+  },
+  {
+   "family": "Manrope",
+   "chars": 15
+  }
+ ],
+ "fonts_used_product_card": [
+  {
+   "family": "Manrope",
+   "chars": 7205
+  }
+ ],
+ "palette_css_background_demo": [
+  {
+   "hex": "#ffffff",
+   "share": 0.987
+  },
+  {
+   "hex": "#44a5ad",
+   "share": 0.004
+  },
+  {
+   "hex": "#000000",
+   "share": 0.004
+  },
+  {
+   "hex": "#3fa0ab",
+   "share": 0.003
+  },
+  {
+   "hex": "#fd3a99",
+   "share": 0.002
+  }
+ ],
+ "palette_css_text_demo": [
+  {
+   "hex": "#e6d3ff",
+   "share": 0.407
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.333
+  },
+  {
+   "hex": "#e6d2ff",
+   "share": 0.197
+  },
+  {
+   "hex": "#4e3474",
+   "share": 0.036
+  },
+  {
+   "hex": "#000000",
+   "share": 0.006
+  },
+  {
+   "hex": "#343434",
+   "share": 0.005
+  },
+  {
+   "hex": "#eeff08",
+   "share": 0.004
+  },
+  {
+   "hex": "#adbaff",
+   "share": 0.003
+  },
+  {
+   "hex": "#3fa9ff",
+   "share": 0.003
+  },
+  {
+   "hex": "#eb3db9",
+   "share": 0.003
+  }
+ ],
+ "palette_screenshot_demo_mobile": [
+  {
+   "hex": "#3d2864",
+   "share": 0.238
+  },
+  {
+   "hex": "#272a32",
+   "share": 0.181
+  },
+  {
+   "hex": "#a1633f",
+   "share": 0.166
+  },
+  {
+   "hex": "#d3ad75",
+   "share": 0.117
+  },
+  {
+   "hex": "#5ca4a5",
+   "share": 0.106
+  },
+  {
+   "hex": "#394d68",
+   "share": 0.086
+  },
+  {
+   "hex": "#2f234f",
+   "share": 0.063
+  },
+  {
+   "hex": "#612d5e",
+   "share": 0.043
+  }
+ ],
+ "sections_demo_mobile": [
+  "Main  › Buy button stack › Variant 1",
+  "Main  › Section 1  › Structure",
+  "Main  › Section 2 › Structure",
+  "Main  › Section 2 › The wall",
+  "Main  › Section 3 › Things to know - Title",
+  "Main  › Section 3 › Information",
+  "Main  › Section 3 › Moon",
+  "Main  › Section 4 › Window display",
+  "Main  › Section 4 › Footer"
+ ],
+ "has_music": true,
+ "has_countdown": true,
+ "has_rsvp": true,
+ "has_map": true,
+ "has_gallery": true,
+ "has_video": false,
+ "has_watermark_overlay": true,
+ "scripts_used_demo": {
+  "Latin": 3120,
+  "Gurmukhi": 58
+ },
+ "page_height_px": {
+  "demo_mobile": 14729,
+  "demo_desktop": 11816,
+  "product_card_mobile": 10154,
+  "product_card_desktop": 8118
+ },
+ "demo_external_links": [
+  "https://maps.app.goo.gl/KkbUf2f8FMicTXxDA",
+  "https://rzp.io/rzp/laavan",
+  "https://wa.me/91XXXXXXXXXX",
+  "https://www.instagram.com/missingpieceinvites/"
+ ],
+ "framer_site_modules_loaded": [
+  "AnimatedLiquidBackground_Prod",
+  "GsFmABblP",
+  "KHQgVYK_f",
+  "LpQMHSxlP",
+  "OIjZRBmWDcIE2B6qgG1j",
+  "S31szeQ8U",
+  "SFvnsYUfDR0SKEAM-Zzn9fuq9pYkjxyzccCY2WPkFNA",
+  "SlideShow",
+  "SmoothScroll_Prod",
+  "WCpNorLVw",
+  "ZesZMpwC0",
+  "framer",
+  "index",
+  "lPJHaqiBB",
+  "motion",
+  "omgUP4ceI",
+  "pa91fznLE4ivaD6GXaO41rG0-T7N4_G7_7J6bF47Pow",
+  "react",
+  "rolldown-runtime",
+  "rwZOO6yQ4",
+  "script_main",
+  "toplevel-deps",
+  "uPJGykgEo",
+  "v7ioiZkQ5"
+ ],
+ "third_party_scripts": [
+  "https://app.framerstatic.com/chunk-42WXH4JZ.mjs",
+  "https://app.framerstatic.com/chunk-5QSN7R54.mjs",
+  "https://app.framerstatic.com/chunk-MXNP2GM4.mjs",
+  "https://app.framerstatic.com/chunk-RYY4FSEL.mjs",
+  "https://app.framerstatic.com/chunk-WLHSDIGQ.mjs",
+  "https://app.framerstatic.com/editorbar.YBGK7A4L.mjs",
+  "https://framer.com/bootstrap.0d9ff52aacfb7b20c8f88f2b5de5bb21be3eb433.js",
+  "https://framer.com/edit/init.mjs",
+  "https://slrgkgulru.pixelflow.so/pfm.js",
+  "https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js",
+  "https://t.contentsquare.net/uxa/ce8a8d35ab051.js"
+ ],
+ "framer_layer_names_demo_mobile": {
+  "Main ": 1,
+  "Buy button stack": 1,
+  "Variant 1": 9,
+  "₹ 5999": 2,
+  "Watermark": 5,
+  "Missing Piece Logo": 5,
+  "Trans": 1,
+  "Music": 1,
+  "Add your music file": 1,
+  "Section 1 ": 1,
+  "Structure": 2,
+  "Lanterns": 9,
+  "Lantern": 64,
+  "Lanter stack": 1,
+  "Heading + Lanterns": 1,
+  "Couple's names": 1,
+  "Desktop": 1,
+  "Lantern stack": 8,
+  "Invite": 1,
+  "Mantra": 1,
+  "ॐ श्री गणेशाय नम": 1,
+  "Ganesha ji": 1,
+  "Phone": 12,
+  "With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri": 2,
+  "and": 1,
+  "Mrs. Lata & Mr. Kishore Kapoor": 1,
+  "Middle text": 1,
+  "INVITE": 1,
+  "You to join us...": 1,
+  "Aaditya": 1,
+  "&": 3,
+  "Veera": 1,
+  "Family names 2": 1,
+  "Daughter of...": 1,
+  "Names": 1,
+  "You to join us in the wedding celebrations of": 1,
+  "Events": 1,
+  "Event Card - Phone": 6,
+  "All elements": 6,
+  "Event card": 6,
+  "Inside": 6,
+  "Cane border": 6,
+  "Left gold leaves": 6,
+  "Right gold leaves": 6,
+  "Event name": 6,
+  "Date and day": 6,
+  "Venue": 6,
+  "Time": 6,
+  "Location": 6,
+  "Map link": 6,
+  "CTA 1 - Location": 1,
+  "Google Maps link": 1,
+  "See the route": 1,
+  "Click to open the map": 1,
+  "ChatGPT Image Aug 20, 2025 at 01_02_57 PM 1": 2,
+  "Section 2": 1,
+  "Window display": 2,
+  "Meet the bride & groom": 2,
+  "MEET THE": 1,
+  "Bride": 2,
+  "Groom": 2,
+  "The wall": 1,
+  "Pattern image": 1,
+  "Message": 3,
+  "Content": 2,
+  "Title": 2,
+  "Wedding shoot (Do not delete)": 5,
+  "CTA 2 - WhatsApp": 1,
+  "WhatsApp link": 1,
+  "Looking forward to see you": 1,
+  "Click the link to RSVP": 1,
+  "WhatsApp Link": 1,
+  "Section 3": 1,
+  "Things to know - Title": 1,
+  "Thing to know": 1,
+  "Information": 1,
+  "ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1": 4,
+  "Hashtag": 4,
+  "#BadriKiDulhania": 4,
+  "Moon": 1,
+  "Follow the action": 1,
+  "Click to open Instagram": 1,
+  "Section 4": 1,
+  "Couple's names 3": 1,
+  "Footer": 1,
+  "Heading + Timer": 1,
+  "Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.": 1,
+  "Copyright": 1
+ },
+ "assets": {
+  "count": 174,
+  "bytes": 41286107,
+  "by_type": {
+   "audio": {
+    "count": 1,
+    "bytes": 7739042
+   },
+   "fonts": {
+    "count": 100,
+    "bytes": 1669356
+   },
+   "images": {
+    "count": 73,
+    "bytes": 31877709
+   }
+  },
+  "errors": []
+ }
+}

@@ -1,0 +1,394 @@
+{
+  "slug": "thalassa",
+  "template_name": "Thalassa",
+  "demo_url": "https://www.missingpieceinvites.com/demos/thalassa",
+  "product_card_url": "https://www.missingpieceinvites.com/product-cards/product-card-thalassa",
+  "page_title": {
+    "demo": "Thalassa – Christian Wedding Invitation Website Template",
+    "product_card": "Thalassa - Christian Wedding Invitation Website Template"
+  },
+  "meta_description": {
+    "demo": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+    "product_card": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony."
+  },
+  "canonical": {
+    "demo": "https://www.missingpieceinvites.com/demos/thalassa",
+    "product_card": "https://www.missingpieceinvites.com/product-cards/product-card-thalassa"
+  },
+  "generator": "Framer 559aa4d",
+  "og_tags": {
+    "demo": {
+      "og:url": "https://www.missingpieceinvites.com/demos/thalassa",
+      "og:type": "website",
+      "og:title": "Thalassa – Christian Wedding Invitation Website Template",
+      "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Thalassa – Christian Wedding Invitation Website Template",
+      "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+    },
+    "product_card": {
+      "og:url": "https://www.missingpieceinvites.com/product-cards/product-card-thalassa",
+      "og:type": "website",
+      "og:title": "Thalassa - Christian Wedding Invitation Website Template",
+      "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Thalassa - Christian Wedding Invitation Website Template",
+      "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+    }
+  },
+  "price": {
+    "displayed": [
+      "INR 3999"
+    ],
+    "buy_links": [
+      "https://rzp.io/rzp/meenaaya",
+      "https://rzp.io/rzp/thalassa"
+    ],
+    "note": "Prices parsed from visible text; layer names may contain stale prices (e.g. '₹ 5999')."
+  },
+  "product_card_description": "Perfect for Christian weddings, Easy to edit, share, and make uniquely yours.",
+  "religion_category": "Christian / Christian weddings",
+  "fonts_used": [
+    {
+      "family": "Cormorant Upright",
+      "chars": 1764
+    },
+    {
+      "family": "Cormorant",
+      "chars": 1734
+    },
+    {
+      "family": "Cormorant Infant",
+      "chars": 434
+    },
+    {
+      "family": "Manrope",
+      "chars": 30
+    }
+  ],
+  "font_face_families_declared": [
+    "&quot",
+    "'Aboreto'",
+    "'Cormorant Infant'",
+    "'Cormorant Unicase'",
+    "'Cormorant Upright'",
+    "'Cormorant'",
+    "'Gotu'",
+    "'Manrope'",
+    "'Yaldevi'",
+    "Inter",
+    "Manrope",
+    "sans-serif",
+    "var(--font-family)",
+    "var(--framer-blockquote-font-family-bold,var(--framer-font-family-bold))",
+    "var(--framer-blockquote-font-family-bold-italic,var(--framer-font-family-bold-italic))",
+    "var(--framer-blockquote-font-family-italic,var(--framer-font-family-italic))",
+    "var(--framer-font-family)",
+    "var(--framer-link-current-font-family,var(--framer-link-font-family,var(--framer-font-family)))",
+    "var(--framer-link-font-family,var(--framer-font-family))",
+    "var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family)))"
+  ],
+  "color_palette": {
+    "text_colors_computed": [
+      {
+        "hex": "#e6d3ff",
+        "weight": 855
+      },
+      {
+        "hex": "#ffffff",
+        "weight": 681
+      },
+      {
+        "hex": "#e6d2ff",
+        "weight": 333
+      },
+      {
+        "hex": "#4e3474",
+        "weight": 72
+      },
+      {
+        "hex": "#eeff08",
+        "weight": 8
+      },
+      {
+        "hex": "#000000",
+        "weight": 7
+      },
+      {
+        "hex": "#3fa9ff",
+        "weight": 7
+      },
+      {
+        "hex": "#adbaff",
+        "weight": 6
+      }
+    ],
+    "background_colors_computed": [
+      {
+        "hex": "#ffffff",
+        "weight": 5012408
+      },
+      {
+        "hex": "#44a5ad",
+        "weight": 3900
+      },
+      {
+        "hex": "#000000",
+        "weight": 3751
+      },
+      {
+        "hex": "#3fa0ab",
+        "weight": 3200
+      },
+      {
+        "hex": "#fd3a99",
+        "weight": 1888
+      }
+    ],
+    "dominant_colors_from_screenshots": [
+      {
+        "hex": "#3f2967",
+        "share": 0.176
+      },
+      {
+        "hex": "#54b2b5",
+        "share": 0.119
+      },
+      {
+        "hex": "#b26b4a",
+        "share": 0.117
+      },
+      {
+        "hex": "#472e6d",
+        "share": 0.116
+      },
+      {
+        "hex": "#2a2e5c",
+        "share": 0.096
+      },
+      {
+        "hex": "#345277",
+        "share": 0.088
+      },
+      {
+        "hex": "#daa752",
+        "share": 0.086
+      },
+      {
+        "hex": "#261b40",
+        "share": 0.085
+      },
+      {
+        "hex": "#e2d6b4",
+        "share": 0.083
+      },
+      {
+        "hex": "#7d305a",
+        "share": 0.033
+      }
+    ],
+    "note": "Backgrounds are mostly raster illustrations, so the screenshot-quantized palette is the more representative one."
+  },
+  "sections_mobile": [
+    {
+      "name": "Section 1 ",
+      "top": 8,
+      "height": 7304,
+      "text_start": "JOSHUA WEDS VANESSA Mr. and Mrs. Thomas and Mary Request the honor of your prese"
+    },
+    {
+      "name": "Section 2",
+      "top": 7312,
+      "height": 2742,
+      "text_start": "MEET THE Bride & Groom A message from the couple We are overjoyed that you’ll be"
+    },
+    {
+      "name": "Section 3",
+      "top": 10054,
+      "height": 2669,
+      "text_start": "Things to know To help you feel at ease and enjoy every moment of the celebratio"
+    },
+    {
+      "name": "Section 4",
+      "top": 12723,
+      "height": 1725,
+      "text_start": "Joshua & Vanessa The countdown begins 00:00:00:00 Our families are excited that "
+    }
+  ],
+  "sections_desktop": [
+    {
+      "name": "Section 1 ",
+      "top": 7,
+      "height": 5326
+    },
+    {
+      "name": "Section 2",
+      "top": 5333,
+      "height": 2912
+    },
+    {
+      "name": "Section 3",
+      "top": 8245,
+      "height": 1502
+    },
+    {
+      "name": "Section 4",
+      "top": 9747,
+      "height": 1682
+    }
+  ],
+  "sticky_overlays": [
+    "Music",
+    "Watermark"
+  ],
+  "has_music": true,
+  "music_urls": [
+    "https://framerusercontent.com/assets/sKByii4E0DcSBy2zIyyHTxzCEt8.mp3",
+    "https://framerusercontent.com/assets/sKByii4E0DcSBy2zIyyHTxzCEt8.mp3"
+  ],
+  "has_countdown": true,
+  "has_rsvp": true,
+  "has_map": true,
+  "has_gallery": true,
+  "has_video": false,
+  "video_urls": [],
+  "languages_scripts": {
+    "demo": {
+      "Latin": 1599
+    },
+    "product_card": {
+      "Latin": 5721
+    }
+  },
+  "page_height_px": {
+    "demo_mobile": 14448,
+    "demo_desktop": 11429,
+    "product_card_mobile": 9802,
+    "product_card_desktop": 7898
+  },
+  "framer": {
+    "site_ids": [
+      "3bR6R2YrHoycodLqL6z8ep"
+    ],
+    "code_modules_demo": [
+      "JNg5JfSWtq1zLrchWK6nk4vwzB_mBNkzsWbLQ8GZM74",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "OIjZRBmWDcIE2B6qgG1j",
+      "RIzhuPJFx",
+      "SlideShow",
+      "SmoothScroll_Prod",
+      "framer",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "script_main",
+      "siteMetadata",
+      "toplevel-deps"
+    ],
+    "code_modules_product_card": [
+      "AnimatedLiquidBackground_Prod",
+      "GsFmABblP",
+      "JJSe7IJ85EO_6pCEJBvpGQGegAC1OAs9_FmNmHtwirs",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "S31szeQ8U",
+      "WCpNorLVw",
+      "ZesZMpwC0",
+      "framer",
+      "lPJHaqiBB",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "rwZOO6yQ4",
+      "script_main",
+      "toplevel-deps",
+      "uPJGykgEo",
+      "wT1pfmFf6"
+    ],
+    "component_types_demo": {
+      "RichTextContainer": 72
+    },
+    "appear_animation_elements_demo": 67,
+    "appear_animations_on_load_by_breakpoint": {
+      "default (all breakpoints)": {
+        "count": 67,
+        "durations_s": {
+          "5.2": 67
+        },
+        "transition_types": {
+          "spring": 67
+        },
+        "animated_from": {
+          "rotate": 67,
+          "y": 67
+        }
+      },
+      "(min-width: 810px) and (max-width: 1199.98px)": {
+        "count": 67,
+        "durations_s": {
+          "5.2": 67
+        },
+        "transition_types": {
+          "spring": 67
+        },
+        "animated_from": {
+          "rotate": 67,
+          "y": 67
+        }
+      },
+      "(max-width: 809.98px)": {
+        "count": 67,
+        "durations_s": {
+          "5.2": 67
+        },
+        "transition_types": {
+          "spring": 67
+        },
+        "animated_from": {
+          "rotate": 67,
+          "y": 67
+        }
+      }
+    },
+    "dom_media_counts_demo": {
+      "img": 121,
+      "audio": 1,
+      "iframe": 1
+    }
+  },
+  "demo_links": [
+    "https://maps.app.goo.gl/KkbUf2f8FMicTXxDA",
+    "https://rzp.io/rzp/meenaaya",
+    "https://wa.me/91XXXXXXXXXX",
+    "https://www.instagram.com/missingpieceinvites/",
+    "https://www.missingpieceinvites.com/"
+  ],
+  "assets": {
+    "total_count": 186,
+    "total_bytes": 35804673,
+    "by_type": {
+      "image": {
+        "count": 70,
+        "bytes": 30806996
+      },
+      "font": {
+        "count": 100,
+        "bytes": 1669356
+      },
+      "audio": {
+        "count": 1,
+        "bytes": 2144691
+      },
+      "other": {
+        "count": 15,
+        "bytes": 1183630
+      }
+    },
+    "failed": []
+  }
+}

@@ -1,0 +1,1070 @@
+{
+ "template": "savethedate-city2",
+ "framer_semantics": {
+  "appear_on_load": "Framer 'Appear' effect (optimized): element starts at `initial` (rendered into SSR inline style) and animates to `animate` immediately on load. Springs use Framer's duration/bounce form: {type:'spring', duration, bounce} -> in Motion: transition={{type:'spring', duration, bounce}} (visualDuration semantics as Framer).",
+  "in_view": "__framer__styleAppearEffectEnabled: animates from __framer__enter to the layer's resting style when it enters the viewport (threshold = fraction visible), back to __framer__exit when it leaves (unless animateOnce). Motion: whileInView / useInView.",
+  "parallax": "__framer__parallaxTransformEnabled + __framer__speed S: layer translates by scrollDelta*(1 - S/100) (S=100 -> normal scroll, S<100 -> lags/moves slower, observed dTy/dScroll = 1 - S/100). Motion: useScroll + useTransform(scrollY, v => v*(1-S/100)).",
+  "scroll_transform": "__framer__styleTransformEffectEnabled: interpolates between transformTargets as the layer scrolls through the viewport (or relative to a `ref` target). Motion: useScroll({target, offset}) + useTransform.",
+  "loop": "__framer__loopEffectEnabled: infinite animation to __framer__loop with __framer__loopTransition, repeatType mirror/loop.",
+  "presence": "__framer__presenceInitial/Animate: mount animation inside components (variant switch / first render).",
+  "transformTemplate": "custom transform prefix, e.g. translateX(-50%) for centred absolutely-positioned layers."
+ },
+ "appear_on_load": [
+  {
+   "name": "CAR",
+   "class": "uhwxq9",
+   "type": "withFX",
+   "initial": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 2,
+    "skewX": 0,
+    "skewY": 0,
+    "x": -920,
+    "y": 340
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "damping": 53,
+     "delay": 0,
+     "mass": 1.6,
+     "stiffness": 70,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {scale:2, x:-920, y:340} -> {identity} [type=spring delay=0 stiffness=70 damping=53 mass=1.6]",
+   "ssr_per_breakpoint": {
+    "default": "{scale:2, x:-920, y:340} -> {identity} [type=spring delay=0 stiffness=70 damping=53 mass=1.6]",
+    "Phone": "{scale:1.9, x:-660, y:250} -> {identity} [type=spring delay=0 stiffness=70 damping=73 mass=1.6]",
+    "Tablet": "{scale:2, x:-920, y:340} -> {identity} [type=spring delay=0 stiffness=70 damping=53 mass=1.6]"
+   }
+  }
+ ],
+ "in_view": [
+  {
+   "name": "Buy button stack",
+   "class": "qwlorg",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Floating button",
+   "class": "1qwh3d5-container",
+   "type": "Floating button",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "CAR",
+   "class": "11krvpj",
+   "type": "Image1",
+   "enter": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 0.13,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 560,
+    "y": -100
+   },
+   "animate": {
+    "transition": {
+     "damping": 103,
+     "delay": 0,
+     "mass": 14.1,
+     "stiffness": 34,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 0.13,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "damping": 103,
+     "delay": 0,
+     "mass": 14.1,
+     "stiffness": 34,
+     "type": "spring"
+    },
+    "x": 560,
+    "y": -100
+   },
+   "once": false,
+   "threshold": 0.5,
+   "targetOpacity": 1
+  }
+ ],
+ "parallax": [],
+ "scroll_transforms": [
+  {
+   "name": "CAR",
+   "class": "uhwxq9",
+   "type": "withFX",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "ref": {
+      "$ref": "ref1",
+      "$expr": "React.useRef(null)"
+     },
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 0.2,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 911,
+      "y": -16
+     }
+    }
+   ],
+   "trigger": "onScrollTarget",
+   "viewportThreshold": 0.5,
+   "summary": [
+    "appear(on load, optimized): {scale:2, x:-920, y:340} -> {identity} [type=spring delay=0 stiffness=70 damping=53 mass=1.6]",
+    "scroll-transform (trigger=onScrollTarget, viewportThreshold=0.5): @start {identity} -> @ref {scale:0.2, x:911, y:-16}",
+    "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+   ]
+  }
+ ],
+ "loops": [],
+ "presence": [],
+ "transform_templates": [
+  {
+   "name": "CAR",
+   "class": "uhwxq9",
+   "type": "withFX",
+   "template": {
+    "$ref": "transformTemplate1",
+    "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+   }
+  },
+  {
+   "name": "CAR",
+   "class": "11krvpj",
+   "type": "Image1",
+   "template": {
+    "$ref": "transformTemplate1",
+    "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+   }
+  }
+ ],
+ "sticky": [
+  {
+   "class": "ii6v2e",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 4220,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 3150,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "15s66gi",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 4220,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 3150,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "18bl2iw",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 4220,
+     "viewport_top": 10
+    }
+   ]
+  },
+  {
+   "class": "qwlorg",
+   "name": "Buy button stack",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "0px",
+   "bottom": "10px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 4220,
+     "viewport_top": 620
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 3150,
+     "viewport_top": 2
+    }
+   ]
+  },
+  {
+   "class": "15afyjz",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "100px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 4220,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 3150,
+     "viewport_top": 100
+    }
+   ]
+  },
+  {
+   "class": "pydjg2",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "150px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 4220,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 3150,
+     "viewport_top": 150
+    }
+   ]
+  }
+ ],
+ "breakpoint_fx_overrides": [
+  {
+   "name": "Floating button",
+   "class": "1qwh3d5-container",
+   "type": "Floating button",
+   "by_breakpoint": {
+    "Phone": [
+     "in-view: enter {opacity:0} -> visible [type=spring duration=2 bounce=0.2 delay=2]; exit {opacity:0}; once=False threshold=0",
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  },
+  {
+   "name": "CAR",
+   "class": "uhwxq9",
+   "type": "withFX",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {scale:1.9, x:-660, y:250} -> {identity} [type=spring delay=0 stiffness=70 damping=73 mass=1.6]",
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0.5): @start {identity} -> @ref {scale:0.2, x:290, y:-20}",
+     "transformTemplate: None"
+    ],
+    "Tablet": [
+     "appear(on load, optimized): {scale:2, x:-920, y:340} -> {identity} [type=spring delay=0 stiffness=70 damping=53 mass=1.6]",
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0.5): @start {identity} -> @ref {scale:0.2, x:521, y:-226}",
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  },
+  {
+   "name": "SKY",
+   "class": "9vrac1",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "parallax: speed=70% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "CAR",
+   "class": "11krvpj",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "in-view: enter {scale:0.43, x:340, y:-100} -> visible [type=spring delay=0 stiffness=34 damping=103 mass=14.1]; exit {scale:0.43, x:340, y:-100}; once=False threshold=0.5",
+     "transformTemplate: None"
+    ]
+   }
+  }
+ ],
+ "component_internal_fx": {
+  "Event Card 2": [
+   {
+    "layer": "Event Card - Desktop ",
+    "class": "fpbor3",
+    "fx": [
+     "presence: {opacity:0.001} -> {identity} [type=spring duration=0.4 bounce=0.2 delay=0]"
+    ]
+   }
+  ],
+  "Watermark": [
+   {
+    "layer": "Variant 1",
+    "class": "15br9zz",
+    "fx": [
+     "in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0"
+    ]
+   }
+  ],
+  "Couple's names 4": [
+   {
+    "layer": null,
+    "class": "1a5s6sj",
+    "fx": [
+     "appear(on load, optimized): {rotate:12, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "4zwhmh",
+    "fx": [
+     "appear(on load, optimized): {rotate:15, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "ymmmce",
+    "fx": [
+     "appear(on load, optimized): {rotate:-10, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    ]
+   }
+  ]
+ },
+ "hover_and_press": {},
+ "code_components": {
+  "withoutFramerUI": {
+   "source": "../../framer-source/src/Combined/framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js",
+   "module": "https://framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js",
+   "summary": "`withoutFramerUI` code override (HOC): injects a <style> hiding `#__framer-badge-container` and the Framer editor bar. Not needed in a rebuild.",
+   "controls": {}
+  },
+  "withoutFramerUI1": {
+   "source": "../../framer-source/src/fuKaX0xNTpfD20C0tbLCacIHnDkaOiy8nYJMUcwcyJM/framerusercontent.com/modules/lJ4NLrafDPJeOdNpfgy8/XpGTiKIzIbvx4nNLHgmT/Combined.js",
+   "module": "https://framerusercontent.com/modules/lJ4NLrafDPJeOdNpfgy8/XpGTiKIzIbvx4nNLHgmT/Combined.js",
+   "summary": "`withoutFramerUI` code override (HOC): injects a <style> hiding `#__framer-badge-container` and the Framer editor bar. Not needed in a rebuild.",
+   "controls": {}
+  },
+  "withoutFramerBadge": {
+   "source": "../../framer-source/src/Badge/framerusercontent.com/modules/VYwjUw0JbT5Xc6oJafh8/AoLWWVDKeyme3FruyPQ5/Badge.js",
+   "module": "https://framerusercontent.com/modules/VYwjUw0JbT5Xc6oJafh8/AoLWWVDKeyme3FruyPQ5/Badge.js",
+   "summary": "`withoutFramerBadge` code override: injects CSS hiding the 'Made in Framer' badge. Not needed in a rebuild.",
+   "controls": {}
+  },
+  "Smooth Scroll": {
+   "source": "../../framer-source/src/SmoothScroll_Prod/framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js",
+   "module": "https://framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js",
+   "summary": "Framer-University 'Smooth Scroll' code component. Instantiates Lenis 1.1.9 (`new Lenis({duration: intensity/10})`, so intensity 10 -> duration 1.0s), drives it with a requestAnimationFrame loop, scrolls to top on mount, stops Lenis when any element has `data-frameruni-stop-scroll` or <html> has overflow:hidden (MutationObserver), adds `data-lenis-prevent` to every element with overflow:auto, and hijacks same-page #anchor links to `lenis.scrollTo(hash, {offset: -scrollMarginTop})`. Injects CSS: `html.lenis{height:auto}`, `.lenis.lenis-smooth{scroll-behavior:auto!important}`, `.lenis.lenis-stopped{overflow:hidden}`. Rebuild: `new Lenis({ duration: 1 })` + rAF loop (or lenis/react).",
+   "controls": {
+    "intensity": {
+     "title": "Intensity",
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 10,
+     "min": 0
+    }
+   }
+  }
+ },
+ "observed": {
+  "mobile": {
+   "html_class_after_load": "lenis lenis-scrolling",
+   "appear_translateY_opacity_timeline": {
+    "uhwxq9": [
+     [
+      0,
+      250.0,
+      1
+     ],
+     [
+      0.3,
+      250.0,
+      1
+     ],
+     [
+      0.6,
+      250.0,
+      1
+     ],
+     [
+      1.0,
+      250.0,
+      1
+     ],
+     [
+      1.5,
+      250.0,
+      1
+     ],
+     [
+      2.0,
+      250.0,
+      1
+     ],
+     [
+      3.0,
+      28.7,
+      1
+     ],
+     [
+      4.0,
+      10.7,
+      1
+     ],
+     [
+      5.5,
+      2.5,
+      1
+     ],
+     [
+      7.0,
+      0.6,
+      1
+     ]
+    ],
+    "1a5s6sj": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      5.5,
+      1
+     ],
+     [
+      4.0,
+      -5.7,
+      1
+     ],
+     [
+      5.5,
+      -0.6,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "4zwhmh": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      5.5,
+      1
+     ],
+     [
+      4.0,
+      -5.7,
+      1
+     ],
+     [
+      5.5,
+      -0.6,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "ymmmce": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      5.5,
+      1
+     ],
+     [
+      4.0,
+      -5.7,
+      1
+     ],
+     [
+      5.5,
+      -0.6,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "fpbor3": [
+     [
+      0,
+      0.0,
+      0.001
+     ],
+     [
+      0.3,
+      0.0,
+      0.001
+     ],
+     [
+      0.6,
+      0.0,
+      0.001
+     ],
+     [
+      1.0,
+      0.0,
+      0.001
+     ],
+     [
+      1.5,
+      0.0,
+      0.001
+     ],
+     [
+      2.0,
+      0.0,
+      0.001
+     ],
+     [
+      3.0,
+      0.0,
+      1
+     ],
+     [
+      4.0,
+      0.0,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ]
+   }
+  },
+  "desktop": {
+   "html_class_after_load": "lenis",
+   "appear_translateY_opacity_timeline": {
+    "uhwxq9": [
+     [
+      0,
+      263.9,
+      1
+     ],
+     [
+      0.3,
+      229.9,
+      1
+     ],
+     [
+      0.6,
+      224.7,
+      1
+     ],
+     [
+      1.0,
+      219.6,
+      1
+     ],
+     [
+      1.5,
+      209.7,
+      1
+     ],
+     [
+      2.0,
+      118.1,
+      1
+     ],
+     [
+      3.0,
+      42.0,
+      1
+     ],
+     [
+      4.0,
+      13.0,
+      1
+     ],
+     [
+      5.5,
+      3.9,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1a5s6sj": [
+     [
+      0,
+      377.1,
+      1
+     ],
+     [
+      0.3,
+      355.5,
+      1
+     ],
+     [
+      0.6,
+      351.4,
+      1
+     ],
+     [
+      1.0,
+      347.3,
+      1
+     ],
+     [
+      1.5,
+      338.7,
+      1
+     ],
+     [
+      2.0,
+      219.5,
+      1
+     ],
+     [
+      3.0,
+      60.7,
+      1
+     ],
+     [
+      4.0,
+      0.2,
+      1
+     ],
+     [
+      5.5,
+      -5.7,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "4zwhmh": [
+     [
+      0,
+      377.1,
+      1
+     ],
+     [
+      0.3,
+      355.5,
+      1
+     ],
+     [
+      0.6,
+      351.4,
+      1
+     ],
+     [
+      1.0,
+      347.3,
+      1
+     ],
+     [
+      1.5,
+      338.7,
+      1
+     ],
+     [
+      2.0,
+      219.5,
+      1
+     ],
+     [
+      3.0,
+      60.7,
+      1
+     ],
+     [
+      4.0,
+      0.2,
+      1
+     ],
+     [
+      5.5,
+      -5.7,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "ymmmce": [
+     [
+      0,
+      377.1,
+      1
+     ],
+     [
+      0.3,
+      355.5,
+      1
+     ],
+     [
+      0.6,
+      351.4,
+      1
+     ],
+     [
+      1.0,
+      347.3,
+      1
+     ],
+     [
+      1.5,
+      338.7,
+      1
+     ],
+     [
+      2.0,
+      219.5,
+      1
+     ],
+     [
+      3.0,
+      60.7,
+      1
+     ],
+     [
+      4.0,
+      0.2,
+      1
+     ],
+     [
+      5.5,
+      -5.7,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "fpbor3": [
+     [
+      0,
+      0.0,
+      1
+     ],
+     [
+      0.3,
+      0.0,
+      1
+     ],
+     [
+      0.6,
+      0.0,
+      1
+     ],
+     [
+      1.0,
+      0.0,
+      1
+     ],
+     [
+      1.5,
+      0.0,
+      1
+     ],
+     [
+      2.0,
+      0.0,
+      1
+     ],
+     [
+      3.0,
+      0.0,
+      1
+     ],
+     [
+      4.0,
+      0.0,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "code_component_instances": [
+  {
+   "name": "Smooth Scroll",
+   "component": "Smooth Scroll",
+   "class": "1l20myd-container",
+   "props": {
+    "Intensity (intensity)": 16
+   }
+  }
+ ]
+}

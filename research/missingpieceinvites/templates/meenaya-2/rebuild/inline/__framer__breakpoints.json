@@ -1,0 +1,26 @@
+[
+  {
+    "hash": "nkfgwv",
+    "mediaQuery": "(min-width: 1400px)"
+  },
+  {
+    "hash": "1r8sxvb",
+    "mediaQuery": "(min-width: 810px) and (max-width: 1399.98px)"
+  },
+  {
+    "hash": "1qvbx5z",
+    "mediaQuery": "(max-width: 809.98px)"
+  },
+  {
+    "hash": "1e77eq1",
+    "mediaQuery": "(min-width: 1094px)"
+  },
+  {
+    "hash": "32ruxk",
+    "mediaQuery": "(min-width: 810px) and (max-width: 1093.98px)"
+  },
+  {
+    "hash": "1k1qxhe",
+    "mediaQuery": "(max-width: 809.98px)"
+  }
+]

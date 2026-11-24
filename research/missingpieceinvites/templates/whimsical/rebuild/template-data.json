@@ -1,0 +1,81 @@
+{
+  "template": "whimsical",
+  "template_name": "Whimsical",
+  "category": "Christian wedding (product card: \"Perfect for Christian weddings\")",
+  "price_inr": 3999,
+  "checkout_url": "https://rzp.io/rzp/whimsical",
+  "language": "en",
+  "couple": {
+    "bride": {
+      "name": "Vanessa",
+      "parents": "Mr. and Mrs. Mirko Rastovic",
+      "grandparents": null
+    },
+    "groom": {
+      "name": "Joshua",
+      "parents": "Mr. and Mrs. Thomas and Mary",
+      "grandparents": null
+    },
+    "display_names": {
+      "hero": {"first": "Joshua", "joiner": "weds", "second": "Vanessa"},
+      "invite": {"first": "Joshua", "joiner": "&", "second": "Vanessa"}
+    },
+    "hashtag": null
+  },
+  "invocation": {
+    "deity_image": null,
+    "mantra": null,
+    "_note": "No religious invocation block in this template (Christian). The groom's parents line opens the invite."
+  },
+  "invite_text": {
+    "host_line": "Mr. and Mrs. Thomas and Mary",
+    "request_line": "Request the honor of your presence",
+    "relation_line_groom": "At the marriage of their son",
+    "relation_line_bride": "Daughter of",
+    "bride_parents_line": "Mr. and Mrs. Mirko Rastovic",
+    "events_intro": "On the following events"
+  },
+  "events": [
+    {"name": "Welcome Party", "date": "Friday, March 8th 2026", "time": "6pm Onwards", "venue": "Villa Bella Rose, Province of Como, Italy", "address": null, "map_url": null, "map_link_label": "See the route", "image": "assets/images/LoSKPEWODa1GunmbO0EegZ6Nz3c.png", "dress_code": "Black-Tie"},
+    {"name": "Opera Night", "date": "Friday, March 8th 2026", "time": "6pm Onwards", "venue": "Villa Bella Rose, Province of Como, Italye", "address": null, "map_url": null, "map_link_label": "See the route", "image": "assets/images/X560LnKi1To2JqXFBCn9fWH5n0.png", "dress_code": "Black-Tie", "_note": "'Italye' typo is in the demo copy"},
+    {"name": "Ceremony", "date": "Friday, March 9th 2026", "time": "6pm Onwards", "venue": "Villa Bella Rose, Province of Como, Italy", "address": null, "map_url": null, "map_link_label": "See the route", "image": "assets/images/b6Th31NYMOJQv2Qdn9zyD7lSRE.png", "dress_code": "Black-Tie"},
+    {"name": "Cocktail", "date": "Friday, March 10th 2026", "time": "6pm Onwards", "venue": "Villa Bella Rose, Province of Como, Italy", "address": null, "map_url": null, "map_link_label": "See the route", "image": "assets/images/5suou0FMJMkajEAwbnuSvyUyk8.png", "dress_code": "Black-Tie"},
+    {"name": "Reception", "date": "Friday, March 11th 2026", "time": "6pm Onwards", "venue": "Villa Bella Rose, Province of Como, Italy", "address": null, "map_url": null, "map_link_label": "See the route", "image": "assets/images/Au6Fd8xhKZQHzSYz9pi4y994x0.png", "dress_code": "Black-Tie"}
+  ],
+  "_events_note": "Event images are illustrated couple portraits in an arched frame (one per event, 1696x2528 PNG). Event 'See the route' labels are text only in the demo (no per-event href captured); the single map CTA links to a placeholder.",
+  "location_cta": {"title": "See the route", "subtitle": "Click to open the map", "url": "https://missingpiecedesign.com/", "_note": "demo placeholder URL; real invites use a Google Maps link"},
+  "story": {
+    "eyebrow": "MEET THE",
+    "title": "Bride & Groom",
+    "message": "We are overjoyed that you’ll be joining us as we celebrate our union and the blessing of starting our life together in God’s presence. Your love and support since our engagement has meant more to us than words can say, and we are deeply grateful for your prayers and kindness. We look forward to celebrating this joyful occasion with you at the wedding."
+  },
+  "thank_you": null,
+  "gallery": [
+    {"layer": "Wedding shoot 1", "image": "assets/images/SdIUakYEIKxJCq0s01mrWj4BKQo.jpeg"},
+    {"layer": "Wedding shoot 2", "image": "assets/images/0Kj3SYeVnofFFPYZupnBgL8iF4.jpeg"},
+    {"layer": "Wedding shoot 3", "image": "assets/images/C4uVdaa65I6JQXJENtPLtXzAzm4.jpeg"},
+    {"layer": "Wedding shoot 4", "image": "assets/images/aChwehMvk5FZArKT2uepPFSzLc.jpeg"}
+  ],
+  "gallery_settings": {"type": "SlideShow", "autoplay": true, "interval_s": 2, "direction": "left", "draggable": true, "frame": "oval (borderRadius 300) inside a cobalt baroque frame", "dots": true},
+  "rsvp": {"type": "whatsapp", "title": "Looking forward to see you", "subtitle": "Click the link to RSVP", "whatsapp": "91XXXXXXXXXX", "url": "https://wa.me/91XXXXXXXXXX"},
+  "things_to_know": {
+    "title": "Things to know",
+    "intro": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+    "items": [
+      {"title": "Instagram", "text": "We request you tag us when you post on Instagram - @joshua8 & @vannesawilliam", "icon": "assets/images/bjfpWWFGZoYUJgVtmcKqFbe4k.png"},
+      {"title": "Weather", "text": "It will be mostly cloudy with temperature reaching up to 22 degrees at the venue", "icon": "assets/images/LAJ3Nftw1I9tvsShsVZHFUHMx0.png"},
+      {"title": "Attire", "text": "Please bring an extra change of clothes for the pool party after the reception.", "icon": "assets/images/OWWpRVBrRQT2vkpfH6ZbEHaSso.png"},
+      {"title": "Parking", "text": "Valet parking for all our guests will be available at the venue", "icon": "assets/images/blObjK2qRN76PYOc8kI9PKAl2e8.png"}
+    ],
+    "header_icon": "assets/images/BS00HRHT5NWobvzo4WjW9UA763g.png"
+  },
+  "social": {"instagram": "https://www.instagram.com/missingpieceinvites/", "title": "Follow the action", "subtitle": "Click the link to open Instagram"},
+  "countdown": {"title": "The countdown begins", "target_iso": "2026-03-10T00:00:00.000Z", "utc_hour": 0, "format": "DD:HH:MM (labels off, dots separators, seconds hidden) — renders 00:00:00:00 once past"},
+  "music": {"src": "assets/audio/sKByii4E0DcSBy2zIyyHTxzCEt8.mp3", "autoplay": true, "loop": true, "volume": 100, "toggle_bg": "rgba(171, 149, 70, 0.9)"},
+  "closing_text": "Mittal family is excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.",
+  "footer": {"copyright": "© Missing Piece 2025"},
+  "theme": {
+    "fonts": {"display": "Cormorant Upright", "display_alt": "Cormorant Infant", "body": "Cormorant", "small_caps": "Cormorant Unicase", "ui": "Manrope"},
+    "colors": {"gold_text": "#ac9545", "navy_text": "#0c4860", "cream_text": "#f6e1bb", "violet_text": "#44139b", "lavender_link": "#e6d3ff", "page_gradient": "linear-gradient(#022938 0%, #88b2a0 98%)"}
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "mode": "execute",
+  "docs": {
+    "files_updated": 67,
+    "approx_replacements": 1758,
+    "details": [
+      {
+        "file": "_groupA_summary.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "_groupB_summary.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "_schema.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "ayodhya/rebuild/_static.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "ayodhya/rebuild/animations.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "ayodhya/rebuild/layer-tree.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "ayodhya/rebuild/layer-tree.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "ayodhya/rebuild/rebuild-spec.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "beach/rebuild/_static.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "beach/rebuild/animations.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "beach/rebuild/layer-tree.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "beach/rebuild/layer-tree.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "beach/rebuild/rebuild-spec.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city/rebuild/_static.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city/rebuild/animations.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city/rebuild/layer-tree.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city/rebuild/layer-tree.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city/rebuild/rebuild-spec.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-2/rebuild/_static.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-2/rebuild/animations.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-2/rebuild/layer-tree.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-2/rebuild/layer-tree.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-2/rebuild/rebuild-spec.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-3/rebuild/_static.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-3/rebuild/animations.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-3/rebuild/layer-tree.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-3/rebuild/layer-tree.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "city-3/rebuild/rebuild-spec.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "laavan/rebuild/_static.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "laavan/rebuild/animations.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "laavan/rebuild/layer-tree.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "laavan/rebuild/layer-tree.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "laavan/rebuild/rebuild-spec.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "meenaya/analysis.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "meenaya/assets-manifest.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "meenaya/rebuild/animations.json",
+        "remaining_refs": 1
+      },
+      {
+        "file": "meenaya/rebuild/rebuild-spec.md",
+        "remaining_refs": 1
+      },
+      {
+        "file": "meenaya/rebuild/template-data.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "meenaya-2/analysis.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "meenaya-2/assets-manifest.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "meenaya-2/rebuild/animations.json",
+        "remaining_refs": 1
+      },
+      {
+        "file": "meenaya-2/rebuild/rebuild-spec.md",
+        "remaining_refs": 1
+      },
+      {
+        "file": "meenaya-2/rebuild/template-data.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "mountain/rebuild/_static.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "mountain/rebuild/animations.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "mountain/rebuild/layer-tree.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "mountain/rebuild/layer-tree.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "mountain/rebuild/rebuild-spec.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "raabta/analysis.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "raabta/assets-manifest.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "raabta/rebuild/animations.json",
+        "remaining_refs": 1
+      },
+      {
+        "file": "raabta/rebuild/rebuild-spec.md",
+        "remaining_refs": 1
+      },
+      {
+        "file": "raabta-2/analysis.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "raabta-2/assets-manifest.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "raabta-2/rebuild/animations.json",
+        "remaining_refs": 1
+      },
+      {
+        "file": "raabta-2/rebuild/rebuild-spec.md",
+        "remaining_refs": 1
+      },
+      {
+        "file": "savethedate-city2/rebuild/_static.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "savethedate-city2/rebuild/animations.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "savethedate-city2/rebuild/layer-tree.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "savethedate-city2/rebuild/layer-tree.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "savethedate-city2/rebuild/rebuild-spec.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "thalassa/analysis.md",
+        "remaining_refs": 0
+      },
+      {
+        "file": "thalassa/assets-manifest.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "thalassa/rebuild/animations.json",
+        "remaining_refs": 1
+      },
+      {
+        "file": "thalassa/rebuild/rebuild-spec.md",
+        "remaining_refs": 1
+      },
+      {
+        "file": "whimsical/assets-manifest.json",
+        "remaining_refs": 0
+      },
+      {
+        "file": "whimsical/rebuild/animations.json",
+        "remaining_refs": 1
+      }
+    ]
+  },
+  "dedupe": {
+    "verified_files": 8372,
+    "verified_bytes": 384395928,
+    "deleted_files": 8372,
+    "deleted_bytes": 384395928,
+    "deleted_mb": 366.59,
+    "unverified": [],
+    "per_template": {
+      "ayodhya": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "beach": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "city": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "city-2": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "city-3": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "laavan": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "meenaya": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "meenaya-2": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "mountain": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "raabta": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "raabta-2": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "savethedate-city2": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "thalassa": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      },
+      "whimsical": {
+        "status": "deleted",
+        "files": 598,
+        "bytes": 27456852
+      }
+    }
+  }
+}

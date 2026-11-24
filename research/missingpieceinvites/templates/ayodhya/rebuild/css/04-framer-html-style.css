@@ -1,0 +1,13 @@
+/* Extracted from templates/ayodhya/raw/demo.html
+ * <style data-framer-html-style>
+ */
+
+html body {
+  background: rgb(158, 126, 175);
+}
+
+@media (max-width: 809.98px) {
+  html body {
+    background: rgb(149, 118, 165);
+  }
+}

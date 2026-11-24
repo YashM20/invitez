@@ -1,0 +1,21 @@
+/* Extracted from templates/thalassa/raw/demo.html
+ * <style data-framer-breakpoint-css>
+ */
+
+@media(min-width: 1200px) {
+  .hidden-jha1kb {
+    display: none !important
+  }
+}
+
+@media(min-width: 810px) and (max-width: 1199.98px) {
+  .hidden-x6yb53 {
+    display: none !important
+  }
+}
+
+@media(max-width: 809.98px) {
+  .hidden-12lqr5j {
+    display: none !important
+  }
+}

@@ -1,0 +1,710 @@
+{
+ "template": "laavan",
+ "template_name": "Laavan",
+ "category": "Perfect for Anand Karaj-Sikh weddings, Easy to edit, share, and make uniquely yours",
+ "price_inr": 3999,
+ "checkout_url": "https://rzp.io/rzp/laavan",
+ "language": "en+pa",
+ "couple": {
+  "bride": {
+   "name": "Hineet",
+   "parents": "Mrs. Manisha & Ajay Arora",
+   "grandparents": null
+  },
+  "groom": {
+   "name": "Gurjot",
+   "parents": "Mrs. Vandana & Kishore Singh",
+   "grandparents": "Smt. Seema Bajaj W/o Late Sh. Rajesh Singh"
+  },
+  "display_names": {
+   "hero": {
+    "first": "Gurjot",
+    "joiner": "WEDS",
+    "second": "Hineet"
+   },
+   "invite": {
+    "first": "Gurjot",
+    "joiner": "&",
+    "second": "Hineet"
+   }
+  },
+  "hashtag": "#BadriKiDulhania",
+  "_note": "Name 1 = groom, Name 2 = bride (demo reads 'Name1 WEDS Name2' and the 'Daughter of' line follows Name 2)"
+ },
+ "invocation": {
+  "deity_image": "assets/images/uGHncfJq3tUQqa9fsqp6EyVhXc.png",
+  "mantra": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ…"
+ },
+ "invite_text": {
+  "blessings_line": "With the heavenly blessings of ",
+  "host_line": "Mrs. Vandana & Kishore Singh",
+  "request_line": "You to join us in the wedding celebrations of",
+  "relation_line_bride": "Daughter of",
+  "relation_line_groom": null,
+  "events_intro": "On the following events",
+  "_rendered_lines": [
+   "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ…",
+   "With the heavenly blessings of",
+   "Smt. Seema Bajaj W/o Late Sh. Rajesh Singh",
+   "——",
+   "Mrs. Vandana & Kishore Singh",
+   "INVITE",
+   "You to join us in the wedding celebrations of",
+   "Gurjot",
+   "&",
+   "Hineet",
+   "Daughter of",
+   "Mrs. Manisha & Ajay Arora",
+   "On the following events"
+  ]
+ },
+ "events": [
+  {
+   "name": "Mehendi",
+   "date": "Monday, 4th Feb 2026",
+   "time": "9pm Onwards",
+   "venue": "W Resort, Goa",
+   "map_url": null,
+   "image": "assets/images/Hqp19sry3DdwTtTbTv2gEMe5t20.png"
+  },
+  {
+   "name": "Haldi",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "Taj Exotica Resort, Goa",
+   "map_url": null,
+   "image": "assets/images/K9zXod95Wrluc03jEnUcJtpsOdU.png"
+  },
+  {
+   "name": "Cocktail",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "JW Mariott, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/h7sJuMqjPfzWI1l6hGcwGXuMWA.png"
+  },
+  {
+   "name": "Pre-wedding",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "Taj Exotica Resort, Goa",
+   "map_url": null,
+   "image": "assets/images/BkwbwIfolLqYWa1u9mm168cHs.png"
+  },
+  {
+   "name": "Anand Karaj",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "Taj Exotica Resort, Goa",
+   "map_url": null,
+   "image": "assets/images/LAq7ikMXO2kR1yUiEj44PKUSMy4.png"
+  },
+  {
+   "name": "Reception",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "Taj Exotica Resort, Goa",
+   "map_url": null,
+   "image": "assets/images/Y8frmGz0CqAJLK8Glu5ZGGVYaw.png"
+  }
+ ],
+ "location_cta": {
+  "title": "See the route",
+  "subtitle": "Click to open the map",
+  "url": "https://maps.app.goo.gl/KkbUf2f8FMicTXxDA"
+ },
+ "story": {
+  "eyebrow": "MEET THE",
+  "title": "Bride & Groom",
+  "message": "We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness.We are looking forward to see you at the wedding."
+ },
+ "thank_you": null,
+ "gallery": [
+  {
+   "layer": null,
+   "image": "assets/images/ZnidS036a8UqYja8gs8MubQg0E.jpeg"
+  },
+  {
+   "layer": null,
+   "image": "assets/images/qraZ9cooD6FoAzJUgoy7YLY3g.jpeg"
+  },
+  {
+   "layer": null,
+   "image": "assets/images/hxjL00Qnc9Wnqtr7NLYzzspyw.jpeg"
+  },
+  {
+   "layer": null,
+   "image": "assets/images/9qyFowmWCdxRd52a0dKfyImp5M.jpeg"
+  },
+  {
+   "layer": null,
+   "image": "assets/images/UWzBar8B6jQAr3CPunXl0A1v6ks.jpeg"
+  },
+  {
+   "layer": null,
+   "image": "assets/images/Ll3AkjNQPG5FE4fAFFP6La9Wovg.jpeg"
+  }
+ ],
+ "gallery_settings": {
+  "type": "SlideShow",
+  "autoplay": true,
+  "interval_s": 3,
+  "direction": "left",
+  "draggable": true,
+  "items_visible": 3,
+  "border_radius": 0,
+  "dots": true,
+  "arrows": true,
+  "transition": {
+   "damping": 40,
+   "delay": 0,
+   "mass": 1,
+   "stiffness": 200,
+   "type": "spring"
+  },
+  "in_component": null
+ },
+ "rsvp": {
+  "type": "whatsapp",
+  "title": "Looking forward to see you",
+  "subtitle": "Click the link to RSVP",
+  "whatsapp": "91XXXXXXXXXX",
+  "url": "https://wa.me/91XXXXXXXXXX"
+ },
+ "things_to_know": {
+  "title": "Things to know",
+  "intro": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+  "items": [
+   {
+    "title": "Hashtag",
+    "text": "While posting photos on social media please use the hashtag - #BadriKiDulhania",
+    "icon": "assets/images/v9jhccrgysVwRTdG4f3mxuVOOz0.png"
+   },
+   {
+    "title": "Weather",
+    "text": "It will be mostly cloudy with temperature reaching up to 22 degrees at the venue",
+    "icon": "assets/images/9dYO8hkwMMVI342dnInQ8krMc.png"
+   },
+   {
+    "title": "Staff",
+    "text": "We recommend the nearby lodge called VEGA near the venue for the staff members",
+    "icon": "assets/images/wZIvJqhyfz1r9yBcRoELP1gcVOY.png"
+   },
+   {
+    "title": "Parking",
+    "text": "Valet parking for all our guests will be available at the venue",
+    "icon": "assets/images/JMNW65TcFnbnqk7tvvcKTE1FFY.png"
+   }
+  ]
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/missingpieceinvites/",
+  "title": "Follow the action",
+  "subtitle": "Click to open Instagram"
+ },
+ "countdown": {
+  "title": null,
+  "target_iso": "2026-02-04T00:00:00.000Z",
+  "utc_hour": 0,
+  "format": "custom labels D/H/M; seconds hidden; renders 00:00:00:00 once past"
+ },
+ "music": {
+  "src": "assets/audio/IqXTXCM6kJAiPMm70RAYfMDDgo.mp3",
+  "autoplay": true,
+  "loop": true,
+  "volume": 100,
+  "toggle_bg": "rgba(255, 50, 153, 0.9)",
+  "_note": "Framer Audio prop 'Playing' (desktop value shown); Phone breakpoint overrides may differ - see layer-tree.md 'props by breakpoint'. Browsers block autoplay until a user gesture."
+ },
+ "closing_text": "Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. ",
+ "footer": {
+  "copyright": "© Missing Piece 2025"
+ },
+ "demo_only": {
+  "buy_url": "https://rzp.io/rzp/laavan",
+  "watermark": true
+ },
+ "_static_copy_by_section": {
+  "Invite": [
+   "INVITE"
+  ],
+  "Meet the bride & groom": [
+   " MEET THE",
+   "Bride",
+   "&",
+   "Groom"
+  ],
+  "Section 2": [
+   "A message from the couple"
+  ],
+  "Things to know - Title": [
+   "Things to know",
+   "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day."
+  ],
+  "Footer": [
+   "The countdown begins"
+  ]
+ },
+ "_editable_fields_raw": [
+  {
+   "layer": "Smooth Scroll",
+   "component": "Smooth Scroll",
+   "props": {
+    "Intensity": 20
+   }
+  },
+  {
+   "layer": "Floating button",
+   "component": "Floating button",
+   "props": {
+    "JuLpviV81": "IN, 3999, INR\nUS, 44, USD\nCA, 58, CAD\nGB, 31, GBP\nAU, 59, AUD\nNZ, 71, NZD\nSG, 54, SGD\nAE, 152, AED\nSA, 173, SAR\nQA, 151, QAR\nKW, 13, KWD\nBH, 16, BHD\nOM, 16, OMR\nCH, 34, CHF\nDE, 36, EUR\nFR, 36, EUR\nIT, 36, EUR\nES, 36, EUR\nNL, 36, EUR\nBE, 36, EUR\nAT, 36, EUR\nIE, 36, EUR\nSE, 414, SEK\nNO, 431, NOK\nDK, 269, DKK\nPL, 155, PLN\nCZ, 885, CZK\nHU, 14399, HUF\nTR, 1719, TRY\nJP, 6737, JPY\nCN, 281, CNY\nHK, 330, HKD\nTW, 1459, TWD\nMY, 169, MYR\nTH, 1519, THB\nID, 749999, IDR\nPH, 2799, PHP\nZA, 759, ZAR\nKE, 5999, KES\nEG, 2399, EGP\nBR, 229, BRL\nMX, 789, MXN\nPK, 11799, PKR\nBD, 5099, BDT\nLK, 13999, LKR",
+    "Link": "https://rzp.io/rzp/laavan"
+   }
+  },
+  {
+   "layer": "Add your music file",
+   "component": "Audio",
+   "props": {
+    "Player": "rgba(255, 50, 153, 0.9)",
+    "borderRadius": 8,
+    "bottomLeftRadius": 8,
+    "bottomRightRadius": 8,
+    "Font": {},
+    "gap": 15,
+    "isMixedBorderRadius": false,
+    "Loop": true,
+    "padding": 14,
+    "paddingBottom": 14,
+    "paddingLeft": 14,
+    "paddingPerSide": false,
+    "paddingRight": 14,
+    "paddingTop": 14,
+    "On Leave": true,
+    "Playing": true,
+    "Progress": "rgb(255, 255, 255)",
+    "Play/Pause": true,
+    "Time": false,
+    "Track": "rgb(255, 255, 255)",
+    "srcFile": "https://framerusercontent.com/assets/IqXTXCM6kJAiPMm70RAYfMDDgo.mp3",
+    "Source": "Upload",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "topLeftRadius": 8,
+    "topRightRadius": 8,
+    "volume": 100
+   }
+  },
+  {
+   "layer": "Couple's names",
+   "component": "Names",
+   "props": {
+    "Name 1": "Gurjot",
+    "Name 2": "Hineet"
+   }
+  },
+  {
+   "layer": "Mantra",
+   "component": "Mantra 2",
+   "props": {
+    "Mantra": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ…"
+   }
+  },
+  {
+   "layer": "Family names",
+   "component": "Family names",
+   "props": {
+    "Blessing of": "With the heavenly blessings of ",
+    "Grandparents": "Smt. Seema Bajaj W/o Late Sh. Rajesh Singh",
+    "Parents": "Mrs. Vandana & Kishore Singh"
+   }
+  },
+  {
+   "layer": "INVITE",
+   "text": "INVITE",
+   "text_by_breakpoint": {
+    "Phone": "INVITE"
+   }
+  },
+  {
+   "layer": "Join us",
+   "component": "Join us",
+   "props": {
+    "Join us": "You to join us in the wedding celebrations of"
+   }
+  },
+  {
+   "layer": "Couple's names 2",
+   "component": "Couple's names 2",
+   "props": {
+    "Name 2": "Hineet",
+    "Name 1": "Gurjot"
+   }
+  },
+  {
+   "layer": "Family names 2",
+   "component": "Parent's names",
+   "props": {
+    "Relation": "Daughter of",
+    "Parents": "Mrs. Manisha & Ajay Arora"
+   }
+  },
+  {
+   "layer": "Event Card",
+   "component": "Event Card",
+   "props": {
+    "Event": "Mehendi",
+    "Time": "9pm Onwards",
+    "Date": "Monday, 4th Feb 2026",
+    "Venue": "W Resort, Goa",
+    "Image": {
+     "src": "https://framerusercontent.com/images/Hqp19sry3DdwTtTbTv2gEMe5t20.png",
+     "local": "assets/images/Hqp19sry3DdwTtTbTv2gEMe5t20.png"
+    }
+   }
+  },
+  {
+   "layer": "Event Card",
+   "component": "Event Card",
+   "props": {
+    "Event": "Haldi",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "Taj Exotica Resort, Goa",
+    "Image": {
+     "src": "https://framerusercontent.com/images/K9zXod95Wrluc03jEnUcJtpsOdU.png",
+     "local": "assets/images/K9zXod95Wrluc03jEnUcJtpsOdU.png"
+    }
+   }
+  },
+  {
+   "layer": "Event Card",
+   "component": "Event Card",
+   "props": {
+    "Event": "Cocktail",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "JW Mariott, Mussoorie",
+    "Image": {
+     "src": "https://framerusercontent.com/images/h7sJuMqjPfzWI1l6hGcwGXuMWA.png",
+     "local": "assets/images/h7sJuMqjPfzWI1l6hGcwGXuMWA.png"
+    }
+   }
+  },
+  {
+   "layer": "Event Card",
+   "component": "Event Card",
+   "props": {
+    "Event": "Pre-wedding",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "Taj Exotica Resort, Goa",
+    "Image": {
+     "src": "https://framerusercontent.com/images/BkwbwIfolLqYWa1u9mm168cHs.png",
+     "local": "assets/images/BkwbwIfolLqYWa1u9mm168cHs.png"
+    }
+   }
+  },
+  {
+   "layer": "Event Card",
+   "component": "Event Card",
+   "props": {
+    "Event": "Anand Karaj",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "Taj Exotica Resort, Goa",
+    "Image": {
+     "src": "https://framerusercontent.com/images/LAq7ikMXO2kR1yUiEj44PKUSMy4.png",
+     "local": "assets/images/LAq7ikMXO2kR1yUiEj44PKUSMy4.png"
+    }
+   }
+  },
+  {
+   "layer": "Event Card",
+   "component": "Event Card",
+   "props": {
+    "Event": "Reception",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "Taj Exotica Resort, Goa",
+    "Image": {
+     "src": "https://framerusercontent.com/images/Y8frmGz0CqAJLK8Glu5ZGGVYaw.png",
+     "local": "assets/images/Y8frmGz0CqAJLK8Glu5ZGGVYaw.png"
+    }
+   }
+  },
+  {
+   "layer": "Google Maps link",
+   "component": "See the route",
+   "props": {
+    "Location": "https://maps.app.goo.gl/KkbUf2f8FMicTXxDA"
+   }
+  },
+  {
+   "layer": "MEET THE",
+   "text": " MEET THE",
+   "text_by_breakpoint": {
+    "Tablet": " MEET THE",
+    "Phone": " MEET THE"
+   }
+  },
+  {
+   "layer": "Bride",
+   "text": "Bride",
+   "text_by_breakpoint": {
+    "Phone": "Bride"
+   }
+  },
+  {
+   "layer": "&",
+   "text": "&"
+  },
+  {
+   "layer": "Groom",
+   "text": "Groom",
+   "text_by_breakpoint": {
+    "Phone": "Groom"
+   }
+  },
+  {
+   "layer": "Title",
+   "text": "A message from the couple",
+   "text_by_breakpoint": {
+    "Phone": "A message from the couple"
+   }
+  },
+  {
+   "layer": "Message",
+   "component": "Message",
+   "props": {
+    "Message": "We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness.We are looking forward to see you at the wedding."
+   }
+  },
+  {
+   "layer": "Slideshow",
+   "component": "Slideshow",
+   "props": {
+    "Align": "center",
+    "Arrows": {
+     "arrowFill": "rgba(0, 0, 0, 0.2)",
+     "arrowGap": 10,
+     "arrowPadding": 20,
+     "arrowPaddingBottom": 0,
+     "arrowPaddingLeft": 0,
+     "arrowPaddingRight": 0,
+     "arrowPaddingTop": 0,
+     "arrowPosition": "auto",
+     "arrowRadius": 40,
+     "arrowShouldFadeIn": false,
+     "arrowShouldSpace": true,
+     "arrowSize": 40,
+     "showMouseControls": true
+    },
+    "Auto Play": true,
+    "Radius": 0,
+    "Direction": "left",
+    "Draggable": true,
+    "Effects": {
+     "effectsHover": true,
+     "effectsOpacity": 1,
+     "effectsPerspective": 1200,
+     "effectsRotate": 0,
+     "effectsScale": 1,
+     "playOffscreen": false
+    },
+    "Clipping": {
+     "fadeAlpha": 0,
+     "fadeContent": false,
+     "fadeInset": 0,
+     "fadeWidth": 25,
+     "overflow": false
+    },
+    "Gap": 10,
+    "Interval": 3,
+    "Items": 3,
+    "Padding": 47,
+    "paddingBottom": 47,
+    "paddingLeft": 47,
+    "paddingPerSide": false,
+    "paddingRight": 47,
+    "paddingTop": 47,
+    "Dots": {
+     "dotsActiveOpacity": 1,
+     "dotsBackground": "rgba(0, 0, 0, 0.2)",
+     "dotsBlur": 0,
+     "dotsFill": "rgb(255, 255, 255)",
+     "dotsGap": 10,
+     "dotsInset": 10,
+     "dotSize": 10,
+     "dotsOpacity": 0.5,
+     "dotsPadding": 10,
+     "dotsRadius": 50,
+     "showProgressDots": true
+    },
+    "Content": [
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:671.5,intrinsicWidth:540,pixelHeight:1350,pixelWidth:1080,sizes:\"540.4021px\",src:\"https://framerusercontent.com/images/ZnidS036a8UqYja8gs8MubQg0E.jpeg?width=1080&height=1350\",srcSet:\"https://framerusercontent.com/images/ZnidS036a8UqYja8gs8Mu"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:674.5,intrinsicWidth:540,pixelHeight:1301,pixelWidth:1080,sizes:\"540.4003px\",src:\"https://framerusercontent.com/images/qraZ9cooD6FoAzJUgoy7YLY3g.jpeg?width=1080&height=1301\",srcSet:\"https://framerusercontent.com/images/qraZ9cooD6FoAzJUgoy7YL"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:674.5,intrinsicWidth:540,pixelHeight:1301,pixelWidth:1080,sizes:\"540.4003px\",src:\"https://framerusercontent.com/images/hxjL00Qnc9Wnqtr7NLYzzspyw.jpeg?width=1080&height=1301\",srcSet:\"https://framerusercontent.com/images/hxjL00Qnc9Wnqtr7NLYzzs"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:600,intrinsicWidth:337.5,pixelHeight:1301,pixelWidth:1080,sizes:\"540px\",src:\"https://framerusercontent.com/images/9qyFowmWCdxRd52a0dKfyImp5M.jpeg?width=1080&height=1301\",srcSet:\"https://framerusercontent.com/images/9qyFowmWCdxRd52a0dKfyImp5M"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:671.5,intrinsicWidth:540,pixelHeight:1301,pixelWidth:1080,sizes:\"540.4021px\",src:\"https://framerusercontent.com/images/UWzBar8B6jQAr3CPunXl0A1v6ks.jpeg?width=1080&height=1301\",srcSet:\"https://framerusercontent.com/images/UWzBar8B6jQAr3CPunXl"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:671.5,intrinsicWidth:540,pixelHeight:1301,pixelWidth:1080,sizes:\"540.4021px\",src:\"https://framerusercontent.com/images/Ll3AkjNQPG5FE4fAFFP6La9Wovg.jpeg?width=1080&height=1301\",srcSet:\"https://framerusercontent.com/images/Ll3AkjNQPG5FE4fAFFP6"
+     }
+    ],
+    "Current": 0,
+    "Transition": {
+     "damping": 40,
+     "delay": 0,
+     "mass": 1,
+     "stiffness": 200,
+     "type": "spring"
+    }
+   }
+  },
+  {
+   "layer": "WhatsApp link",
+   "component": "WhatsApp link",
+   "props": {
+    "WhatsApp": "https://wa.me/91XXXXXXXXXX"
+   }
+  },
+  {
+   "layer": "Thing to know",
+   "text": "Things to know",
+   "text_by_breakpoint": {
+    "Tablet": "Things to know",
+    "Phone": "Things to know"
+   }
+  },
+  {
+   "layer": "Message",
+   "text": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+   "text_by_breakpoint": {
+    "Phone": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day."
+   }
+  },
+  {
+   "layer": "Thing to know - Info",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "While posting photos on social media please use the hashtag - #BadriKiDulhania",
+    "Title": "Hashtag",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/v9jhccrgysVwRTdG4f3mxuVOOz0.png",
+     "local": "assets/images/v9jhccrgysVwRTdG4f3mxuVOOz0.png"
+    }
+   }
+  },
+  {
+   "layer": "Thing to know - Info",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "It will be mostly cloudy with temperature reaching up to 22 degrees at the venue",
+    "Title": "Weather",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/9dYO8hkwMMVI342dnInQ8krMc.png",
+     "local": "assets/images/9dYO8hkwMMVI342dnInQ8krMc.png"
+    }
+   }
+  },
+  {
+   "layer": "Thing to know - Info",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "We recommend the nearby lodge called VEGA near the venue for the staff members",
+    "Title": "Staff",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/wZIvJqhyfz1r9yBcRoELP1gcVOY.png",
+     "local": "assets/images/wZIvJqhyfz1r9yBcRoELP1gcVOY.png"
+    }
+   }
+  },
+  {
+   "layer": "Thing to know - Info",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "Valet parking for all our guests will be available at the venue",
+    "Title": "Parking",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/JMNW65TcFnbnqk7tvvcKTE1FFY.png",
+     "local": "assets/images/JMNW65TcFnbnqk7tvvcKTE1FFY.png"
+    }
+   }
+  },
+  {
+   "layer": "Moon",
+   "component": "Moon",
+   "props": {
+    "Instagram": "https://www.instagram.com/missingpieceinvites/"
+   }
+  },
+  {
+   "layer": "Couple's names 3",
+   "component": "Couple's name",
+   "props": {
+    "and": "&",
+    "Name 2": "Hineet",
+    "Name 1": "Gurjot"
+   }
+  },
+  {
+   "layer": "Title",
+   "text": "The countdown begins",
+   "text_by_breakpoint": {
+    "Phone": "The countdown begins"
+   }
+  },
+  {
+   "layer": "Countdown",
+   "component": "Countdown",
+   "props": {
+    "color": "rgb(255, 255, 255)",
+    "Date": "2026-02-04T00:00:00.000Z",
+    "Style": {
+     "dayLabel": "D",
+     "digitCount": false,
+     "hourLabel": "H",
+     "labelSpace": true,
+     "labelType": false,
+     "minuteLabel": "M",
+     "numberSpace": false,
+     "secondLabel": "S",
+     "showHours": true,
+     "showMinutes": true,
+     "showSeconds": false,
+     "tabularFont": true
+    },
+    "font": {
+     "fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif",
+     "fontSize": "34px",
+     "fontStyle": "normal",
+     "fontWeight": 500,
+     "letterSpacing": "0em",
+     "lineHeight": "1em"
+    },
+    "Label": "rgb(255, 255, 255)",
+    "UTC": 0
+   }
+  },
+  {
+   "layer": "Family message",
+   "component": "Family message",
+   "props": {
+    "Message": "Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. "
+   }
+  },
+  {
+   "layer": "Copyright",
+   "text": "© Missing Piece 2025"
+  }
+ ],
+ "_sources": "Auto-extracted by Agent A from the Framer page-component props (published sourcemap) + rendered DOM text (raw/_extract.json), then curated. _editable_fields_raw lists every component prop / text layer verbatim (property-control titles)."
+}

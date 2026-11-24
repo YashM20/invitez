@@ -1,0 +1,3396 @@
+{
+ "template": "city-3",
+ "framer_semantics": {
+  "appear_on_load": "Framer 'Appear' effect (optimized): element starts at `initial` (rendered into SSR inline style) and animates to `animate` immediately on load. Springs use Framer's duration/bounce form: {type:'spring', duration, bounce} -> in Motion: transition={{type:'spring', duration, bounce}} (visualDuration semantics as Framer).",
+  "in_view": "__framer__styleAppearEffectEnabled: animates from __framer__enter to the layer's resting style when it enters the viewport (threshold = fraction visible), back to __framer__exit when it leaves (unless animateOnce). Motion: whileInView / useInView.",
+  "parallax": "__framer__parallaxTransformEnabled + __framer__speed S: layer translates by scrollDelta*(1 - S/100) (S=100 -> normal scroll, S<100 -> lags/moves slower, observed dTy/dScroll = 1 - S/100). Motion: useScroll + useTransform(scrollY, v => v*(1-S/100)).",
+  "scroll_transform": "__framer__styleTransformEffectEnabled: interpolates between transformTargets as the layer scrolls through the viewport (or relative to a `ref` target). Motion: useScroll({target, offset}) + useTransform.",
+  "loop": "__framer__loopEffectEnabled: infinite animation to __framer__loop with __framer__loopTransition, repeatType mirror/loop.",
+  "presence": "__framer__presenceInitial/Animate: mount animation inside components (variant switch / first render).",
+  "transformTemplate": "custom transform prefix, e.g. translateX(-50%) for centred absolutely-positioned layers."
+ },
+ "appear_on_load": [
+  {
+   "name": "Sky 2",
+   "class": "vro5pp",
+   "type": "Image1",
+   "initial": {
+    "opacity": 0.001,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0,
+     "delay": 0,
+     "duration": 8.5,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {opacity:0.001} -> {identity} [type=spring duration=8.5 bounce=0 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{opacity:0.001} -> {identity} [type=spring duration=8.5 bounce=0 delay=0]",
+    "Phone": "{opacity:0.001} -> {identity} [type=spring duration=8.5 bounce=0 delay=0]",
+    "Tablet": "{opacity:0.001} -> {identity} [type=spring duration=8.5 bounce=0 delay=0]"
+   }
+  },
+  {
+   "name": "Structure",
+   "class": "i1ewiu",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1.5,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 1000
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0,
+     "delay": 0,
+     "duration": 5,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {scale:1.5, y:1000} -> {identity} [type=spring duration=5 bounce=0 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{scale:1.5, y:1000} -> {identity} [type=spring duration=5 bounce=0 delay=0]",
+    "Tablet": "{scale:1.5, y:1000} -> {identity} [type=spring duration=5 bounce=0 delay=0]",
+    "Phone": "{scale:1.8, y:600} -> {identity} [type=spring duration=5 bounce=0 delay=0]"
+   }
+  },
+  {
+   "name": "DO NOT EDIT | CHANGES IRREVERSIBLE",
+   "class": "dzwnee-container",
+   "type": "ParticlesBackground",
+   "initial": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": -710
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0,
+     "delay": 0,
+     "duration": 6,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {y:-710} -> {identity} [type=spring duration=6 bounce=0 delay=0]"
+  }
+ ],
+ "in_view": [
+  {
+   "name": "Buy button stack",
+   "class": "1iohd28",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Floating button",
+   "class": "k23xww-container",
+   "type": "Floating button",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "g3m3gs",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "1n0n3bs",
+   "type": "motion.div",
+   "hidden_on": [
+    "Desktop",
+    "Tablet"
+   ],
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "1charvo",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "1gvvbdf",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "o4qeyj",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "csvwsf",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  }
+ ],
+ "parallax": [
+  {
+   "name": "Couple's names",
+   "class": "1ba1iv1-container",
+   "type": "Couple names",
+   "speed": 50,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.5
+  }
+ ],
+ "scroll_transforms": [
+  {
+   "name": "CTA - Location",
+   "class": "5c5niq",
+   "type": "motion.div",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "ref": {
+      "$ref": "ref2",
+      "$expr": "React.useRef(null)"
+     },
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 770
+     }
+    }
+   ],
+   "trigger": "onScrollTarget",
+   "viewportThreshold": 0,
+   "summary": [
+    "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:770}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     6752,
+     0.0
+    ],
+    [
+     7174,
+     99.0
+    ],
+    [
+     7596,
+     358.6
+    ],
+    [
+     8018,
+     618.2
+    ],
+    [
+     8440,
+     700.0
+    ],
+    [
+     8862,
+     700.0
+    ],
+    [
+     9284,
+     700.0
+    ],
+    [
+     9706,
+     700.0
+    ],
+    [
+     10128,
+     700.0
+    ],
+    [
+     10550,
+     700.0
+    ],
+    [
+     10972,
+     700.0
+    ],
+    [
+     11394,
+     700.0
+    ],
+    [
+     11816,
+     700.0
+    ],
+    [
+     12238,
+     700.0
+    ],
+    [
+     12660,
+     700.0
+    ],
+    [
+     13082,
+     700.0
+    ],
+    [
+     13504,
+     700.0
+    ],
+    [
+     13926,
+     700.0
+    ],
+    [
+     14348,
+     700.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     6300,
+     0.0
+    ],
+    [
+     6750,
+     61.6
+    ],
+    [
+     7200,
+     338.8
+    ],
+    [
+     7650,
+     616.0
+    ],
+    [
+     8100,
+     770.0
+    ],
+    [
+     8550,
+     770.0
+    ],
+    [
+     9000,
+     770.0
+    ],
+    [
+     9450,
+     770.0
+    ],
+    [
+     9900,
+     770.0
+    ],
+    [
+     10350,
+     770.0
+    ],
+    [
+     10800,
+     770.0
+    ],
+    [
+     11250,
+     770.0
+    ],
+    [
+     11700,
+     770.0
+    ],
+    [
+     12150,
+     770.0
+    ],
+    [
+     12600,
+     770.0
+    ],
+    [
+     13050,
+     770.0
+    ],
+    [
+     13500,
+     770.0
+    ],
+    [
+     13950,
+     770.0
+    ]
+   ]
+  },
+  {
+   "name": "Ship",
+   "class": "1r8mdis",
+   "type": "Image1",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 0.6,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 440,
+      "y": -300
+     }
+    },
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    }
+   ],
+   "trigger": "onInView",
+   "viewportThreshold": null,
+   "summary": [
+    "scroll-transform (trigger=onInView, viewportThreshold=None): @start {scale:0.6, x:440, y:-300} -> @start {identity}",
+    "loop: to {rotate:1} [type=tween duration=1 delay=0 ease=[0.44, 0, 0.56, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=True",
+    "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     0,
+     -300.0
+    ],
+    [
+     422,
+     -300.0
+    ],
+    [
+     844,
+     -300.0
+    ],
+    [
+     1266,
+     -300.0
+    ],
+    [
+     1688,
+     -300.0
+    ],
+    [
+     2110,
+     -300.0
+    ],
+    [
+     2532,
+     -300.0
+    ],
+    [
+     2954,
+     -300.0
+    ],
+    [
+     3376,
+     -300.0
+    ],
+    [
+     3798,
+     -300.0
+    ],
+    [
+     4220,
+     -300.0
+    ],
+    [
+     4642,
+     -300.0
+    ],
+    [
+     5064,
+     -300.0
+    ],
+    [
+     5486,
+     -300.0
+    ],
+    [
+     5908,
+     -300.0
+    ],
+    [
+     6330,
+     -300.0
+    ],
+    [
+     6752,
+     -296.3
+    ],
+    [
+     7174,
+     -139.8
+    ],
+    [
+     7596,
+     0.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     0,
+     -300.0
+    ],
+    [
+     450,
+     -300.0
+    ],
+    [
+     900,
+     -300.0
+    ],
+    [
+     1350,
+     -300.0
+    ],
+    [
+     1800,
+     -300.0
+    ],
+    [
+     2250,
+     -300.0
+    ],
+    [
+     2700,
+     -300.0
+    ],
+    [
+     3150,
+     -300.0
+    ],
+    [
+     3600,
+     -300.0
+    ],
+    [
+     4050,
+     -300.0
+    ],
+    [
+     4500,
+     -300.0
+    ],
+    [
+     4950,
+     -300.0
+    ],
+    [
+     5400,
+     -300.0
+    ],
+    [
+     5850,
+     -300.0
+    ],
+    [
+     6300,
+     -300.0
+    ],
+    [
+     6750,
+     -212.0
+    ],
+    [
+     7200,
+     -92.5
+    ],
+    [
+     7650,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "CTA - RSVP",
+   "class": "pa2oz0",
+   "type": "motion.div",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "ref": {
+      "$ref": "ref4",
+      "$expr": "React.useRef(null)"
+     },
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     }
+    }
+   ],
+   "trigger": "onScrollTarget",
+   "viewportThreshold": 0,
+   "summary": [
+    "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:600}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     9706,
+     0.0
+    ],
+    [
+     10128,
+     302.8
+    ],
+    [
+     10550,
+     850.0
+    ],
+    [
+     10972,
+     850.0
+    ],
+    [
+     11394,
+     850.0
+    ],
+    [
+     11816,
+     850.0
+    ],
+    [
+     12238,
+     850.0
+    ],
+    [
+     12660,
+     850.0
+    ],
+    [
+     13082,
+     850.0
+    ],
+    [
+     13504,
+     850.0
+    ],
+    [
+     13926,
+     850.0
+    ],
+    [
+     14348,
+     850.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     9900,
+     0.0
+    ],
+    [
+     10350,
+     79.1
+    ],
+    [
+     10800,
+     438.6
+    ],
+    [
+     11250,
+     600.0
+    ],
+    [
+     11700,
+     600.0
+    ],
+    [
+     12150,
+     600.0
+    ],
+    [
+     12600,
+     600.0
+    ],
+    [
+     13050,
+     600.0
+    ],
+    [
+     13500,
+     600.0
+    ],
+    [
+     13950,
+     600.0
+    ]
+   ]
+  },
+  {
+   "name": "Ship",
+   "class": "usjukz",
+   "type": "Image1",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 0.6,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 440,
+      "y": -300
+     }
+    },
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    }
+   ],
+   "trigger": "onInView",
+   "viewportThreshold": null,
+   "summary": [
+    "scroll-transform (trigger=onInView, viewportThreshold=None): @start {scale:0.6, x:440, y:-300} -> @start {identity}",
+    "loop: to {rotate:1} [type=tween duration=1 delay=0 ease=[0.44, 0, 0.56, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=True",
+    "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     0,
+     -300.0
+    ],
+    [
+     422,
+     -300.0
+    ],
+    [
+     844,
+     -300.0
+    ],
+    [
+     1266,
+     -300.0
+    ],
+    [
+     1688,
+     -300.0
+    ],
+    [
+     2110,
+     -300.0
+    ],
+    [
+     2532,
+     -300.0
+    ],
+    [
+     2954,
+     -300.0
+    ],
+    [
+     3376,
+     -300.0
+    ],
+    [
+     3798,
+     -300.0
+    ],
+    [
+     4220,
+     -300.0
+    ],
+    [
+     4642,
+     -300.0
+    ],
+    [
+     5064,
+     -300.0
+    ],
+    [
+     5486,
+     -300.0
+    ],
+    [
+     5908,
+     -300.0
+    ],
+    [
+     6330,
+     -300.0
+    ],
+    [
+     6752,
+     -300.0
+    ],
+    [
+     7174,
+     -300.0
+    ],
+    [
+     7596,
+     -300.0
+    ],
+    [
+     8018,
+     -300.0
+    ],
+    [
+     8440,
+     -300.0
+    ],
+    [
+     8862,
+     -300.0
+    ],
+    [
+     9284,
+     -300.0
+    ],
+    [
+     9706,
+     -291.5
+    ],
+    [
+     10128,
+     -112.2
+    ],
+    [
+     10550,
+     0.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     0,
+     -300.0
+    ],
+    [
+     450,
+     -300.0
+    ],
+    [
+     900,
+     -300.0
+    ],
+    [
+     1350,
+     -300.0
+    ],
+    [
+     1800,
+     -300.0
+    ],
+    [
+     2250,
+     -300.0
+    ],
+    [
+     2700,
+     -300.0
+    ],
+    [
+     3150,
+     -300.0
+    ],
+    [
+     3600,
+     -300.0
+    ],
+    [
+     4050,
+     -300.0
+    ],
+    [
+     4500,
+     -300.0
+    ],
+    [
+     4950,
+     -300.0
+    ],
+    [
+     5400,
+     -300.0
+    ],
+    [
+     5850,
+     -300.0
+    ],
+    [
+     6300,
+     -300.0
+    ],
+    [
+     6750,
+     -300.0
+    ],
+    [
+     7200,
+     -300.0
+    ],
+    [
+     7650,
+     -300.0
+    ],
+    [
+     8100,
+     -300.0
+    ],
+    [
+     8550,
+     -300.0
+    ],
+    [
+     9000,
+     -300.0
+    ],
+    [
+     9450,
+     -300.0
+    ],
+    [
+     9900,
+     -275.8
+    ],
+    [
+     10350,
+     -162.6
+    ],
+    [
+     10800,
+     -49.3
+    ],
+    [
+     11250,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "CTA - Instagram",
+   "class": "bifm7c",
+   "type": "motion.div",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "ref": {
+      "$ref": "ref6",
+      "$expr": "React.useRef(null)"
+     },
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 700
+     }
+    }
+   ],
+   "trigger": "onScrollTarget",
+   "viewportThreshold": 0,
+   "summary": [
+    "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     13082,
+     0.0
+    ],
+    [
+     13504,
+     515.4
+    ],
+    [
+     13926,
+     1100.0
+    ],
+    [
+     14348,
+     1100.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     12600,
+     0.0
+    ],
+    [
+     13050,
+     344.9
+    ],
+    [
+     13500,
+     700.0
+    ],
+    [
+     13950,
+     700.0
+    ]
+   ]
+  },
+  {
+   "name": "Ship",
+   "class": "1qkpsd0",
+   "type": "Image1",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 0.6,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 440,
+      "y": -300
+     }
+    },
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    }
+   ],
+   "trigger": "onInView",
+   "viewportThreshold": null,
+   "summary": [
+    "scroll-transform (trigger=onInView, viewportThreshold=None): @start {scale:0.6, x:440, y:-300} -> @start {identity}",
+    "loop: to {rotate:1} [type=tween duration=1 delay=0 ease=[0.44, 0, 0.56, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=True",
+    "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     0,
+     -300.0
+    ],
+    [
+     422,
+     -300.0
+    ],
+    [
+     844,
+     -300.0
+    ],
+    [
+     1266,
+     -300.0
+    ],
+    [
+     1688,
+     -300.0
+    ],
+    [
+     2110,
+     -300.0
+    ],
+    [
+     2532,
+     -300.0
+    ],
+    [
+     2954,
+     -300.0
+    ],
+    [
+     3376,
+     -300.0
+    ],
+    [
+     3798,
+     -300.0
+    ],
+    [
+     4220,
+     -300.0
+    ],
+    [
+     4642,
+     -300.0
+    ],
+    [
+     5064,
+     -300.0
+    ],
+    [
+     5486,
+     -300.0
+    ],
+    [
+     5908,
+     -300.0
+    ],
+    [
+     6330,
+     -300.0
+    ],
+    [
+     6752,
+     -300.0
+    ],
+    [
+     7174,
+     -300.0
+    ],
+    [
+     7596,
+     -300.0
+    ],
+    [
+     8018,
+     -300.0
+    ],
+    [
+     8440,
+     -300.0
+    ],
+    [
+     8862,
+     -300.0
+    ],
+    [
+     9284,
+     -300.0
+    ],
+    [
+     9706,
+     -300.0
+    ],
+    [
+     10128,
+     -300.0
+    ],
+    [
+     10550,
+     -300.0
+    ],
+    [
+     10972,
+     -300.0
+    ],
+    [
+     11394,
+     -300.0
+    ],
+    [
+     11816,
+     -300.0
+    ],
+    [
+     12238,
+     -300.0
+    ],
+    [
+     12660,
+     -300.0
+    ],
+    [
+     13082,
+     -282.8
+    ],
+    [
+     13504,
+     -106.0
+    ],
+    [
+     13926,
+     0.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     0,
+     -300.0
+    ],
+    [
+     450,
+     -300.0
+    ],
+    [
+     900,
+     -300.0
+    ],
+    [
+     1350,
+     -300.0
+    ],
+    [
+     1800,
+     -300.0
+    ],
+    [
+     2250,
+     -300.0
+    ],
+    [
+     2700,
+     -300.0
+    ],
+    [
+     3150,
+     -300.0
+    ],
+    [
+     3600,
+     -300.0
+    ],
+    [
+     4050,
+     -300.0
+    ],
+    [
+     4500,
+     -300.0
+    ],
+    [
+     4950,
+     -300.0
+    ],
+    [
+     5400,
+     -300.0
+    ],
+    [
+     5850,
+     -300.0
+    ],
+    [
+     6300,
+     -300.0
+    ],
+    [
+     6750,
+     -300.0
+    ],
+    [
+     7200,
+     -300.0
+    ],
+    [
+     7650,
+     -300.0
+    ],
+    [
+     8100,
+     -300.0
+    ],
+    [
+     8550,
+     -300.0
+    ],
+    [
+     9000,
+     -300.0
+    ],
+    [
+     9450,
+     -300.0
+    ],
+    [
+     9900,
+     -300.0
+    ],
+    [
+     10350,
+     -300.0
+    ],
+    [
+     10800,
+     -300.0
+    ],
+    [
+     11250,
+     -300.0
+    ],
+    [
+     11700,
+     -300.0
+    ],
+    [
+     12150,
+     -300.0
+    ],
+    [
+     12600,
+     -206.2
+    ],
+    [
+     13050,
+     -85.5
+    ],
+    [
+     13500,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "loops": [
+  {
+   "name": "Add your music file",
+   "class": "w3o3kp-container",
+   "type": "Audio",
+   "to": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1.1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "transition": {
+    "bounce": 0.15,
+    "delay": 0,
+    "duration": 1,
+    "type": "spring"
+   },
+   "repeatType": "mirror",
+   "repeatDelay": 0,
+   "pauseOffscreen": false
+  },
+  {
+   "name": "Ship",
+   "class": "1r8mdis",
+   "type": "Image1",
+   "to": {
+    "opacity": 1,
+    "rotate": 1,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "transition": {
+    "delay": 0,
+    "duration": 1,
+    "ease": [
+     0.44,
+     0,
+     0.56,
+     1
+    ],
+    "type": "tween"
+   },
+   "repeatType": "mirror",
+   "repeatDelay": 0,
+   "pauseOffscreen": true
+  },
+  {
+   "name": "Ship",
+   "class": "usjukz",
+   "type": "Image1",
+   "to": {
+    "opacity": 1,
+    "rotate": 1,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "transition": {
+    "delay": 0,
+    "duration": 1,
+    "ease": [
+     0.44,
+     0,
+     0.56,
+     1
+    ],
+    "type": "tween"
+   },
+   "repeatType": "mirror",
+   "repeatDelay": 0,
+   "pauseOffscreen": true
+  },
+  {
+   "name": "Ship",
+   "class": "1qkpsd0",
+   "type": "Image1",
+   "to": {
+    "opacity": 1,
+    "rotate": 1,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "transition": {
+    "delay": 0,
+    "duration": 1,
+    "ease": [
+     0.44,
+     0,
+     0.56,
+     1
+    ],
+    "type": "tween"
+   },
+   "repeatType": "mirror",
+   "repeatDelay": 0,
+   "pauseOffscreen": true
+  }
+ ],
+ "presence": [],
+ "transform_templates": [
+  {
+   "name": "Couple's names",
+   "class": "1ba1iv1-container",
+   "type": "Couple names",
+   "template": {
+    "$ref": "transformTemplate1",
+    "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+   }
+  },
+  {
+   "name": "Ship",
+   "class": "1r8mdis",
+   "type": "Image1",
+   "template": {
+    "$ref": "transformTemplate1",
+    "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+   }
+  },
+  {
+   "name": "Ship",
+   "class": "usjukz",
+   "type": "Image1",
+   "template": {
+    "$ref": "transformTemplate1",
+    "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+   }
+  },
+  {
+   "name": "Ship",
+   "class": "1qkpsd0",
+   "type": "Image1",
+   "template": {
+    "$ref": "transformTemplate1",
+    "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+   }
+  }
+ ],
+ "sticky": [
+  {
+   "class": "1jghcb2",
+   "name": "Music",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 620
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 13950,
+     "viewport_top": 10
+    }
+   ]
+  },
+  {
+   "class": "1iohd28",
+   "name": "Buy button stack",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "0px",
+   "bottom": "10px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 620
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 13950,
+     "viewport_top": 1
+    }
+   ]
+  },
+  {
+   "class": "g3m3gs",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 13950,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "1charvo",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 13950,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "1n0n3bs",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ]
+  },
+  {
+   "class": "1gvvbdf",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "100px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 13950,
+     "viewport_top": 100
+    }
+   ]
+  },
+  {
+   "class": "o4qeyj",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "100px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 13950,
+     "viewport_top": 100
+    }
+   ]
+  },
+  {
+   "class": "csvwsf",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "150px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 13950,
+     "viewport_top": 150
+    }
+   ]
+  },
+  {
+   "class": "5c5niq",
+   "name": "CTA - Location",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "2",
+   "height": "min-content"
+  },
+  {
+   "class": "g225y5",
+   "name": null,
+   "breakpoint": "Phone",
+   "position": "sticky",
+   "top": "50px",
+   "bottom": null,
+   "z-index": "2",
+   "height": "528px"
+  },
+  {
+   "class": "pa2oz0",
+   "name": "CTA - RSVP",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "1",
+   "height": "min-content"
+  },
+  {
+   "class": "1f7bnyy",
+   "name": "Stack",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "1",
+   "height": "min-content"
+  },
+  {
+   "class": "raie29-container",
+   "name": "Button 4",
+   "breakpoint": "Phone",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": null,
+   "height": null
+  },
+  {
+   "class": "bifm7c",
+   "name": "CTA - Instagram",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "1",
+   "height": "min-content"
+  },
+  {
+   "class": "1rco7x3",
+   "name": "Stack",
+   "breakpoint": "Phone",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": null,
+   "height": null
+  }
+ ],
+ "breakpoint_fx_overrides": [
+  {
+   "name": "Floating button",
+   "class": "k23xww-container",
+   "type": "Floating button",
+   "by_breakpoint": {
+    "Phone": [
+     "in-view: enter {opacity:0} -> visible [type=spring duration=2 bounce=0.2 delay=2]; exit {opacity:0}; once=False threshold=0",
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  },
+  {
+   "name": "Structure",
+   "class": "i1ewiu",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {scale:1.8, y:600} -> {identity} [type=spring duration=5 bounce=0 delay=0]"
+    ]
+   }
+  },
+  {
+   "name": "CTA - Location",
+   "class": "5c5niq",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}"
+    ]
+   }
+  },
+  {
+   "name": "Ship",
+   "class": "1r8mdis",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "scroll-transform (trigger=onInView, viewportThreshold=None): @start {scale:0.6, x:440, y:-300} -> @start {identity}",
+     "loop: to {rotate:1} [type=tween duration=1 delay=0 ease=[0.44, 0, 0.56, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=True",
+     "transformTemplate: None"
+    ],
+    "Tablet": [
+     "scroll-transform (trigger=onInView, viewportThreshold=None): @start {scale:0.6, x:440, y:-300} -> @start {identity}",
+     "loop: to {rotate:1} [type=tween duration=1 delay=0 ease=[0.44, 0, 0.56, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=True",
+     "transformTemplate: None"
+    ]
+   }
+  },
+  {
+   "name": "CTA - RSVP",
+   "class": "pa2oz0",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:850}"
+    ]
+   }
+  },
+  {
+   "name": "CTA - Instagram",
+   "class": "bifm7c",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:1100}"
+    ]
+   }
+  }
+ ],
+ "component_internal_fx": {
+  "Button 3": [
+   {
+    "layer": "Ellipse 2",
+    "class": "tg6s7x",
+    "fx": [
+     "loop: to {rotate:360, scale:1.1} [type=tween duration=1 delay=0 ease=[0, 0, 1, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=False"
+    ]
+   },
+   {
+    "layer": "Ellipse 1",
+    "class": "apt8p6",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "Join us 2": [
+   {
+    "layer": "You to join us...",
+    "class": "ec6uq7",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translate(-50%, -50%) ${t}`'}"
+    ]
+   }
+  ],
+  "Button 2": [
+   {
+    "layer": "Ellipse 2",
+    "class": "f94iam",
+    "fx": [
+     "loop: to {rotate:360, scale:1.1} [type=tween duration=1 delay=0 ease=[0, 0, 1, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=False"
+    ]
+   },
+   {
+    "layer": "Ellipse 1",
+    "class": "1uvz5sg",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "Button 4": [
+   {
+    "layer": "Ellipse 2",
+    "class": "1pqcfj1",
+    "fx": [
+     "loop: to {rotate:360, scale:1.1} [type=tween duration=1 delay=0 ease=[0, 0, 1, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=False"
+    ]
+   },
+   {
+    "layer": "Ellipse 1",
+    "class": "16365tl",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "Couple names": [
+   {
+    "layer": null,
+    "class": "18gievs",
+    "fx": [
+     "appear(on load, optimized): {rotate:12, y:600} -> {identity} [type=spring duration=5.2 bounce=0 delay=0]"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "11zh7yv",
+    "fx": [
+     "appear(on load, optimized): {rotate:15, y:600} -> {identity} [type=spring duration=5.2 bounce=0 delay=0]"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "1peofkq",
+    "fx": [
+     "appear(on load, optimized): {rotate:-10, y:600} -> {identity} [type=spring duration=5.2 bounce=0 delay=0]"
+    ]
+   }
+  ],
+  "Watermark": [
+   {
+    "layer": "Variant 1",
+    "class": "15br9zz",
+    "fx": [
+     "in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0"
+    ]
+   }
+  ]
+ },
+ "hover_and_press": {},
+ "code_components": {
+  "withoutFramerUI": {
+   "source": "../../framer-source/src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/6iHEGLPSuycIgSgIPJLn/jQGnuT2C7VO6OOC0dStx/Combined.js",
+   "module": "https://framerusercontent.com/modules/6iHEGLPSuycIgSgIPJLn/jQGnuT2C7VO6OOC0dStx/Combined.js",
+   "summary": "`withoutFramerUI` code override (HOC): injects a <style> hiding `#__framer-badge-container` and the Framer editor bar. Not needed in a rebuild.",
+   "controls": {}
+  },
+  "ParticlesBackground": {
+   "source": "../../framer-source/src/gqfz2vchd/framerusercontent.com/modules/MnfhkIzEcWbqzF6xebdT/KXrP59bbglegHutOqJNb/ParticlesBackground_1.js",
+   "module": "https://framerusercontent.com/modules/MnfhkIzEcWbqzF6xebdT/KXrP59bbglegHutOqJNb/ParticlesBackground_1.js",
+   "summary": "Custom canvas particle system (layer 'DO NOT EDIT | CHANGES IRREVERSIBLE'): N rose-petal sprites (Petal Image PNG) fall with gravity (21.6*speed*density px/s^2), a per-particle sine 'wind' drift, damping 0.995, random spin (rotationSpeed) and a fade-in over fadeDuration; fixed-timestep loop with smoothed dt, DPR-aware canvas, respawn at top. Props seen: count 60, size 4, density 3, fade-in 1s, transparent bg. Rebuild: copy the canvas loop (≈150 lines) or use tsParticles with an image shape.",
+   "controls": {
+    "particleCount": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Particle Count",
+     "defaultValue": 50,
+     "min": 10,
+     "max": 200
+    },
+    "density": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Density",
+     "defaultValue": 1,
+     "min": 0.1,
+     "max": 3
+    },
+    "particleSize": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Particle Size",
+     "defaultValue": 1.5,
+     "min": 0.5,
+     "max": 6
+    },
+    "speed": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Speed",
+     "defaultValue": 1,
+     "min": 0.1,
+     "max": 5
+    },
+    "rotationSpeed": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Rotation (deg/s)",
+     "defaultValue": 0.2,
+     "min": 0,
+     "max": 5
+    },
+    "fadeDuration": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Fade In (s)",
+     "defaultValue": 2,
+     "min": 0,
+     "max": 10
+    },
+    "petalImage": {
+     "type": {
+      "$expr": "ControlType.ResponsiveImage"
+     },
+     "title": "Petal Image"
+    },
+    "backgroundColor": {
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "title": "Background Color",
+     "defaultValue": "#000000"
+    }
+   }
+  },
+  "Audio": {
+   "source": "../../framer-source/src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+   "module": "https://framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+   "summary": "Framer's stock Audio player (default-utils). Renders a <div> (background colour, padding, radius) containing `<audio class='framer-audio' preload='metadata' loop>` and a 16px play/pause SVG icon (no track/time in these templates: showTrack=false, showTime=false). Starts paused (`playing:false`; autoplay is blocked anyway); clicking the icon toggles `audio.play()`/`pause()`; `pauseOnExit:true` pauses it when the player scrolls out of view (the player sits in a sticky 'Music' frame so it stays in view); `onPlayGlobalPauseOption` 'continue'. Rebuild: a fixed round button toggling a looping <audio>.",
+   "controls": {
+    "srcType": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "Source",
+     "options": [
+      "URL",
+      "Upload"
+     ]
+    },
+    "srcUrl": {
+     "type": {
+      "$expr": "ControlType.String"
+     },
+     "title": " "
+    },
+    "srcFile": {
+     "type": {
+      "$expr": "ControlType.File"
+     },
+     "title": " "
+    },
+    "playing": {
+     "title": "Playing",
+     "type": {
+      "$expr": "ControlType.Boolean"
+     }
+    },
+    "loop": {
+     "title": "Loop",
+     "type": {
+      "$expr": "ControlType.Boolean"
+     }
+    },
+    "progress": {
+     "title": "Progress",
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "max": 100,
+     "min": 0
+    },
+    "volume": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "max": 100,
+     "min": 0
+    },
+    "progressColor": {
+     "title": "Progress",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": {
+      "$expr": "Audio.defaultProps.progressColor"
+     }
+    },
+    "trackColor": {
+     "title": "Track",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": {
+      "$expr": "Audio.defaultProps.trackColor"
+     }
+    },
+    "background": {
+     "title": "Player",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": {
+      "$expr": "Audio.defaultProps.background"
+     }
+    },
+    "font": {
+     "title": "Font"
+    },
+    "gap": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "min": 0,
+     "max": 100
+    },
+    "showPlayPause": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Play/Pause"
+    },
+    "showTrack": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Track"
+    },
+    "showTime": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Time"
+    },
+    "pauseOnExit": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "On Leave"
+    },
+    "onPlayGlobalPauseOption": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "On Play",
+     "options": [
+      "continue",
+      "pause"
+     ],
+     "optionTitles": [
+      "Continue All",
+      "Pause All"
+     ]
+    },
+    "onPlay": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    },
+    "onPause": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    },
+    "onEnd": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    },
+    "onTimeUpdate": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    }
+   }
+  },
+  "Slideshow": {
+   "source": "../../framer-source/src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+   "module": "https://framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+   "summary": "Framer's stock Slideshow (v2) code component: infinite looping carousel of slot children with autoplay every `intervalControl` seconds, spring transition (`transitionControl`), optional drag, arrows (arrowOptions), progress dots (progressOptions), fade/clipping (fadeOptions), 3D effects (effectsOptions: scale/rotate/opacity/perspective for non-active slides), pauses when off-screen unless playOffscreen. Rebuild: Embla/Swiper/Keen with loop+autoplay, or a small custom Motion carousel.",
+   "controls": {
+    "slots": {
+     "type": {
+      "$expr": "ControlType.Array"
+     },
+     "title": "Content"
+    },
+    "direction": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "Direction",
+     "options": [
+      "left",
+      "right",
+      "top",
+      "bottom"
+     ],
+     "optionTitles": [
+      "Left",
+      "Right",
+      "Top",
+      "Bottom"
+     ],
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.direction"
+     }
+    },
+    "autoPlayControl": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Auto Play",
+     "defaultValue": true
+    },
+    "intervalControl": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Interval",
+     "defaultValue": 1.5,
+     "min": 0.5,
+     "max": 10
+    },
+    "dragControl": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Draggable",
+     "defaultValue": false
+    },
+    "startFrom": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Current",
+     "min": 0,
+     "max": 10,
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.startFrom"
+     }
+    },
+    "effectsOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Effects"
+    },
+    "alignment": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "Align",
+     "options": [
+      "flex-start",
+      "center",
+      "flex-end"
+     ],
+     "defaultValue": "center"
+    },
+    "itemAmount": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Items",
+     "min": 1,
+     "max": 10,
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.itemAmount"
+     }
+    },
+    "gap": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Gap",
+     "min": 0
+    },
+    "padding": {
+     "title": "Padding",
+     "type": {
+      "$expr": "ControlType.FusedNumber"
+     },
+     "defaultValue": 0,
+     "min": 0
+    },
+    "borderRadius": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Radius",
+     "min": 0,
+     "max": 500,
+     "defaultValue": 0
+    },
+    "transitionControl": {
+     "type": {
+      "$expr": "ControlType.Transition"
+     },
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.transitionControl"
+     },
+     "title": "Transition"
+    },
+    "fadeOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Clipping"
+    },
+    "arrowOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Arrows"
+    },
+    "progressOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Dots"
+    }
+   }
+  },
+  "Countdown": {
+   "source": "../../framer-source/src/SlideShow/framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+   "module": "https://framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+   "summary": "Benjamin den Boer's Countdown. `difference = new Date(date).setUTCHours(pickTime) - now`; re-renders every second (setTimeout aligned to the next whole second); renders `<p>` with days/hours/minutes(/seconds) and either ':' separators (labelType=true) or custom labels D/H/M/S (labelType=false) coloured with labelColor; tabular-nums; when the date has passed it renders the literal string `00:00:00:00`. Hidden (visibility) until first client render.",
+   "controls": {
+    "date": {
+     "type": {
+      "$expr": "ControlType.Date"
+     },
+     "title": "Date",
+     "defaultValue": {
+      "$expr": "defaultDate.toISOString()"
+     }
+    },
+    "pickTime": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "min": 0,
+     "max": 24,
+     "defaultValue": 0,
+     "title": "UTC"
+    },
+    "displayProps": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Style"
+    },
+    "font": {
+     "type": {
+      "$expr": "ControlType.Font"
+     }
+    },
+    "color": {
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": "#999"
+    },
+    "labelColor": {
+     "title": "Label",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": "rgba(153,153,153,0.5)"
+    },
+    "onComplete": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    }
+   }
+  }
+ },
+ "observed": {
+  "mobile": {
+   "html_class_after_load": "",
+   "appear_translateY_opacity_timeline": {
+    "vro5pp": [
+     [
+      0,
+      0.0,
+      0.001
+     ],
+     [
+      0.3,
+      0.0,
+      0.001
+     ],
+     [
+      0.6,
+      0.0,
+      0.001
+     ],
+     [
+      1.0,
+      0.0,
+      0.001
+     ],
+     [
+      1.5,
+      0.0,
+      0.001
+     ],
+     [
+      2.0,
+      0.0,
+      0.001
+     ],
+     [
+      3.0,
+      0.0,
+      0.001
+     ],
+     [
+      4.0,
+      0.0,
+      0.001
+     ],
+     [
+      5.5,
+      0.0,
+      0.001
+     ],
+     [
+      7.0,
+      0.0,
+      0.001
+     ]
+    ],
+    "18gievs": [
+     [
+      0,
+      600.0,
+      1
+     ],
+     [
+      0.3,
+      600.0,
+      1
+     ],
+     [
+      0.6,
+      600.0,
+      1
+     ],
+     [
+      1.0,
+      600.0,
+      1
+     ],
+     [
+      1.5,
+      600.0,
+      1
+     ],
+     [
+      2.0,
+      600.0,
+      1
+     ],
+     [
+      3.0,
+      600.0,
+      1
+     ],
+     [
+      4.0,
+      600.0,
+      1
+     ],
+     [
+      5.5,
+      600.0,
+      1
+     ],
+     [
+      7.0,
+      600.0,
+      1
+     ]
+    ],
+    "11zh7yv": [
+     [
+      0,
+      600.0,
+      1
+     ],
+     [
+      0.3,
+      600.0,
+      1
+     ],
+     [
+      0.6,
+      600.0,
+      1
+     ],
+     [
+      1.0,
+      600.0,
+      1
+     ],
+     [
+      1.5,
+      600.0,
+      1
+     ],
+     [
+      2.0,
+      600.0,
+      1
+     ],
+     [
+      3.0,
+      600.0,
+      1
+     ],
+     [
+      4.0,
+      600.0,
+      1
+     ],
+     [
+      5.5,
+      600.0,
+      1
+     ],
+     [
+      7.0,
+      600.0,
+      1
+     ]
+    ],
+    "1peofkq": [
+     [
+      0,
+      600.0,
+      1
+     ],
+     [
+      0.3,
+      600.0,
+      1
+     ],
+     [
+      0.6,
+      600.0,
+      1
+     ],
+     [
+      1.0,
+      600.0,
+      1
+     ],
+     [
+      1.5,
+      600.0,
+      1
+     ],
+     [
+      2.0,
+      600.0,
+      1
+     ],
+     [
+      3.0,
+      600.0,
+      1
+     ],
+     [
+      4.0,
+      600.0,
+      1
+     ],
+     [
+      5.5,
+      600.0,
+      1
+     ],
+     [
+      7.0,
+      600.0,
+      1
+     ]
+    ],
+    "i1ewiu": [
+     [
+      0,
+      600.0,
+      1
+     ],
+     [
+      0.3,
+      600.0,
+      1
+     ],
+     [
+      0.6,
+      600.0,
+      1
+     ],
+     [
+      1.0,
+      600.0,
+      1
+     ],
+     [
+      1.5,
+      600.0,
+      1
+     ],
+     [
+      2.0,
+      600.0,
+      1
+     ],
+     [
+      3.0,
+      600.0,
+      1
+     ],
+     [
+      4.0,
+      600.0,
+      1
+     ],
+     [
+      5.5,
+      600.0,
+      1
+     ],
+     [
+      7.0,
+      600.0,
+      1
+     ]
+    ]
+   }
+  },
+  "desktop": {
+   "html_class_after_load": "",
+   "appear_translateY_opacity_timeline": {
+    "vro5pp": [
+     [
+      0,
+      0.0,
+      0.527
+     ],
+     [
+      0.3,
+      0.0,
+      0.548
+     ],
+     [
+      0.6,
+      0.0,
+      0.559
+     ],
+     [
+      1.0,
+      0.0,
+      0.695
+     ],
+     [
+      1.5,
+      0.0,
+      0.699
+     ],
+     [
+      2.0,
+      0.0,
+      0.844
+     ],
+     [
+      3.0,
+      0.0,
+      0.884
+     ],
+     [
+      4.0,
+      0.0,
+      0.951
+     ],
+     [
+      5.5,
+      0.0,
+      0.979
+     ],
+     [
+      7.0,
+      0.0,
+      0.998
+     ]
+    ],
+    "18gievs": [
+     [
+      0,
+      130.3,
+      1
+     ],
+     [
+      0.3,
+      119.3,
+      1
+     ],
+     [
+      0.6,
+      114.1,
+      1
+     ],
+     [
+      1.0,
+      57.2,
+      1
+     ],
+     [
+      1.5,
+      55.9,
+      1
+     ],
+     [
+      2.0,
+      16.9,
+      1
+     ],
+     [
+      3.0,
+      10.0,
+      1
+     ],
+     [
+      4.0,
+      2.2,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "11zh7yv": [
+     [
+      0,
+      130.3,
+      1
+     ],
+     [
+      0.3,
+      119.3,
+      1
+     ],
+     [
+      0.6,
+      114.1,
+      1
+     ],
+     [
+      1.0,
+      57.2,
+      1
+     ],
+     [
+      1.5,
+      55.9,
+      1
+     ],
+     [
+      2.0,
+      16.9,
+      1
+     ],
+     [
+      3.0,
+      10.0,
+      1
+     ],
+     [
+      4.0,
+      2.2,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1peofkq": [
+     [
+      0,
+      130.3,
+      1
+     ],
+     [
+      0.3,
+      119.3,
+      1
+     ],
+     [
+      0.6,
+      114.1,
+      1
+     ],
+     [
+      1.0,
+      57.2,
+      1
+     ],
+     [
+      1.5,
+      55.9,
+      1
+     ],
+     [
+      2.0,
+      16.9,
+      1
+     ],
+     [
+      3.0,
+      10.0,
+      1
+     ],
+     [
+      4.0,
+      2.2,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "i1ewiu": [
+     [
+      0,
+      199.2,
+      1
+     ],
+     [
+      0.3,
+      181.6,
+      1
+     ],
+     [
+      0.6,
+      173.3,
+      1
+     ],
+     [
+      1.0,
+      84.0,
+      1
+     ],
+     [
+      1.5,
+      82.0,
+      1
+     ],
+     [
+      2.0,
+      23.5,
+      1
+     ],
+     [
+      3.0,
+      13.5,
+      1
+     ],
+     [
+      4.0,
+      2.7,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ]
+   },
+   "music_test": {
+    "before": [
+     {
+      "src": "https://framerusercontent.com/assets/kY6M0obZkyuh7pFgV0uVgg9FfU.mp3",
+      "paused": false,
+      "loop": true,
+      "autoplay": true,
+      "preload": "metadata",
+      "cls": "framer-audio"
+     }
+    ],
+    "toggle_box": {
+     "x": 1088.0093994140625,
+     "y": 53.759010314941406,
+     "width": 17.4820556640625,
+     "height": 17.481971740722656
+    },
+    "error": "ElementHandle.click: Timeout 5000ms exceeded.\nCall log:\n  - attempting click action\n    - scrolling into view if needed\n    - done scrolling\n    - forcing action\n    - performing click action\n    - cl"
+   }
+  }
+ },
+ "code_component_instances": [
+  {
+   "name": "Add your music file",
+   "component": "Audio",
+   "class": "w3o3kp-container",
+   "props": {
+    "Player (background)": "rgb(255, 0, 94)",
+    "borderRadius": 8,
+    "bottomLeftRadius": 8,
+    "bottomRightRadius": 8,
+    "Font (font)": {},
+    "gap": 15,
+    "isMixedBorderRadius": false,
+    "Loop (loop)": true,
+    "padding": 14,
+    "paddingBottom": 14,
+    "paddingLeft": 14,
+    "paddingPerSide": false,
+    "paddingRight": 14,
+    "paddingTop": 14,
+    "On Leave (pauseOnExit)": true,
+    "Playing (playing)": true,
+    "Progress (progress)": 11,
+    "Progress (progressColor)": "rgb(255, 255, 255)",
+    "Play/Pause (showPlayPause)": true,
+    "Time (showTime)": false,
+    "Track (showTrack)": false,
+    "srcFile": "https://framerusercontent.com/assets/kY6M0obZkyuh7pFgV0uVgg9FfU.mp3",
+    "Source (srcType)": "Upload",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "topLeftRadius": 8,
+    "topRightRadius": 8,
+    "Track (trackColor)": "rgb(255, 255, 255)",
+    "volume": 100
+   }
+  },
+  {
+   "name": "DO NOT EDIT | CHANGES IRREVERSIBLE",
+   "component": "ParticlesBackground",
+   "class": "dzwnee-container",
+   "props": {
+    "Background Color (backgroundColor)": "rgba(0, 0, 0, 0)",
+    "Density (density)": 3,
+    "Fade In (s) (fadeDuration)": 1,
+    "Particle Count (particleCount)": 60,
+    "Particle Size (particleSize)": 4,
+    "Petal Image (petalImage)": {
+     "src": "https://framerusercontent.com/images/0TbeToJpZ0axXLhIwO9c4AInc8.png",
+     "local": "assets/images/0TbeToJpZ0axXLhIwO9c4AInc8.png"
+    },
+    "Rotation (deg/s) (rotationSpeed)": 5,
+    "Speed (speed)": 0.5
+   }
+  },
+  {
+   "name": "Countdown",
+   "component": "Countdown",
+   "class": "p2jwd8-container",
+   "props": {
+    "color": "rgb(255, 255, 255)",
+    "Date (date)": "2026-03-10T00:00:00.000Z",
+    "Style (displayProps)": {
+     "dayLabel": "D",
+     "digitCount": false,
+     "hourLabel": "H",
+     "labelSpace": true,
+     "labelType": false,
+     "minuteLabel": "M",
+     "numberSpace": false,
+     "secondLabel": "S",
+     "showHours": true,
+     "showMinutes": true,
+     "showSeconds": false,
+     "tabularFont": true
+    },
+    "font": {
+     "fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif",
+     "fontSize": "34px",
+     "fontStyle": "normal",
+     "fontWeight": 500,
+     "letterSpacing": "0em",
+     "lineHeight": "1em"
+    },
+    "Label (labelColor)": "rgb(255, 255, 255)",
+    "UTC (pickTime)": 0
+   }
+  },
+  {
+   "inside_component": "Mirror 2",
+   "name": "Slideshow",
+   "component": "Slideshow",
+   "props": {
+    "Align (alignment)": "center",
+    "Arrows (arrowOptions)": {
+     "arrowFill": "rgba(0, 0, 0, 0.2)",
+     "arrowGap": 10,
+     "arrowPadding": 20,
+     "arrowPaddingBottom": 0,
+     "arrowPaddingLeft": 0,
+     "arrowPaddingRight": 0,
+     "arrowPaddingTop": 0,
+     "arrowPosition": "auto",
+     "arrowRadius": 40,
+     "arrowShouldFadeIn": false,
+     "arrowShouldSpace": true,
+     "arrowSize": 40,
+     "showMouseControls": false
+    },
+    "Auto Play (autoPlayControl)": true,
+    "Radius (borderRadius)": 39,
+    "Direction (direction)": "left",
+    "Draggable (dragControl)": false,
+    "Effects (effectsOptions)": {
+     "effectsHover": true,
+     "effectsOpacity": 1,
+     "effectsPerspective": 1200,
+     "effectsRotate": 0,
+     "effectsScale": 1,
+     "playOffscreen": false
+    },
+    "Clipping (fadeOptions)": {
+     "fadeAlpha": 0,
+     "fadeContent": false,
+     "fadeInset": 0,
+     "fadeWidth": 25,
+     "overflow": false
+    },
+    "Gap (gap)": 0,
+    "Interval (intervalControl)": 2,
+    "Items (itemAmount)": 1,
+    "Padding (padding)": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "paddingPerSide": false,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "Dots (progressOptions)": {
+     "dotsActiveOpacity": 1,
+     "dotsBackground": "rgba(0, 0, 0, 0.2)",
+     "dotsBlur": 0,
+     "dotsFill": "rgb(255, 255, 255)",
+     "dotsGap": 7,
+     "dotsInset": 40,
+     "dotSize": 6,
+     "dotsOpacity": 0.5,
+     "dotsPadding": 3,
+     "dotsRadius": 165,
+     "showProgressDots": true
+    },
+    "Content (slots)": [
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1349,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpeg?width=1080&height=1349\",srcSet:\"https://framerusercontent.com/images/fKFg2vQEmI70QHKfOSr54pE7KQ4"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1349,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpeg?width=1080&height=1349\",srcSet:\"https://framerusercontent.com/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.j"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1232,pixelWidth:1064,sizes:\"268px\",src:\"https://framerusercontent.com/images/qHgHJGkX2jaNNoyQgK7oKCf8Kw.jpeg?width=1064&height=1232\",srcSet:\"https://framerusercontent.com/images/qHgHJGkX2jaNNoyQgK7oKCf8Kw.j"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1349,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.jpeg?width=1080&height=1349\",srcSet:\"https://framerusercontent.com/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1347,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.jpeg?width=1080&height=1347\",srcSet:\"https://framerusercontent.com/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.j"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1347,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.jpeg?width=1080&height=1347\",srcSet:\"https://framerusercontent.com/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.j"
+     }
+    ],
+    "Current (startFrom)": 0,
+    "Transition (transitionControl)": {
+     "damping": 40,
+     "delay": 0,
+     "mass": 1,
+     "stiffness": 200,
+     "type": "spring"
+    },
+    "$spread": [
+     "addPropertyOverrides({cJ3Hxu0EL:{progressOptions:{dotsActiveOpacity:1,dotsBackground:\"rgba(0, 0, 0, 0.2)\",dotsBlur:0,dotsFill:\"rgb(255, 255, 255)\",dotsGap:7,dotsInset:40,dotSize:2,dotsOpacity:.5,dotsP"
+    ]
+   }
+  }
+ ]
+}

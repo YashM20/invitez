@@ -1,0 +1,408 @@
+{
+  "slug": "whimsical",
+  "template_name": "Whimsical",
+  "demo_url": "https://www.missingpieceinvites.com/demos/whimsical",
+  "product_card_url": "https://www.missingpieceinvites.com/product-cards/product-card-whimsical",
+  "page_title": {
+    "demo": "Whimsical – Christian Wedding Invitation Website Template",
+    "product_card": "Whimsical - Christian Wedding Invitation Website Template"
+  },
+  "meta_description": {
+    "demo": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+    "product_card": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony."
+  },
+  "canonical": {
+    "demo": "https://www.missingpieceinvites.com/demos/whimsical",
+    "product_card": "https://www.missingpieceinvites.com/product-cards/product-card-whimsical"
+  },
+  "generator": "Framer 559aa4d",
+  "og_tags": {
+    "demo": {
+      "og:url": "https://www.missingpieceinvites.com/demos/whimsical",
+      "og:type": "website",
+      "og:title": "Whimsical – Christian Wedding Invitation Website Template",
+      "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Whimsical – Christian Wedding Invitation Website Template",
+      "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+    },
+    "product_card": {
+      "og:url": "https://www.missingpieceinvites.com/product-cards/product-card-whimsical",
+      "og:type": "website",
+      "og:title": "Whimsical - Christian Wedding Invitation Website Template",
+      "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Whimsical - Christian Wedding Invitation Website Template",
+      "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+    }
+  },
+  "price": {
+    "displayed": [
+      "INR 3999"
+    ],
+    "buy_links": [
+      "https://rzp.io/rzp/whimsical"
+    ],
+    "note": "Prices parsed from visible text; layer names may contain stale prices (e.g. '₹ 5999')."
+  },
+  "product_card_description": "Perfect for Christian weddings, Easy to edit, share, and make uniquely yours.",
+  "religion_category": "Christian / Christian weddings",
+  "fonts_used": [
+    {
+      "family": "Cormorant",
+      "chars": 2450
+    },
+    {
+      "family": "Cormorant Upright",
+      "chars": 882
+    },
+    {
+      "family": "Cormorant Infant",
+      "chars": 446
+    },
+    {
+      "family": "Manrope",
+      "chars": 30
+    },
+    {
+      "family": "Cormorant Unicase",
+      "chars": 8
+    }
+  ],
+  "font_face_families_declared": [
+    "&quot",
+    "'Aboreto'",
+    "'Cormorant Infant'",
+    "'Cormorant Unicase'",
+    "'Cormorant Upright'",
+    "'Cormorant'",
+    "'Gotu'",
+    "'Manrope'",
+    "'Yaldevi'",
+    "Inter",
+    "Manrope",
+    "sans-serif",
+    "var(--font-family)",
+    "var(--framer-blockquote-font-family-bold,var(--framer-font-family-bold))",
+    "var(--framer-blockquote-font-family-bold-italic,var(--framer-font-family-bold-italic))",
+    "var(--framer-blockquote-font-family-italic,var(--framer-font-family-italic))",
+    "var(--framer-font-family)",
+    "var(--framer-link-current-font-family,var(--framer-link-font-family,var(--framer-font-family)))",
+    "var(--framer-link-font-family,var(--framer-font-family))",
+    "var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family)))"
+  ],
+  "color_palette": {
+    "text_colors_computed": [
+      {
+        "hex": "#ac9545",
+        "weight": 682
+      },
+      {
+        "hex": "#f6e1bb",
+        "weight": 496
+      },
+      {
+        "hex": "#0c4860",
+        "weight": 422
+      },
+      {
+        "hex": "#44139b",
+        "weight": 179
+      },
+      {
+        "hex": "#ab9546",
+        "weight": 65
+      },
+      {
+        "hex": "#fef6d1",
+        "weight": 49
+      },
+      {
+        "hex": "#ffffff",
+        "weight": 8
+      },
+      {
+        "hex": "#000000",
+        "weight": 7
+      }
+    ],
+    "background_colors_computed": [
+      {
+        "hex": "#ffffff",
+        "weight": 11872
+      },
+      {
+        "hex": "#000000",
+        "weight": 3751
+      },
+      {
+        "hex": "#c4a431",
+        "weight": 1693
+      }
+    ],
+    "dominant_colors_from_screenshots": [
+      {
+        "hex": "#a4b79a",
+        "share": 0.143
+      },
+      {
+        "hex": "#faefb1",
+        "share": 0.142
+      },
+      {
+        "hex": "#002f41",
+        "share": 0.135
+      },
+      {
+        "hex": "#8f9370",
+        "share": 0.117
+      },
+      {
+        "hex": "#363449",
+        "share": 0.117
+      },
+      {
+        "hex": "#4d414e",
+        "share": 0.103
+      },
+      {
+        "hex": "#043c54",
+        "share": 0.097
+      },
+      {
+        "hex": "#022432",
+        "share": 0.059
+      },
+      {
+        "hex": "#53756e",
+        "share": 0.053
+      },
+      {
+        "hex": "#233345",
+        "share": 0.034
+      }
+    ],
+    "note": "Backgrounds are mostly raster illustrations, so the screenshot-quantized palette is the more representative one."
+  },
+  "sections_mobile": [
+    {
+      "name": "Section 1",
+      "top": 7,
+      "height": 1408,
+      "text_start": "Joshua weds Vanessa"
+    },
+    {
+      "name": "Section 2",
+      "top": 1415,
+      "height": 3738,
+      "text_start": "Mr. and Mrs. Thomas and Mary Request the honor of your presence At the marriage "
+    },
+    {
+      "name": "Section 3",
+      "top": 5153,
+      "height": 2542,
+      "text_start": "See the route Click to open the map MEET THE Bride & Groom We are overjoyed that"
+    },
+    {
+      "name": "Section 4",
+      "top": 7695,
+      "height": 2728,
+      "text_start": "Looking forward to see you Click the link to RSVP Things to know To help you fee"
+    },
+    {
+      "name": "Footer",
+      "top": 10423,
+      "height": 1729,
+      "text_start": "Follow the action Click the link to open Instagram The countdown begins 00:00:00"
+    }
+  ],
+  "sections_desktop": [
+    {
+      "name": "Section 1",
+      "top": 7,
+      "height": 2785
+    },
+    {
+      "name": "Section 2",
+      "top": 2792,
+      "height": 2731
+    },
+    {
+      "name": "Section 3",
+      "top": 5523,
+      "height": 2309
+    },
+    {
+      "name": "Section 4",
+      "top": 7832,
+      "height": 1730
+    },
+    {
+      "name": "Footer",
+      "top": 9562,
+      "height": 1193
+    }
+  ],
+  "sticky_overlays": [
+    "Buy button stack",
+    "Music",
+    "Watermark"
+  ],
+  "has_music": true,
+  "music_urls": [
+    "https://framerusercontent.com/assets/sKByii4E0DcSBy2zIyyHTxzCEt8.mp3",
+    "https://framerusercontent.com/assets/sKByii4E0DcSBy2zIyyHTxzCEt8.mp3"
+  ],
+  "has_countdown": true,
+  "has_rsvp": true,
+  "has_map": true,
+  "has_gallery": true,
+  "has_video": false,
+  "video_urls": [],
+  "languages_scripts": {
+    "demo": {
+      "Latin": 1529
+    },
+    "product_card": {
+      "Latin": 5722
+    }
+  },
+  "page_height_px": {
+    "demo_mobile": 12152,
+    "demo_desktop": 10755,
+    "product_card_mobile": 9802,
+    "product_card_desktop": 7898
+  },
+  "framer": {
+    "site_ids": [
+      "3bR6R2YrHoycodLqL6z8ep"
+    ],
+    "code_modules_demo": [
+      "-EtV02bq244NJB6hLOLjlLZw0jzJpUma8wXnNdeh1D8",
+      "Badge",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "OIjZRBmWDcIE2B6qgG1j",
+      "SlideShow",
+      "SmoothScroll_Prod",
+      "UDi18XZOt",
+      "framer",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "script_main",
+      "siteMetadata",
+      "toplevel-deps"
+    ],
+    "code_modules_product_card": [
+      "AnimatedLiquidBackground_Prod",
+      "FXxexuv-7XuMXs8dF21mBZVFWM6jUK4GvFKNekibhPg",
+      "GsFmABblP",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "S31szeQ8U",
+      "WCpNorLVw",
+      "ZesZMpwC0",
+      "framer",
+      "g8zXa9SMR",
+      "lPJHaqiBB",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "rwZOO6yQ4",
+      "script_main",
+      "toplevel-deps",
+      "uPJGykgEo"
+    ],
+    "component_types_demo": {
+      "RichTextContainer": 66
+    },
+    "appear_animation_elements_demo": 9,
+    "appear_animations_on_load_by_breakpoint": {
+      "(max-width: 809.98px)": {
+        "count": 9,
+        "durations_s": {
+          "3": 2,
+          "6": 3,
+          "2.5": 1,
+          "5": 3
+        },
+        "transition_types": {
+          "spring": 9
+        },
+        "animated_from": {
+          "opacity": 1,
+          "y": 7,
+          "x": 3,
+          "scale": 1
+        }
+      },
+      "default (all breakpoints)": {
+        "count": 5,
+        "durations_s": {
+          "3": 1,
+          "5": 2,
+          "6": 2
+        },
+        "transition_types": {
+          "spring": 5
+        },
+        "animated_from": {
+          "y": 5
+        }
+      },
+      "(min-width: 810px) and (max-width: 1199.98px)": {
+        "count": 5,
+        "durations_s": {
+          "3": 1,
+          "5": 2,
+          "6": 2
+        },
+        "transition_types": {
+          "spring": 5
+        },
+        "animated_from": {
+          "y": 5
+        }
+      }
+    },
+    "dom_media_counts_demo": {
+      "img": 89,
+      "audio": 1,
+      "iframe": 1
+    }
+  },
+  "demo_links": [
+    "https://missingpiecedesign.com/",
+    "https://rzp.io/rzp/whimsical",
+    "https://wa.me/91XXXXXXXXXX",
+    "https://www.instagram.com/missingpieceinvites/"
+  ],
+  "assets": {
+    "total_count": 209,
+    "total_bytes": 56627024,
+    "by_type": {
+      "image": {
+        "count": 92,
+        "bytes": 51689995
+      },
+      "font": {
+        "count": 100,
+        "bytes": 1669356
+      },
+      "audio": {
+        "count": 1,
+        "bytes": 2144691
+      },
+      "other": {
+        "count": 16,
+        "bytes": 1122982
+      }
+    },
+    "failed": []
+  }
+}

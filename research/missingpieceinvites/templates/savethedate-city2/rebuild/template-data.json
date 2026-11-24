@@ -1,0 +1,240 @@
+{
+ "template": "savethedate-city2",
+ "template_name": "Save the date",
+ "category": "Perfect for any wedding, Based on City 2. Easy to edit, share, and make uniquely yours.",
+ "price_inr": 1999,
+ "checkout_url": "https://rzp.io/rzp/savethedatecity2",
+ "language": "en",
+ "couple": {
+  "bride": {
+   "name": "KANIKA",
+   "parents": null,
+   "grandparents": null
+  },
+  "groom": {
+   "name": "ABHISHEK",
+   "parents": null,
+   "grandparents": null
+  },
+  "display_names": {
+   "hero": {
+    "first": "ABHISHEK",
+    "joiner": "WEDS",
+    "second": "KANIKA"
+   },
+   "invite": {
+    "first": "ABHISHEK",
+    "joiner": "&",
+    "second": "KANIKA"
+   }
+  },
+  "hashtag": null,
+  "_note": "Name 1 = groom, Name 2 = bride (demo reads 'Name1 WEDS Name2' and the 'Daughter of' line follows Name 2)"
+ },
+ "invocation": {
+  "deity_image": null,
+  "mantra": null
+ },
+ "invite_text": {
+  "blessings_line": null,
+  "host_line": null,
+  "request_line": "Save the date",
+  "relation_line_bride": null,
+  "relation_line_groom": null,
+  "events_intro": "FOR THE FOLLWING EVENTS",
+  "_rendered_lines": [],
+  "_note": "save-the-date product: no invocation/family lines; 'FOLLWING' typo is in the shipped demo"
+ },
+ "events": [
+  {
+   "name": "Mehendi",
+   "date": "Friday, March 9th 2026",
+   "time": "Dinner",
+   "venue": "",
+   "map_url": null,
+   "image": null
+  },
+  {
+   "name": "Haldi",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "Rambagh, Jaipur",
+   "map_url": null,
+   "image": null
+  },
+  {
+   "name": "Cocktail",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "Rambagh, Jaipur",
+   "map_url": null,
+   "image": null
+  },
+  {
+   "name": "Engagement",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "Rambagh, Jaipur",
+   "map_url": null,
+   "image": null
+  },
+  {
+   "name": "Wedding",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "Rambagh, Jaipur",
+   "map_url": null,
+   "image": null
+  },
+  {
+   "name": "Reception",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "Rambagh, Jaipur",
+   "map_url": null,
+   "image": null
+  }
+ ],
+ "location_cta": null,
+ "story": null,
+ "thank_you": null,
+ "gallery": [],
+ "rsvp": null,
+ "things_to_know": null,
+ "social": null,
+ "countdown": null,
+ "music": null,
+ "closing_text": "Formal invite to follow",
+ "footer": {
+  "copyright": null,
+  "_note": "footer repeats the hero names (Couple's names 4) over the night painting"
+ },
+ "demo_only": {
+  "buy_url": "https://rzp.io/rzp/savethedatecity2",
+  "watermark": true
+ },
+ "_static_copy_by_section": {
+  "Save the date": [
+   "Save the date",
+   "FOR THE FOLLWING EVENTS"
+  ],
+  "Section 2": [
+   "Formal invite to follow"
+  ]
+ },
+ "_editable_fields_raw": [
+  {
+   "layer": "Smooth Scroll",
+   "component": "Smooth Scroll",
+   "props": {
+    "Intensity": 16
+   }
+  },
+  {
+   "layer": "Floating button",
+   "component": "Floating button",
+   "props": {
+    "JuLpviV81": "IN, 1999, INR\nUS, 22, USD\nCA, 29, CAD\nGB, 16, GBP\nAU, 30, AUD\nNZ, 35, NZD\nSG, 27, SGD\nAE, 76, AED\nSA, 87, SAR\nQA, 76, QAR\nKW, 7, KWD\nBH, 8, BHD\nOM, 8, OMR\nCH, 17, CHF\nDE, 18, EUR\nFR, 18, EUR\nIT, 18, EUR\nES, 18, EUR\nNL, 18, EUR\nBE, 18, EUR\nAT, 18, EUR\nIE, 18, EUR\nSE, 207, SEK\nNO, 216, NOK\nDK, 135, DKK\nPL, 78, PLN\nCZ, 443, CZK\nHU, 7200, HUF\nTR, 860, TRY\nJP, 3369, JPY\nCN, 141, CNY\nHK, 165, HKD\nTW, 730, TWD\nMY, 85, MYR\nTH, 760, THB\nID, 375000, IDR\nPH, 1400, PHP\nZA, 380, ZAR\nKE, 3000, KES\nEG, 1200, EGP\nBR, 115, BRL\nMX, 395, MXN\nPK, 5900, PKR\nBD, 2550, BDT\nLK, 7000, LKR",
+    "Link": "https://rzp.io/rzp/savethedatecity2"
+   }
+  },
+  {
+   "layer": "Couple's names 4",
+   "component": "Couple's names 4",
+   "props": {
+    "Name 2": "KANIKA",
+    "Name 1": "ABHISHEK"
+   }
+  },
+  {
+   "layer": "Title",
+   "text": "Save the date",
+   "text_by_breakpoint": {
+    "Phone": "Save the date"
+   }
+  },
+  {
+   "layer": "Sub-heading",
+   "text": "FOR THE FOLLWING EVENTS",
+   "text_by_breakpoint": {
+    "Phone": "FOR THE FOLLWING EVENTS"
+   }
+  },
+  {
+   "layer": "Card 1",
+   "component": "Event Card 2",
+   "props": {
+    "Event": "Mehendi",
+    "Time": "Dinner",
+    "Date": "Friday, March 9th 2026",
+    "Venue": ""
+   }
+  },
+  {
+   "layer": "Card 2",
+   "component": "Event Card 2",
+   "props": {
+    "Event": "Haldi",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "Rambagh, Jaipur"
+   }
+  },
+  {
+   "layer": "Card 3",
+   "component": "Event Card 2",
+   "props": {
+    "Event": "Cocktail",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "Rambagh, Jaipur"
+   }
+  },
+  {
+   "layer": "Card 4",
+   "component": "Event Card 2",
+   "props": {
+    "Event": "Engagement",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "Rambagh, Jaipur"
+   }
+  },
+  {
+   "layer": "Card 5",
+   "component": "Event Card 2",
+   "props": {
+    "Event": "Wedding",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "Rambagh, Jaipur"
+   }
+  },
+  {
+   "layer": "Card 6",
+   "component": "Event Card 2",
+   "props": {
+    "Event": "Reception",
+    "Time": "6pm Onwards",
+    "Date": "Friday, March 9th 2026",
+    "Venue": "Rambagh, Jaipur"
+   }
+  },
+  {
+   "layer": "Title",
+   "text": "Formal invite to follow",
+   "text_by_breakpoint": {
+    "Phone": "Formal invite to follow"
+   }
+  },
+  {
+   "layer": "Couple's names 4",
+   "component": "Couple's names 4",
+   "props": {
+    "Name 2": "KANIKA",
+    "Name 1": "ABHISHEK"
+   }
+  }
+ ],
+ "_sources": "Auto-extracted by Agent A from the Framer page-component props (published sourcemap) + rendered DOM text (raw/_extract.json), then curated. _editable_fields_raw lists every component prop / text layer verbatim (property-control titles)."
+}

@@ -1,0 +1,17 @@
+/* Extracted from templates/raabta-2/raw/demo.html
+ * <style>
+ */
+
+/* Hide the Made with Framer badge */
+#__framer-badge-container {
+  display: none !important;
+}
+
+/* Hide the Framer edit bar */
+#__framer-editorbar-container {
+  display: none !important;
+}
+
+#__framer-editorbar {
+  display: none !important;
+}

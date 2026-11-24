@@ -1,0 +1,14 @@
+[
+  {
+    "hash": "h384p3",
+    "mediaQuery": "(min-width: 1400px)"
+  },
+  {
+    "hash": "1epvglb",
+    "mediaQuery": "(min-width: 810px) and (max-width: 1399.98px)"
+  },
+  {
+    "hash": "geqafa",
+    "mediaQuery": "(max-width: 809.98px)"
+  }
+]

@@ -1,0 +1,334 @@
+{
+  "template": "meenaya-2",
+  "template_name": "Meenaya 2",
+  "category": "South-Indian (Tamil/Hindu) wedding (product card: \"Perfect for South-Indian weddings\")",
+  "price_inr": 3999,
+  "checkout_url": "https://rzp.io/rzp/meenaya2",
+  "language": "en (+ Devanagari mantra line)",
+  "couple": {
+    "bride": {
+      "name": "Nithya",
+      "parents": "Smt. Parvathi & Shri K. Ramaswamy",
+      "grandparents": null
+    },
+    "groom": {
+      "name": "Vignesh",
+      "parents": null,
+      "grandparents": null
+    },
+    "display_names": {
+      "hero": {
+        "first": "Vignesh",
+        "joiner": "weds",
+        "second": "Nithya"
+      },
+      "invite": {
+        "first": "Vignesh",
+        "joiner": "&",
+        "second": "Nithiya"
+      }
+    },
+    "hashtag": "#abkan",
+    "_note": "Name 1 = groom, Name 2 = bride ('Daughter of' follows Name 2). The two blessing lines (Parvathi Ammal & Krishnan Iyer / Kamakshi Ammal & Srinivasan Iyer) are not labelled as grandparents or parents in the copy; they sit in the slot city uses for groom's grandparents + parents. Hashtag #abkan is a city leftover. Demo spells the bride 'Nithya' in the hero but 'Nithiya' in the invite block (two separate component props)."
+  },
+  "invocation": {
+    "deity_image": "assets/images/GMRjVJbfA2L4bvUzZ54Rr8.png",
+    "mantra": "ॐ श्री गणेशाय नम",
+    "mantra_script": "Devanagari",
+    "mantra_font": "Gotu",
+    "_note": "Rendered without the final visarga (नम, not नमः). Ganesha line-art above the blessings; no Tamil-script text anywhere."
+  },
+  "invite_text": {
+    "blessings_line": "With the heavenly blessings of",
+    "blessings_names": [
+      "Smt. Parvathi Ammal & Shri Krishnan Iyer",
+      "Smt. Kamakshi Ammal & Shri Srinivasan Iyer"
+    ],
+    "separator": "——",
+    "host_line": null,
+    "request_line": "You to join us in the wedding celebrations of",
+    "invite_word": "INVITE",
+    "relation_line_bride": "Daughter of",
+    "relation_line_groom": null,
+    "bride_parents_line": "Smt. Parvathi & Shri K. Ramaswamy",
+    "events_intro": "On the following events",
+    "native_script": {
+      "script": "Devanagari",
+      "lines": [
+        "ॐ श्री गणेशाय नम"
+      ]
+    },
+    "_rendered_lines": [
+      "ॐ श्री गणेशाय नम",
+      "With the heavenly blessings of",
+      "Smt. Parvathi Ammal & Shri Krishnan Iyer",
+      "——",
+      "Smt. Kamakshi Ammal & Shri Srinivasan Iyer",
+      "INVITE",
+      "You to join us in the wedding celebrations of",
+      "Vignesh",
+      "&",
+      "Nithiya",
+      "Daughter of",
+      "Smt. Parvathi & Shri K. Ramaswamy",
+      "On the following events"
+    ]
+  },
+  "events": [
+    {
+      "name": "Mehendi",
+      "date": "Monday, 4th Feb 2026",
+      "time": "9pm Onwards",
+      "venue": "Kaldan Samudhra Palace",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/bfDTgrEng1oPgUgZUx8if4qoLdw.png",
+      "dress_code": null,
+      "_note": "date/time differ from the other five cards in the demo"
+    },
+    {
+      "name": "Haldi",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Kaldan Samudhra Palace",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/vWDy2RIYSKwLaEICbDqbDupXM.png",
+      "dress_code": null
+    },
+    {
+      "name": "Sangeet",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Kaldan Samudhra Palace",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/77TAeluOuGDCLUZvNJyhwxSc3xY.png",
+      "dress_code": null
+    },
+    {
+      "name": "Engagement",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Kaldan Samudhra Palace",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/hGN7LyDhVeSe9wXeok6kxfmes.png",
+      "dress_code": null
+    },
+    {
+      "name": "Muhurtham",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Kaldan Samudhra Palace",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/xMfGOUsXU1uUcdS1zAReIN0g1Xw.png",
+      "dress_code": null
+    },
+    {
+      "name": "Reception",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Kaldan Samudhra Palace",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/Iiz70rydKiCzPJ8VuN2aeXffIm0.png",
+      "dress_code": null
+    }
+  ],
+  "location_cta": {
+    "title": "See the route",
+    "subtitle": "Click to open the map",
+    "url": "https://www.missingpieceinvites.com/",
+    "_note": "demo placeholder; real invites use a Google Maps link"
+  },
+  "story": {
+    "eyebrow": "meet the",
+    "title": "bride and groom",
+    "message": "We are both so delighted that you will be joining us to celebrate what we hope will be one of the happiest days of our lives. The love and warmth shown to us by so many people since our Mangni has been incredibly moving and has touched us deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness and prayers. We are truly looking forward to seeing you at the wedding functions."
+  },
+  "thank_you": null,
+  "gallery": [
+    {
+      "layer": "Wedding shoot 1",
+      "image": "assets/images/uhEm2iUtc7w7IbrLvzrqpE1oJdw.webp"
+    },
+    {
+      "layer": "Wedding shoot 2",
+      "image": "assets/images/ngSCT843FVEhQOyMdlZ2fm6SY.jpg"
+    },
+    {
+      "layer": "Wedding shoot 3",
+      "image": "assets/images/6OxLN7CngtG9QS7YCakB7Tou58.jpg"
+    },
+    {
+      "layer": "Wedding shoot 4",
+      "image": "assets/images/Vg7QJeO7xgtk669LSMc51lsGw.webp"
+    },
+    {
+      "layer": "Wedding shoot 5",
+      "image": "assets/images/ngSCT843FVEhQOyMdlZ2fm6SY.jpg"
+    },
+    {
+      "layer": "Wedding shoot 6",
+      "image": "assets/images/Vg7QJeO7xgtk669LSMc51lsGw.webp"
+    }
+  ],
+  "gallery_settings": {
+    "type": "SlideShow",
+    "autoplay": true,
+    "interval_s": 2,
+    "direction": "left",
+    "draggable": false,
+    "items_visible": 1,
+    "border_radius": 39,
+    "dots": true,
+    "arrows": false,
+    "frame": "silver baroque frame (assets/images/fjBCUxg8Qw1hIeGsRaw4sjwus.png), slides radius 39"
+  },
+  "rsvp": {
+    "type": "whatsapp",
+    "title": "Please rsvp",
+    "subtitle": "Click to message on WhatsApp",
+    "whatsapp": "91XXXXXXXXXX",
+    "url": "https://wa.me/91XXXXXXXXXX"
+  },
+  "things_to_know": {
+    "title": "Things to know",
+    "intro": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+    "items": [
+      {
+        "title": "Hashtag",
+        "text": "While posting photos on social media please use the hashtag - #abkan",
+        "icon": "assets/images/4t1aa7PACXoKhBZnZQ7i0Sc2aLo.png"
+      },
+      {
+        "title": "Weather",
+        "text": "It will be mostly sunny with temperature reaching up to 28 degrees at the venue",
+        "icon": "assets/images/ziIA5B1Flh5GuKzvgM5tqUhZejc.png"
+      },
+      {
+        "title": "Staff",
+        "text": "We recommend the nearby hotel called Bhola Bhawan near the venue for the staff members",
+        "icon": "assets/images/iOVJURPvq6iKJsMidYeq6YUYB8Q.png"
+      },
+      {
+        "title": "Parking",
+        "text": "Valet parking for all our guests will be available at the venue",
+        "icon": "assets/images/E9bu9f7YkQujVXJLXvbfR8M391c.png"
+      }
+    ],
+    "header_icon": null,
+    "_note": "Hashtag / Staff copy (#abkan, Bhola Bhawan) are leftovers from the city template"
+  },
+  "social": {
+    "instagram": "https://missingpieceinvites.com/",
+    "title": "Follow the action",
+    "subtitle": "Click to open our Instagram page",
+    "_note": "demo placeholder (shop homepage)"
+  },
+  "countdown": {
+    "title": "The countdown begins",
+    "target_iso": "2026-03-10T00:00:00.000Z",
+    "utc_hour": 0,
+    "format": "D/H/M (labels off, seconds hidden, tabular) — renders 00:00:00:00 once past"
+  },
+  "music": {
+    "src": "assets/audio/cQeuHATI7xbYrbMiTSB0nablWM.mp3",
+    "autoplay": true,
+    "loop": true,
+    "volume": 100,
+    "toggle_bg": "rgb(255, 0, 94)",
+    "_note": "Framer Audio compiled props: playing true, loop true, pauseOnExit true, progress 10.7. File is 7.4 MB."
+  },
+  "closing_text": "Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.",
+  "footer": {
+    "copyright": "© Missing Piece 2026",
+    "credit": {
+      "text": "Get your wedding invite from missingpieceinvites.com",
+      "url": null
+    },
+    "_note": "credit is vendor text (demo only); visible as 'Get your wedding invite from / missingpieceinvites.com' (no href captured in the demo link list for this line)"
+  },
+  "theme": {
+    "fonts": {
+      "hero_names": "Cormorant Infant",
+      "display": "Cormorant Upright",
+      "invite_word": "Cormorant Infant",
+      "event_names": "Cormorant Infant",
+      "headings": "Aboreto",
+      "body": "Yaldevi",
+      "devanagari": "Gotu",
+      "ui": "Manrope"
+    },
+    "colors": {
+      "hero_text": "#dace9d",
+      "text_on_ochre": "#000000",
+      "text_on_dark": "#ffffff",
+      "link_lavender": "#e6d3ff",
+      "music_pink": "#ff005e",
+      "bands": {
+        "ochre": "#c18a3a",
+        "ochre_dark": "#a5712e",
+        "leather": "#8d5129",
+        "marble": "#9fa199",
+        "night": "#29201e"
+      }
+    },
+    "art": {
+      "sky_from_phone": "assets/images/BGhiW7ukYAmosRooefPOMhxFF8.png",
+      "sky_to_phone": "assets/images/TnJ60ySg1EuEaU2hwWvaj9Yyg.png",
+      "sky_from_desktop": "assets/images/gKsY2P8sUeXBBBzdDqRJVpTculc.png",
+      "sky_to_desktop": "assets/images/qUuqco2TPJUjr5uWkN006wLOfI.png",
+      "temple_garden_phone": "assets/images/Cj6tsVizbwmhy1NveNUqz6GP7yg.png",
+      "temple_garden_desktop": "assets/images/L7MeyqCUAWFYcTe6WSx0Yb7X3o.png",
+      "event_frame": "assets/images/0m9uq0TOFWNKGwuXQZCrTAR0rLI.png",
+      "photo_frame": "assets/images/fjBCUxg8Qw1hIeGsRaw4sjwus.png",
+      "section_bgs": {
+        "section1_phone": "assets/images/LljbLnxztfDEk4wvH2TWjuuBovA.png",
+        "section1_desktop": "assets/images/IAX16zUfGQTloBuJOM0fcz3v7k.png",
+        "section2": "assets/images/cpPypiM3PFYQnzrnBmK66Dq7ro.png",
+        "section3_phone": "assets/images/CCUriLl6obCoLtFumGECw3RDySo.png",
+        "section3_desktop": "assets/images/20GbrZ6LNaT0KlWFdWrLMFNdQ.png",
+        "footer_phone": "assets/images/PktSUrRs63EptMM8t7I96Vv76g.png",
+        "footer_desktop": "assets/images/Ve87wicNctmTzlvO2H70i2LcS2I.png"
+      },
+      "breakers": [
+        "assets/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png",
+        "assets/images/TVSK54fqggGzN89RsJ8aYh1izU.png",
+        "assets/images/sGHqwQkhigAeUfsA2LlVMrxjE48.png"
+      ]
+    },
+    "smooth_scroll": null
+  },
+  "effects": {
+    "falling_petals": {
+      "component": "Framer canvas code component (plugin 84d4c1), layer 'DO NOT EDIT | CHANGES IRREVERSIBLE' inside 'Structure'",
+      "petal_image": "assets/images/0TbeToJpZ0axXLhIwO9c4AInc8.png",
+      "particle_count": 60,
+      "particle_count_phone": 30,
+      "particle_size": 4,
+      "density": 3,
+      "speed": 0.5,
+      "rotation_speed_deg_s": 5,
+      "fade_in_s": 1,
+      "background": "rgba(0, 0, 0, 0)",
+      "area": "hero sky + temple/garden (phone [0,-100 390x1467], desktop [0,-131 1440x3278])",
+      "_note": "values as compiled (rotationSpeed 5, fadeDuration 1); units per Framer component, not documented locally"
+    }
+  },
+  "demo_only": {
+    "buy_url": "https://rzp.io/rzp/meenaaya",
+    "watermark": true,
+    "_note": "Demo Buy pill links to rzp.io/rzp/meenaaya (meenaya's checkout); product card links to rzp.io/rzp/meenaya2. The demo also renders the shop's site footer (Section 7)."
+  },
+  "_events_note": "image = per-event painting shown oval-cropped inside the gilded frame (Framer prop XnbcXXegp). No per-card map link is set.",
+  "_sources": "content.md (visible text), compiled page module ../../framer-source/DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs (component props: Card 1-6, SlideShow slots, Audio, Countdown, petal canvas), layer-tree.json (asset rects)."
+}

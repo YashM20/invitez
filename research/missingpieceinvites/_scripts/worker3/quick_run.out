@@ -1,0 +1,101 @@
+[2026-11-24 20:59:20] Worker3 capture starting for slugs=['meenaya', 'meenaya-2', 'mountain', 'raabta', 'raabta-2', 'savethedate-city2', 'thalassa', 'whimsical'] force=False
+[2026-11-24 20:59:23] [meenaya] ALREADY COMPLETE (skipping)
+[2026-11-24 20:59:26] [meenaya-2] ALREADY COMPLETE (skipping)
+[2026-11-24 20:59:30] === START mountain (https://www.missingpieceinvites.com/demos/mountain) | missing=['E4', 'E5', 'E6(quick)'] | free=9.44 GB ===
+[2026-11-24 20:59:30] [mountain] E2+E6: fixed-offset scroll frames & computed-style oracle (390, 1024, 1440)
+[2026-11-24 20:59:55]   [mountain] E6 width=390: 252 named elements, height=12648
+[2026-11-24 21:00:32]   [mountain] E6 width=1024: 247 named elements, height=12938
+[2026-11-24 21:01:04]   [mountain] E6 width=1440: 247 named elements, height=11185
+[2026-11-24 21:01:04] [mountain] E4: intro timeline (every 100ms for 6s at 390, 1440)
+[2026-11-24 21:01:19]   [mountain] E4 390: frames=61/61, vid_dur=9.84s, dcl_off=2.64s
+[2026-11-24 21:01:40]   [mountain] E4 1440: frames=61/61, vid_dur=10.2s, dcl_off=3.0s
+[2026-11-24 21:01:41] [mountain] E5: interaction states (music, slideshow, hovers, links, live countdown)
+[2026-11-24 21:02:09]   [mountain] E5 music(390): paused False -> True -> False
+[2026-11-24 21:03:04]   [mountain] E5 slideshow: slides=4/4, arrows=False, avgAutoplay=2024ms
+[2026-11-24 21:03:17]   [mountain] E5 hovers: 6 captured, 0 had CSS/transform diff
+[2026-11-24 21:05:19]   [mountain] E5 countdown: '10D 05H 29M' -> '10D 05H 29M' (ticked=False)
+[2026-11-24 21:05:19] === DONE mountain: 233 files, 20.4 MB in 349.4s | free=9.43 GB ===
+[2026-11-24 21:05:23] === START raabta (https://www.missingpieceinvites.com/demos/raabta) | missing=['E1', 'E4', 'E5', 'E6(quick)'] | free=9.43 GB ===
+[2026-11-24 21:05:23] [raabta] E1: missing breakpoints
+[2026-11-24 21:06:00]   [raabta] E1 1024x768: height=12969, segs=17
+[2026-11-24 21:06:01] [raabta] E2+E6: fixed-offset scroll frames & computed-style oracle (390, 1024, 1440)
+[2026-11-24 21:06:25]   [raabta] E6 width=390: 305 named elements, height=14003
+[2026-11-24 21:07:15]   [raabta] E6 width=1024: 300 named elements, height=12969
+[2026-11-24 21:07:45]   [raabta] E6 width=1440: 303 named elements, height=12929
+[2026-11-24 21:07:46] [raabta] E4: intro timeline (every 100ms for 6s at 390, 1440)
+[2026-11-24 21:07:55]   [raabta] E4 390: frames=61/61, vid_dur=9.04s, dcl_off=1.84s
+[2026-11-24 21:08:10]   [raabta] E4 1440: frames=61/61, vid_dur=12.2s, dcl_off=5.0s
+[2026-11-24 21:08:11] [raabta] E5: interaction states (music, slideshow, hovers, links, live countdown)
+[2026-11-24 21:08:26]   [raabta] E5 music(390): paused False -> True -> False
+[2026-11-24 21:09:06]   [raabta] E5 slideshow: slides=6/6, arrows=False, avgAutoplay=1999ms
+[2026-11-24 21:09:13]   [raabta] E5 hovers: 5 captured, 3 had CSS/transform diff
+[2026-11-24 21:09:41]   [raabta] E5 countdown: '10D 05H 31M' -> '10D 05H 30M' (ticked=True)
+[2026-11-24 21:09:41] === DONE raabta: 180 files, 22.1 MB in 258.0s | free=9.41 GB ===
+[2026-11-24 21:09:44] === START raabta-2 (https://www.missingpieceinvites.com/demos/raabta-2) | missing=['E1', 'E4', 'E5', 'E6(quick)'] | free=9.41 GB ===
+[2026-11-24 21:09:44] [raabta-2] E1: missing breakpoints
+[2026-11-24 21:12:45]   [raabta-2] E1 1024x768: height=14825, segs=20
+[2026-11-24 21:12:46] [raabta-2] E2+E6: fixed-offset scroll frames & computed-style oracle (390, 1024, 1440)
+[2026-11-24 21:13:10]   [raabta-2] E6 width=390: 218 named elements, height=15209
+[2026-11-24 21:13:36]   [raabta-2] E6 width=1024: 217 named elements, height=14825
+[2026-11-24 21:14:09]   [raabta-2] E6 width=1440: 220 named elements, height=15116
+[2026-11-24 21:14:09] [raabta-2] E4: intro timeline (every 100ms for 6s at 390, 1440)
+[2026-11-24 21:14:23]   [raabta-2] E4 390: frames=61/61, vid_dur=9.44s, dcl_off=2.24s
+[2026-11-24 21:15:16]   [raabta-2] E4 1440: frames=61/61, vid_dur=10.16s, dcl_off=2.96s
+[2026-11-24 21:15:17] [raabta-2] E5: interaction states (music, slideshow, hovers, links, live countdown)
+[2026-11-24 21:15:49]   [raabta-2] E5 music(390): paused False -> True -> False
+[2026-11-24 21:18:09]   [raabta-2] E5 slideshow: slides=6/6, arrows=False, avgAutoplay=2013ms
+[2026-11-24 21:18:24]   [raabta-2] E5 hovers: 6 captured, 3 had CSS/transform diff
+[2026-11-24 21:18:53]   [raabta-2] E5 countdown: '10D 05H 31M' -> '10D 05H 30M' (ticked=True)
+[2026-11-24 21:18:53] === DONE raabta-2: 185 files, 16.7 MB in 549.3s | free=9.39 GB ===
+[2026-11-24 21:19:01] === START savethedate-city2 (https://www.missingpieceinvites.com/demos/savethedate-city2) | missing=['E1', 'E4', 'E5', 'E6(quick)'] | free=9.39 GB ===
+[2026-11-24 21:19:01] [savethedate-city2] E1: missing breakpoints
+[2026-11-24 21:19:24]   [savethedate-city2] E1 700x844: height=5275, segs=7
+[2026-11-24 21:19:53]   [savethedate-city2] E1 1024x768: height=3629, segs=5
+[2026-11-24 21:19:54] [savethedate-city2] E2+E6: fixed-offset scroll frames & computed-style oracle (390, 1024, 1440)
+[2026-11-24 21:20:14]   [savethedate-city2] E6 width=390: 102 named elements, height=5438
+[2026-11-24 21:20:35]   [savethedate-city2] E6 width=1024: 98 named elements, height=3629
+[2026-11-24 21:20:52]   [savethedate-city2] E6 width=1440: 98 named elements, height=4389
+[2026-11-24 21:20:52] [savethedate-city2] E4: intro timeline (every 100ms for 6s at 390, 1440)
+[2026-11-24 21:21:01]   [savethedate-city2] E4 390: frames=61/61, vid_dur=8.64s, dcl_off=1.44s
+[2026-11-24 21:21:14]   [savethedate-city2] E4 1440: frames=61/61, vid_dur=7.52s, dcl_off=0.32s
+[2026-11-24 21:21:15] [savethedate-city2] E5: interaction states (music, slideshow, hovers, links, live countdown)
+[2026-11-24 21:21:25]   [savethedate-city2] E5 music(390): none
+[2026-11-24 21:21:41]   [savethedate-city2] E5 slideshow: none
+[2026-11-24 21:21:44]   [savethedate-city2] E5 hovers: 2 captured, 0 had CSS/transform diff
+[2026-11-24 21:21:45]   [savethedate-city2] E5 countdown: none in template-data.json
+[2026-11-24 21:21:45] === DONE savethedate-city2: 148 files, 17.2 MB in 163.9s | free=9.37 GB ===
+[2026-11-24 21:21:49] === START thalassa (https://www.missingpieceinvites.com/demos/thalassa) | missing=['E1', 'E4', 'E5', 'E6(quick)'] | free=9.37 GB ===
+[2026-11-24 21:21:49] [thalassa] E1: missing breakpoints
+[2026-11-24 21:22:19]   [thalassa] E1 480x844: height=14448, segs=18
+[2026-11-24 21:22:51]   [thalassa] E1 700x844: height=14448, segs=18
+[2026-11-24 21:23:18]   [thalassa] E1 1024x768: height=11642, segs=16
+[2026-11-24 21:23:19] [thalassa] E2+E6: fixed-offset scroll frames & computed-style oracle (390, 1024, 1440)
+[2026-11-24 21:23:38]   [thalassa] E6 width=390: 290 named elements, height=14448
+[2026-11-24 21:23:54]   [thalassa] E6 width=1024: 278 named elements, height=11642
+[2026-11-24 21:24:11]   [thalassa] E6 width=1440: 278 named elements, height=11429
+[2026-11-24 21:24:11] [thalassa] E4: intro timeline (every 100ms for 6s at 390, 1440)
+[2026-11-24 21:24:21]   [thalassa] E4 390: frames=61/61, vid_dur=9.16s, dcl_off=1.96s
+[2026-11-24 21:24:33]   [thalassa] E4 1440: frames=61/61, vid_dur=8.68s, dcl_off=1.48s
+[2026-11-24 21:24:34] [thalassa] E5: interaction states (music, slideshow, hovers, links, live countdown)
+[2026-11-24 21:24:49]   [thalassa] E5 music(390): paused False -> True -> False
+[2026-11-24 21:25:28]   [thalassa] E5 slideshow: slides=6/6, arrows=True, avgAutoplay=3007ms
+[2026-11-24 21:25:37]   [thalassa] E5 hovers: 6 captured, 0 had CSS/transform diff
+[2026-11-24 21:26:05]   [thalassa] E5 countdown: '10D 05H 31M' -> '10D 05H 30M' (ticked=True)
+[2026-11-24 21:26:05] === DONE thalassa: 221 files, 18.8 MB in 256.1s | free=9.35 GB ===
+[2026-11-24 21:26:07] === START whimsical (https://www.missingpieceinvites.com/demos/whimsical) | missing=['E1', 'E4', 'E5', 'E6(quick)'] | free=9.35 GB ===
+[2026-11-24 21:26:07] [whimsical] E1: missing breakpoints
+[2026-11-24 21:26:38]   [whimsical] E1 1024x768: height=10947, segs=15
+[2026-11-24 21:26:39] [whimsical] E2+E6: fixed-offset scroll frames & computed-style oracle (390, 1024, 1440)
+[2026-11-24 21:26:57]   [whimsical] E6 width=390: 223 named elements, height=12152
+[2026-11-24 21:27:17]   [whimsical] E6 width=1024: 218 named elements, height=10947
+[2026-11-24 21:27:35]   [whimsical] E6 width=1440: 221 named elements, height=10755
+[2026-11-24 21:27:35] [whimsical] E4: intro timeline (every 100ms for 6s at 390, 1440)
+[2026-11-24 21:27:45]   [whimsical] E4 390: frames=61/61, vid_dur=8.44s, dcl_off=1.24s
+[2026-11-24 21:27:57]   [whimsical] E4 1440: frames=61/61, vid_dur=8.72s, dcl_off=1.52s
+[2026-11-24 21:27:58] [whimsical] E5: interaction states (music, slideshow, hovers, links, live countdown)
+[2026-11-24 21:28:15]   [whimsical] E5 music(390): paused False -> True -> False
+[2026-11-24 21:29:02]   [whimsical] E5 slideshow: slides=4/4, arrows=False, avgAutoplay=2024ms
+[2026-11-24 21:29:13]   [whimsical] E5 hovers: 6 captured, 0 had CSS/transform diff
+[2026-11-24 21:29:41]   [whimsical] E5 countdown: '10D 05H 31M' -> '10D 05H 30M' (ticked=True)
+[2026-11-24 21:29:41] === DONE whimsical: 178 files, 25.0 MB in 214.1s | free=9.32 GB ===
+[2026-11-24 21:29:46] Worker3 capture run finished.

@@ -1,0 +1,7347 @@
+{
+ "template": "raabta-2",
+ "notes": [
+  "ssr_appear = Framer 'appear' (on-load) animations serialized in SSR (`__framer__appearAnimationsContent`), keyed by data-framer-appear-id, per breakpoint (null = no animation at that breakpoint).",
+  "js_effects = motion props parsed from the compiled Framer modules (../../framer-source): __framer__styleAppearEffectEnabled = appear-on-scroll-into-view (enter→animate, animateOnce, threshold); __framer__styleTransformEffectEnabled + transformTrigger onScroll/onInView = scroll-linked transform between transformTargets; __framer__loopEffectEnabled = infinite loop (mirror/loop) with loopTransition; parallax = __framer__parallaxTransformEnabled/speed. Identifier values were resolved to module-level literals heuristically (nearest preceding definition).",
+  "in_ssr: true when the entry's class appears in this demo's SSR HTML (entries from other pages bundled in the same module are false).",
+  "scroll_samples = computed transform/opacity at scrollY positions (Playwright); includes time-based loops sampled at arbitrary phases — use js_effects for exact values."
+ ],
+ "breakpoints": [
+  {
+   "name": "Desktop",
+   "hash": "y9mu8k",
+   "mediaQuery": "(min-width: 1400px)"
+  },
+  {
+   "name": "Tablet",
+   "hash": "6won7l",
+   "mediaQuery": "(min-width: 810px) and (max-width: 1399.98px)"
+  },
+  {
+   "name": "Phone",
+   "hash": "15qjvzg",
+   "mediaQuery": "(max-width: 809.98px)"
+  }
+ ],
+ "ssr_appear": [
+  {
+   "appear_id": "1b0kpk6",
+   "elements": [
+    {
+     "name": "Sky 2",
+     "classes": [
+      "framer-1b0kpk6"
+     ],
+     "ssr_variant_hidden": [
+      "Phone",
+      "Tablet"
+     ]
+    },
+    {
+     "name": "Sky 2",
+     "classes": [
+      "framer-1b0kpk6"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 0.001,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 8.5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 0.001,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 8.5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 0.001,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 8.5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "18gievs",
+   "elements": [
+    {
+     "name": null,
+     "classes": [
+      "framer-18gievs"
+     ],
+     "ssr_variant_hidden": [
+      "Phone"
+     ]
+    },
+    {
+     "name": null,
+     "classes": [
+      "framer-18gievs"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 12,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 12,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 12,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "11zh7yv",
+   "elements": [
+    {
+     "name": null,
+     "classes": [
+      "framer-11zh7yv"
+     ],
+     "ssr_variant_hidden": [
+      "Phone"
+     ]
+    },
+    {
+     "name": null,
+     "classes": [
+      "framer-11zh7yv"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 15,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 15,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 15,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "1peofkq",
+   "elements": [
+    {
+     "name": null,
+     "classes": [
+      "framer-1peofkq"
+     ],
+     "ssr_variant_hidden": [
+      "Phone"
+     ]
+    },
+    {
+     "name": null,
+     "classes": [
+      "framer-1peofkq"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": -10,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": -10,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": -10,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "ylj85k",
+   "elements": [
+    {
+     "name": "Structure",
+     "classes": [
+      "framer-ylj85k"
+     ],
+     "ssr_variant_hidden": [
+      "Phone"
+     ]
+    },
+    {
+     "name": "Structure",
+     "classes": [
+      "framer-ylj85k"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1.5,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 1000
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1.5,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 1000
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1.8,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "11seggh",
+   "elements": [
+    {
+     "name": "DO NOT EDIT | CHANGES IRREVERSIBLE",
+     "classes": [
+      "framer-11seggh-container"
+     ],
+     "ssr_variant_hidden": [
+      "Phone"
+     ]
+    },
+    {
+     "name": "DO NOT EDIT | CHANGES IRREVERSIBLE",
+     "classes": [
+      "framer-11seggh-container"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": -710
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 6,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": -710
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 6,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": -710
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 6,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  }
+ ],
+ "js_effects": [
+  {
+   "module": "KHQgVYK_f.BtzvXOU1.mjs",
+   "offset": 1530,
+   "name": "Variant 1",
+   "classes": [
+    "framer-15br9zz"
+   ],
+   "layoutId": "bc1LDyZKw",
+   "props": {
+    "...spread": [
+     "x",
+     "R"
+    ],
+    "__framer__animate": {
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 1,
+      "type": "spring"
+     }
+    },
+    "__framer__animateOnce": false,
+    "__framer__enter": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__exit": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 1,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "__framer__styleAppearEffectEnabled": true,
+    "__framer__threshold": 0,
+    "__perspectiveFX": false,
+    "__smartComponentFX": true,
+    "__targetOpacity": 1,
+    "className": "m(G,`framer-15br9zz`,g,I)",
+    "data-framer-name": "Variant 1",
+    "layoutDependency": "W",
+    "layoutId": "bc1LDyZKw",
+    "ref": "r",
+    "style": "{borderBottomLeftRadius:38.81,borderBottomRightRadius:38.81,borderTopLeftRadius:38.81,borderTopRightRadius:38.81,...p}",
+    "children": "<children>"
+   },
+   "summary": "appear-on-view (enter {\"opacity\": 0, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} → animate {\"transition\": {\"bounce\": 0.2, \"delay\": 0, \"duration\": 1, \"type\": \"spring\"}}; once=False, threshold=0)",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 22625,
+   "name": null,
+   "classes": [],
+   "layoutId": "r1U_z2m_h",
+   "props": {
+    "alignment": "center",
+    "arrowOptions": {
+     "arrowFill": "rgba(0, 0, 0, 0.2)",
+     "arrowGap": 10,
+     "arrowPadding": 20,
+     "arrowPaddingBottom": 0,
+     "arrowPaddingLeft": 0,
+     "arrowPaddingRight": 0,
+     "arrowPaddingTop": 0,
+     "arrowPosition": "auto",
+     "arrowRadius": 40,
+     "arrowShouldFadeIn": false,
+     "arrowShouldSpace": true,
+     "arrowSize": 40,
+     "showMouseControls": false
+    },
+    "autoPlayControl": true,
+    "borderRadius": 39,
+    "direction": "left",
+    "dragControl": false,
+    "effectsOptions": {
+     "effectsHover": true,
+     "effectsOpacity": 1,
+     "effectsPerspective": 1200,
+     "effectsRotate": 0,
+     "effectsScale": 1,
+     "playOffscreen": false
+    },
+    "fadeOptions": {
+     "fadeAlpha": 0,
+     "fadeContent": false,
+     "fadeInset": 0,
+     "fadeWidth": 25,
+     "overflow": false
+    },
+    "gap": 0,
+    "height": "100%",
+    "id": "r1U_z2m_h",
+    "intervalControl": 2,
+    "itemAmount": 1,
+    "layoutId": "r1U_z2m_h",
+    "padding": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "paddingPerSide": false,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "progressOptions": {
+     "dotsActiveOpacity": 1,
+     "dotsBackground": "rgba(0, 0, 0, 0.2)",
+     "dotsBlur": 0,
+     "dotsFill": "rgb(255, 255, 255)",
+     "dotsGap": 7,
+     "dotsInset": 40,
+     "dotSize": 6,
+     "dotsOpacity": 0.5,
+     "dotsPadding": 3,
+     "dotsRadius": 165,
+     "showProgressDots": true
+    },
+    "slots": "[/*#__PURE__*/ l(P,{background:{alt:``,fit:`fill`,intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1349,pixelWidth:1080,sizes:`268px`,src:`https://framerusercontent.com/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpeg?width=1080&height=1349`,srcSet:`https://framerusercontent.com/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpeg?scale-down-to=1024&width=1080&height=1349 819w,https://framerusercontent.com/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpeg?width=1080&height=1349 1080w`},className:`framer-e7soy4`,\"data-framer-name\":`Wedding shoot 1`,layoutDependency:j,layoutId:`I1yqlTTB7`}),/*#__PURE__*/ l(P,{background:{alt:``,fit:`fill`,intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1349,pixelWidth:1080,sizes:`268px`,src:`https://framerusercontent.com/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpeg?width=1080&height=1349`,srcSet:`https://framerusercontent.com/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpeg?scale-down-to=1024&width=1080&height=1349 819w,https://framerusercontent.com/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpeg?width=1080&height=1349 1080w`},className:`framer-9f8rul`,\"data-framer-name\":`Wedding shoot 2`,layoutDependency:j,layoutId:`AIYq0ibtN`}),/*#__PURE__*/ l(P,{background:{alt:``,fit:`fill`,intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1232,pixelWidth:1064,sizes:`268px`,src:`https://framerusercontent.com/images/qHgHJGkX2jaNNoyQgK7oKCf8Kw.jpeg?width=1064&height=1232`,srcSet:`https://framerusercontent.com/images/qHgHJGkX2jaNNoyQgK7oKCf8Kw.jpeg?scale-down-to=1024&width=1064&height=1232 884w,https://frameru…",
+    "startFrom": 0,
+    "style": {
+     "height": "100%",
+     "width": "100%"
+    },
+    "transitionControl": {
+     "damping": 40,
+     "delay": 0,
+     "mass": 1,
+     "stiffness": 200,
+     "type": "spring"
+    },
+    "width": "100%",
+    "...spread": [
+     "dt({cJ3Hxu0EL:{progressOptions:{dotsActiveOpacity:1,dotsBack"
+    ]
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 44036,
+   "name": "Ellipse 2",
+   "classes": [
+    "framer-1pqcfj1"
+   ],
+   "layoutId": "c7mSDYRdM",
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 360,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1.1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": false,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "type": "tween"
+    },
+    "__perspectiveFX": false,
+    "__smartComponentFX": true,
+    "__targetOpacity": 1,
+    "className": "framer-1pqcfj1",
+    "data-border": true,
+    "data-framer-name": "Ellipse 2",
+    "layoutDependency": "A",
+    "layoutId": "c7mSDYRdM",
+    "style": {
+     "--border-bottom-width": "2px",
+     "--border-color": "rgb(255, 255, 255)",
+     "--border-left-width": "2px",
+     "--border-right-width": "2px",
+     "--border-style": "solid",
+     "--border-top-width": "2px",
+     "borderBottomLeftRadius": "100%",
+     "borderBottomRightRadius": "100%",
+     "borderTopLeftRadius": "100%",
+     "borderTopRightRadius": "100%"
+    }
+   },
+   "summary": "loop {\"opacity\": 1, \"rotate\": 360, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1.1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0, 0, 1, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 89278,
+   "name": "Ellipse 2",
+   "classes": [
+    "framer-f94iam"
+   ],
+   "layoutId": "Nmzejja_r",
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 360,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1.1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": false,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "type": "tween"
+    },
+    "__perspectiveFX": false,
+    "__smartComponentFX": true,
+    "__targetOpacity": 1,
+    "className": "framer-f94iam",
+    "data-border": true,
+    "data-framer-name": "Ellipse 2",
+    "layoutDependency": "A",
+    "layoutId": "Nmzejja_r",
+    "style": {
+     "--border-bottom-width": "2px",
+     "--border-color": "rgb(0, 0, 0)",
+     "--border-left-width": "2px",
+     "--border-right-width": "2px",
+     "--border-style": "solid",
+     "--border-top-width": "2px",
+     "borderBottomLeftRadius": "100%",
+     "borderBottomRightRadius": "100%",
+     "borderTopLeftRadius": "100%",
+     "borderTopRightRadius": "100%"
+    }
+   },
+   "summary": "loop {\"opacity\": 1, \"rotate\": 360, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1.1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0, 0, 1, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 92780,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "date": "e",
+    "event": "t",
+    "height": "n",
+    "id": "r",
+    "image": "i",
+    "location": "a",
+    "time": "o",
+    "venue": "s",
+    "width": "c",
+    "...spread": [
+     "l"
+    ]
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 111338,
+   "name": "Ellipse 2",
+   "classes": [
+    "framer-tg6s7x"
+   ],
+   "layoutId": "JSKnn4Qce",
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 360,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1.1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": false,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "type": "tween"
+    },
+    "__perspectiveFX": false,
+    "__smartComponentFX": true,
+    "__targetOpacity": 1,
+    "className": "framer-tg6s7x",
+    "data-border": true,
+    "data-framer-name": "Ellipse 2",
+    "layoutDependency": "A",
+    "layoutId": "JSKnn4Qce",
+    "style": {
+     "--border-bottom-width": "2px",
+     "--border-color": "rgb(255, 255, 255)",
+     "--border-left-width": "2px",
+     "--border-right-width": "2px",
+     "--border-style": "solid",
+     "--border-top-width": "2px",
+     "borderBottomLeftRadius": "100%",
+     "borderBottomRightRadius": "100%",
+     "borderTopLeftRadius": "100%",
+     "borderTopRightRadius": "100%"
+    }
+   },
+   "summary": "loop {\"opacity\": 1, \"rotate\": 360, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1.1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0, 0, 1, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 118185,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__loopTransition": {
+     "bounce": 0.1,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    }
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 118244,
+   "name": "Add your music file",
+   "classes": [
+    "framer-xua5j1"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1.1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": false,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "bounce": 0.15,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    },
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-xua5j1-container",
+    "data-framer-name": "Add your music file",
+    "isAuthoredByUser": true,
+    "isModuleExternal": true,
+    "name": "Add your music file",
+    "nodeId": "zPsMaZsG2",
+    "rendersWithMotion": true,
+    "scopeId": "ZQKsydfhZ",
+    "children": "<children>"
+   },
+   "summary": "loop {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1.1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"bounce\": 0.15, \"delay\": 0, \"duration\": 1, \"type\": \"spring\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 118957,
+   "name": "Add your music file",
+   "classes": [],
+   "layoutId": "zPsMaZsG2",
+   "props": {
+    "background": "rgb(255, 0, 94)",
+    "borderRadius": 8,
+    "bottomLeftRadius": 8,
+    "bottomRightRadius": 8,
+    "font": {},
+    "gap": 15,
+    "height": "100%",
+    "id": "zPsMaZsG2",
+    "isMixedBorderRadius": false,
+    "layoutId": "zPsMaZsG2",
+    "loop": true,
+    "name": "Add your music file",
+    "onPlayGlobalPauseOption": "continue",
+    "padding": 14,
+    "paddingBottom": 14,
+    "paddingLeft": 14,
+    "paddingPerSide": false,
+    "paddingRight": 14,
+    "paddingTop": 14,
+    "pauseOnExit": true,
+    "playing": true,
+    "progress": 11,
+    "progressColor": "rgb(255, 255, 255)",
+    "showPlayPause": true,
+    "showTime": false,
+    "showTrack": false,
+    "srcFile": "https://framerusercontent.com/assets/kY6M0obZkyuh7pFgV0uVgg9FfU.mp3",
+    "srcType": "Upload",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "style": {
+     "height": "100%",
+     "width": "100%"
+    },
+    "topLeftRadius": 8,
+    "topRightRadius": 8,
+    "trackColor": "rgb(255, 255, 255)",
+    "volume": 100,
+    "width": "100%"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 119840,
+   "name": "Buy button stack",
+   "classes": [
+    "framer-5j5you"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__animate": {
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 3,
+      "type": "spring"
+     }
+    },
+    "__framer__animateOnce": false,
+    "__framer__enter": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__exit": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 3,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "__framer__styleAppearEffectEnabled": true,
+    "__framer__threshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-5j5you",
+    "data-framer-name": "Buy button stack",
+    "children": "<children>"
+   },
+   "summary": "appear-on-view (enter {\"opacity\": 0, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} → animate {\"transition\": {\"bounce\": 0.2, \"delay\": 0, \"duration\": 3, \"type\": \"spring\"}}; once=False, threshold=0)",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 120198,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__animate": {
+     "transition": {
+      "bounce": 0.2,
+      "delay": 2,
+      "duration": 2,
+      "type": "spring"
+     }
+    },
+    "__framer__exit": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 2,
+      "duration": 2,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "transformTemplate": "Ca"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 120302,
+   "name": null,
+   "classes": [
+    "framer-11fp1ma"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__animate": {
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 1,
+      "type": "spring"
+     }
+    },
+    "__framer__animateOnce": false,
+    "__framer__enter": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__exit": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 1,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "__framer__styleAppearEffectEnabled": true,
+    "__framer__threshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-11fp1ma-container",
+    "nodeId": "r1NQgDLZq",
+    "rendersWithMotion": true,
+    "scopeId": "ZQKsydfhZ",
+    "children": "<children>"
+   },
+   "summary": "appear-on-view (enter {\"opacity\": 0, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} → animate {\"transition\": {\"bounce\": 0.2, \"delay\": 0, \"duration\": 1, \"type\": \"spring\"}}; once=False, threshold=0)",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 128739,
+   "name": "Couple's names",
+   "classes": [
+    "framer-1vyqt45"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__adjustPosition": false,
+    "__framer__offset": 0,
+    "__framer__parallaxTransformEnabled": true,
+    "__framer__speed": 50,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-1vyqt45-container",
+    "data-framer-name": "Couple's names",
+    "isModuleExternal": true,
+    "name": "Couple's names",
+    "nodeId": "cUVS2H6_i",
+    "rendersWithMotion": true,
+    "scopeId": "ZQKsydfhZ",
+    "transformTemplate": "Ca",
+    "children": "<children>"
+   },
+   "summary": "parallax speed=50 adjustPosition=False offset=0",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 143537,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:L,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:700}}]"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 143769,
+   "name": "CTA - Location",
+   "classes": [
+    "framer-cdvsoc"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:L,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:770}}]",
+    "__framer__transformTrigger": "onScrollTarget",
+    "__framer__transformViewportThreshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-cdvsoc",
+    "data-framer-name": "CTA - Location",
+    "id": "R",
+    "ref": "L",
+    "children": "<children>"
+   },
+   "summary": "scroll/transform effect trigger=onScrollTarget targets=\"[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:L,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:770}}]\"",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 147283,
+   "name": "Ship",
+   "classes": [
+    "framer-hn9s37"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 1,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": true,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0.44,
+      0,
+      0.56,
+      1
+     ],
+     "type": "tween"
+    },
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": [
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 0.6,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 440,
+       "y": -300
+      }
+     },
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 1,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 0,
+       "y": 0
+      }
+     }
+    ],
+    "__framer__transformTrigger": "onInView",
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "background": "{alt:``,fit:`fill`,intrinsicHeight:3593,intrinsicWidth:2711,pixelHeight:3593,pixelWidth:2711,sizes:`852px`,src:`https://framerusercontent.com/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png?width=2711&height=3593`,srcSet:`https://framerusercontent.com/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png?scale-down-to=1024&width=2711&height=3593 772w,https://framerusercontent.com/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png?scale-down-to=2048&width=2711&height=3593 1545w,https://framerusercontent.com/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png?width=2711&height=3593 2711w`}",
+    "className": "framer-hn9s37",
+    "data-framer-name": "Ship",
+    "fitImageDimension": "height",
+    "transformTemplate": "Ca"
+   },
+   "summary": "scroll/transform effect trigger=onInView targets=[{\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 0.6, \"skewX\": 0, \"skewY\": 0, \"x\": 440, \"y\": -300}}, {\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0}}]; loop {\"opacity\": 1, \"rotate\": 1, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0.44, 0, 0.56, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 152171,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:fe,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:850}}]"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 152404,
+   "name": "CTA - RSVP",
+   "classes": [
+    "framer-1lwlusx"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:fe,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:600}}]",
+    "__framer__transformTrigger": "onScrollTarget",
+    "__framer__transformViewportThreshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-1lwlusx",
+    "data-framer-name": "CTA - RSVP",
+    "id": "pe",
+    "ref": "fe",
+    "children": "<children>"
+   },
+   "summary": "scroll/transform effect trigger=onScrollTarget targets=\"[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:fe,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:600}}]\"",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 156079,
+   "name": "Ship",
+   "classes": [
+    "framer-dunpwg"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 1,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": true,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0.44,
+      0,
+      0.56,
+      1
+     ],
+     "type": "tween"
+    },
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": [
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 0.6,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 440,
+       "y": -300
+      }
+     },
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 1,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 0,
+       "y": 0
+      }
+     }
+    ],
+    "__framer__transformTrigger": "onInView",
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "background": "{alt:``,fit:`fit`,intrinsicHeight:1536,intrinsicWidth:1024,pixelHeight:1536,pixelWidth:1024,positionX:`center`,positionY:`center`,sizes:`1790px`,src:`https://framerusercontent.com/images/TVSK54fqggGzN89RsJ8aYh1izU.png?width=1024&height=1536`,srcSet:`https://framerusercontent.com/images/TVSK54fqggGzN89RsJ8aYh1izU.png?scale-down-to=1024&width=1024&height=1536 682w,https://framerusercontent.com/images/TVSK54fqggGzN89RsJ8aYh1izU.png?width=1024&height=1536 1024w`}",
+    "className": "framer-dunpwg",
+    "data-framer-name": "Ship",
+    "transformTemplate": "Ca"
+   },
+   "summary": "scroll/transform effect trigger=onInView targets=[{\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 0.6, \"skewX\": 0, \"skewY\": 0, \"x\": 440, \"y\": -300}}, {\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0}}]; loop {\"opacity\": 1, \"rotate\": 1, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0.44, 0, 0.56, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 163877,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:_e,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:1100}}]"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 164111,
+   "name": "CTA - Instagram",
+   "classes": [
+    "framer-5l288c"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:_e,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:700}}]",
+    "__framer__transformTrigger": "onScrollTarget",
+    "__framer__transformViewportThreshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-5l288c",
+    "data-framer-name": "CTA - Instagram",
+    "id": "ye",
+    "ref": "_e",
+    "children": "<children>"
+   },
+   "summary": "scroll/transform effect trigger=onScrollTarget targets=\"[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:_e,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:700}}]\"",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 168050,
+   "name": "Ship",
+   "classes": [
+    "framer-105zv3a"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 1,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": true,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0.44,
+      0,
+      0.56,
+      1
+     ],
+     "type": "tween"
+    },
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": [
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 0.6,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 440,
+       "y": -300
+      }
+     },
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 1,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 0,
+       "y": 0
+      }
+     }
+    ],
+    "__framer__transformTrigger": "onInView",
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "background": "{alt:``,fit:`fit`,intrinsicHeight:1536,intrinsicWidth:1024,pixelHeight:1536,pixelWidth:1024,positionX:`center`,positionY:`center`,sizes:`1680px`,src:`https://framerusercontent.com/images/sGHqwQkhigAeUfsA2LlVMrxjE48.png?width=1024&height=1536`,srcSet:`https://framerusercontent.com/images/sGHqwQkhigAeUfsA2LlVMrxjE48.png?scale-down-to=1024&width=1024&height=1536 682w,https://framerusercontent.com/images/sGHqwQkhigAeUfsA2LlVMrxjE48.png?width=1024&height=1536 1024w`}",
+    "className": "framer-105zv3a",
+    "data-framer-name": "Ship",
+    "transformTemplate": "Ca"
+   },
+   "summary": "scroll/transform effect trigger=onInView targets=[{\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 0.6, \"skewX\": 0, \"skewY\": 0, \"x\": 440, \"y\": -300}}, {\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0}}]; loop {\"opacity\": 1, \"rotate\": 1, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0.44, 0, 0.56, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "offset": 170613,
+   "name": null,
+   "classes": [],
+   "layoutId": "s4E7Gftbp",
+   "props": {
+    "color": "rgb(255, 255, 255)",
+    "date": "2026-03-10T00:00:00.000Z",
+    "displayProps": {
+     "dayLabel": "D",
+     "digitCount": false,
+     "hourLabel": "H",
+     "labelSpace": true,
+     "labelType": false,
+     "minuteLabel": "M",
+     "numberSpace": false,
+     "secondLabel": "S",
+     "showHours": true,
+     "showMinutes": true,
+     "showSeconds": false,
+     "tabularFont": true
+    },
+    "font": {
+     "fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif",
+     "fontSize": "34px",
+     "fontStyle": "normal",
+     "fontWeight": 500,
+     "letterSpacing": "0em",
+     "lineHeight": "1em"
+    },
+    "height": "100%",
+    "id": "s4E7Gftbp",
+    "labelColor": "rgb(255, 255, 255)",
+    "layoutId": "s4E7Gftbp",
+    "pickTime": 0,
+    "width": "100%"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 8575,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "playing": "n",
+    "background": "r",
+    "progressColor": "i",
+    "trackHeight": "a",
+    "gap": "o",
+    "trackColor": "s",
+    "srcUrl": "c",
+    "srcType": "l",
+    "srcFile": "p",
+    "loop": "m",
+    "font": "v",
+    "autoPlay": "y",
+    "progress": "b",
+    "volume": "x",
+    "showTime": "S",
+    "showTrack": "C",
+    "playPauseCursor": "T",
+    "showPlayPause": "E",
+    "onTimeUpdate": "te",
+    "onMetadata": "D",
+    "onPlay": "O",
+    "onPause": "ne",
+    "onEnd": "k",
+    "pauseOnExit": "A",
+    "onPlayGlobalPauseOption": "j"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 10899,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "width": 16,
+    "whileTap": {
+     "scale": 0.9
+    },
+    "onClick": "()=>W()",
+    "style": "Ce",
+    "aria-label": "pause audio"
+   },
+   "summary": "whileTap={\"scale\": 0.9}",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 11002,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "width": 16,
+    "whileTap": {
+     "scale": 0.9
+    },
+    "onClick": "K",
+    "style": "Ce",
+    "aria-label": "play audio"
+   },
+   "summary": "whileTap={\"scale\": 0.9}",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 11909,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "background": "#EBEBEB",
+    "trackColor": "#FFFFFF",
+    "font": {
+     "fontSize": 12
+    },
+    "progressColor": "#333333",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "srcType": "URL",
+    "pauseOnExit": true,
+    "borderRadius": 8,
+    "padding": 15,
+    "progress": 0,
+    "volume": 25,
+    "loop": false,
+    "playing": true,
+    "autoPlay": true,
+    "showTime": true,
+    "showTrack": true,
+    "showPlayPause": true,
+    "onPlayGlobalPauseOption": "continue",
+    "trackHeight": 4,
+    "gap": 15,
+    "height": 50,
+    "width": 240
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 12305,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "srcType": "{type:N.Enum,displaySegmentedControl:!0,title:`Source`,options:[`URL`,`Upload`]}",
+    "srcUrl": "{type:N.String,title:` `,placeholder:`.../example.mp4`,hidden(e){return e.srcType===`Upload`}}",
+    "srcFile": "{type:N.File,title:` `,allowedFileTypes:[`mp4`,`mp3`,`wav`,`m4a`],hidden(e){return e.srcType===`URL`}}",
+    "playing": "{title:`Playing`,type:N.Boolean,enabledTitle:`Yes`,disabledTitle:`No`}",
+    "loop": "{title:`Loop`,type:N.Boolean,enabledTitle:`Yes`,disabledTitle:`No`}",
+    "progress": "{title:`Progress`,type:N.Number,max:100,min:0,unit:`%`}",
+    "volume": "{type:N.Number,max:100,min:0,unit:`%`}",
+    "progressColor": "{title:`Progress`,type:N.Color,defaultValue:q.defaultProps.progressColor}",
+    "trackColor": "{title:`Track`,type:N.Color,defaultValue:q.defaultProps.trackColor}",
+    "background": "{title:`Player`,type:N.Color,defaultValue:q.defaultProps.background}",
+    "font": "{title:`Font`,type:N.Font,displayFontSize:!0}",
+    "...spread": [
+     "ue",
+     "F"
+    ],
+    "gap": "{type:N.Number,min:0,max:100,displayStepper:!0}",
+    "showPlayPause": "{type:N.Boolean,title:`Play/Pause`,enabledTitle:`Show`,disabledTitle:`Hide`}",
+    "showTrack": "{type:N.Boolean,title:`Track`,enabledTitle:`Show`,disabledTitle:`Hide`}",
+    "showTime": "{type:N.Boolean,title:`Time`,enabledTitle:`Show`,disabledTitle:`Hide`}",
+    "pauseOnExit": "{type:N.Boolean,title:`On Leave`,enabledTitle:`Pause`,disabledTitle:`Continue`}",
+    "onPlayGlobalPauseOption": "{type:N.Enum,title:`On Play`,options:[`continue`,`pause`],optionTitles:[`Continue All`,`Pause All`]}",
+    "onPlay": "{type:N.EventHandler}",
+    "onPause": "{type:N.EventHandler}",
+    "onEnd": "{type:N.EventHandler}",
+    "onTimeUpdate": "{type:N.EventHandler}"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 14675,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "date": "t",
+    "pickTime": "n",
+    "font": "r",
+    "color": "i",
+    "labelColor": "o",
+    "displayProps": "s",
+    "onComplete": "c"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 16226,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "date": "{type:N.Date,title:`Date`,defaultValue:Z.toISOString()}",
+    "pickTime": "{type:N.Number,min:0,max:24,defaultValue:0,step:1,displayStepper:!0,title:`UTC`,unit:`:00`}",
+    "displayProps": "{type:N.Object,title:`Style`,buttonTitle:`Dots, Labels`,icon:`boolean`,controls:{digitCount:{title:`Digits`,type:N.Boolean,enabledTitle:`One`,disabledTitle:`Two`,defaultValue:!1},labelType:{title:`Type`,type:N.Boolean,enabledTitle:`Dots`,disabledTitle:`Custom`,defaultValue:!0},numberSpace:{type:N.Boolean,title:`Number`,enabledTitle:`Auto`,disabledTitle:`Space`,defaultValue:!1},labelSpace:{type:N.Boolean,title:`Label`,enabledTitle:`Auto`,disabledTitle:`Space`,defaultValue:!0,hidden:e=>e.labelType},dayLabel:{type:N.String,title:`Days`,defaultValue:`D`,placeholder:`D`,hidden:e=>e.labelType},showHours:{title:`Hours`,type:N.Boolean,enabledTitle:`Show`,disabledTitle:`Hide`,defaultValue:!0},hourLabel:{type:N.String,title:` `,defaultValue:`H`,placeholder:`H`,hidden:e=>e.labelType||!e.showHours},showMinutes:{title:`Minutes`,type:N.Boolean,enabledTitle:`Show`,disabledTitle:`Hide`,defaultValue:!0,hidden:e=>!e.showHours},minuteLabel:{type:N.String,title:` `,defaultValue:`M`,placeholder:`M`,hidden:e=>e.labelType||!e.showHours||!e.showMinutes},showSeconds:{title:`Seconds`,type:N.Boolean,enabledTitle:`Show`,disabledTitle:`Hide`,defaultValue:!0,hidden:e=>!e.showHours||!e.showMinutes},secondLabel:{type:N.String,title:` `,defaultValue:`S`,placeholder:`S`,hidden:e=>e.labelType||!e.showHours||!e.showMinutes||!e.showSeconds},tabularFont:{title:`Tabular`,type:N.Boolean,defaultValue:!0}}}",
+    "font": "{type:N.Font,controls:`extended`}",
+    "color": "{type:N.Color,defaultValue:`#999`}",
+    "labelColor": "{title:`Label`,type:N.Color,defaultValue:`rgba(153,153,153,0.5)`}",
+    "onComplete": "{type:N.EventHandler}"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 18542,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "slots": "n=[]",
+    "startFrom": "i",
+    "direction": "c",
+    "effectsOptions": "p",
+    "autoPlayControl": "m",
+    "dragControl": "h",
+    "alignment": "v",
+    "gap": "S",
+    "padding": "w",
+    "paddingPerSide": "te",
+    "paddingTop": "D",
+    "paddingRight": "O",
+    "paddingBottom": "ne",
+    "paddingLeft": "k",
+    "itemAmount": "A",
+    "fadeOptions": "j",
+    "intervalControl": "N",
+    "transitionControl": "re",
+    "arrowOptions": "ie",
+    "borderRadius": "ae",
+    "progressOptions": "oe",
+    "style": "se"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 24812,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "type": "button",
+    "style": "{...Ge,backgroundColor:ge,width:B,height:B,borderRadius:he,rotate:X?0:90,display:me?`block`:`none`,pointerEvents:`auto`}",
+    "onClick": "()=>jt(-1,!0)",
+    "aria-label": "Previous",
+    "whileTap": {
+     "scale": 0.9
+    },
+    "transition": {
+     "duration": 0.15
+    },
+    "children": "<children>"
+   },
+   "summary": "whileTap={\"scale\": 0.9}",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 25236,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "type": "button",
+    "style": "{...Ge,backgroundColor:ge,width:B,height:B,borderRadius:he,rotate:X?0:90,display:me?`block`:`none`,pointerEvents:`auto`}",
+    "onClick": "()=>jt(1,!0)",
+    "aria-label": "Next",
+    "whileTap": {
+     "scale": 0.9
+    },
+    "transition": {
+     "duration": 0.15
+    },
+    "children": "<children>"
+   },
+   "summary": "whileTap={\"scale\": 0.9}",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 26030,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "direction": "left",
+    "dragControl": false,
+    "startFrom": 0,
+    "itemAmount": 1,
+    "infinity": true,
+    "gap": 10,
+    "padding": 10,
+    "autoPlayControl": true,
+    "effectsOptions": {
+     "effectsOpacity": 1,
+     "effectsScale": 1,
+     "effectsRotate": 0,
+     "effectsPerspective": 1200,
+     "effectsHover": true,
+     "playOffscreen": false
+    },
+    "transitionControl": {
+     "type": "spring",
+     "stiffness": 200,
+     "damping": 40
+    },
+    "fadeOptions": {
+     "fadeContent": false,
+     "overflow": false,
+     "fadeWidth": 25,
+     "fadeAlpha": 0,
+     "fadeInset": 0
+    },
+    "arrowOptions": {
+     "showMouseControls": true,
+     "arrowShouldFadeIn": false,
+     "arrowShouldSpace": true,
+     "arrowFill": "rgba(0,0,0,0.2)",
+     "arrowSize": 40
+    },
+    "progressOptions": {
+     "showProgressDots": true
+    }
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 26557,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "slots": "{type:N.Array,title:`Content`,control:{type:N.ComponentInstance}}",
+    "direction": "{type:N.Enum,title:`Direction`,options:[`left`,`right`,`top`,`bottom`],optionIcons:[`direction-left`,`direction-right`,`direction-up`,`direction-down`],optionTitles:[`Left`,`Right`,`Top`,`Bottom`],displaySegmentedControl:!0,defaultValue:$.defaultProps.direction}",
+    "autoPlayControl": "{type:N.Boolean,title:`Auto Play`,defaultValue:!0}",
+    "intervalControl": "{type:N.Number,title:`Interval`,defaultValue:1.5,min:.5,max:10,step:.1,displayStepper:!0,unit:`s`,hidden:e=>!e.autoPlayControl}",
+    "dragControl": "{type:N.Boolean,title:`Draggable`,defaultValue:!1}",
+    "startFrom": "{type:N.Number,title:`Current`,min:0,max:10,displayStepper:!0,defaultValue:$.defaultProps.startFrom}",
+    "effectsOptions": "{type:N.Object,title:`Effects`,controls:{effectsOpacity:{type:N.Number,title:`Opacity`,defaultValue:$.defaultProps.effectsOptions.effectsOpacity,min:0,max:1,step:.01,displayStepper:!0},effectsScale:{type:N.Number,title:`Scale`,defaultValue:$.defaultProps.effectsOptions.effectsScale,min:0,max:1,step:.01,displayStepper:!0},effectsPerspective:{type:N.Number,title:`Perspective`,defaultValue:$.defaultProps.effectsOptions.effectsPerspective,min:200,max:2e3,step:1},effectsRotate:{type:N.Number,title:`Rotate`,defaultValue:$.defaultProps.effectsOptions.effectsRotate,min:-180,max:180,step:1},effectsHover:{type:N.Boolean,title:`On Hover`,enabledTitle:`Play`,disabledTitle:`Pause`,defaultValue:$.defaultProps.effectsOptions.effectsHover},playOffscreen:{type:N.Boolean,title:`Offscreen`,enabledTitle:`Play`,disabledTitle:`Pause`,defaultValue:$.defaultProps.effectsOptions.playOffscreen}}}",
+    "alignment": "{type:N.Enum,title:`Align`,options:[`flex-start`,`center`,`flex-end`],optionIcons:{direction:{right:[`align-top`,`align-middle`,`align-bottom`],left:[`align-top`,`align-middle`,`align-bottom`],top:[`align-left`,`align-center`,`align-right`],bottom:[`align-left`,`align-center`,`align-right`]}},defaultValue:`center`,displaySegmentedControl:!0}",
+    "itemAmount": "{type:N.Number,title:`Items`,min:1,max:10,displayStepper:!0,defaultValue:$.defaultProps.itemAmount}",
+    "gap": "{type:N.Number,title:`Gap`,min:0}",
+    "padding": "{title:`Padding`,type:N.FusedNumber,toggleKey:`paddingPerSide`,toggleTitles:[`Padding`,`Padding per side`],defaultValue:0,valueKeys:[`paddingTop`,`paddingRight`,`paddingBottom`,`paddingLeft`],valueLabels:[`T`,`R`,`B`,`L`],min:0}",
+    "borderRadius": "{type:N.Number,title:`Radius`,min:0,max:500,displayStepper:!0,defaultValue:0}",
+    "transitionControl": "{type:N.Transition,defaultValue:$.defaultProps.transitionControl,title:`Transition`}",
+    "fadeOptions": "{type:N.Object,title:`Clipping`,controls:{fadeContent:{type:N.Boolean,title:`Fade`,defaultValue:!1},overflow:{type:N.Boolean,title:`Overflow`,enabledTitle:`Show`,disabledTitle:`Hide`,defaultValue:!1,hidden(e){return e.fadeContent===!0}},fadeWidth:{type:N.Number,title:`Width`,defaultValue:25,min:0,max:100,unit:`%`,hidden(e){return e.fadeContent===!1}},fadeInset:{type:N.Number,title:`Inset`,defaultValue:0,min:0,max:100,unit:`%`,hidden(e){return e.fadeContent===!1}},fadeAlpha:{type:N.Number,title:`Opacity`,defaultValue:0,min:0,max:1,step:.05,hidden(e){return e.fadeContent===!1}}}}",
+    "arrowOptions": "{type:N.Object,title:`Arrows`,controls:{showMouseControls:{type:N.Boolean,title:`Show`,defaultValue:$.defaultProps.arrowOptions.showMouseControls},arrowFill:{type:N.Color,title:`Fill`,hidden:e=>!e.showMouseControls,defaultValue:$.defaultProps.arrowOptions.arrowFill},leftArrow:{type:N.Image,title:`Previous`,hidden:e=>!e.showMouseControls},rightArrow:{type:N.Image,title:`Next`,hidden:e=>!e.showMouseControls},arrowSize:{type:N.Number,title:`Size`,min:0,max:200,displayStepper:!0,defaultValue:$.defaultProps.arrowOptions.arrowSize,hidden:e=>!e.showMouseControls},arrowRadius:{type:N.Number,title:`Radius`,min:0,max:500,defaultValue:40,hidden:e=>!e.showMouseControls},arrowShouldFadeIn:{type:N.Boolean,title:`Fade In`,defaultValue:!1,hidden:e=>!e.showMouseControls},arrowShouldSpace:{type:N.Boolean,title:`Distance`,enabledTitle:`Space`,disabledTitle:`Group`,defaultValue:$.defaultProps.arrowOptions.arrowShouldSpace,hidden:e=>!e.showMouseControls},arrowPosition:{type:N.Enum,title:`Position`,options:[`auto`,`top-left`,`top-mid`,`top-right`,`bottom-left`,`bottom-mid`,`bottom-right`],optionTitles:[`Center`,`Top Left`,`Top Middle`,`Top Right`,`Bottom Left`,`Bottom Middle`,`Bottom Right`],hidden:e=>!e.showMouseControls||e.arrowShouldSpace},arrowPadding:{type:N.Number,title:`Inset`,min:-100,max:100,defaultValue:20,displayStepper:!0,hidden:e=>!e.showMouseControls||!e.arrowShouldSpace},arrowPaddingTop:{type:N.Number,title:`Top`,min:-500,max:500,defaultValue:0,displayStepper:!0,hidden:e=>!e.showMou…",
+    "progressOptions": "{type:N.Object,title:`Dots`,controls:{showProgressDots:{type:N.Boolean,title:`Show`,defaultValue:!1},dotSize:{type:N.Number,title:`Size`,min:1,max:100,defaultValue:10,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsInset:{type:N.Number,title:`Inset`,min:-100,max:100,defaultValue:10,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsGap:{type:N.Number,title:`Gap`,min:0,max:100,defaultValue:10,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsPadding:{type:N.Number,title:`Padding`,min:0,max:100,defaultValue:10,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsFill:{type:N.Color,title:`Fill`,defaultValue:`#fff`,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsBackground:{type:N.Color,title:`Backdrop`,defaultValue:`rgba(0,0,0,0.2)`,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsRadius:{type:N.Number,title:`Radius`,min:0,max:200,defaultValue:50,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsOpacity:{type:N.Number,title:`Opacity`,min:0,max:1,defaultValue:.5,step:.1,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsActiveOpacity:{type:N.Number,title:`Current`,min:0,max:1,defaultValue:1,step:.1,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsBlur:{type:N.Number,title:`Blur`,min:0,max:50,defaultValue:0,step:1,hidden:e=>!e.showProgressDots||e.showScrollbar}}}"
+   },
+   "summary": "",
+   "in_ssr": null
+  }
+ ],
+ "code_component_entries": [
+  1,
+  4,
+  8,
+  22,
+  23,
+  26,
+  27,
+  28,
+  29,
+  30,
+  34
+ ],
+ "scroll_samples": {
+  "mobile": {
+   "sticky_or_fixed": [
+    {
+     "name": "Music",
+     "cls": "framer-1rwrs4c",
+     "viewport_top": 620,
+     "wh": [
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Buy button stack",
+     "cls": "framer-5j5you",
+     "viewport_top": 620,
+     "wh": [
+      390,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 636,
+     "wh": [
+      246,
+      48
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-149jzij.framer-1hoq8tr",
+     "viewport_top": 636,
+     "wh": [
+      246,
+      48
+     ]
+    },
+    {
+     "name": "",
+     "cls": "framer-1bblg9p",
+     "viewport_top": 647,
+     "wh": [
+      147,
+      26
+     ]
+    },
+    {
+     "name": "₹ 5999",
+     "cls": "framer-z9wsth",
+     "viewport_top": 647,
+     "wh": [
+      91,
+      26
+     ]
+    },
+    {
+     "name": "",
+     "cls": "framer-tabn6s",
+     "viewport_top": 640,
+     "wh": [
+      94,
+      40
+     ]
+    },
+    {
+     "name": "₹ 5999",
+     "cls": "framer-1uyt5ek",
+     "viewport_top": 649,
+     "wh": [
+      74,
+      22
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 649,
+     "wh": [
+      74,
+      22
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-1cxecch",
+     "viewport_top": 10,
+     "wh": [
+      390,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 492,
+     "wh": [
+      343,
+      77
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 492,
+     "wh": [
+      343,
+      77
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 492,
+     "wh": [
+      446,
+      77
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 345,
+     "wh": [
+      343,
+      77
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 345,
+     "wh": [
+      343,
+      77
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 345,
+     "wh": [
+      446,
+      77
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 193,
+     "wh": [
+      343,
+      77
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 193,
+     "wh": [
+      343,
+      77
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 193,
+     "wh": [
+      446,
+      77
+     ]
+    },
+    {
+     "name": "Trans",
+     "cls": "framer-1ftr7wa",
+     "viewport_top": 10,
+     "wh": [
+      392,
+      850
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 59,
+     "wh": [
+      343,
+      77
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 59,
+     "wh": [
+      343,
+      77
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 59,
+     "wh": [
+      446,
+      77
+     ]
+    }
+   ],
+   "transform_changes": [
+    {
+     "name": "Add your music file",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1.00133, 0, 0, 1.00133, 0, 0)"
+      ],
+      [
+       422,
+       "matrix(1.09195, 0, 0, 1.09195, 0, 0)"
+      ],
+      [
+       844,
+       "matrix(1.03526, 0, 0, 1.03526, 0, 0)"
+      ],
+      [
+       1266,
+       "matrix(1.01916, 0, 0, 1.01916, 0, 0)"
+      ],
+      [
+       1688,
+       "matrix(1.10015, 0, 0, 1.10015, 0, 0)"
+      ],
+      [
+       2110,
+       "matrix(0.999916, 0, 0, 0.999916, 0, 0)"
+      ],
+      [
+       2532,
+       "matrix(1.09928, 0, 0, 1.09928, 0, 0)"
+      ],
+      [
+       2954,
+       "matrix(1.00345, 0, 0, 1.00345, 0, 0)"
+      ],
+      [
+       3376,
+       "matrix(1.09874, 0, 0, 1.09874, 0, 0)"
+      ],
+      [
+       3798,
+       "matrix(1.00411, 0, 0, 1.00411, 0, 0)"
+      ],
+      [
+       4220,
+       "matrix(1.09986, 0, 0, 1.09986, 0, 0)"
+      ],
+      [
+       4642,
+       "matrix(1.10009, 0, 0, 1.10009, 0, 0)"
+      ],
+      [
+       5064,
+       "matrix(1.0868, 0, 0, 1.0868, 0, 0)"
+      ],
+      [
+       5486,
+       "matrix(1.00486, 0, 0, 1.00486, 0, 0)"
+      ],
+      [
+       5908,
+       "matrix(1.09848, 0, 0, 1.09848, 0, 0)"
+      ],
+      [
+       6330,
+       "matrix(1.00053, 0, 0, 1.00053, 0, 0)"
+      ],
+      [
+       6752,
+       "matrix(1.10015, 0, 0, 1.10015, 0, 0)"
+      ],
+      [
+       7174,
+       "matrix(1.00001, 0, 0, 1.00001, 0, 0)"
+      ],
+      [
+       7596,
+       "matrix(1.09164, 0, 0, 1.09164, 0, 0)"
+      ],
+      [
+       8018,
+       "matrix(0.999891, 0, 0, 0.999891, 0, 0)"
+      ],
+      [
+       8440,
+       "matrix(1.09975, 0, 0, 1.09975, 0, 0)"
+      ],
+      [
+       8862,
+       "matrix(1.00934, 0, 0, 1.00934, 0, 0)"
+      ],
+      [
+       9284,
+       "matrix(1.00956, 0, 0, 1.00956, 0, 0)"
+      ],
+      [
+       9706,
+       "matrix(1.03949, 0, 0, 1.03949, 0, 0)"
+      ],
+      [
+       10128,
+       ""
+      ],
+      [
+       10550,
+       "matrix(1.10015, 0, 0, 1.10015, 0, 0)"
+      ],
+      [
+       10972,
+       "matrix(1.0019, 0, 0, 1.0019, 0, 0)"
+      ],
+      [
+       11394,
+       "matrix(1.09812, 0, 0, 1.09812, 0, 0)"
+      ],
+      [
+       11816,
+       "matrix(1.00398, 0, 0, 1.00398, 0, 0)"
+      ],
+      [
+       12238,
+       "matrix(1.06908, 0, 0, 1.06908, 0, 0)"
+      ],
+      [
+       12660,
+       "matrix(1.04628, 0, 0, 1.04628, 0, 0)"
+      ],
+      [
+       13082,
+       "matrix(1.00929, 0, 0, 1.00929, 0, 0)"
+      ],
+      [
+       13504,
+       "matrix(0.999849, 0, 0, 0.999849, 0, 0)"
+      ],
+      [
+       13926,
+       "matrix(1.10004, 0, 0, 1.10004, 0, 0)"
+      ],
+      [
+       14348,
+       "matrix(1.00053, 0, 0, 1.00053, 0, 0)"
+      ],
+      [
+       14365,
+       "matrix(1.09514, 0, 0, 1.09514, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Couple's names",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1, 0, 0, 1, -600, 0)"
+      ],
+      [
+       422,
+       "matrix(1, 0, 0, 1, -600, 211)"
+      ],
+      [
+       844,
+       "matrix(1, 0, 0, 1, -600, 422)"
+      ],
+      [
+       1266,
+       "matrix(1, 0, 0, 1, -600, 633)"
+      ],
+      [
+       1688,
+       "matrix(1, 0, 0, 1, -600, 844)"
+      ],
+      [
+       2110,
+       "matrix(1, 0, 0, 1, -600, 1055)"
+      ],
+      [
+       2532,
+       "matrix(1, 0, 0, 1, -600, 1266)"
+      ],
+      [
+       2954,
+       "matrix(1, 0, 0, 1, -600, 1477)"
+      ],
+      [
+       3376,
+       "matrix(1, 0, 0, 1, -600, 1688)"
+      ],
+      [
+       3798,
+       "matrix(1, 0, 0, 1, -600, 1899)"
+      ],
+      [
+       4220,
+       "matrix(1, 0, 0, 1, -600, 2110)"
+      ],
+      [
+       4642,
+       "matrix(1, 0, 0, 1, -600, 2321)"
+      ],
+      [
+       5064,
+       "matrix(1, 0, 0, 1, -600, 2532)"
+      ],
+      [
+       5486,
+       "matrix(1, 0, 0, 1, -600, 2743)"
+      ],
+      [
+       5908,
+       "matrix(1, 0, 0, 1, -600, 2954)"
+      ],
+      [
+       6330,
+       "matrix(1, 0, 0, 1, -600, 3165)"
+      ],
+      [
+       6752,
+       "matrix(1, 0, 0, 1, -600, 3376)"
+      ],
+      [
+       7174,
+       "matrix(1, 0, 0, 1, -600, 3587)"
+      ],
+      [
+       7596,
+       "matrix(1, 0, 0, 1, -600, 3798)"
+      ],
+      [
+       8018,
+       "matrix(1, 0, 0, 1, -600, 4009)"
+      ],
+      [
+       8440,
+       "matrix(1, 0, 0, 1, -600, 4220)"
+      ],
+      [
+       8862,
+       "matrix(1, 0, 0, 1, -600, 4431)"
+      ],
+      [
+       9284,
+       "matrix(1, 0, 0, 1, -600, 4642)"
+      ],
+      [
+       9706,
+       "matrix(1, 0, 0, 1, -600, 4853)"
+      ],
+      [
+       10128,
+       "matrix(1, 0, 0, 1, -600, 5064)"
+      ],
+      [
+       10550,
+       "matrix(1, 0, 0, 1, -600, 5275)"
+      ],
+      [
+       10972,
+       "matrix(1, 0, 0, 1, -600, 5486)"
+      ],
+      [
+       11394,
+       "matrix(1, 0, 0, 1, -600, 5697)"
+      ],
+      [
+       11816,
+       "matrix(1, 0, 0, 1, -600, 5908)"
+      ],
+      [
+       12238,
+       "matrix(1, 0, 0, 1, -600, 6119)"
+      ],
+      [
+       12660,
+       "matrix(1, 0, 0, 1, -600, 6330)"
+      ],
+      [
+       13082,
+       "matrix(1, 0, 0, 1, -600, 6541)"
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, -600, 6752)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, -600, 6963)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, -600, 7174)"
+      ],
+      [
+       14365,
+       "matrix(1, 0, 0, 1, -600, 7182.5)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Location",
+     "cls": "framer-cdvsoc",
+     "js_refs": [
+      14
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       422,
+       ""
+      ],
+      [
+       844,
+       ""
+      ],
+      [
+       1266,
+       ""
+      ],
+      [
+       1688,
+       ""
+      ],
+      [
+       2110,
+       ""
+      ],
+      [
+       2532,
+       ""
+      ],
+      [
+       2954,
+       ""
+      ],
+      [
+       3376,
+       ""
+      ],
+      [
+       3798,
+       ""
+      ],
+      [
+       4220,
+       ""
+      ],
+      [
+       4642,
+       ""
+      ],
+      [
+       5064,
+       ""
+      ],
+      [
+       5486,
+       ""
+      ],
+      [
+       5908,
+       ""
+      ],
+      [
+       6330,
+       ""
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       "matrix(1, 0, 0, 1, 0, 155.009)"
+      ],
+      [
+       7596,
+       "matrix(1, 0, 0, 1, 0, 414.587)"
+      ],
+      [
+       8018,
+       "matrix(1, 0, 0, 1, 0, 674.165)"
+      ],
+      [
+       8440,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       8862,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       9284,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       9706,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       10128,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       10550,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       10972,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       11394,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       11816,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       12238,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       12660,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       13082,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       14365,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-f94iam",
+     "js_refs": [
+      3
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.899863, 0.524574, -0.524574, -0.899863, 0, 0)"
+      ],
+      [
+       422,
+       "matrix(-0.928874, 0.473285, -0.473285, -0.928874, 0, 0)"
+      ],
+      [
+       844,
+       "matrix(0.0608083, -1.07418, 1.07418, 0.0608083, 0, 0)"
+      ],
+      [
+       1266,
+       "matrix(0.845233, 0.551421, -0.551421, 0.845233, 0, 0)"
+      ],
+      [
+       1688,
+       "matrix(0.773866, -0.764202, 0.764202, 0.773866, 0, 0)"
+      ],
+      [
+       2110,
+       "matrix(0.0642975, 1.02198, -1.02198, 0.0642975, 0, 0)"
+      ],
+      [
+       2532,
+       "matrix(-0.751301, -0.751301, 0.751301, -0.751301, 0, 0)"
+      ],
+      [
+       2954,
+       "matrix(-1.04829, 0.0461357, -0.0461357, -1.04829, 0, 0)"
+      ],
+      [
+       3376,
+       "matrix(-0.897606, -0.561758, 0.561758, -0.897606, 0, 0)"
+      ],
+      [
+       3798,
+       "matrix(-1.04947, -0.0527967, 0.0527967, -1.04947, 0, 0)"
+      ],
+      [
+       4220,
+       "matrix(-0.374826, -1.00145, 1.00145, -0.374826, 0, 0)"
+      ],
+      [
+       4642,
+       "matrix(0.094563, -1.07224, 1.07224, 0.094563, 0, 0)"
+      ],
+      [
+       5064,
+       "matrix(-0.6953, 0.768964, -0.768964, -0.6953, 0, 0)"
+      ],
+      [
+       5486,
+       "matrix(-1.04046, -0.158097, 0.158097, -1.04046, 0, 0)"
+      ],
+      [
+       5908,
+       "matrix(-0.942239, -0.480095, 0.480095, -0.942239, 0, 0)"
+      ],
+      [
+       6330,
+       "matrix(-0.650163, 0.806331, -0.806331, -0.650163, 0, 0)"
+      ],
+      [
+       6752,
+       "matrix(0.697551, -0.832488, 0.832488, 0.697551, 0, 0)"
+      ],
+      [
+       7174,
+       "matrix(-0.154342, 1.01574, -1.01574, -0.154342, 0, 0)"
+      ],
+      [
+       7596,
+       "matrix(-0.916335, 0.496288, -0.496288, -0.916335, 0, 0)"
+      ],
+      [
+       8018,
+       "matrix(0.16628, 1.00879, -1.00879, 0.16628, 0, 0)"
+      ],
+      [
+       8440,
+       "matrix(-0.478694, -0.954265, 0.954265, -0.478694, 0, 0)"
+      ],
+      [
+       8862,
+       "matrix(-0.890644, -0.573102, 0.573102, -0.890644, 0, 0)"
+      ],
+      [
+       9284,
+       "matrix(0.935355, 0.370333, -0.370333, 0.935355, 0, 0)"
+      ],
+      [
+       9706,
+       "matrix(0.175258, -1.06325, 1.06325, 0.175258, 0, 0)"
+      ],
+      [
+       10128,
+       ""
+      ],
+      [
+       10550,
+       "matrix(0.491445, -0.964515, 0.964515, 0.491445, 0, 0)"
+      ],
+      [
+       10972,
+       "matrix(-0.978039, 0.366063, -0.366063, -0.978039, 0, 0)"
+      ],
+      [
+       11394,
+       "matrix(-0.986464, -0.3763, 0.3763, -0.986464, 0, 0)"
+      ],
+      [
+       11816,
+       "matrix(-1.04998, -0.032997, 0.032997, -1.04998, 0, 0)"
+      ],
+      [
+       12238,
+       "matrix(-0.0644231, 1.02398, -1.02398, -0.0644231, 0, 0)"
+      ],
+      [
+       12660,
+       "matrix(0.333738, -1.02714, 1.02714, 0.333738, 0, 0)"
+      ],
+      [
+       13082,
+       "matrix(0.939748, 0.358479, -0.358479, 0.939748, 0, 0)"
+      ],
+      [
+       13504,
+       "matrix(0.67024, 0.760238, -0.760238, 0.67024, 0, 0)"
+      ],
+      [
+       13926,
+       "matrix(-0.047235, -1.07326, 1.07326, -0.047235, 0, 0)"
+      ],
+      [
+       14348,
+       "matrix(-0.650163, 0.806331, -0.806331, -0.650163, 0, 0)"
+      ],
+      [
+       14365,
+       "matrix(-1.03571, 0.157376, -0.157376, -1.03571, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-hn9s37",
+     "js_refs": [
+      15
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       422,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       844,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       1266,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       1688,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2110,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2532,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2954,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       3376,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       3798,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       4220,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       4642,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       5064,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       5486,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       5908,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       6330,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       6752,
+       "matrix(0.649871, 0.00932336, -0.00932336, 0.649871, 385.068, -262.546)"
+      ],
+      [
+       7174,
+       "matrix(0.858573, 0.00549311, -0.00549311, 0.858573, 155.55, -106.057)"
+      ],
+      [
+       7596,
+       "matrix(0.999996, 0.00297811, -0.00297811, 0.999996, 0, 0)"
+      ],
+      [
+       8018,
+       "matrix(0.999966, 0.00822827, -0.00822827, 0.999966, 0, 0)"
+      ],
+      [
+       8440,
+       ""
+      ],
+      [
+       8862,
+       ""
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       ""
+      ],
+      [
+       10128,
+       ""
+      ],
+      [
+       10550,
+       ""
+      ],
+      [
+       10972,
+       ""
+      ],
+      [
+       11394,
+       ""
+      ],
+      [
+       11816,
+       ""
+      ],
+      [
+       12238,
+       ""
+      ],
+      [
+       12660,
+       ""
+      ],
+      [
+       13082,
+       ""
+      ],
+      [
+       13504,
+       ""
+      ],
+      [
+       13926,
+       ""
+      ],
+      [
+       14348,
+       ""
+      ],
+      [
+       14365,
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "CTA - RSVP",
+     "cls": "framer-1lwlusx",
+     "js_refs": [
+      17
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       422,
+       ""
+      ],
+      [
+       844,
+       ""
+      ],
+      [
+       1266,
+       ""
+      ],
+      [
+       1688,
+       ""
+      ],
+      [
+       2110,
+       ""
+      ],
+      [
+       2532,
+       ""
+      ],
+      [
+       2954,
+       ""
+      ],
+      [
+       3376,
+       ""
+      ],
+      [
+       3798,
+       ""
+      ],
+      [
+       4220,
+       ""
+      ],
+      [
+       4642,
+       ""
+      ],
+      [
+       5064,
+       ""
+      ],
+      [
+       5486,
+       ""
+      ],
+      [
+       5908,
+       ""
+      ],
+      [
+       6330,
+       ""
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       ""
+      ],
+      [
+       7596,
+       ""
+      ],
+      [
+       8018,
+       ""
+      ],
+      [
+       8440,
+       ""
+      ],
+      [
+       8862,
+       ""
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       ""
+      ],
+      [
+       10128,
+       "matrix(1, 0, 0, 1, 0, 468.777)"
+      ],
+      [
+       10550,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       10972,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       11394,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       11816,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       12238,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       12660,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       13082,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       14365,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-tg6s7x",
+     "js_refs": [
+      5
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.899863, 0.524574, -0.524574, -0.899863, 0, 0)"
+      ],
+      [
+       422,
+       "matrix(-0.928874, 0.473285, -0.473285, -0.928874, 0, 0)"
+      ],
+      [
+       844,
+       "matrix(0.0608083, -1.07418, 1.07418, 0.0608083, 0, 0)"
+      ],
+      [
+       1266,
+       "matrix(0.848597, 0.546045, -0.546045, 0.848597, 0, 0)"
+      ],
+      [
+       1688,
+       "matrix(0.768979, -0.768979, 0.768979, 0.768979, 0, 0)"
+      ],
+      [
+       2110,
+       "matrix(0.0642975, 1.02198, -1.02198, 0.0642975, 0, 0)"
+      ],
+      [
+       2532,
+       "matrix(-0.751301, -0.751301, 0.751301, -0.751301, 0, 0)"
+      ],
+      [
+       2954,
+       "matrix(-1.04829, 0.0461357, -0.0461357, -1.04829, 0, 0)"
+      ],
+      [
+       3376,
+       "matrix(-0.901033, -0.556055, 0.556055, -0.901033, 0, 0)"
+      ],
+      [
+       3798,
+       "matrix(-1.04922, -0.0593953, 0.0593953, -1.04922, 0, 0)"
+      ],
+      [
+       4220,
+       "matrix(-0.374826, -1.00145, 1.00145, -0.374826, 0, 0)"
+      ],
+      [
+       4642,
+       "matrix(0.094563, -1.07224, 1.07224, 0.094563, 0, 0)"
+      ],
+      [
+       5064,
+       "matrix(-0.565081, 0.866171, -0.866171, -0.565081, 0, 0)"
+      ],
+      [
+       5486,
+       "matrix(-0.948019, -0.468128, 0.468128, -0.948019, 0, 0)"
+      ],
+      [
+       5908,
+       "matrix(-1.03859, -0.171192, 0.171192, -1.03859, 0, 0)"
+      ],
+      [
+       6330,
+       "matrix(-0.868025, 0.574098, -0.574098, -0.868025, 0, 0)"
+      ],
+      [
+       6752,
+       "matrix(0.391583, -1.00748, 1.00748, 0.391583, 0, 0)"
+      ],
+      [
+       7174,
+       "matrix(-0.497652, 0.905225, -0.905225, -0.497652, 0, 0)"
+      ],
+      [
+       7596,
+       "matrix(-0.813139, 0.647263, -0.647263, -0.813139, 0, 0)"
+      ],
+      [
+       8018,
+       "matrix(-0.038655, 1.02487, -1.02487, -0.038655, 0, 0)"
+      ],
+      [
+       8440,
+       "matrix(-0.732459, -0.770234, 0.770234, -0.732459, 0, 0)"
+      ],
+      [
+       8862,
+       "matrix(-0.537164, -0.921461, 0.921461, -0.537164, 0, 0)"
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       "matrix(-0.565578, -0.903709, 0.903709, -0.565578, 0, 0)"
+      ],
+      [
+       10128,
+       "matrix(-0.883539, -0.584358, 0.584358, -0.883539, 0, 0)"
+      ],
+      [
+       10550,
+       "matrix(0.16628, 1.00879, -1.00879, 0.16628, 0, 0)"
+      ],
+      [
+       10972,
+       "matrix(1.08155, -0.185261, 0.185261, 1.08155, 0, 0)"
+      ],
+      [
+       11394,
+       "matrix(0.990158, 0.156826, -0.156826, 0.990158, 0, 0)"
+      ],
+      [
+       11816,
+       "matrix(0.924901, -0.578841, 0.578841, 0.924901, 0, 0)"
+      ],
+      [
+       12238,
+       "matrix(-0.451191, 0.928366, -0.928366, -0.451191, 0, 0)"
+      ],
+      [
+       12660,
+       "matrix(-0.791891, -0.707038, 0.707038, -0.791891, 0, 0)"
+      ],
+      [
+       13082,
+       "matrix(-1.03759, -0.177731, 0.177731, -1.03759, 0, 0)"
+      ],
+      [
+       13504,
+       "matrix(0.723688, -0.81054, 0.81054, 0.723688, 0, 0)"
+      ],
+      [
+       13926,
+       "matrix(-0.038655, 1.02487, -1.02487, -0.038655, 0, 0)"
+      ],
+      [
+       14348,
+       "matrix(-0.662833, -0.832698, 0.832698, -0.662833, 0, 0)"
+      ],
+      [
+       14365,
+       "matrix(-1.04133, -0.151543, 0.151543, -1.04133, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-dunpwg",
+     "js_refs": [
+      18
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       422,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       844,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       1266,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       1688,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       2110,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       2532,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       2954,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       3376,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       3798,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       4220,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       4642,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       5064,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       5486,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       5908,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       6330,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       6752,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       7174,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       7596,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       8018,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       8440,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       8862,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       9284,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       9706,
+       "matrix(0.662833, 0.00867329, -0.00867329, 0.662833, -159.178, -252.833)"
+      ],
+      [
+       10128,
+       "matrix(0.901916, 0.010957, -0.010957, 0.901916, -422.181, -73.5127)"
+      ],
+      [
+       10550,
+       "matrix(0.999999, 0.00144516, -0.00144516, 0.999999, -530, 0)"
+      ],
+      [
+       10972,
+       "matrix(0.999849, 0.0173927, -0.0173927, 0.999849, -530, 0)"
+      ],
+      [
+       11394,
+       "matrix(1, 5.176e-05, -5.176e-05, 1, -530, 0)"
+      ],
+      [
+       11816,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       12238,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       12660,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       13082,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       14365,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Instagram",
+     "cls": "framer-5l288c",
+     "js_refs": [
+      20
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       422,
+       ""
+      ],
+      [
+       844,
+       ""
+      ],
+      [
+       1266,
+       ""
+      ],
+      [
+       1688,
+       ""
+      ],
+      [
+       2110,
+       ""
+      ],
+      [
+       2532,
+       ""
+      ],
+      [
+       2954,
+       ""
+      ],
+      [
+       3376,
+       ""
+      ],
+      [
+       3798,
+       ""
+      ],
+      [
+       4220,
+       ""
+      ],
+      [
+       4642,
+       ""
+      ],
+      [
+       5064,
+       ""
+      ],
+      [
+       5486,
+       ""
+      ],
+      [
+       5908,
+       ""
+      ],
+      [
+       6330,
+       ""
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       ""
+      ],
+      [
+       7596,
+       ""
+      ],
+      [
+       8018,
+       ""
+      ],
+      [
+       8440,
+       ""
+      ],
+      [
+       8862,
+       ""
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       ""
+      ],
+      [
+       10128,
+       ""
+      ],
+      [
+       10550,
+       ""
+      ],
+      [
+       10972,
+       ""
+      ],
+      [
+       11394,
+       ""
+      ],
+      [
+       11816,
+       ""
+      ],
+      [
+       12238,
+       ""
+      ],
+      [
+       12660,
+       ""
+      ],
+      [
+       13082,
+       ""
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, 0, 700.741)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, 0, 1100)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, 0, 1100)"
+      ],
+      [
+       14365,
+       "matrix(1, 0, 0, 1, 0, 1100)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-1pqcfj1",
+     "js_refs": [
+      2
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.899863, 0.524574, -0.524574, -0.899863, 0, 0)"
+      ],
+      [
+       422,
+       "matrix(-0.928874, 0.473285, -0.473285, -0.928874, 0, 0)"
+      ],
+      [
+       844,
+       "matrix(0.0608083, -1.07418, 1.07418, 0.0608083, 0, 0)"
+      ],
+      [
+       1266,
+       "matrix(0.848597, 0.546045, -0.546045, 0.848597, 0, 0)"
+      ],
+      [
+       1688,
+       "matrix(0.768979, -0.768979, 0.768979, 0.768979, 0, 0)"
+      ],
+      [
+       2110,
+       "matrix(0.0642975, 1.02198, -1.02198, 0.0642975, 0, 0)"
+      ],
+      [
+       2532,
+       "matrix(-0.751301, -0.751301, 0.751301, -0.751301, 0, 0)"
+      ],
+      [
+       2954,
+       "matrix(-1.04829, 0.0461357, -0.0461357, -1.04829, 0, 0)"
+      ],
+      [
+       3376,
+       "matrix(-0.901033, -0.556055, 0.556055, -0.901033, 0, 0)"
+      ],
+      [
+       3798,
+       "matrix(-1.04922, -0.0593953, 0.0593953, -1.04922, 0, 0)"
+      ],
+      [
+       4220,
+       "matrix(-0.381076, -0.998985, 0.998985, -0.381076, 0, 0)"
+      ],
+      [
+       4642,
+       "matrix(0.094563, -1.07224, 1.07224, 0.094563, 0, 0)"
+      ],
+      [
+       5064,
+       "matrix(-0.559574, 0.869621, -0.869621, -0.559574, 0, 0)"
+      ],
+      [
+       5486,
+       "matrix(-0.945148, -0.47412, 0.47412, -0.945148, 0, 0)"
+      ],
+      [
+       5908,
+       "matrix(-1.03859, -0.171192, 0.171192, -1.03859, 0, 0)"
+      ],
+      [
+       6330,
+       "matrix(-0.868025, 0.574098, -0.574098, -0.868025, 0, 0)"
+      ],
+      [
+       6752,
+       "matrix(0.391583, -1.00748, 1.00748, 0.391583, 0, 0)"
+      ],
+      [
+       7174,
+       "matrix(-0.497652, 0.905225, -0.905225, -0.497652, 0, 0)"
+      ],
+      [
+       7596,
+       "matrix(-0.813139, 0.647263, -0.647263, -0.813139, 0, 0)"
+      ],
+      [
+       8018,
+       "matrix(-0.038655, 1.02487, -1.02487, -0.038655, 0, 0)"
+      ],
+      [
+       8440,
+       "matrix(-0.732459, -0.770234, 0.770234, -0.732459, 0, 0)"
+      ],
+      [
+       8862,
+       "matrix(-0.531414, -0.924904, 0.924904, -0.531414, 0, 0)"
+      ],
+      [
+       9284,
+       "matrix(1.00008, 0.00628377, -0.00628377, 1.00008, 0, 0)"
+      ],
+      [
+       9706,
+       "matrix(-0.631333, -0.857572, 0.857572, -0.631333, 0, 0)"
+      ],
+      [
+       10128,
+       "matrix(-0.80485, -0.691791, 0.691791, -0.80485, 0, 0)"
+      ],
+      [
+       10550,
+       "matrix(0.260095, 0.987212, -0.987212, 0.260095, 0, 0)"
+      ],
+      [
+       10972,
+       "matrix(1.05787, -0.28583, 0.28583, 1.05787, 0, 0)"
+      ],
+      [
+       11394,
+       "matrix(0.970966, 0.255815, -0.255815, 0.970966, 0, 0)"
+      ],
+      [
+       11816,
+       "matrix(0.811882, -0.724887, 0.724887, 0.811882, 0, 0)"
+      ],
+      [
+       12238,
+       "matrix(-0.548496, 0.876414, -0.876414, -0.548496, 0, 0)"
+      ],
+      [
+       12660,
+       "matrix(-0.865156, -0.612112, 0.612112, -0.865156, 0, 0)"
+      ],
+      [
+       13082,
+       "matrix(-1.02242, -0.255675, 0.255675, -1.02242, 0, 0)"
+      ],
+      [
+       13504,
+       "matrix(0.718515, -0.814996, 0.814996, 0.718515, 0, 0)"
+      ],
+      [
+       13926,
+       "matrix(-0.038655, 1.02487, -1.02487, -0.038655, 0, 0)"
+      ],
+      [
+       14348,
+       "matrix(-0.667989, -0.82844, 0.82844, -0.667989, 0, 0)"
+      ],
+      [
+       14365,
+       "matrix(-1.04046, -0.158097, 0.158097, -1.04046, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-105zv3a",
+     "js_refs": [
+      21
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       422,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       844,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       1266,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       1688,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       2110,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       2532,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       2954,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       3376,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       3798,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       4220,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       4642,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       5064,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       5486,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       5908,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       6330,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       6752,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       7174,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       7596,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       8018,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       8440,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       8862,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       9284,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       9706,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       10128,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       10550,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       10972,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       11394,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       11816,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       12238,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       12660,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       13082,
+       "matrix(0.673743, 7.31479e-07, -7.31479e-07, 0.673743, -178.617, -244.693)"
+      ],
+      [
+       13504,
+       "matrix(0.909497, 0.000538618, -0.000538618, 0.909497, -437.947, -67.8771)"
+      ],
+      [
+       13926,
+       "matrix(0.999885, 0.0151566, -0.0151566, 0.999885, -537.5, 0)"
+      ],
+      [
+       14348,
+       "matrix(0.99999, 0.00457617, -0.00457617, 0.99999, -537.5, 0)"
+      ],
+      [
+       14365,
+       "matrix(0.999968, 0.00797984, -0.00797984, 0.999968, -537.5, 0)"
+      ]
+     ]
+    }
+   ],
+   "opacity_changes": []
+  },
+  "tablet": {
+   "sticky_or_fixed": [
+    {
+     "name": "Music",
+     "cls": "framer-1rwrs4c",
+     "viewport_top": 10,
+     "wh": [
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Buy button stack",
+     "cls": "framer-5j5you",
+     "viewport_top": 650,
+     "wh": [
+      1024,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 679,
+     "wh": [
+      246,
+      48
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-149jzij.framer-1hoq8tr",
+     "viewport_top": 679,
+     "wh": [
+      246,
+      48
+     ]
+    },
+    {
+     "name": "",
+     "cls": "framer-1bblg9p",
+     "viewport_top": 690,
+     "wh": [
+      147,
+      26
+     ]
+    },
+    {
+     "name": "₹ 5999",
+     "cls": "framer-z9wsth",
+     "viewport_top": 690,
+     "wh": [
+      91,
+      26
+     ]
+    },
+    {
+     "name": "",
+     "cls": "framer-tabn6s",
+     "viewport_top": 683,
+     "wh": [
+      94,
+      40
+     ]
+    },
+    {
+     "name": "₹ 5999",
+     "cls": "framer-1uyt5ek",
+     "viewport_top": 692,
+     "wh": [
+      74,
+      22
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 692,
+     "wh": [
+      74,
+      22
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-1cxecch",
+     "viewport_top": 50,
+     "wh": [
+      1024,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 252,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 252,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 252,
+     "wh": [
+      510,
+      88
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-ocng78",
+     "viewport_top": 200,
+     "wh": [
+      1024,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 505,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 505,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 505,
+     "wh": [
+      510,
+      88
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-1ck677v",
+     "viewport_top": 100,
+     "wh": [
+      1024,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 191,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 191,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 191,
+     "wh": [
+      510,
+      88
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-1p6e07",
+     "viewport_top": 160,
+     "wh": [
+      1024,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 569,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 569,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 569,
+     "wh": [
+      510,
+      88
+     ]
+    }
+   ],
+   "transform_changes": [
+    {
+     "name": "Add your music file",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1.00026, 0, 0, 1.00026, 0, 0)"
+      ],
+      [
+       683,
+       "matrix(1.1001, 0, 0, 1.1001, 0, 0)"
+      ],
+      [
+       1366,
+       "matrix(1.00019, 0, 0, 1.00019, 0, 0)"
+      ],
+      [
+       2049,
+       "matrix(1.10003, 0, 0, 1.10003, 0, 0)"
+      ],
+      [
+       2732,
+       "matrix(1.00148, 0, 0, 1.00148, 0, 0)"
+      ],
+      [
+       3415,
+       "matrix(1.08904, 0, 0, 1.08904, 0, 0)"
+      ],
+      [
+       4098,
+       "matrix(1.03214, 0, 0, 1.03214, 0, 0)"
+      ],
+      [
+       4781,
+       "matrix(1.01728, 0, 0, 1.01728, 0, 0)"
+      ],
+      [
+       5464,
+       "matrix(1.07832, 0, 0, 1.07832, 0, 0)"
+      ],
+      [
+       6147,
+       "matrix(1.001, 0, 0, 1.001, 0, 0)"
+      ],
+      [
+       6830,
+       "matrix(1.1002, 0, 0, 1.1002, 0, 0)"
+      ],
+      [
+       7513,
+       "matrix(0.999511, 0, 0, 0.999511, 0, 0)"
+      ],
+      [
+       8196,
+       "matrix(1.10062, 0, 0, 1.10062, 0, 0)"
+      ],
+      [
+       8879,
+       "matrix(1.03877, 0, 0, 1.03877, 0, 0)"
+      ],
+      [
+       9562,
+       "matrix(1.09796, 0, 0, 1.09796, 0, 0)"
+      ],
+      [
+       10245,
+       "matrix(1.00015, 0, 0, 1.00015, 0, 0)"
+      ],
+      [
+       10928,
+       "matrix(1.09553, 0, 0, 1.09553, 0, 0)"
+      ],
+      [
+       11611,
+       "matrix(1.01335, 0, 0, 1.01335, 0, 0)"
+      ],
+      [
+       12294,
+       "matrix(1.0828, 0, 0, 1.0828, 0, 0)"
+      ],
+      [
+       12977,
+       "matrix(1.0001, 0, 0, 1.0001, 0, 0)"
+      ],
+      [
+       13459,
+       "matrix(1.10062, 0, 0, 1.10062, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Couple's names",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1, 0, 0, 1, -600, 0)"
+      ],
+      [
+       683,
+       "matrix(1, 0, 0, 1, -600, 341.5)"
+      ],
+      [
+       1366,
+       "matrix(1, 0, 0, 1, -600, 683)"
+      ],
+      [
+       2049,
+       "matrix(1, 0, 0, 1, -600, 1024.5)"
+      ],
+      [
+       2732,
+       "matrix(1, 0, 0, 1, -600, 1366)"
+      ],
+      [
+       3415,
+       "matrix(1, 0, 0, 1, -600, 1707.5)"
+      ],
+      [
+       4098,
+       "matrix(1, 0, 0, 1, -600, 2049)"
+      ],
+      [
+       4781,
+       "matrix(1, 0, 0, 1, -600, 2390.5)"
+      ],
+      [
+       5464,
+       "matrix(1, 0, 0, 1, -600, 2732)"
+      ],
+      [
+       6147,
+       "matrix(1, 0, 0, 1, -600, 3073.5)"
+      ],
+      [
+       6830,
+       "matrix(1, 0, 0, 1, -600, 3415)"
+      ],
+      [
+       7513,
+       "matrix(1, 0, 0, 1, -600, 3756.5)"
+      ],
+      [
+       8196,
+       "matrix(1, 0, 0, 1, -600, 4098)"
+      ],
+      [
+       8879,
+       "matrix(1, 0, 0, 1, -600, 4439.5)"
+      ],
+      [
+       9562,
+       "matrix(1, 0, 0, 1, -600, 4781)"
+      ],
+      [
+       10245,
+       "matrix(1, 0, 0, 1, -600, 5122.5)"
+      ],
+      [
+       10928,
+       "matrix(1, 0, 0, 1, -600, 5464)"
+      ],
+      [
+       11611,
+       "matrix(1, 0, 0, 1, -600, 5805.5)"
+      ],
+      [
+       12294,
+       "matrix(1, 0, 0, 1, -600, 6147)"
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, -600, 6488.5)"
+      ],
+      [
+       13459,
+       "matrix(1, 0, 0, 1, -600, 6729.5)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Location",
+     "cls": "framer-cdvsoc",
+     "js_refs": [
+      14
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       683,
+       ""
+      ],
+      [
+       1366,
+       ""
+      ],
+      [
+       2049,
+       ""
+      ],
+      [
+       2732,
+       ""
+      ],
+      [
+       3415,
+       ""
+      ],
+      [
+       4098,
+       ""
+      ],
+      [
+       4781,
+       ""
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       "matrix(1, 0, 0, 1, 0, 9.856)"
+      ],
+      [
+       6830,
+       "matrix(1, 0, 0, 1, 0, 430.584)"
+      ],
+      [
+       7513,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       8196,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       8879,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       9562,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       10245,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       10928,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       11611,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       12294,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       13459,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-f94iam",
+     "js_refs": [
+      3
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.998024, 0.310468, -0.310468, -0.998024, 0, 0)"
+      ],
+      [
+       683,
+       "matrix(-0.950851, -0.462119, 0.462119, -0.950851, 0, 0)"
+      ],
+      [
+       1366,
+       "matrix(-0.989528, 0.335322, -0.335322, -0.989528, 0, 0)"
+      ],
+      [
+       2049,
+       "matrix(-0.967044, -0.425711, 0.425711, -0.967044, 0, 0)"
+      ],
+      [
+       2732,
+       "matrix(-1.05007, -0.0263967, 0.0263967, -1.05007, 0, 0)"
+      ],
+      [
+       3415,
+       "matrix(-0.645021, 0.810322, -0.810322, -0.645021, 0, 0)"
+      ],
+      [
+       4098,
+       "matrix(0.0675626, -1.07388, 1.07388, 0.0675626, 0, 0)"
+      ],
+      [
+       4781,
+       "matrix(0.877319, 0.496768, -0.496768, 0.877319, 0, 0)"
+      ],
+      [
+       5464,
+       "matrix(0.901931, -0.612952, 0.612952, 0.901931, 0, 0)"
+      ],
+      [
+       6147,
+       "matrix(0.996543, 0.100522, -0.100522, 0.996543, 0, 0)"
+      ],
+      [
+       6830,
+       "matrix(0.98287, -0.47768, 0.47768, 0.98287, 0, 0)"
+      ],
+      [
+       7513,
+       "matrix(0.21033, 0.999816, -0.999816, 0.21033, 0, 0)"
+      ],
+      [
+       8196,
+       "matrix(-0.542893, -0.917981, 0.917981, -0.542893, 0, 0)"
+      ],
+      [
+       8879,
+       "matrix(0.241898, -1.05112, 1.05112, 0.241898, 0, 0)"
+      ],
+      [
+       9562,
+       "matrix(-1.04064, 0.124826, -0.124826, -1.04064, 0, 0)"
+      ],
+      [
+       10245,
+       "matrix(-0.98275, 0.353812, -0.353812, -0.98275, 0, 0)"
+      ],
+      [
+       10928,
+       "matrix(-0.949423, 0.432277, -0.432277, -0.949423, 0, 0)"
+      ],
+      [
+       11611,
+       "matrix(-0.559941, -0.90733, 0.90733, -0.559941, 0, 0)"
+      ],
+      [
+       12294,
+       "matrix(-0.397653, 0.951552, -0.951552, -0.397653, 0, 0)"
+      ],
+      [
+       12977,
+       "matrix(-0.978039, 0.366063, -0.366063, -0.978039, 0, 0)"
+      ],
+      [
+       13459,
+       "matrix(-0.490556, -0.947997, 0.947997, -0.490556, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-hn9s37",
+     "js_refs": [
+      15
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       683,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       1366,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2049,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2732,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       3415,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       4098,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       4781,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       5464,
+       "matrix(0.609294, 0.0099155, -0.0099155, 0.609294, 429.688, -292.969)"
+      ],
+      [
+       6147,
+       "matrix(0.822809, 0.00238055, -0.00238055, 0.822809, 194.906, -132.891)"
+      ],
+      [
+       6830,
+       "matrix(0.999937, 0.0112027, -0.0112027, 0.999937, 0, 0)"
+      ],
+      [
+       7513,
+       "matrix(0.999942, 0.0107272, -0.0107272, 0.999942, 0, 0)"
+      ],
+      [
+       8196,
+       ""
+      ],
+      [
+       8879,
+       ""
+      ],
+      [
+       9562,
+       ""
+      ],
+      [
+       10245,
+       ""
+      ],
+      [
+       10928,
+       ""
+      ],
+      [
+       11611,
+       ""
+      ],
+      [
+       12294,
+       ""
+      ],
+      [
+       12977,
+       ""
+      ],
+      [
+       13459,
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "CTA - RSVP",
+     "cls": "framer-1lwlusx",
+     "js_refs": [
+      17
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       683,
+       ""
+      ],
+      [
+       1366,
+       ""
+      ],
+      [
+       2049,
+       ""
+      ],
+      [
+       2732,
+       ""
+      ],
+      [
+       3415,
+       ""
+      ],
+      [
+       4098,
+       ""
+      ],
+      [
+       4781,
+       ""
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       ""
+      ],
+      [
+       6830,
+       ""
+      ],
+      [
+       7513,
+       ""
+      ],
+      [
+       8196,
+       ""
+      ],
+      [
+       8879,
+       ""
+      ],
+      [
+       9562,
+       ""
+      ],
+      [
+       10245,
+       "matrix(1, 0, 0, 1, 0, 395.473)"
+      ],
+      [
+       10928,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       11611,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       12294,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       13459,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-tg6s7x",
+     "js_refs": [
+      5
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.998024, 0.310468, -0.310468, -0.998024, 0, 0)"
+      ],
+      [
+       683,
+       "matrix(-0.950851, -0.462119, 0.462119, -0.950851, 0, 0)"
+      ],
+      [
+       1366,
+       "matrix(-0.991711, 0.329129, -0.329129, -0.991711, 0, 0)"
+      ],
+      [
+       2049,
+       "matrix(-0.969608, -0.419587, 0.419587, -0.969608, 0, 0)"
+      ],
+      [
+       2732,
+       "matrix(-1.05007, -0.0263967, 0.0263967, -1.05007, 0, 0)"
+      ],
+      [
+       3415,
+       "matrix(-0.645021, 0.810322, -0.810322, -0.645021, 0, 0)"
+      ],
+      [
+       4098,
+       "matrix(0.0675626, -1.07388, 1.07388, 0.0675626, 0, 0)"
+      ],
+      [
+       4781,
+       "matrix(0.877319, 0.496768, -0.496768, 0.877319, 0, 0)"
+      ],
+      [
+       5464,
+       "matrix(0.901931, -0.612952, 0.612952, 0.901931, 0, 0)"
+      ],
+      [
+       6147,
+       "matrix(0.996543, 0.100522, -0.100522, 0.996543, 0, 0)"
+      ],
+      [
+       6830,
+       "matrix(0.98287, -0.47768, 0.47768, 0.98287, 0, 0)"
+      ],
+      [
+       7513,
+       "matrix(0.21033, 0.999816, -0.999816, 0.21033, 0, 0)"
+      ],
+      [
+       8196,
+       "matrix(-0.542893, -0.917981, 0.917981, -0.542893, 0, 0)"
+      ],
+      [
+       8879,
+       "matrix(0.241898, -1.05112, 1.05112, 0.241898, 0, 0)"
+      ],
+      [
+       9562,
+       "matrix(-1.04064, 0.124826, -0.124826, -1.04064, 0, 0)"
+      ],
+      [
+       10245,
+       "matrix(-0.98275, 0.353812, -0.353812, -0.98275, 0, 0)"
+      ],
+      [
+       10928,
+       "matrix(-0.949423, 0.432277, -0.432277, -0.949423, 0, 0)"
+      ],
+      [
+       11611,
+       "matrix(-0.559941, -0.90733, 0.90733, -0.559941, 0, 0)"
+      ],
+      [
+       12294,
+       "matrix(-0.397653, 0.951552, -0.951552, -0.397653, 0, 0)"
+      ],
+      [
+       12977,
+       "matrix(-0.978039, 0.366063, -0.366063, -0.978039, 0, 0)"
+      ],
+      [
+       13459,
+       "matrix(-0.490556, -0.947997, 0.947997, -0.490556, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-dunpwg",
+     "js_refs": [
+      18
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       683,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       1366,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       2049,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       2732,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       3415,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       4098,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       4781,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       5464,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       6147,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       6830,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       7513,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       8196,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       8879,
+       "matrix(0.641801, 0.00321096, -0.00321096, 0.641801, -618.49, -268.643)"
+      ],
+      [
+       9562,
+       "matrix(0.844321, 0.00366711, -0.00366711, 0.844321, -841.262, -116.753)"
+      ],
+      [
+       10245,
+       "matrix(0.999891, 0.0147461, -0.0147461, 0.999891, -1012.5, 0)"
+      ],
+      [
+       10928,
+       "matrix(0.999981, 0.00619155, -0.00619155, 0.999981, -1012.5, 0)"
+      ],
+      [
+       11611,
+       "matrix(1, 0, 0, 1, -1012.5, 0)"
+      ],
+      [
+       12294,
+       "matrix(1, 0, 0, 1, -1012.5, 0)"
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, -1012.5, 0)"
+      ],
+      [
+       13459,
+       "matrix(1, 0, 0, 1, -1012.5, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Instagram",
+     "cls": "framer-5l288c",
+     "js_refs": [
+      20
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       683,
+       ""
+      ],
+      [
+       1366,
+       ""
+      ],
+      [
+       2049,
+       ""
+      ],
+      [
+       2732,
+       ""
+      ],
+      [
+       3415,
+       ""
+      ],
+      [
+       4098,
+       ""
+      ],
+      [
+       4781,
+       ""
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       ""
+      ],
+      [
+       6830,
+       ""
+      ],
+      [
+       7513,
+       ""
+      ],
+      [
+       8196,
+       ""
+      ],
+      [
+       8879,
+       ""
+      ],
+      [
+       9562,
+       ""
+      ],
+      [
+       10245,
+       ""
+      ],
+      [
+       10928,
+       ""
+      ],
+      [
+       11611,
+       ""
+      ],
+      [
+       12294,
+       ""
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, 0, 470.968)"
+      ],
+      [
+       13459,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-1pqcfj1",
+     "js_refs": [
+      2
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.998024, 0.310468, -0.310468, -0.998024, 0, 0)"
+      ],
+      [
+       683,
+       "matrix(-0.950851, -0.462119, 0.462119, -0.950851, 0, 0)"
+      ],
+      [
+       1366,
+       "matrix(-0.993854, 0.322923, -0.322923, -0.993854, 0, 0)"
+      ],
+      [
+       2049,
+       "matrix(-1.01436, -0.287801, 0.287801, -1.01436, 0, 0)"
+      ],
+      [
+       2732,
+       "matrix(-1.03954, -0.164647, 0.164647, -1.03954, 0, 0)"
+      ],
+      [
+       3415,
+       "matrix(-0.462911, 0.922802, -0.922802, -0.462911, 0, 0)"
+      ],
+      [
+       4098,
+       "matrix(0.404287, -1.00266, 1.00266, 0.404287, 0, 0)"
+      ],
+      [
+       4781,
+       "matrix(0.961209, 0.292404, -0.292404, 0.961209, 0, 0)"
+      ],
+      [
+       5464,
+       "matrix(0.973425, -0.495985, 0.495985, 0.973425, 0, 0)"
+      ],
+      [
+       6147,
+       ""
+      ],
+      [
+       6830,
+       "matrix(0.811882, -0.724887, 0.724887, 0.811882, 0, 0)"
+      ],
+      [
+       7513,
+       "matrix(-0.154342, 1.01574, -1.01574, -0.154342, 0, 0)"
+      ],
+      [
+       8196,
+       "matrix(-0.82167, -0.671094, 0.671094, -0.82167, 0, 0)"
+      ],
+      [
+       8879,
+       "matrix(0.592401, -0.908048, 0.908048, 0.592401, 0, 0)"
+      ],
+      [
+       9562,
+       "matrix(-0.829467, 0.626866, -0.626866, -0.829467, 0, 0)"
+      ],
+      [
+       10245,
+       "matrix(-1.00719, -0.313319, 0.313319, -1.00719, 0, 0)"
+      ],
+      [
+       10928,
+       "matrix(-0.433486, 0.936433, -0.936433, -0.433486, 0, 0)"
+      ],
+      [
+       11611,
+       "matrix(0.101308, -1.07172, 1.07172, 0.101308, 0, 0)"
+      ],
+      [
+       12294,
+       "matrix(0.363255, 0.952268, -0.952268, 0.363255, 0, 0)"
+      ],
+      [
+       12977,
+       "matrix(-0.95912, -0.443989, 0.443989, -0.95912, 0, 0)"
+      ],
+      [
+       13459,
+       "matrix(-1.01086, -0.300581, 0.300581, -1.01086, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-105zv3a",
+     "js_refs": [
+      21
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       683,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       1366,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       2049,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       2732,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       3415,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       4098,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       4781,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       5464,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       6147,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       6830,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       7513,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       8196,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       8879,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       9562,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       10245,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       10928,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       11611,
+       "matrix(0.664359, 0.00853808, -0.00853808, 0.664359, -385.855, -251.69)"
+      ],
+      [
+       12294,
+       "matrix(0.935969, 0.00525486, -0.00525486, 0.935969, -684.583, -48.0119)"
+      ],
+      [
+       12977,
+       "matrix(0.999865, 0.0164238, -0.0164238, 0.999865, -755, 0)"
+      ],
+      [
+       13459,
+       "matrix(1, 0.000108324, -0.000108324, 1, -755, 0)"
+      ]
+     ]
+    }
+   ],
+   "opacity_changes": []
+  },
+  "desktop": {
+   "sticky_or_fixed": [
+    {
+     "name": "Music",
+     "cls": "framer-1rwrs4c",
+     "viewport_top": 10,
+     "wh": [
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-1cxecch",
+     "viewport_top": 130,
+     "wh": [
+      1440,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 449,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 449,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 449,
+     "wh": [
+      423,
+      73
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 448,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 448,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 448,
+     "wh": [
+      423,
+      73
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-1ck677v",
+     "viewport_top": 50,
+     "wh": [
+      1440,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 158,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 158,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 158,
+     "wh": [
+      423,
+      73
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 375,
+     "wh": [
+      215,
+      48
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 375,
+     "wh": [
+      215,
+      48
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 375,
+     "wh": [
+      278,
+      48
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-1p6e07",
+     "viewport_top": 150,
+     "wh": [
+      1440,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 630,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 630,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 630,
+     "wh": [
+      423,
+      73
+     ]
+    }
+   ],
+   "transform_changes": [
+    {
+     "name": "Add your music file",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1.06386, 0, 0, 1.06386, 0, 0)"
+      ],
+      [
+       450,
+       "matrix(0.999711, 0, 0, 0.999711, 0, 0)"
+      ],
+      [
+       900,
+       "matrix(1.10062, 0, 0, 1.10062, 0, 0)"
+      ],
+      [
+       1350,
+       "matrix(1.00505, 0, 0, 1.00505, 0, 0)"
+      ],
+      [
+       1800,
+       "matrix(1.04033, 0, 0, 1.04033, 0, 0)"
+      ],
+      [
+       2250,
+       "matrix(1.10012, 0, 0, 1.10012, 0, 0)"
+      ],
+      [
+       2700,
+       "matrix(0.99962, 0, 0, 0.99962, 0, 0)"
+      ],
+      [
+       3150,
+       "matrix(1.10047, 0, 0, 1.10047, 0, 0)"
+      ],
+      [
+       3600,
+       "matrix(1.01243, 0, 0, 1.01243, 0, 0)"
+      ],
+      [
+       4050,
+       "matrix(1.0319, 0, 0, 1.0319, 0, 0)"
+      ],
+      [
+       4500,
+       "matrix(1.10023, 0, 0, 1.10023, 0, 0)"
+      ],
+      [
+       4950,
+       ""
+      ],
+      [
+       5400,
+       "matrix(1.10013, 0, 0, 1.10013, 0, 0)"
+      ],
+      [
+       5850,
+       "matrix(1.0907, 0, 0, 1.0907, 0, 0)"
+      ],
+      [
+       6300,
+       "matrix(1.03091, 0, 0, 1.03091, 0, 0)"
+      ],
+      [
+       6750,
+       "matrix(1.02729, 0, 0, 1.02729, 0, 0)"
+      ],
+      [
+       7200,
+       "matrix(1.05829, 0, 0, 1.05829, 0, 0)"
+      ],
+      [
+       7650,
+       "matrix(1.10011, 0, 0, 1.10011, 0, 0)"
+      ],
+      [
+       8100,
+       "matrix(0.999829, 0, 0, 0.999829, 0, 0)"
+      ],
+      [
+       8550,
+       "matrix(1.00365, 0, 0, 1.00365, 0, 0)"
+      ],
+      [
+       9000,
+       "matrix(1.08833, 0, 0, 1.08833, 0, 0)"
+      ],
+      [
+       9450,
+       "matrix(1, 0, 0, 1, 0, 0)"
+      ],
+      [
+       9900,
+       "matrix(1.07859, 0, 0, 1.07859, 0, 0)"
+      ],
+      [
+       10350,
+       "matrix(1.00774, 0, 0, 1.00774, 0, 0)"
+      ],
+      [
+       10800,
+       "matrix(1.09911, 0, 0, 1.09911, 0, 0)"
+      ],
+      [
+       11250,
+       "matrix(1.06634, 0, 0, 1.06634, 0, 0)"
+      ],
+      [
+       11700,
+       "matrix(0.999474, 0, 0, 0.999474, 0, 0)"
+      ],
+      [
+       12150,
+       "matrix(1.10031, 0, 0, 1.10031, 0, 0)"
+      ],
+      [
+       12600,
+       "matrix(1.06704, 0, 0, 1.06704, 0, 0)"
+      ],
+      [
+       13050,
+       "matrix(1.01736, 0, 0, 1.01736, 0, 0)"
+      ],
+      [
+       13500,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       13950,
+       ""
+      ],
+      [
+       14216,
+       "matrix(1.04477, 0, 0, 1.04477, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Couple's names",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1, 0, 0, 1, -600, 0)"
+      ],
+      [
+       450,
+       "matrix(1, 0, 0, 1, -600, 225)"
+      ],
+      [
+       900,
+       "matrix(1, 0, 0, 1, -600, 450)"
+      ],
+      [
+       1350,
+       "matrix(1, 0, 0, 1, -600, 675)"
+      ],
+      [
+       1800,
+       "matrix(1, 0, 0, 1, -600, 900)"
+      ],
+      [
+       2250,
+       "matrix(1, 0, 0, 1, -600, 1125)"
+      ],
+      [
+       2700,
+       "matrix(1, 0, 0, 1, -600, 1350)"
+      ],
+      [
+       3150,
+       "matrix(1, 0, 0, 1, -600, 1575)"
+      ],
+      [
+       3600,
+       "matrix(1, 0, 0, 1, -600, 1800)"
+      ],
+      [
+       4050,
+       "matrix(1, 0, 0, 1, -600, 2025)"
+      ],
+      [
+       4500,
+       "matrix(1, 0, 0, 1, -600, 2250)"
+      ],
+      [
+       4950,
+       "matrix(1, 0, 0, 1, -600, 2475)"
+      ],
+      [
+       5400,
+       "matrix(1, 0, 0, 1, -600, 2700)"
+      ],
+      [
+       5850,
+       "matrix(1, 0, 0, 1, -600, 2925)"
+      ],
+      [
+       6300,
+       "matrix(1, 0, 0, 1, -600, 3150)"
+      ],
+      [
+       6750,
+       "matrix(1, 0, 0, 1, -600, 3375)"
+      ],
+      [
+       7200,
+       "matrix(1, 0, 0, 1, -600, 3600)"
+      ],
+      [
+       7650,
+       "matrix(1, 0, 0, 1, -600, 3825)"
+      ],
+      [
+       8100,
+       "matrix(1, 0, 0, 1, -600, 4050)"
+      ],
+      [
+       8550,
+       "matrix(1, 0, 0, 1, -600, 4275)"
+      ],
+      [
+       9000,
+       "matrix(1, 0, 0, 1, -600, 4500)"
+      ],
+      [
+       9450,
+       "matrix(1, 0, 0, 1, -600, 4725)"
+      ],
+      [
+       9900,
+       "matrix(1, 0, 0, 1, -600, 4950)"
+      ],
+      [
+       10350,
+       "matrix(1, 0, 0, 1, -600, 5175)"
+      ],
+      [
+       10800,
+       "matrix(1, 0, 0, 1, -600, 5400)"
+      ],
+      [
+       11250,
+       "matrix(1, 0, 0, 1, -600, 5625)"
+      ],
+      [
+       11700,
+       "matrix(1, 0, 0, 1, -600, 5850)"
+      ],
+      [
+       12150,
+       "matrix(1, 0, 0, 1, -600, 6075)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, -600, 6300)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, -600, 6525)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, -600, 6750)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, -600, 6975)"
+      ],
+      [
+       14216,
+       "matrix(1, 0, 0, 1, -600, 7108)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Location",
+     "cls": "framer-cdvsoc",
+     "js_refs": [
+      14
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       450,
+       ""
+      ],
+      [
+       900,
+       ""
+      ],
+      [
+       1350,
+       ""
+      ],
+      [
+       1800,
+       ""
+      ],
+      [
+       2250,
+       ""
+      ],
+      [
+       2700,
+       ""
+      ],
+      [
+       3150,
+       ""
+      ],
+      [
+       3600,
+       ""
+      ],
+      [
+       4050,
+       ""
+      ],
+      [
+       4500,
+       ""
+      ],
+      [
+       4950,
+       ""
+      ],
+      [
+       5400,
+       ""
+      ],
+      [
+       5850,
+       ""
+      ],
+      [
+       6300,
+       ""
+      ],
+      [
+       6750,
+       "matrix(1, 0, 0, 1, 0, 142.296)"
+      ],
+      [
+       7200,
+       "matrix(1, 0, 0, 1, 0, 419.496)"
+      ],
+      [
+       7650,
+       "matrix(1, 0, 0, 1, 0, 696.696)"
+      ],
+      [
+       8100,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       8550,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       9000,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       9450,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       9900,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       10350,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       10800,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       11250,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       11700,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       12150,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       14216,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-f94iam",
+     "js_refs": [
+      3
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.708087, -0.823809, 0.823809, 0.708087, 0, 0)"
+      ],
+      [
+       450,
+       "matrix(0.720359, 0.711363, -0.711363, 0.720359, 0, 0)"
+      ],
+      [
+       900,
+       "matrix(-0.508194, -0.938318, 0.938318, -0.508194, 0, 0)"
+      ],
+      [
+       1350,
+       "matrix(-0.936309, -0.49199, 0.49199, -0.936309, 0, 0)"
+      ],
+      [
+       1800,
+       "matrix(0.606754, 0.81343, -0.81343, 0.606754, 0, 0)"
+      ],
+      [
+       2250,
+       "matrix(1.09734, -0.0621195, 0.0621195, 1.09734, 0, 0)"
+      ],
+      [
+       2700,
+       "matrix(0.506505, 0.881551, -0.881551, 0.506505, 0, 0)"
+      ],
+      [
+       3150,
+       "matrix(-0.787507, -0.712067, 0.712067, -0.787507, 0, 0)"
+      ],
+      [
+       3600,
+       "matrix(-0.5989, -0.881254, 0.881254, -0.5989, 0, 0)"
+      ],
+      [
+       4050,
+       "matrix(0.720359, 0.711363, -0.711363, 0.720359, 0, 0)"
+      ],
+      [
+       4500,
+       "matrix(0.924901, -0.578841, 0.578841, 0.924901, 0, 0)"
+      ],
+      [
+       4950,
+       "matrix(1.00008, 0.00628377, -0.00628377, 1.00008, 0, 0)"
+      ],
+      [
+       5400,
+       "matrix(1.02979, -0.370749, 0.370749, 1.02979, 0, 0)"
+      ],
+      [
+       5850,
+       "matrix(-0.491906, 0.908246, -0.908246, -0.491906, 0, 0)"
+      ],
+      [
+       6300,
+       "matrix(0.333738, -1.02714, 1.02714, 0.333738, 0, 0)"
+      ],
+      [
+       6750,
+       "matrix(0.918807, 0.411387, -0.411387, 0.918807, 0, 0)"
+      ],
+      [
+       7200,
+       "matrix(0.893994, -0.624123, 0.624123, 0.893994, 0, 0)"
+      ],
+      [
+       7650,
+       "matrix(1.02735, -0.377177, 0.377177, 1.02735, 0, 0)"
+      ],
+      [
+       8100,
+       "matrix(0.845233, 0.551421, -0.551421, 0.845233, 0, 0)"
+      ],
+      [
+       8550,
+       "matrix(-0.80485, -0.691791, 0.691791, -0.80485, 0, 0)"
+      ],
+      [
+       9000,
+       "matrix(-0.24961, 0.998163, -0.998163, -0.24961, 0, 0)"
+      ],
+      [
+       9450,
+       "matrix(1.00008, 0.00628377, -0.00628377, 1.00008, 0, 0)"
+      ],
+      [
+       9900,
+       "matrix(-0.24331, 0.999615, -0.999615, -0.24331, 0, 0)"
+      ],
+      [
+       10350,
+       "matrix(-0.809104, -0.686656, 0.686656, -0.809104, 0, 0)"
+      ],
+      [
+       10800,
+       "matrix(1.09285, -0.110237, 0.110237, 1.09285, 0, 0)"
+      ],
+      [
+       11250,
+       "matrix(0.10271, 1.01823, -1.01823, 0.10271, 0, 0)"
+      ],
+      [
+       11700,
+       "matrix(-0.71468, 0.751538, -0.751538, -0.71468, 0, 0)"
+      ],
+      [
+       12150,
+       "matrix(0.723688, -0.81054, 0.81054, 0.723688, 0, 0)"
+      ],
+      [
+       12600,
+       "matrix(0.759115, -0.778438, 0.778438, 0.759115, 0, 0)"
+      ],
+      [
+       13050,
+       "matrix(-0.399725, -0.991346, 0.991346, -0.399725, 0, 0)"
+      ],
+      [
+       13500,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       13950,
+       ""
+      ],
+      [
+       14216,
+       "matrix(0.533682, 0.864781, -0.864781, 0.533682, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-hn9s37",
+     "js_refs": [
+      15
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       450,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       900,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       1350,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       1800,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       2250,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       2700,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       3150,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       3600,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       4050,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       4500,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       4950,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       5400,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       5850,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       6300,
+       "matrix(0.604201, 0.00782807, -0.00782807, 0.604201, 9.3233, -296.811)"
+      ],
+      [
+       6750,
+       "matrix(0.763666, 0.00536693, -0.00536693, 0.763666, -166.053, -177.236)"
+      ],
+      [
+       7200,
+       "matrix(0.92306, 0.0102871, -0.0102871, 0.92306, -341.43, -57.6616)"
+      ],
+      [
+       7650,
+       "matrix(0.999987, 0.0051121, -0.0051121, 0.999987, -426, 0)"
+      ],
+      [
+       8100,
+       "matrix(0.999916, 0.012955, -0.012955, 0.999916, -426, 0)"
+      ],
+      [
+       8550,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       9000,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       9450,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       9900,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       10350,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       10800,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       11250,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       11700,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       12150,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       14216,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - RSVP",
+     "cls": "framer-1lwlusx",
+     "js_refs": [
+      17
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       450,
+       ""
+      ],
+      [
+       900,
+       ""
+      ],
+      [
+       1350,
+       ""
+      ],
+      [
+       1800,
+       ""
+      ],
+      [
+       2250,
+       ""
+      ],
+      [
+       2700,
+       ""
+      ],
+      [
+       3150,
+       ""
+      ],
+      [
+       3600,
+       ""
+      ],
+      [
+       4050,
+       ""
+      ],
+      [
+       4500,
+       ""
+      ],
+      [
+       4950,
+       ""
+      ],
+      [
+       5400,
+       ""
+      ],
+      [
+       5850,
+       ""
+      ],
+      [
+       6300,
+       ""
+      ],
+      [
+       6750,
+       ""
+      ],
+      [
+       7200,
+       ""
+      ],
+      [
+       7650,
+       ""
+      ],
+      [
+       8100,
+       ""
+      ],
+      [
+       8550,
+       ""
+      ],
+      [
+       9000,
+       ""
+      ],
+      [
+       9450,
+       ""
+      ],
+      [
+       9900,
+       ""
+      ],
+      [
+       10350,
+       "matrix(1, 0, 0, 1, 0, 183.755)"
+      ],
+      [
+       10800,
+       "matrix(1, 0, 0, 1, 0, 543.276)"
+      ],
+      [
+       11250,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       11700,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       12150,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       14216,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-tg6s7x",
+     "js_refs": [
+      5
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.708087, -0.823809, 0.823809, 0.708087, 0, 0)"
+      ],
+      [
+       450,
+       "matrix(0.720359, 0.711363, -0.711363, 0.720359, 0, 0)"
+      ],
+      [
+       900,
+       "matrix(-0.508194, -0.938318, 0.938318, -0.508194, 0, 0)"
+      ],
+      [
+       1350,
+       "matrix(-0.933288, -0.497911, 0.497911, -0.933288, 0, 0)"
+      ],
+      [
+       1800,
+       "matrix(0.606754, 0.81343, -0.81343, 0.606754, 0, 0)"
+      ],
+      [
+       2250,
+       "matrix(1.09683, -0.0690068, 0.0690068, 1.09683, 0, 0)"
+      ],
+      [
+       2700,
+       "matrix(0.473198, 0.900546, -0.900546, 0.473198, 0, 0)"
+      ],
+      [
+       3150,
+       "matrix(-0.787507, -0.712067, 0.712067, -0.787507, 0, 0)"
+      ],
+      [
+       3600,
+       "matrix(-0.5989, -0.881254, 0.881254, -0.5989, 0, 0)"
+      ],
+      [
+       4050,
+       "matrix(0.720359, 0.711363, -0.711363, 0.720359, 0, 0)"
+      ],
+      [
+       4500,
+       "matrix(0.924901, -0.578841, 0.578841, 0.924901, 0, 0)"
+      ],
+      [
+       4950,
+       "matrix(1.00008, 0.00628377, -0.00628377, 1.00008, 0, 0)"
+      ],
+      [
+       5400,
+       "matrix(1.02735, -0.377177, 0.377177, 1.02735, 0, 0)"
+      ],
+      [
+       5850,
+       "matrix(-0.486143, 0.91123, -0.91123, -0.486143, 0, 0)"
+      ],
+      [
+       6300,
+       "matrix(0.340217, -1.02512, 1.02512, 0.340217, 0, 0)"
+      ],
+      [
+       6750,
+       "matrix(0.918807, 0.411387, -0.411387, 0.918807, 0, 0)"
+      ],
+      [
+       7200,
+       "matrix(0.893994, -0.624123, 0.624123, 0.893994, 0, 0)"
+      ],
+      [
+       7650,
+       "matrix(1.02735, -0.377177, 0.377177, 1.02735, 0, 0)"
+      ],
+      [
+       8100,
+       "matrix(0.841835, 0.556776, -0.556776, 0.841835, 0, 0)"
+      ],
+      [
+       8550,
+       "matrix(-0.800562, -0.6969, 0.6969, -0.800562, 0, 0)"
+      ],
+      [
+       9000,
+       "matrix(-0.24961, 0.998163, -0.998163, -0.24961, 0, 0)"
+      ],
+      [
+       9450,
+       "matrix(1.00008, 0.00628377, -0.00628377, 1.00008, 0, 0)"
+      ],
+      [
+       9900,
+       "matrix(-0.24331, 0.999615, -0.999615, -0.24331, 0, 0)"
+      ],
+      [
+       10350,
+       "matrix(-0.809104, -0.686656, 0.686656, -0.809104, 0, 0)"
+      ],
+      [
+       10800,
+       "matrix(1.09285, -0.110237, 0.110237, 1.09285, 0, 0)"
+      ],
+      [
+       11250,
+       "matrix(0.10271, 1.01823, -1.01823, 0.10271, 0, 0)"
+      ],
+      [
+       11700,
+       "matrix(-0.719457, 0.747105, -0.747105, -0.719457, 0, 0)"
+      ],
+      [
+       12150,
+       "matrix(0.723688, -0.81054, 0.81054, 0.723688, 0, 0)"
+      ],
+      [
+       12600,
+       "matrix(0.759115, -0.778438, 0.778438, 0.759115, 0, 0)"
+      ],
+      [
+       13050,
+       "matrix(-0.399725, -0.991346, 0.991346, -0.399725, 0, 0)"
+      ],
+      [
+       13500,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       13950,
+       ""
+      ],
+      [
+       14216,
+       "matrix(0.533682, 0.864781, -0.864781, 0.533682, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-dunpwg",
+     "js_refs": [
+      18
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       450,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       900,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       1350,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       1800,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       2250,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       2700,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       3150,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       3600,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       4050,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       4500,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       4950,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       5400,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       5850,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       6300,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       6750,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       7200,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       7650,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       8100,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       8550,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       9000,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       9450,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       9900,
+       "matrix(0.676103, 0.00985904, -0.00985904, 0.676103, -538.792, -242.869)"
+      ],
+      [
+       10350,
+       "matrix(0.827169, 0.00441144, -0.00441144, 0.827169, -704.899, -129.614)"
+      ],
+      [
+       10800,
+       "matrix(0.978188, 6.67326e-06, -6.67326e-06, 0.978188, -871.007, -16.3591)"
+      ],
+      [
+       11250,
+       "matrix(0.999878, 0.0155996, -0.0155996, 0.999878, -895, 0)"
+      ],
+      [
+       11700,
+       "matrix(0.999921, 0.0125312, -0.0125312, 0.999921, -895, 0)"
+      ],
+      [
+       12150,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       14216,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Instagram",
+     "cls": "framer-5l288c",
+     "js_refs": [
+      20
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       450,
+       ""
+      ],
+      [
+       900,
+       ""
+      ],
+      [
+       1350,
+       ""
+      ],
+      [
+       1800,
+       ""
+      ],
+      [
+       2250,
+       ""
+      ],
+      [
+       2700,
+       ""
+      ],
+      [
+       3150,
+       ""
+      ],
+      [
+       3600,
+       ""
+      ],
+      [
+       4050,
+       ""
+      ],
+      [
+       4500,
+       ""
+      ],
+      [
+       4950,
+       ""
+      ],
+      [
+       5400,
+       ""
+      ],
+      [
+       5850,
+       ""
+      ],
+      [
+       6300,
+       ""
+      ],
+      [
+       6750,
+       ""
+      ],
+      [
+       7200,
+       ""
+      ],
+      [
+       7650,
+       ""
+      ],
+      [
+       8100,
+       ""
+      ],
+      [
+       8550,
+       ""
+      ],
+      [
+       9000,
+       ""
+      ],
+      [
+       9450,
+       ""
+      ],
+      [
+       9900,
+       ""
+      ],
+      [
+       10350,
+       ""
+      ],
+      [
+       10800,
+       ""
+      ],
+      [
+       11250,
+       ""
+      ],
+      [
+       11700,
+       ""
+      ],
+      [
+       12150,
+       ""
+      ],
+      [
+       12600,
+       ""
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, 0, 492.593)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       14216,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-1pqcfj1",
+     "js_refs": [
+      2
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.713315, -0.819419, 0.819419, 0.713315, 0, 0)"
+      ],
+      [
+       450,
+       "matrix(0.720359, 0.711363, -0.711363, 0.720359, 0, 0)"
+      ],
+      [
+       900,
+       "matrix(-0.508194, -0.938318, 0.938318, -0.508194, 0, 0)"
+      ],
+      [
+       1350,
+       "matrix(-0.933288, -0.497911, 0.497911, -0.933288, 0, 0)"
+      ],
+      [
+       1800,
+       "matrix(0.606754, 0.81343, -0.81343, 0.606754, 0, 0)"
+      ],
+      [
+       2250,
+       "matrix(1.09683, -0.0690068, 0.0690068, 1.09683, 0, 0)"
+      ],
+      [
+       2700,
+       "matrix(0.467577, 0.90359, -0.90359, 0.467577, 0, 0)"
+      ],
+      [
+       3150,
+       "matrix(-0.791891, -0.707038, 0.707038, -0.791891, 0, 0)"
+      ],
+      [
+       3600,
+       "matrix(-0.5989, -0.881254, 0.881254, -0.5989, 0, 0)"
+      ],
+      [
+       4050,
+       "matrix(0.720359, 0.711363, -0.711363, 0.720359, 0, 0)"
+      ],
+      [
+       4500,
+       "matrix(0.924901, -0.578841, 0.578841, 0.924901, 0, 0)"
+      ],
+      [
+       4950,
+       "matrix(1.00008, 0.00628377, -0.00628377, 1.00008, 0, 0)"
+      ],
+      [
+       5400,
+       "matrix(1.02735, -0.377177, 0.377177, 1.02735, 0, 0)"
+      ],
+      [
+       5850,
+       "matrix(-0.486143, 0.91123, -0.91123, -0.486143, 0, 0)"
+      ],
+      [
+       6300,
+       "matrix(0.340217, -1.02512, 1.02512, 0.340217, 0, 0)"
+      ],
+      [
+       6750,
+       "matrix(0.918807, 0.411387, -0.411387, 0.918807, 0, 0)"
+      ],
+      [
+       7200,
+       "matrix(0.893994, -0.624123, 0.624123, 0.893994, 0, 0)"
+      ],
+      [
+       7650,
+       "matrix(1.02735, -0.377177, 0.377177, 1.02735, 0, 0)"
+      ],
+      [
+       8100,
+       "matrix(0.841835, 0.556776, -0.556776, 0.841835, 0, 0)"
+      ],
+      [
+       8550,
+       "matrix(-0.800562, -0.6969, 0.6969, -0.800562, 0, 0)"
+      ],
+      [
+       9000,
+       "matrix(-0.24331, 0.999615, -0.999615, -0.24331, 0, 0)"
+      ],
+      [
+       9450,
+       ""
+      ],
+      [
+       9900,
+       "matrix(-0.237002, 1.00103, -1.00103, -0.237002, 0, 0)"
+      ],
+      [
+       10350,
+       "matrix(-0.809104, -0.686656, 0.686656, -0.809104, 0, 0)"
+      ],
+      [
+       10800,
+       "matrix(1.09362, -0.103378, 0.103378, 1.09362, 0, 0)"
+      ],
+      [
+       11250,
+       "matrix(0.10271, 1.01823, -1.01823, 0.10271, 0, 0)"
+      ],
+      [
+       11700,
+       "matrix(-0.719457, 0.747105, -0.747105, -0.719457, 0, 0)"
+      ],
+      [
+       12150,
+       "matrix(0.723688, -0.81054, 0.81054, 0.723688, 0, 0)"
+      ],
+      [
+       12600,
+       "matrix(0.759115, -0.778438, 0.778438, 0.759115, 0, 0)"
+      ],
+      [
+       13050,
+       "matrix(-0.393525, -0.993931, 0.993931, -0.393525, 0, 0)"
+      ],
+      [
+       13500,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       13950,
+       ""
+      ],
+      [
+       14216,
+       "matrix(0.539052, 0.861326, -0.861326, 0.539052, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-105zv3a",
+     "js_refs": [
+      21
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       450,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       900,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       1350,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       1800,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       2250,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       2700,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       3150,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       3600,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       4050,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       4500,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       4950,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       5400,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       5850,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       6300,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       6750,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       7200,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       7650,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       8100,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       8550,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       9000,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       9450,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       9900,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       10350,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       10800,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       11250,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       11700,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       12150,
+       "matrix(0.61099, 0.0105711, -0.0105711, 0.61099, -412.189, -291.689)"
+      ],
+      [
+       12600,
+       "matrix(0.771838, 0.0124881, -0.0124881, 0.771838, -589.133, -171.046)"
+      ],
+      [
+       13050,
+       "matrix(0.932706, 0.0130674, -0.0130674, 0.932706, -766.077, -50.4021)"
+      ],
+      [
+       13500,
+       "matrix(0.999848, 0.0174524, -0.0174524, 0.999848, -840, 0)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, -840, 0)"
+      ],
+      [
+       14216,
+       "matrix(1, 0, 0, 1, -840, 0)"
+      ]
+     ]
+    }
+   ],
+   "opacity_changes": []
+  }
+ },
+ "modules": [
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/rolldown-runtime.Bi-D_2cA.mjs",
+   "local_path": "../../framer-source/rolldown-runtime.Bi-D_2cA.mjs",
+   "bytes": 244,
+   "error": null,
+   "runtime": true,
+   "role": "runtime/bootstrap",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [],
+   "size": 244
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/toplevel-deps.D9ZY1xlT.mjs",
+   "local_path": "../../framer-source/toplevel-deps.D9ZY1xlT.mjs",
+   "bytes": 77430,
+   "error": null,
+   "runtime": true,
+   "role": "runtime/bootstrap",
+   "layer_names": [
+    "Variant 1",
+    "Variant 4",
+    "Home-Desktop-Scroll",
+    "White and black",
+    "Home-Phone-Sroll",
+    "Phone View",
+    "See Wedding Templates",
+    "Phone - Discount Button",
+    "Couple ad",
+    "Pressed",
+    "Variant 3",
+    "Ellipse 2",
+    "Main - Desktop",
+    "Footer",
+    "Footer - Phone",
+    "Product card",
+    "Phone - White ",
+    "MP Logo",
+    "Logo",
+    "Content",
+    "Center line",
+    "NB Part 3 (CTA)",
+    "Main CTA",
+    "NB Menu",
+    "NB Part 4 (Menu)",
+    "Mp Logo Single",
+    "5 2",
+    "®",
+    "Section 7",
+    "Main Footer",
+    "Footer - left side stack",
+    "Get in touch stack",
+    "Need Help? WhatsApp Us",
+    "hello@missingpiecedesign.com",
+    "Social",
+    "Instagram",
+    "Information Stack",
+    "Get in touch",
+    "Footer - Right Side"
+   ],
+   "scope_classes": [
+    "framer-p7TwT",
+    "framer-EiXEl",
+    "framer-7uPOn",
+    "framer-nsjBf",
+    "framer-qoU2h"
+   ],
+   "variant_maps": [
+    "Desktop:`iOqY39SDY`,Phone:`C71cKSVP5`,Tablet:`lJnlU637I`"
+   ],
+   "features": [
+    "hover",
+    "tap"
+   ],
+   "size": 77426
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/react.BaQrxSvd.mjs",
+   "local_path": "../../framer-source/react.BaQrxSvd.mjs",
+   "bytes": 145081,
+   "error": null,
+   "runtime": true,
+   "role": "runtime library (react)",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [
+    "audio",
+    "hover"
+   ],
+   "size": 145081
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/KHQgVYK_f.BtzvXOU1.mjs",
+   "local_path": "../../framer-source/KHQgVYK_f.BtzvXOU1.mjs",
+   "bytes": 4142,
+   "error": null,
+   "runtime": false,
+   "role": "Framer smart component",
+   "layer_names": [
+    "Variant 1",
+    "Missing Piece Logo"
+   ],
+   "scope_classes": [
+    "framer-yF5Cc"
+   ],
+   "variant_maps": [],
+   "features": [
+    "appear"
+   ],
+   "size": 4142
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/motion.DWIk71gU.mjs",
+   "local_path": "../../framer-source/motion.DWIk71gU.mjs",
+   "bytes": 154944,
+   "error": null,
+   "runtime": true,
+   "role": "runtime library (motion)",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [
+    "hover",
+    "tap"
+   ],
+   "size": 154944
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "local_path": "../../framer-source/Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o.Beb9CTO5.mjs",
+   "bytes": 200552,
+   "error": null,
+   "runtime": false,
+   "role": "page component (route) – contains the page layer tree + motion props",
+   "layer_names": [
+    "Desktop + tablet",
+    "Phone",
+    "With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri",
+    "and",
+    "Mrs. Lata & Mr. Kishore Kapoor",
+    "Desktop",
+    "You to join us...",
+    "Aaditya",
+    "&",
+    "Veera",
+    "The frame",
+    "Wedding shoot 1",
+    "Wedding shoot 2",
+    "Wedding shoot 3",
+    "Wedding shoot 4",
+    "Wedding shoot 5",
+    "Wedding shoot 6",
+    "Daughter of...",
+    "Names",
+    "You to join us in the wedding celebrations of",
+    "Section 1",
+    "Section 3",
+    "Section 2",
+    "Ellipse 2",
+    "Ellipse 1",
+    "Desktop + Tablet",
+    "ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1",
+    "Hashtag",
+    "#BadriKiDulhania",
+    "join our journey",
+    "Click to open the map",
+    "Tablet",
+    "CTA - 1",
+    "Variant 1",
+    "ॐ श्री गणेशाय नम",
+    "Variant 2",
+    "Variant 3",
+    "Event Card - Desktop ",
+    "Event Card - Phone",
+    "All elements"
+   ],
+   "scope_classes": [
+    "framer-xmqZc",
+    "framer-jVQxA",
+    "framer-1jIZa",
+    "framer-wjVMs",
+    "framer-umirp"
+   ],
+   "variant_maps": [
+    "Desktop:`OcgNPAuOi`,Phone:`IijW7BPhQ`",
+    "Desktop:`XogZcgkKF`,Phone:`cJ3Hxu0EL`",
+    "Desktop:`F2LkLbDUN`,Phone:`xgbAc6Pfi`",
+    "Desktop:`XHWMpaVpj`,Phone:`BRRWC0O3H`",
+    "Desktop:`TPF1S6QwD`,Phone:`xabR43QaW`,Tablet:`kdnSj5bZc`",
+    "Desktop:`XcgE2jJrv`,Phone:`DvEPdPZAI`"
+   ],
+   "features": [
+    "audio",
+    "countdown",
+    "slideshow",
+    "appear",
+    "scroll-transform",
+    "loop",
+    "parallax"
+   ],
+   "size": 200397
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/framer.CkRZfaDr.mjs",
+   "local_path": "../../framer-source/framer.CkRZfaDr.mjs",
+   "bytes": 431260,
+   "error": null,
+   "runtime": true,
+   "role": "runtime library (framer)",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [
+    "hover",
+    "tap"
+   ],
+   "size": 431242
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/index.es.Dpw95zhL.mjs",
+   "local_path": "../../framer-source/index.es.Dpw95zhL.mjs",
+   "bytes": 4570,
+   "error": null,
+   "runtime": true,
+   "role": "runtime/bootstrap",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [],
+   "size": 4570
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/SlideShow.4lMJrd0i.mjs",
+   "local_path": "../../framer-source/SlideShow.4lMJrd0i.mjs",
+   "bytes": 36776,
+   "error": null,
+   "runtime": false,
+   "role": "Framer SlideShow code component (carousel: autoplay, interval, drag, arrows, dots)",
+   "layer_names": [],
+   "scope_classes": [
+    "framer-audio"
+   ],
+   "variant_maps": [],
+   "features": [
+    "audio",
+    "countdown",
+    "slideshow",
+    "hover",
+    "tap"
+   ],
+   "size": 36772
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/LpQMHSxlP.BV_TjaQH.mjs",
+   "local_path": "../../framer-source/LpQMHSxlP.BV_TjaQH.mjs",
+   "bytes": 6545,
+   "error": null,
+   "runtime": false,
+   "role": "Framer smart component",
+   "layer_names": [
+    "Variant 1",
+    "Buy button - 1999",
+    "₹ 5999"
+   ],
+   "scope_classes": [
+    "framer-JT1sO"
+   ],
+   "variant_maps": [],
+   "features": [],
+   "size": 6541
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/OIjZRBmWDcIE2B6qgG1j.BbHRswbJ.mjs",
+   "local_path": "../../framer-source/OIjZRBmWDcIE2B6qgG1j.BbHRswbJ.mjs",
+   "bytes": 4095,
+   "error": null,
+   "runtime": false,
+   "role": "shared helper/code component",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [
+    "hover"
+   ],
+   "size": 4095
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/Fx74wAGLE.BWxE_tS7.mjs",
+   "local_path": "../../framer-source/Fx74wAGLE.BWxE_tS7.mjs",
+   "bytes": 5543,
+   "error": null,
+   "runtime": false,
+   "role": "Framer smart component",
+   "layer_names": [
+    "Desktop",
+    "Phone",
+    "CTA - 1",
+    "join our journey",
+    "Click to open the map"
+   ],
+   "scope_classes": [
+    "framer-kQoej"
+   ],
+   "variant_maps": [
+    "Desktop:`pG1SNaLTZ`,Phone:`dzmm2CaUo`"
+   ],
+   "features": [],
+   "size": 5543
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/O_RrSeicO.Cz2LaqKI.mjs",
+   "local_path": "../../framer-source/O_RrSeicO.Cz2LaqKI.mjs",
+   "bytes": 515,
+   "error": null,
+   "runtime": false,
+   "role": "shared helper/code component",
+   "layer_names": [],
+   "scope_classes": [
+    "framer-kC1M3"
+   ],
+   "variant_maps": [],
+   "features": [],
+   "size": 515
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/rwZOO6yQ4.Do3AXNbj.mjs",
+   "local_path": "../../framer-source/rwZOO6yQ4.Do3AXNbj.mjs",
+   "bytes": 515,
+   "error": null,
+   "runtime": false,
+   "role": "shared helper/code component",
+   "layer_names": [],
+   "scope_classes": [
+    "framer-t6aoY"
+   ],
+   "variant_maps": [],
+   "features": [],
+   "size": 515
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/siteMetadata.CQB96fIh.mjs",
+   "local_path": "../../framer-source/siteMetadata.CQB96fIh.mjs",
+   "bytes": 581,
+   "error": null,
+   "runtime": true,
+   "role": "page metadata (breakpoints, section anchors, SEO)",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [],
+   "size": 579
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/ZQKsydfhZ.BYo7jpNC.mjs",
+   "local_path": "../../framer-source/ZQKsydfhZ.BYo7jpNC.mjs",
+   "bytes": 1108,
+   "error": null,
+   "runtime": false,
+   "role": "page metadata (breakpoints, section anchors, SEO)",
+   "layer_names": [],
+   "scope_classes": [
+    "framer-SLQcQ"
+   ],
+   "variant_maps": [],
+   "features": [],
+   "size": 1106
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs",
+   "local_path": "../../framer-source/script_main.dJOktoGP.mjs",
+   "bytes": 17253,
+   "error": null,
+   "runtime": true,
+   "role": "runtime/bootstrap",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [],
+   "size": 17253
+  }
+ ]
+}

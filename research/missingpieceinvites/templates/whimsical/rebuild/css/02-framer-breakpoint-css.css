@@ -1,0 +1,21 @@
+/* Extracted from templates/whimsical/raw/demo.html
+ * <style data-framer-breakpoint-css>
+ */
+
+@media(min-width: 1200px) {
+  .hidden-1457vnl {
+    display: none !important
+  }
+}
+
+@media(min-width: 810px) and (max-width: 1199.98px) {
+  .hidden-9mx1vi {
+    display: none !important
+  }
+}
+
+@media(max-width: 809.98px) {
+  .hidden-f4nmex {
+    display: none !important
+  }
+}

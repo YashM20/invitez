@@ -1,0 +1,572 @@
+{
+ "template": "mountain",
+ "template_name": "Mountain",
+ "category": "Perfect for hilly, Indian-Hindu weddings.  Easy to edit, share, and make uniquely yours.",
+ "price_inr": 3999,
+ "checkout_url": "https://rzp.io/rzp/mountain",
+ "language": "en+hi",
+ "couple": {
+  "bride": {
+   "name": "Kanika",
+   "parents": "Mrs. Shalini & Mr. Aakash Mittal,",
+   "grandparents": null
+  },
+  "groom": {
+   "name": "Abhishek",
+   "parents": "Mrs. Reena & Mr. Rajiv Kapoor",
+   "grandparents": "Smt. Lata Devi & Sm. Kamal Kapoor"
+  },
+  "display_names": {
+   "hero": {
+    "first": "Abhishek",
+    "joiner": "weds",
+    "second": "Kanika"
+   },
+   "invite": {
+    "first": "Abhishek",
+    "joiner": "&",
+    "second": "Kanika"
+   }
+  },
+  "hashtag": "#BadriKiDulhania",
+  "_note": "Name 1 = groom, Name 2 = bride (demo reads 'Name1 WEDS Name2' and the 'Daughter of' line follows Name 2)"
+ },
+ "invocation": {
+  "deity_image": "assets/images/PyU8hByuFeV32eoPq4qDye3jQ18.png",
+  "mantra": "ॐ श्री गणेशाय नम\n"
+ },
+ "invite_text": {
+  "blessings_line": "With the heavenly blessings of ",
+  "host_line": "Mrs. Reena & Mr. Rajiv Kapoor",
+  "request_line": "You to join us in the wedding celebrations of",
+  "relation_line_bride": "Daughter of",
+  "relation_line_groom": null,
+  "events_intro": "On the following events",
+  "_rendered_lines": [
+   "ॐ श्री गणेशाय नम",
+   "With the heavenly blessings of",
+   "Smt. Lata Devi & Sm. Kamal Kapoor",
+   "——",
+   "Mrs. Reena & Mr. Rajiv Kapoor",
+   "INVITE",
+   "You to join us in the wedding celebrations of",
+   "Abhishek",
+   "&",
+   "Kanika",
+   "Daughter of",
+   "Mrs. Shalini & Mr. Aakash Mittal,",
+   "On the following events"
+  ]
+ },
+ "events": [
+  {
+   "name": "Mehendi",
+   "date": "Friday, March 7th 2026",
+   "time": "6pm Onwards",
+   "venue": "The Savoy, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/yNeMJ3XWsMsSoStbhfEnKuV0.png"
+  },
+  {
+   "name": "Haldi",
+   "date": "Friday, March 8th 2026",
+   "time": "6pm Onwards",
+   "venue": "The Savoy, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/q06YGCStDPz1XyP6VJhYfoPp5w8.png"
+  },
+  {
+   "name": "Cocktail",
+   "date": "Friday, March 8th 2026",
+   "time": "6pm Onwards",
+   "venue": "The Savoy, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/GSbqcDKqnrwlakZFBrW7dNukUr8.png"
+  },
+  {
+   "name": "Pre-Wedding",
+   "date": "Friday, March 9th 2026",
+   "time": "6pm Onwards",
+   "venue": "The Savoy, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/UrvYrWOHdNQYDDGmVMsVSKysPBk.png"
+  },
+  {
+   "name": "Shaadi",
+   "date": "Friday, March 10th 2026",
+   "time": "6pm Onwards",
+   "venue": "The Savoy, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/eA9goNWysRXKpdvsAU4PsytxrKg.png"
+  },
+  {
+   "name": "Reception",
+   "date": "Friday, March 11th 2026",
+   "time": "6pm Onwards",
+   "venue": "The Savoy, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/9pEmEhJuFoKRIlxeoHts3mi4.png"
+  }
+ ],
+ "location_cta": {
+  "title": "See the route",
+  "subtitle": "Click to open the map",
+  "url": "missingpiecedesign.com"
+ },
+ "story": {
+  "eyebrow": "MEET THE",
+  "title": "Bride & Groom",
+  "message": "We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding functions."
+ },
+ "thank_you": null,
+ "gallery": [
+  {
+   "layer": "Pendant",
+   "image": "assets/images/gRww6exoGDvAz61zxbMcONGtfY.jpeg"
+  },
+  {
+   "layer": "Pendant",
+   "image": "assets/images/97fFKjBlB41svOUd0yNGLWv4.jpeg"
+  },
+  {
+   "layer": "Pendant",
+   "image": "assets/images/kIF0ETtgRuNBoRKEFRcc3j8TKc.jpeg"
+  },
+  {
+   "layer": "Pendant",
+   "image": "assets/images/cxldxuk5ae7V1ezs4LEAeu06bQ.jpeg"
+  }
+ ],
+ "gallery_settings": {
+  "type": "SlideShow",
+  "autoplay": true,
+  "interval_s": 2,
+  "direction": "left",
+  "draggable": true,
+  "items_visible": 1,
+  "border_radius": 300,
+  "dots": true,
+  "arrows": false,
+  "transition": {
+   "damping": 40,
+   "delay": 0,
+   "mass": 1,
+   "stiffness": 200,
+   "type": "spring"
+  },
+  "in_component": "Pendant"
+ },
+ "rsvp": {
+  "type": "whatsapp",
+  "title": "Looking forward to see you",
+  "subtitle": "Click the link to RSVP",
+  "whatsapp": "91XXXXXXXXXX",
+  "url": "https://wa.me/91XXXXXXXXXX"
+ },
+ "things_to_know": {
+  "title": "Things to know",
+  "intro": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+  "items": [
+   {
+    "title": "Hashtag",
+    "text": "While posting photos on social media please use the hashtag - #BadriKiDulhania",
+    "icon": null
+   },
+   {
+    "title": "Weather",
+    "text": "It will be mostly cloudy with temperature reaching up to 22 degrees at the venue",
+    "icon": "assets/images/LAJ3Nftw1I9tvsShsVZHFUHMx0.png"
+   },
+   {
+    "title": "Staff",
+    "text": "We recommend the nearby lodge called Amba Valley near the venue for the staff members",
+    "icon": "assets/images/OWWpRVBrRQT2vkpfH6ZbEHaSso.png"
+   },
+   {
+    "title": "Parking",
+    "text": "Valet parking for all our guests will be available at the venue",
+    "icon": "assets/images/blObjK2qRN76PYOc8kI9PKAl2e8.png"
+   }
+  ]
+ },
+ "social": {
+  "instagram": "missingpiecedesign.com",
+  "title": "Follow the action",
+  "subtitle": "Click the link to open Instagram"
+ },
+ "countdown": {
+  "title": null,
+  "target_iso": "2026-03-10T00:00:00.000Z",
+  "utc_hour": 0,
+  "format": "custom labels D/H/M; seconds hidden; renders 00:00:00:00 once past"
+ },
+ "music": {
+  "src": "assets/audio/q8x7MYVF61gOLfkcxdG7dlXjxw.mp3",
+  "autoplay": false,
+  "loop": true,
+  "volume": 100,
+  "toggle_bg": "rgba(171, 149, 70, 0.9)",
+  "_note": "Framer Audio prop 'Playing' (desktop value shown); Phone breakpoint overrides may differ - see layer-tree.md 'props by breakpoint'. Browsers block autoplay until a user gesture."
+ },
+ "closing_text": "Mittal family is excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. ",
+ "footer": {
+  "copyright": "© Missing Piece 2025"
+ },
+ "demo_only": {
+  "buy_url": "https://rzp.io/rzp/mountain",
+  "watermark": true
+ },
+ "_static_copy_by_section": {
+  "Invite": [
+   "INVITE",
+   "You to join us in the wedding celebrations of"
+  ],
+  "Meet the...": [
+   "MEET THE",
+   "Bride & Groom"
+  ],
+  "Things to know - Title": [
+   "Things to know",
+   "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day."
+  ],
+  "Footer": [
+   "The countdown begins"
+  ]
+ },
+ "_editable_fields_raw": [
+  {
+   "layer": "Smooth Scroll",
+   "component": "Smooth Scroll",
+   "props": {
+    "Intensity": 30
+   }
+  },
+  {
+   "layer": "Add your music file",
+   "component": "Audio",
+   "props": {
+    "Player": "rgba(171, 149, 70, 0.9)",
+    "borderRadius": 8,
+    "bottomLeftRadius": 8,
+    "bottomRightRadius": 8,
+    "Font": {},
+    "gap": 15,
+    "isMixedBorderRadius": false,
+    "Loop": true,
+    "padding": 14,
+    "paddingBottom": 14,
+    "paddingLeft": 14,
+    "paddingPerSide": false,
+    "paddingRight": 14,
+    "paddingTop": 14,
+    "On Leave": true,
+    "Playing": false,
+    "Progress": "rgb(255, 255, 255)",
+    "Play/Pause": true,
+    "Time": false,
+    "Track": "rgb(255, 255, 255)",
+    "srcFile": "https://framerusercontent.com/assets/q8x7MYVF61gOLfkcxdG7dlXjxw.mp3",
+    "Source": "Upload",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "topLeftRadius": 8,
+    "topRightRadius": 8,
+    "volume": 100
+   }
+  },
+  {
+   "layer": "Floating button",
+   "component": "Floating button",
+   "props": {
+    "JuLpviV81": "IN, 3999, INR\nUS, 44, USD\nCA, 58, CAD\nGB, 31, GBP\nAU, 59, AUD\nNZ, 71, NZD\nSG, 54, SGD\nAE, 152, AED\nSA, 173, SAR\nQA, 151, QAR\nKW, 13, KWD\nBH, 16, BHD\nOM, 16, OMR\nCH, 34, CHF\nDE, 36, EUR\nFR, 36, EUR\nIT, 36, EUR\nES, 36, EUR\nNL, 36, EUR\nBE, 36, EUR\nAT, 36, EUR\nIE, 36, EUR\nSE, 414, SEK\nNO, 431, NOK\nDK, 269, DKK\nPL, 155, PLN\nCZ, 885, CZK\nHU, 14399, HUF\nTR, 1719, TRY\nJP, 6737, JPY\nCN, 281, CNY\nHK, 330, HKD\nTW, 1459, TWD\nMY, 169, MYR\nTH, 1519, THB\nID, 749999, IDR\nPH, 2799, PHP\nZA, 759, ZAR\nKE, 5999, KES\nEG, 2399, EGP\nBR, 229, BRL\nMX, 789, MXN\nPK, 11799, PKR\nBD, 5099, BDT\nLK, 13999, LKR",
+    "Link": "https://rzp.io/rzp/mountain"
+   }
+  },
+  {
+   "layer": "Bride and Groom's Names",
+   "component": "Bride and Groom's Names",
+   "props": {
+    "Name 2": "Kanika",
+    "Name 1": "Abhishek"
+   }
+  },
+  {
+   "layer": "Mantra",
+   "component": "Mantra",
+   "props": {
+    "Mantra": "ॐ श्री गणेशाय नम\n"
+   }
+  },
+  {
+   "layer": "Family names",
+   "component": "Family names",
+   "props": {
+    "Parents": "Mrs. Reena & Mr. Rajiv Kapoor",
+    "Grandparents": "Smt. Lata Devi & Sm. Kamal Kapoor",
+    "Blessing of": "With the heavenly blessings of "
+   }
+  },
+  {
+   "layer": "INVITE",
+   "text": "INVITE",
+   "text_by_breakpoint": {
+    "Phone": "INVITE"
+   }
+  },
+  {
+   "layer": "You to join us in the wedding celebrations of",
+   "text": "You to join us in the wedding celebrations of",
+   "text_by_breakpoint": {
+    "Phone": "You to join us in the wedding celebrations of"
+   }
+  },
+  {
+   "layer": "Couple's names 2",
+   "component": "Couple's names 2",
+   "props": {
+    "Name 1": "Abhishek",
+    "Name 2": "Kanika"
+   }
+  },
+  {
+   "layer": "Family names 2",
+   "component": "Family names 2",
+   "props": {
+    "Relation": "Daughter of",
+    "Parents": "Mrs. Shalini & Mr. Aakash Mittal,"
+   }
+  },
+  {
+   "layer": "Event Card 2",
+   "component": "Event Card 2",
+   "props": {
+    "Image": {
+     "src": "https://framerusercontent.com/images/yNeMJ3XWsMsSoStbhfEnKuV0.png",
+     "local": "assets/images/yNeMJ3XWsMsSoStbhfEnKuV0.png"
+    },
+    "Venue": "The Savoy, Mussoorie",
+    "Date": "Friday, March 7th 2026",
+    "Time": "6pm Onwards",
+    "Event": "Mehendi"
+   }
+  },
+  {
+   "layer": "Event Card 2",
+   "component": "Event Card 2",
+   "props": {
+    "Image": {
+     "src": "https://framerusercontent.com/images/q06YGCStDPz1XyP6VJhYfoPp5w8.png",
+     "local": "assets/images/q06YGCStDPz1XyP6VJhYfoPp5w8.png"
+    },
+    "Venue": "The Savoy, Mussoorie",
+    "Date": "Friday, March 8th 2026",
+    "Time": "6pm Onwards",
+    "Event": "Haldi"
+   }
+  },
+  {
+   "layer": "Event Card 2",
+   "component": "Event Card 2",
+   "props": {
+    "Image": {
+     "src": "https://framerusercontent.com/images/GSbqcDKqnrwlakZFBrW7dNukUr8.png",
+     "local": "assets/images/GSbqcDKqnrwlakZFBrW7dNukUr8.png"
+    },
+    "Venue": "The Savoy, Mussoorie",
+    "Date": "Friday, March 8th 2026",
+    "Time": "6pm Onwards",
+    "Event": "Cocktail"
+   }
+  },
+  {
+   "layer": "Event Card 2",
+   "component": "Event Card 2",
+   "props": {
+    "Image": {
+     "src": "https://framerusercontent.com/images/UrvYrWOHdNQYDDGmVMsVSKysPBk.png",
+     "local": "assets/images/UrvYrWOHdNQYDDGmVMsVSKysPBk.png"
+    },
+    "Venue": "The Savoy, Mussoorie",
+    "Date": "Friday, March 9th 2026",
+    "Time": "6pm Onwards",
+    "Event": "Pre-Wedding"
+   }
+  },
+  {
+   "layer": "Event Card 2",
+   "component": "Event Card 2",
+   "props": {
+    "Image": {
+     "src": "https://framerusercontent.com/images/eA9goNWysRXKpdvsAU4PsytxrKg.png",
+     "local": "assets/images/eA9goNWysRXKpdvsAU4PsytxrKg.png"
+    },
+    "Venue": "The Savoy, Mussoorie",
+    "Date": "Friday, March 10th 2026",
+    "Time": "6pm Onwards",
+    "Event": "Shaadi"
+   }
+  },
+  {
+   "layer": "Event Card 2",
+   "component": "Event Card 2",
+   "props": {
+    "Image": {
+     "src": "https://framerusercontent.com/images/9pEmEhJuFoKRIlxeoHts3mi4.png",
+     "local": "assets/images/9pEmEhJuFoKRIlxeoHts3mi4.png"
+    },
+    "Venue": "The Savoy, Mussoorie",
+    "Date": "Friday, March 11th 2026",
+    "Time": "6pm Onwards",
+    "Event": "Reception"
+   }
+  },
+  {
+   "layer": "CTA - Location",
+   "component": "CTA",
+   "props": {
+    "Location": "missingpiecedesign.com"
+   }
+  },
+  {
+   "layer": "MEET THE",
+   "text": "MEET THE"
+  },
+  {
+   "layer": "Bride & Groom",
+   "text": "Bride & Groom",
+   "text_by_breakpoint": {
+    "Phone": "Bride & Groom"
+   }
+  },
+  {
+   "layer": "Couple's message",
+   "component": "Couple's message",
+   "props": {
+    "Message": "We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding functions."
+   }
+  },
+  {
+   "layer": "CTA 2 - WhatsApp link",
+   "component": "CTA 2",
+   "props": {
+    "WhatsApp": "https://wa.me/91XXXXXXXXXX"
+   }
+  },
+  {
+   "layer": "Thing to know",
+   "text": "Things to know",
+   "text_by_breakpoint": {
+    "Tablet": "Things to know",
+    "Phone": "Things to know"
+   }
+  },
+  {
+   "layer": "Message",
+   "text": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+   "text_by_breakpoint": {
+    "Phone": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day."
+   }
+  },
+  {
+   "layer": "Thing to know - Info",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "While posting photos on social media please use the hashtag - #BadriKiDulhania",
+    "Title": "Hashtag"
+   }
+  },
+  {
+   "layer": "Thing to know - Info",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "It will be mostly cloudy with temperature reaching up to 22 degrees at the venue",
+    "Title": "Weather",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/LAJ3Nftw1I9tvsShsVZHFUHMx0.png",
+     "local": "assets/images/LAJ3Nftw1I9tvsShsVZHFUHMx0.png"
+    }
+   }
+  },
+  {
+   "layer": "Thing to know - Info",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "We recommend the nearby lodge called Amba Valley near the venue for the staff members",
+    "Title": "Staff",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/OWWpRVBrRQT2vkpfH6ZbEHaSso.png",
+     "local": "assets/images/OWWpRVBrRQT2vkpfH6ZbEHaSso.png"
+    }
+   }
+  },
+  {
+   "layer": "Thing to know - Info",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "Valet parking for all our guests will be available at the venue",
+    "Title": "Parking",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/blObjK2qRN76PYOc8kI9PKAl2e8.png",
+     "local": "assets/images/blObjK2qRN76PYOc8kI9PKAl2e8.png"
+    }
+   }
+  },
+  {
+   "layer": "CTA 3 - Instagram",
+   "component": "CTA 3",
+   "props": {
+    "Link": "missingpiecedesign.com"
+   }
+  },
+  {
+   "layer": "Title",
+   "text": "The countdown begins",
+   "text_by_breakpoint": {
+    "Phone": "The countdown begins"
+   }
+  },
+  {
+   "layer": "Countdown",
+   "component": "Countdown",
+   "props": {
+    "color": "rgb(68, 19, 155)",
+    "Date": "2026-03-10T00:00:00.000Z",
+    "Style": {
+     "dayLabel": "D",
+     "digitCount": false,
+     "hourLabel": "H",
+     "labelSpace": true,
+     "labelType": false,
+     "minuteLabel": "M",
+     "numberSpace": false,
+     "secondLabel": "S",
+     "showHours": true,
+     "showMinutes": true,
+     "showSeconds": false,
+     "tabularFont": true
+    },
+    "font": {
+     "fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif",
+     "fontSize": "34px",
+     "fontStyle": "normal",
+     "fontWeight": 500,
+     "letterSpacing": "0em",
+     "lineHeight": "1em"
+    },
+    "Label": "rgb(68, 19, 155)",
+    "UTC": 0
+   }
+  },
+  {
+   "layer": "Family message",
+   "component": "Family message",
+   "props": {
+    "Message": "Mittal family is excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. "
+   }
+  },
+  {
+   "layer": "Copyright",
+   "text": "© Missing Piece 2025"
+  }
+ ],
+ "_sources": "Auto-extracted by Agent A from the Framer page-component props (published sourcemap) + rendered DOM text (raw/_extract.json), then curated. _editable_fields_raw lists every component prop / text layer verbatim (property-control titles)."
+}

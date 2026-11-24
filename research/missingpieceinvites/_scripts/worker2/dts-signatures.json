@@ -1,0 +1,152 @@
+{
+  "withOptimizedAppearEffect": [],
+  "withFX": [
+    {
+      "line": 5064,
+      "text": "export declare const withFX: <T extends FXProps>(Component: React_2.ComponentType<T>) => React_2.ForwardRefExoticComponent<React_2.PropsWithoutRef<T> & React_2.RefAttributes<HTMLElement>>;"
+    }
+  ],
+  "useHydratedBreakpointVariants": [],
+  "PropertyOverrides": [],
+  "withCSS": [
+    {
+      "line": 5049,
+      "text": "export declare const withCSS: <T extends object>(Component: React_2.ComponentType<T>, escapedCSS: ((target: RenderTarget, props?: T) => string[]) | string[] | string, componentSerializationId: string) => React_2.ForwardRefExoticComponent<React_2.PropsWithoutRef<T> & React_2.RefAttributes<unknown>>;"
+    }
+  ],
+  "Image": [
+    {
+      "line": 2562,
+      "text": "export { Image_2 as Image }"
+    }
+  ],
+  "getLoadingLazyAtYPosition": [],
+  "RichText": [],
+  "ComponentViewportProvider": [],
+  "useComponentViewport": [],
+  "Container": [],
+  "SmartComponentScopedContainer": [],
+  "useVariantState": [
+    {
+      "line": 4850,
+      "text": "export declare function useVariantState({ variant, defaultVariant: externalDefaultVariant, transitions: externalTransitions, enabledGestures: externalEnabledGestures, cycleOrder: externalCycleOrder, variantProps, variantClassNames, ref, }: {\n    defaultVariant: string;\n    cycleOrder: string[];\n    variant?: string;\n    transitions?: Record<string, Partial<Transition>>;\n    enabledGestures?: EnabledVariantGestures;\n    variantProps?: VariantProps;\n    variantClassNames?: Record<string, string>;\n    ref?: React.RefObject<HTMLElement>;\n}): VariantState;"
+    }
+  ],
+  "useActiveVariantCallback": [
+    {
+      "line": 4687,
+      "text": "export declare function useActiveVariantCallback(baseVariant: string | undefined): {\n    /**\n     * Create a callback that can be cancelled if the base variant changes.\n     */\n    activeVariantCallback: (callback: (...args: unknown[]) => Promise<boolean | undefined>) => (...args: unknown[]) => Promise<unknown>;\n    /**\n     * Execute a callback after a defined period of time. The callback will not\n     * be called if pending events are cancelled because the timeout will be\n     * cancelled.\n     */\n    delay: (callback: () => void, msDelay: number) => Promise<void>;\n};"
+    }
+  ],
+  "Link": [
+    {
+      "line": 2793,
+      "text": "export declare const Link: React_2.ForwardRefExoticComponent<Omit<Props, \"ref\"> & RefAttributes<unknown>>;"
+    }
+  ],
+  "ResolveLinks": [],
+  "SVG": [],
+  "addFonts": [
+    {
+      "line": 26,
+      "text": "export declare function addFonts(component: React_2.ComponentType<unknown>, fontsOrBundles: (ComponentFontV1 | ComponentFontBundle<ComponentFontV2 | ComponentFont>)[], flags?: {\n    supportsExplicitInterCodegen?: boolean;\n}): void;"
+    }
+  ],
+  "getFonts": [
+    {
+      "line": 2517,
+      "text": "export declare function getFonts(component: React_2.ComponentType<unknown>): ComponentFontBundle[];"
+    }
+  ],
+  "fontStore": [],
+  "getFontsFromSharedStyle": [],
+  "cx": [
+    {
+      "line": 1701,
+      "text": "export declare function cx(...classNames: ClassName[]): string;"
+    }
+  ],
+  "useLocaleInfo": [
+    {
+      "line": 4769,
+      "text": "export declare function useLocaleInfo(): LocaleInfo;"
+    }
+  ],
+  "GeneratedComponentContext": [],
+  "forwardLoader": [
+    {
+      "line": 2200,
+      "text": "export declare function forwardLoader<P>(component: React.ComponentType<P> | {\n    loader?: ComponentLoader<P>;\n}, props: P, context: LoaderContext): Promise<unknown>;"
+    }
+  ],
+  "withCodeBoundaryForOverrides": [],
+  "useRouteElementId": [],
+  "useOverlayState": [
+    {
+      "line": 4802,
+      "text": "export declare function useOverlayState({ blockDocumentScrolling, dismissWithEsc, }?: {\n    blockDocumentScrolling?: boolean;\n    dismissWithEsc?: boolean;\n}): readonly [\nboolean,\n(show: boolean) => Promise<void>\n];"
+    }
+  ],
+  "runTasksWithYield": [],
+  "ControlType": [
+    {
+      "line": 895,
+      "text": "export declare enum ControlType {\n    /**\n     * A control that displays an on / off checkbox. The associated property will be `true` or `false`,\n     * depending on the state of the checkbox. Includes an optional `defaultValue`, which is set to `true` by default. You can also customize the labels displayed in the property panel with the `enabledTitle` and `disabledTitle` properties.\n     *\n     * @remarks\n     * ```javascript\n     * export function MyComponent(props) {\n     *   return <div>{props.showText ? \"Hello World\" : null}</div>\n     * }\n     *\n     * addPropertyControls(MyComponent, {\n     *   showText: {\n     *     type: ControlType.Boolean,\n     *     title: \"Show Text\",\n     *     defaultValue: true,\n     *     enabledTitle: \"On\",\n     *     disabledTitle: \"Off\",\n     *   },\n     * })\n     * ```\n     */\n    Boolean = \"boolean\",\n    /**\n     * A control that accepts any numeric value. This will be provided directly as a property.\n     * Will display an input field with a range slider by default. The\n     * `displayStepper` option can be enabled to include a stepper control instead.\n     *\n     * @remarks\n     * ```javascript\n     * export function MyComponent(props) {\n     *   return <motion.div style={{ rotate: props.rotation }}>{props.rotation}</motion.div>\n     * }\n     *\n     * addPropertyControls(MyComponent, {\n     *   rotation: {\n     *     type: ControlType.Number,\n     *     defaultValue: 0,\n     *     min: 0,\n     *     max: 360,"
+    }
+  ],
+  "addPropertyControls": [
+    {
+      "line": 63,
+      "text": "export declare function addPropertyControls<Props = any>(component: React_2.ComponentType<Props> | React_2.ForwardRefExoticComponent<Props> | HigherOrderComponent<Props>, propertyControls: PropertyControls<Props>): void;"
+    }
+  ],
+  "useCustomCursors": [],
+  "useIsOnFramerCanvas": [
+    {
+      "line": 4740,
+      "text": "export declare function useIsOnFramerCanvas(): boolean;"
+    }
+  ],
+  "useMetadata": [],
+  "RenderTarget": [
+    {
+      "line": 3874,
+      "text": "export declare type RenderTarget = RenderTargetName;"
+    },
+    {
+      "line": 3876,
+      "text": "export declare const RenderTarget: {\n    /**\n     * The component is to be rendered for the Framer canvas.\n     *\n     * @remarks\n     * ```jsx\n     * function App() {\n     *   if (RenderTarget.current() === RenderTarget.canvas) {\n     *     return <CanvasComponent />\n     *   }\n     *   return <DefaultComponent />\n     * }\n     * ```\n     */\n    canvas: RenderTargetName;\n    /**\n     * The component is to be rendered for export.\n     *\n     * @remarks\n     * ```jsx\n     * function App() {\n     *   if (RenderTarget.current() === RenderTarget.export) {\n     *     return <ExportComponent />\n     *   }\n     *   return <DefaultComponent />\n     * }\n     * ```\n     */\n    export: RenderTargetName;\n    /**\n     * The component is to be rendered as a preview thumbnail, for example in the\n     * component panel.\n     *\n     * @remarks\n     * ```jsx\n     * function App() {\n     *   if (RenderTarget.current() === RenderTarget.thumbnail) {\n     *     return <Thumbnail />\n     *   }\n     *   return <DefaultComponent />"
+    }
+  ],
+  "useIsStaticRenderer": [
+    {
+      "line": 4750,
+      "text": "export declare function useIsStaticRenderer(): boolean;"
+    }
+  ],
+  "useIsInCurrentNavigationTarget": [
+    {
+      "line": 4732,
+      "text": "export declare function useIsInCurrentNavigationTarget(): boolean;"
+    }
+  ],
+  "Color": [
+    {
+      "line": 488,
+      "text": "export declare interface Color {\n    r: number;\n    g: number;\n    b: number;\n    h: number;\n    s: number;\n    l: number;\n    a: number;\n    roundA: number;\n    format: ColorFormat;\n    initialValue?: string;\n    isValid?: boolean;\n    mix: Mixer | MixerStateful;\n    toValue: () => string;\n}"
+    },
+    {
+      "line": 527,
+      "text": "export declare const Color: {\n    (color: IncomingColor | Color | number, r?: number, g?: number, b?: number): Color;\n    inspect(color: Color, initialValue?: string): string;\n    isColor(color: string | Color): boolean;\n    isColorString(colorString: string | object): boolean;\n    isColorObject(color: unknown): color is object & Color;\n    toString(color: Color): string;\n    toHex(color: Color, allow3Char?: boolean): string;\n    toHexString(color: Color, allow3Char?: boolean): string;\n    isP3String(color: unknown): color is string;\n    toRgbString(color: Color): string;\n    toHusl(color: Color): ColorHSLA;\n    toHslString(color: Color): string;\n    toHsv(color: Color): ColorHSVA;\n    toHsvString(color: Color): string;\n    toName(color: Color): string | false;\n    toHsl(color: Color): ColorHSLA;\n    toRgb(color: Color): ColorRGBA;\n    brighten(color: Color, amount?: number): Color;\n    lighten(color: Color, amount?: number): Color;\n    darken(color: Color, amount?: number): Color;\n    saturate(color: Color, amount?: number): Color;\n    desaturate(color: Color, amount?: number): Color;\n    grayscale(color: Color): Color;\n    hueRotate(color: Color, angle: number): Color;\n    alpha(color: Color, a?: number): Color;\n    transparent(color: Color): Color;\n    multiplyAlpha(color: Color, alphaValue?: number): Color;\n    interpolate(colorA: Color, colorB: Color, model?: ColorMixModelType): ((progress: number) => Color);\n    mix(from: Color, toColor: Color, { model }?: {\n        model?: ColorMixModelType | undefined;\n    }): (p: number) => string;\n    mixAsColor(colorA: Color, colorB: Color, fraction?: number, limit?: boolean, model?: ColorMixModelType): Color | null;\n    random(alphaValue?: number): Color;\n    grey(amount?: number, alphaValue?: number): Color;\n\n    rgbToHsl(r: number, g: number, b: number): ColorHSL;\n    isValidColorProperty(name: string, value: string): boolean;\n    difference(colorA: Color, colorB: Color): number;\n    equal(colorA: Color, colorB: Color, tolerance?: number): boolean;"
+    }
+  ],
+  "MotionValue": [],
+  "motionValue": [],
+  "animate": [
+    {
+      "line": 144,
+      "text": "export declare const animate: {\n    <Value, Options>(from: Animatable_2<Value>, to: Value, animator?: AnimatorClass<Value, Options>, options?: Partial<Options & DeprecatedAnimationOptions<Value>>): FramerAnimation<Value, Options>;\n    <V>(from: MotionValue<V> | V, to: V | V[], transition?: Transition & AnimationPlaybackLifecycles<V>): AnimationPlaybackControls;\n    spring<Value>(from: Animatable_2<Value>, to: Value, options?: Partial<SpringOptions & DeprecatedAnimationOptions<Value>>): FramerAnimation<Value, SpringOptions>;\n    bezier<Value>(from: Animatable_2<Value>, to: Value, options?: Partial<BezierOptions & DeprecatedAnimationOptions<Value>>): FramerAnimation<Value, BezierOptions>;\n    linear<Value>(from: Animatable_2<Value>, to: Value, options?: Partial<EaseOptions & DeprecatedAnimationOptions<Value>>): FramerAnimation<Value, BezierOptions>;\n    ease<Value>(from: Animatable_2<Value>, to: Value, options?: Partial<EaseOptions & DeprecatedAnimationOptions<Value>>): FramerAnimation<Value, BezierOptions>;\n    easeIn<Value>(from: Animatable_2<Value>, to: Value, options?: Partial<EaseOptions & DeprecatedAnimationOptions<Value>>): FramerAnimation<Value, BezierOptions>;\n    easeOut<Value>(from: Animatable_2<Value>, to: Value, options?: Partial<EaseOptions & DeprecatedAnimationOptions<Value>>): FramerAnimation<Value, BezierOptions>;\n    easeInOut<Value>(from: Animatable_2<Value>, to: Value, options?: Partial<EaseOptions & DeprecatedAnimationOptions<Value>>): FramerAnimation<Value, BezierOptions>;\n};"
+    }
+  ],
+  "useRouter": []
+}

@@ -1,0 +1,398 @@
+{
+  "slug": "raabta-2",
+  "template_name": "Raabta 2",
+  "demo_url": "https://www.missingpieceinvites.com/demos/raabta-2",
+  "product_card_url": "https://www.missingpieceinvites.com/product-cards/product-card-raabta-2",
+  "page_title": {
+    "demo": "Raabta 2 – Muslim Wedding Invitation Website Template",
+    "product_card": "Raabta 2 - Muslim Wedding Invitation Website Template"
+  },
+  "meta_description": {
+    "demo": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+    "product_card": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony."
+  },
+  "canonical": {
+    "demo": "https://www.missingpieceinvites.com/demos/raabta-2",
+    "product_card": "https://www.missingpieceinvites.com/product-cards/product-card-raabta-2"
+  },
+  "generator": "Framer 559aa4d",
+  "og_tags": {
+    "demo": {
+      "og:url": "https://www.missingpieceinvites.com/demos/raabta-2",
+      "og:type": "website",
+      "og:title": "Raabta 2 – Muslim Wedding Invitation Website Template",
+      "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Raabta 2 – Muslim Wedding Invitation Website Template",
+      "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+    },
+    "product_card": {
+      "og:url": "https://www.missingpieceinvites.com/product-cards/product-card-raabta-2",
+      "og:type": "website",
+      "og:title": "Raabta 2 - Muslim Wedding Invitation Website Template",
+      "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Raabta 2 - Muslim Wedding Invitation Website Template",
+      "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+    }
+  },
+  "price": {
+    "displayed": [
+      "INR 3999"
+    ],
+    "buy_links": [
+      "https://rzp.io/rzp/raabta2"
+    ],
+    "note": "Prices parsed from visible text; layer names may contain stale prices (e.g. '₹ 5999')."
+  },
+  "product_card_description": "Perfect for Muslim weddings, Easy to edit, share, and make uniquely yours.",
+  "religion_category": "Muslim / Muslim weddings",
+  "fonts_used": [
+    {
+      "family": "Yaldevi",
+      "chars": 1900
+    },
+    {
+      "family": "Cormorant Upright",
+      "chars": 904
+    },
+    {
+      "family": "Cormorant",
+      "chars": 812
+    },
+    {
+      "family": "Aboreto",
+      "chars": 203
+    },
+    {
+      "family": "Gotu",
+      "chars": 128
+    },
+    {
+      "family": "Cormorant Infant",
+      "chars": 124
+    },
+    {
+      "family": "Manrope",
+      "chars": 30
+    }
+  ],
+  "font_face_families_declared": [
+    "&quot",
+    "'Aboreto'",
+    "'Cormorant Infant'",
+    "'Cormorant Unicase'",
+    "'Cormorant Upright'",
+    "'Cormorant'",
+    "'Gotu'",
+    "'Manrope'",
+    "'Yaldevi'",
+    "Inter",
+    "Manrope",
+    "sans-serif",
+    "var(--font-family)",
+    "var(--framer-blockquote-font-family-bold,var(--framer-font-family-bold))",
+    "var(--framer-blockquote-font-family-bold-italic,var(--framer-font-family-bold-italic))",
+    "var(--framer-blockquote-font-family-italic,var(--framer-font-family-italic))",
+    "var(--framer-font-family)",
+    "var(--framer-link-current-font-family,var(--framer-link-font-family,var(--framer-font-family)))",
+    "var(--framer-link-font-family,var(--framer-font-family))",
+    "var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family)))"
+  ],
+  "color_palette": {
+    "text_colors_computed": [
+      {
+        "hex": "#ffffff",
+        "weight": 1232
+      },
+      {
+        "hex": "#000000",
+        "weight": 803
+      },
+      {
+        "hex": "#dace9d",
+        "weight": 15
+      }
+    ],
+    "background_colors_computed": [
+      {
+        "hex": "#23718a",
+        "weight": 5000000
+      },
+      {
+        "hex": "#ffffff",
+        "weight": 11832
+      },
+      {
+        "hex": "#000000",
+        "weight": 3751
+      },
+      {
+        "hex": "#ff005e",
+        "weight": 1607
+      }
+    ],
+    "dominant_colors_from_screenshots": [
+      {
+        "hex": "#bf8636",
+        "share": 0.152
+      },
+      {
+        "hex": "#5f492e",
+        "share": 0.135
+      },
+      {
+        "hex": "#b7ac95",
+        "share": 0.117
+      },
+      {
+        "hex": "#ac7025",
+        "share": 0.116
+      },
+      {
+        "hex": "#885027",
+        "share": 0.103
+      },
+      {
+        "hex": "#20181c",
+        "share": 0.095
+      },
+      {
+        "hex": "#928467",
+        "share": 0.09
+      },
+      {
+        "hex": "#dad5c8",
+        "share": 0.068
+      },
+      {
+        "hex": "#926834",
+        "share": 0.065
+      },
+      {
+        "hex": "#b29b76",
+        "share": 0.06
+      }
+    ],
+    "note": "Backgrounds are mostly raster illustrations, so the screenshot-quantized palette is the more representative one."
+  },
+  "sections_mobile": [
+    {
+      "name": "Section 1",
+      "top": 6,
+      "height": 8185,
+      "text_start": "Naeem weds Yalina بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْم Bismillahir Rahmanir Rah"
+    },
+    {
+      "name": "Section 2",
+      "top": 8191,
+      "height": 2847,
+      "text_start": "meet the bride and groom We are both so delighted that you will be joining us to"
+    },
+    {
+      "name": "Section 3",
+      "top": 11038,
+      "height": 3363,
+      "text_start": "Things to know To help you feel at ease and enjoy every moment of the celebratio"
+    },
+    {
+      "name": "Footer",
+      "top": 14401,
+      "height": 808,
+      "text_start": "The countdown begins 00:00:00:00 Our families are excited that you are able to j"
+    }
+  ],
+  "sections_desktop": [
+    {
+      "name": "Section 1",
+      "top": 7,
+      "height": 7973
+    },
+    {
+      "name": "Section 2",
+      "top": 7980,
+      "height": 3592
+    },
+    {
+      "name": "Section 3",
+      "top": 11572,
+      "height": 2363
+    },
+    {
+      "name": "Footer",
+      "top": 13935,
+      "height": 1181
+    }
+  ],
+  "sticky_overlays": [
+    "Buy button stack",
+    "Watermark"
+  ],
+  "has_music": true,
+  "music_urls": [
+    "https://framerusercontent.com/assets/kY6M0obZkyuh7pFgV0uVgg9FfU.mp3",
+    "https://framerusercontent.com/assets/kY6M0obZkyuh7pFgV0uVgg9FfU.mp3"
+  ],
+  "has_countdown": true,
+  "has_rsvp": true,
+  "has_map": true,
+  "has_gallery": true,
+  "has_video": false,
+  "video_urls": [],
+  "languages_scripts": {
+    "demo": {
+      "Latin": 1620,
+      "Arabic/Urdu": 34
+    },
+    "product_card": {
+      "Latin": 5716
+    }
+  },
+  "page_height_px": {
+    "demo_mobile": 15209,
+    "demo_desktop": 15116,
+    "product_card_mobile": 9802,
+    "product_card_desktop": 7898
+  },
+  "framer": {
+    "site_ids": [
+      "3bR6R2YrHoycodLqL6z8ep"
+    ],
+    "code_modules_demo": [
+      "Fx74wAGLE",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "OIjZRBmWDcIE2B6qgG1j",
+      "O_RrSeicO",
+      "Pqtr4a0vPEu7J67HOEeB4XWzKMPUH-_ga6Kg7PUqN4o",
+      "SlideShow",
+      "ZQKsydfhZ",
+      "framer",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "rwZOO6yQ4",
+      "script_main",
+      "siteMetadata",
+      "toplevel-deps"
+    ],
+    "code_modules_product_card": [
+      "AnimatedLiquidBackground_Prod",
+      "GsFmABblP",
+      "JYNGUybPm",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "S31szeQ8U",
+      "WCpNorLVw",
+      "ZesZMpwC0",
+      "framer",
+      "i6VUQTK5bX_xU_fiiY9cg57Vz5bqNwqEhMF7pHfPEFw",
+      "lPJHaqiBB",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "rwZOO6yQ4",
+      "script_main",
+      "toplevel-deps",
+      "uPJGykgEo"
+    ],
+    "component_types_demo": {
+      "RichTextContainer": 70
+    },
+    "appear_animation_elements_demo": 6,
+    "appear_animations_on_load_by_breakpoint": {
+      "default (all breakpoints)": {
+        "count": 6,
+        "durations_s": {
+          "8.5": 1,
+          "5.2": 3,
+          "5": 1,
+          "6": 1
+        },
+        "transition_types": {
+          "spring": 6
+        },
+        "animated_from": {
+          "opacity": 1,
+          "rotate": 3,
+          "y": 5,
+          "scale": 1
+        }
+      },
+      "(max-width: 809.98px)": {
+        "count": 6,
+        "durations_s": {
+          "8.5": 1,
+          "5.2": 3,
+          "5": 1,
+          "6": 1
+        },
+        "transition_types": {
+          "spring": 6
+        },
+        "animated_from": {
+          "opacity": 1,
+          "rotate": 3,
+          "y": 5,
+          "scale": 1
+        }
+      },
+      "(min-width: 810px) and (max-width: 1399.98px)": {
+        "count": 6,
+        "durations_s": {
+          "8.5": 1,
+          "5.2": 3,
+          "5": 1,
+          "6": 1
+        },
+        "transition_types": {
+          "spring": 6
+        },
+        "animated_from": {
+          "opacity": 1,
+          "rotate": 3,
+          "y": 5,
+          "scale": 1
+        }
+      }
+    },
+    "dom_media_counts_demo": {
+      "img": 58,
+      "audio": 1,
+      "iframe": 1
+    }
+  },
+  "demo_links": [
+    "https://missingpieceinvites.com/",
+    "https://rzp.io/rzp/raabta2",
+    "https://wa.me/91XXXXXXXXXX",
+    "https://www.missingpieceinvites.com/"
+  ],
+  "assets": {
+    "total_count": 188,
+    "total_bytes": 45332617,
+    "by_type": {
+      "image": {
+        "count": 70,
+        "bytes": 41120188
+      },
+      "font": {
+        "count": 100,
+        "bytes": 1669356
+      },
+      "audio": {
+        "count": 1,
+        "bytes": 1451919
+      },
+      "other": {
+        "count": 17,
+        "bytes": 1091154
+      }
+    },
+    "failed": []
+  }
+}

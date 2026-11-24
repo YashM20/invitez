@@ -1,0 +1,729 @@
+{
+ "template": "ayodhya",
+ "template_name": "Ayodhya",
+ "category": "Perfect for Hindu weddings, Easy to edit, share, and make uniquely yours.",
+ "price_inr": 3999,
+ "checkout_url": "https://rzp.io/rzp/ayodhyaa",
+ "language": "en+hi",
+ "couple": {
+  "bride": {
+   "name": "Kanika",
+   "parents": "Mrs. Shalini & Mr. Aakash Mittal,",
+   "grandparents": null
+  },
+  "groom": {
+   "name": "Abhishek",
+   "parents": "Mrs. Reena & Mr. Rajiv Kapoor",
+   "grandparents": "Smt. Lata Devi & Sm. Kamal Kapoor"
+  },
+  "display_names": {
+   "hero": {
+    "first": "ABHISHEK",
+    "joiner": "WEDS",
+    "second": "KANIKA"
+   },
+   "invite": {
+    "first": "Abhishek",
+    "joiner": "&",
+    "second": "Kanika"
+   }
+  },
+  "hashtag": "#abkan",
+  "_note": "Name 1 = groom, Name 2 = bride (demo reads 'Name1 WEDS Name2' and the 'Daughter of' line follows Name 2)"
+ },
+ "invocation": {
+  "deity_image": "assets/images/tjsmDC8g305SmMs98B3ABqR5QE.png",
+  "mantra": "ॐ श्री गणेशाय नम"
+ },
+ "invite_text": {
+  "blessings_line": "With the heavenly blessings of ",
+  "host_line": "Mrs. Reena & Mr. Rajiv Kapoor",
+  "request_line": "You to join us in the wedding celebrations of",
+  "relation_line_bride": "Daughter of",
+  "relation_line_groom": null,
+  "events_intro": "On the following events",
+  "_rendered_lines": [
+   "ॐ श्री गणेशाय नम",
+   "With the heavenly blessings of",
+   "Smt. Lata Devi & Sm. Kamal Kapoor",
+   "——",
+   "Mrs. Reena & Mr. Rajiv Kapoor",
+   "INVITE",
+   "You to join us in the wedding celebrations of",
+   "Abhishek",
+   "&",
+   "Kanika",
+   "Daughter of",
+   "Mrs. Shalini & Mr. Aakash Mittal,",
+   "On the following events"
+  ]
+ },
+ "events": [
+  {
+   "name": "Mehendi",
+   "date": "Thursday, January 25th ",
+   "time": "6pm Onwards",
+   "venue": "JW Mariott, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/zUjMeX1Vi81LrP1ei9hBLurabM.png"
+  },
+  {
+   "name": "Haldi",
+   "date": "Thursday, January 25th ",
+   "time": "6pm Onwards",
+   "venue": "JW Mariott, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/OAlIzV1uu4EeCKNBuX4cLuLn8Y.png"
+  },
+  {
+   "name": "Cocktail",
+   "date": "Thursday, January 25th ",
+   "time": "6pm Onwards",
+   "venue": "JW Mariott, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/jxOPDatjtvJcg2C0syqwr1WsHs.png"
+  },
+  {
+   "name": "Pre-Wedding",
+   "date": "Thursday, January 25th ",
+   "time": "6pm Onwards",
+   "venue": "JW Mariott, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/5Y33OmbtexJusMZ1fuDscjVQE.png"
+  },
+  {
+   "name": "Shaadi",
+   "date": "Thursday, January 25th ",
+   "time": "6pm Onwards",
+   "venue": "JW Mariott, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/CQsVmcAHAC441rJAPrhg4DpJavM.png"
+  },
+  {
+   "name": "Reception",
+   "date": "Thursday, January 25th ",
+   "time": "6pm Onwards",
+   "venue": "JW Mariott, Mussoorie",
+   "map_url": null,
+   "image": "assets/images/MxqBet0Uv03GGWcbtvsTlDhkVA.png"
+  }
+ ],
+ "location_cta": {
+  "title": null,
+  "subtitle": "Click below to open the map",
+  "url": "missingpieceinvites.com"
+ },
+ "story": {
+  "eyebrow": "MEET THE",
+  "title": "Bride & Groom",
+  "message": "We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness.We are looking forward to see you at the wedding."
+ },
+ "thank_you": null,
+ "gallery": [
+  {
+   "layer": null,
+   "image": "assets/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg"
+  },
+  {
+   "layer": null,
+   "image": "assets/images/c69vfepRrwo1082y4Ab2XioZY.jpg"
+  },
+  {
+   "layer": null,
+   "image": "assets/images/z2dp08I4oxMD54tEsBtbsgHf8gA.jpg"
+  },
+  {
+   "layer": null,
+   "image": "assets/images/WxfMbWWVqbjMdJ05uYHtlO6Gs.jpg"
+  },
+  {
+   "layer": null,
+   "image": "assets/images/EUxHEIyQa74rSBaqcJl1ymac.png"
+  }
+ ],
+ "gallery_settings": {
+  "type": "SlideShow",
+  "autoplay": true,
+  "interval_s": 3,
+  "direction": "left",
+  "draggable": true,
+  "items_visible": 3,
+  "border_radius": 0,
+  "dots": true,
+  "arrows": true,
+  "transition": {
+   "damping": 40,
+   "delay": 0,
+   "mass": 1,
+   "stiffness": 200,
+   "type": "spring"
+  },
+  "in_component": null
+ },
+ "rsvp": {
+  "type": "whatsapp",
+  "title": "Looking forward to see you",
+  "subtitle": "Click the link to RSVP",
+  "whatsapp": "91XXXXXXXXXX",
+  "url": "https://wa.me/91XXXXXXXXXX"
+ },
+ "things_to_know": {
+  "title": "Things to know",
+  "intro": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+  "items": [
+   {
+    "title": "Hashtag",
+    "text": "While posting photos on social media please use the hashtag - #abkan",
+    "icon": "assets/images/qQsLMWCbeOJm50MQ7EuHoJbNBIE.png"
+   },
+   {
+    "title": "Weather",
+    "text": "It will be mostly sunny with temperature reaching up to 28 degrees at the venue",
+    "icon": "assets/images/eh0MXMgJNdCezSv38vDmJz4Z8.png"
+   },
+   {
+    "title": "Staff",
+    "text": "We recommend the nearby hotel called Bhola Bhawan near the venue for the staff members",
+    "icon": "assets/images/H1XLZBrqJXvldiwuiLJhdAgmoA.png"
+   },
+   {
+    "title": "Parking",
+    "text": "Valet parking for all our guests will be available at the venue",
+    "icon": "assets/images/GlxAM5HHeTA4mv2kx1b6sMBouc.png"
+   }
+  ]
+ },
+ "social": {
+  "instagram": null,
+  "title": "Follow the action",
+  "subtitle": "Click to open our Instagram page"
+ },
+ "countdown": {
+  "title": "The countdown begins",
+  "target_iso": "2026-03-10T00:00:00.000Z",
+  "utc_hour": 0,
+  "format": "custom labels D/H/M; seconds hidden; renders 00:00:00:00 once past"
+ },
+ "music": {
+  "src": "assets/audio/jvNWZpzIVC6ztmWqc4f1j7AFNC0.mp3",
+  "autoplay": true,
+  "loop": true,
+  "volume": 100,
+  "toggle_bg": "rgb(1, 255, 60)",
+  "_note": "Framer Audio prop 'Playing' (desktop value shown); Phone breakpoint overrides may differ - see layer-tree.md 'props by breakpoint'. Browsers block autoplay until a user gesture."
+ },
+ "closing_text": null,
+ "footer": {
+  "copyright": null
+ },
+ "demo_only": {
+  "buy_url": "https://rzp.io/rzp/ayodhyaa",
+  "watermark": true
+ },
+ "_static_copy_by_section": {
+  "Invite": [
+   "INVITE"
+  ],
+  "Meet the bride & groom": [
+   " MEET THE",
+   "Bride",
+   "&",
+   "Groom"
+  ],
+  "Section 3": [
+   "A message from the couple"
+  ],
+  "Things to know section": [
+   "Things to know",
+   "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day."
+  ],
+  "Footer": [
+   "The countdown begins"
+  ]
+ },
+ "_editable_fields_raw": [
+  {
+   "layer": "Smooth Scroll",
+   "component": "Smooth Scroll",
+   "props": {
+    "Intensity": 0
+   }
+  },
+  {
+   "layer": "Floating button",
+   "component": "Floating button",
+   "props": {
+    "Link": "https://rzp.io/rzp/ayodhyaa"
+   }
+  },
+  {
+   "layer": "Add your music file",
+   "component": "Audio",
+   "props": {
+    "Player": "rgb(1, 255, 60)",
+    "borderRadius": 8,
+    "bottomLeftRadius": 8,
+    "bottomRightRadius": 8,
+    "Font": {},
+    "gap": 15,
+    "isMixedBorderRadius": false,
+    "Loop": true,
+    "padding": 14,
+    "paddingBottom": 14,
+    "paddingLeft": 14,
+    "paddingPerSide": false,
+    "paddingRight": 14,
+    "paddingTop": 14,
+    "On Leave": true,
+    "Playing": true,
+    "Progress": "rgb(255, 255, 255)",
+    "Play/Pause": true,
+    "Time": false,
+    "Track": "rgb(255, 255, 255)",
+    "srcFile": "https://framerusercontent.com/assets/jvNWZpzIVC6ztmWqc4f1j7AFNC0.mp3",
+    "Source": "Upload",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "topLeftRadius": 8,
+    "topRightRadius": 8,
+    "volume": 100
+   }
+  },
+  {
+   "layer": "Couple's names",
+   "component": "Couple's names 3",
+   "props": {
+    "Name 2": "KANIKA",
+    "Name 1": "ABHISHEK"
+   }
+  },
+  {
+   "layer": "DO NOT EDIT",
+   "component": "Animated Gradient Background",
+   "props": {
+    "color1": "rgb(0, 194, 194)",
+    "color2": "rgb(93, 255, 84)",
+    "color3": "rgba(194, 89, 180, 0.23)",
+    "Colors": "custom",
+    "distortion": 12,
+    "offset": 0,
+    "preset": "Lava",
+    "preview": true,
+    "proportion": 35,
+    "radius": "0px",
+    "rotation": 0,
+    "scale": 1,
+    "shape": "Checks",
+    "shapeSize": 10,
+    "softness": 100,
+    "speed": 40,
+    "swirl": 80,
+    "Iterations": 10
+   }
+  },
+  {
+   "layer": "Mantra 2",
+   "component": "Mantra 2",
+   "props": {
+    "Mantra": "ॐ श्री गणेशाय नम"
+   }
+  },
+  {
+   "layer": "Groom's family names",
+   "component": "Groom's family names",
+   "props": {
+    "Grandparents": "Smt. Lata Devi & Sm. Kamal Kapoor",
+    "Blessing of": "With the heavenly blessings of ",
+    "Parents": "Mrs. Reena & Mr. Rajiv Kapoor"
+   }
+  },
+  {
+   "layer": "INVITE",
+   "text": "INVITE",
+   "text_by_breakpoint": {
+    "Phone": "INVITE"
+   }
+  },
+  {
+   "layer": "Join us",
+   "component": "Join us",
+   "props": {
+    "Join us": "You to join us in the wedding celebrations of"
+   }
+  },
+  {
+   "layer": "Bride & Groom",
+   "component": "Bride & Groom",
+   "props": {
+    "Name 2": "Kanika",
+    "Name 1": "Abhishek"
+   }
+  },
+  {
+   "layer": "Bride's family names",
+   "component": "Bride's family names",
+   "props": {
+    "Parents": "Mrs. Shalini & Mr. Aakash Mittal,",
+    "Relation": "Daughter of"
+   }
+  },
+  {
+   "layer": "Card 1",
+   "component": "Event Card",
+   "props": {
+    "Date": "Thursday, January 25th ",
+    "Time": "6pm Onwards",
+    "Venue": "JW Mariott, Mussoorie",
+    "Event": "Mehendi",
+    "Cover": {
+     "src": "https://framerusercontent.com/images/zUjMeX1Vi81LrP1ei9hBLurabM.png",
+     "local": "assets/images/zUjMeX1Vi81LrP1ei9hBLurabM.png"
+    }
+   }
+  },
+  {
+   "layer": "Card 2",
+   "component": "Event Card",
+   "props": {
+    "Date": "Thursday, January 25th ",
+    "Time": "6pm Onwards",
+    "Venue": "JW Mariott, Mussoorie",
+    "Event": "Haldi",
+    "Cover": {
+     "src": "https://framerusercontent.com/images/OAlIzV1uu4EeCKNBuX4cLuLn8Y.png",
+     "local": "assets/images/OAlIzV1uu4EeCKNBuX4cLuLn8Y.png"
+    }
+   }
+  },
+  {
+   "layer": "Card 3",
+   "component": "Event Card",
+   "props": {
+    "Date": "Thursday, January 25th ",
+    "Time": "6pm Onwards",
+    "Venue": "JW Mariott, Mussoorie",
+    "Event": "Cocktail",
+    "Cover": {
+     "src": "https://framerusercontent.com/images/jxOPDatjtvJcg2C0syqwr1WsHs.png",
+     "local": "assets/images/jxOPDatjtvJcg2C0syqwr1WsHs.png"
+    }
+   }
+  },
+  {
+   "layer": "Card 4",
+   "component": "Event Card",
+   "props": {
+    "Date": "Thursday, January 25th ",
+    "Time": "6pm Onwards",
+    "Venue": "JW Mariott, Mussoorie",
+    "Event": "Pre-Wedding",
+    "Cover": {
+     "src": "https://framerusercontent.com/images/5Y33OmbtexJusMZ1fuDscjVQE.png",
+     "local": "assets/images/5Y33OmbtexJusMZ1fuDscjVQE.png"
+    }
+   }
+  },
+  {
+   "layer": "Card 5",
+   "component": "Event Card",
+   "props": {
+    "Date": "Thursday, January 25th ",
+    "Time": "6pm Onwards",
+    "Venue": "JW Mariott, Mussoorie",
+    "Event": "Shaadi",
+    "Cover": {
+     "src": "https://framerusercontent.com/images/CQsVmcAHAC441rJAPrhg4DpJavM.png",
+     "local": "assets/images/CQsVmcAHAC441rJAPrhg4DpJavM.png"
+    }
+   }
+  },
+  {
+   "layer": "Card 6",
+   "component": "Event Card",
+   "props": {
+    "Date": "Thursday, January 25th ",
+    "Time": "6pm Onwards",
+    "Venue": "JW Mariott, Mussoorie",
+    "Event": "Reception",
+    "Cover": {
+     "src": "https://framerusercontent.com/images/MxqBet0Uv03GGWcbtvsTlDhkVA.png",
+     "local": "assets/images/MxqBet0Uv03GGWcbtvsTlDhkVA.png"
+    }
+   }
+  },
+  {
+   "layer": "CTA - Map location",
+   "component": "CTA - 1",
+   "props": {
+    "Location": "missingpieceinvites.com"
+   }
+  },
+  {
+   "layer": "MEET THE",
+   "text": " MEET THE",
+   "text_by_breakpoint": {
+    "Tablet": " MEET THE",
+    "Phone": " MEET THE"
+   }
+  },
+  {
+   "layer": "Bride",
+   "text": "Bride",
+   "text_by_breakpoint": {
+    "Phone": "Bride"
+   }
+  },
+  {
+   "layer": "&",
+   "text": "&"
+  },
+  {
+   "layer": "Groom",
+   "text": "Groom",
+   "text_by_breakpoint": {
+    "Phone": "Groom"
+   }
+  },
+  {
+   "layer": "Title",
+   "text": "A message from the couple",
+   "text_by_breakpoint": {
+    "Phone": "A message from the couple"
+   }
+  },
+  {
+   "layer": "Message",
+   "component": "Message",
+   "props": {
+    "Message": "We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness.We are looking forward to see you at the wedding."
+   }
+  },
+  {
+   "layer": "Slideshow",
+   "component": "Slideshow",
+   "props": {
+    "Align": "center",
+    "Arrows": {
+     "arrowFill": "rgba(0, 0, 0, 0.2)",
+     "arrowGap": 10,
+     "arrowPadding": 20,
+     "arrowPaddingBottom": 0,
+     "arrowPaddingLeft": 0,
+     "arrowPaddingRight": 0,
+     "arrowPaddingTop": 0,
+     "arrowPosition": "auto",
+     "arrowRadius": 40,
+     "arrowShouldFadeIn": false,
+     "arrowShouldSpace": true,
+     "arrowSize": 40,
+     "showMouseControls": true
+    },
+    "Auto Play": true,
+    "Radius": 0,
+    "Direction": "left",
+    "Draggable": true,
+    "Effects": {
+     "effectsHover": true,
+     "effectsOpacity": 1,
+     "effectsPerspective": 1200,
+     "effectsRotate": 0,
+     "effectsScale": 1,
+     "playOffscreen": false
+    },
+    "Clipping": {
+     "fadeAlpha": 0,
+     "fadeContent": false,
+     "fadeInset": 0,
+     "fadeWidth": 25,
+     "overflow": false
+    },
+    "Gap": 10,
+    "Interval": 3,
+    "Items": 3,
+    "Padding": 47,
+    "paddingBottom": 47,
+    "paddingLeft": 47,
+    "paddingPerSide": false,
+    "paddingRight": 47,
+    "paddingTop": 47,
+    "Dots": {
+     "dotsActiveOpacity": 1,
+     "dotsBackground": "rgba(0, 0, 0, 0.2)",
+     "dotsBlur": 0,
+     "dotsFill": "rgb(255, 255, 255)",
+     "dotsGap": 10,
+     "dotsInset": 10,
+     "dotSize": 10,
+     "dotsOpacity": 0.5,
+     "dotsPadding": 10,
+     "dotsRadius": 50,
+     "showProgressDots": true
+    },
+    "Content": [
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:734.5,intrinsicWidth:589.5,pixelHeight:1469,pixelWidth:1179,sizes:\"218px\",src:\"https://framerusercontent.com/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg?width=1179&height=1469\",srcSet:\"https://framerusercontent.com/images/nVT2xvaG4DMjbK14BNg9TQxa"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:751,intrinsicWidth:589.5,pixelHeight:1502,pixelWidth:1179,sizes:\"218px\",src:\"https://framerusercontent.com/images/c69vfepRrwo1082y4Ab2XioZY.jpg?width=1179&height=1502\",srcSet:\"https://framerusercontent.com/images/c69vfepRrwo1082y4Ab2XioZY.jp"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:819,intrinsicWidth:549,pixelHeight:1638,pixelWidth:1098,sizes:\"203px\",src:\"https://framerusercontent.com/images/z2dp08I4oxMD54tEsBtbsgHf8gA.jpg?width=1098&height=1638\",srcSet:\"https://framerusercontent.com/images/z2dp08I4oxMD54tEsBtbsgHf8gA."
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:762,intrinsicWidth:589.5,pixelHeight:1524,pixelWidth:1179,sizes:\"218px\",src:\"https://framerusercontent.com/images/WxfMbWWVqbjMdJ05uYHtlO6Gs.jpg?width=1179&height=1524\",srcSet:\"https://framerusercontent.com/images/WxfMbWWVqbjMdJ05uYHtlO6Gs.jp"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:704.5,intrinsicWidth:558,pixelHeight:1409,pixelWidth:1116,sizes:\"207px\",src:\"https://framerusercontent.com/images/EUxHEIyQa74rSBaqcJl1ymac.png?width=1116&height=1409\",srcSet:\"https://framerusercontent.com/images/EUxHEIyQa74rSBaqcJl1ymac.png?"
+     }
+    ],
+    "Current": 0,
+    "Transition": {
+     "damping": 40,
+     "delay": 0,
+     "mass": 1,
+     "stiffness": 200,
+     "type": "spring"
+    }
+   }
+  },
+  {
+   "layer": "WhatsApp link",
+   "component": "WhatsApp link",
+   "props": {
+    "WhatsApp": "https://wa.me/91XXXXXXXXXX"
+   }
+  },
+  {
+   "layer": "Things to know",
+   "text": "Things to know",
+   "text_by_breakpoint": {
+    "Phone": "Things to know"
+   }
+  },
+  {
+   "layer": "We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding.",
+   "text": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+   "text_by_breakpoint": {
+    "Phone": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day."
+   }
+  },
+  {
+   "layer": "Hashtag",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "While posting photos on social media please use the hashtag - #abkan",
+    "Title": "Hashtag",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/qQsLMWCbeOJm50MQ7EuHoJbNBIE.png",
+     "local": "assets/images/qQsLMWCbeOJm50MQ7EuHoJbNBIE.png"
+    }
+   }
+  },
+  {
+   "layer": "Weather",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "It will be mostly sunny with temperature reaching up to 28 degrees at the venue",
+    "Title": "Weather",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/eh0MXMgJNdCezSv38vDmJz4Z8.png",
+     "local": "assets/images/eh0MXMgJNdCezSv38vDmJz4Z8.png"
+    }
+   }
+  },
+  {
+   "layer": "Staff",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "We recommend the nearby hotel called Bhola Bhawan near the venue for the staff members",
+    "Title": "Staff",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/H1XLZBrqJXvldiwuiLJhdAgmoA.png",
+     "local": "assets/images/H1XLZBrqJXvldiwuiLJhdAgmoA.png"
+    }
+   }
+  },
+  {
+   "layer": "Parking",
+   "component": "Thing to know - Info",
+   "props": {
+    "Info": "Valet parking for all our guests will be available at the venue",
+    "Title": "Parking",
+    "Icon": {
+     "src": "https://framerusercontent.com/images/GlxAM5HHeTA4mv2kx1b6sMBouc.png",
+     "local": "assets/images/GlxAM5HHeTA4mv2kx1b6sMBouc.png"
+    }
+   }
+  },
+  {
+   "layer": "Button",
+   "component": "Button",
+   "props": {
+    "Link": "https://missingpieceinvites.com"
+   }
+  },
+  {
+   "layer": "Title",
+   "text": "The countdown begins",
+   "text_by_breakpoint": {
+    "Phone": "The countdown begins"
+   }
+  },
+  {
+   "layer": "Countdown",
+   "component": "Countdown",
+   "props": {
+    "color": "rgb(255, 255, 255)",
+    "Date": "2026-03-10T00:00:00.000Z",
+    "Style": {
+     "dayLabel": "D",
+     "digitCount": false,
+     "hourLabel": "H",
+     "labelSpace": true,
+     "labelType": false,
+     "minuteLabel": "M",
+     "numberSpace": false,
+     "secondLabel": "S",
+     "showHours": true,
+     "showMinutes": true,
+     "showSeconds": false,
+     "tabularFont": true
+    },
+    "font": {
+     "fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif",
+     "fontSize": "54px",
+     "fontStyle": "normal",
+     "fontWeight": 500,
+     "letterSpacing": "0em",
+     "lineHeight": "1em"
+    },
+    "Label": "rgb(255, 255, 255)",
+    "UTC": 0
+   }
+  },
+  {
+   "layer": "DO NOT EDIT",
+   "component": "Animated Gradient Background",
+   "props": {
+    "color1": "rgb(0, 194, 194)",
+    "color2": "rgb(93, 255, 84)",
+    "color3": "rgba(194, 89, 180, 0.23)",
+    "Colors": "custom",
+    "distortion": 12,
+    "offset": 0,
+    "preset": "Lava",
+    "preview": true,
+    "proportion": 35,
+    "radius": "0px",
+    "rotation": 0,
+    "scale": 1,
+    "shape": "Checks",
+    "shapeSize": 10,
+    "softness": 100,
+    "speed": 40,
+    "swirl": 80,
+    "Iterations": 10
+   }
+  }
+ ],
+ "_sources": "Auto-extracted by Agent A from the Framer page-component props (published sourcemap) + rendered DOM text (raw/_extract.json), then curated. _editable_fields_raw lists every component prop / text layer verbatim (property-control titles)."
+}

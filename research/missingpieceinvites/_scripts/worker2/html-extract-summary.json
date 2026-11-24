@@ -1,0 +1,2223 @@
+{
+  "ayodhya": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 225,
+        "snippet": "@media(min-width: 1200px){.hidden-kzhmkl{display:none!important}}@media(min-width: 810px) and (max-w"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-k3nS9 PropertyOverrides framer-yF5Cc framer-JT1sO framer-lib-combinedCSSRules framer-Py40j framer-8G8p9 framer-FqwEu framer-ij9jz framer-aXrkt framer-nva0a framer-TpZfu framer-jnN8R framer-dRcD6 framer-E1DWg framer-oLMoL framer-TTHkk framer-K4jZE"
+        },
+        "rawBytes": 93058,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 124,
+        "snippet": "html body { background: rgb(158, 126, 175); } @media (max-width: 809.98px) { html body { background:"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 5516,
+        "snippet": "{\"1a5xx1u\":{\"default\":{\"initial\":{\"opacity\":1,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":2,\"skewX\":0"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 190,
+        "snippet": "[{\"hash\":\"kzhmkl\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"1re4p6l\",\"mediaQuery\":\"(min-width: 81"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "beach": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 225,
+        "snippet": "@media(min-width: 1200px){.hidden-fk1mso{display:none!important}}@media(min-width: 810px) and (max-w"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-VawEf PropertyOverrides framer-yF5Cc framer-JT1sO framer-lib-combinedCSSRules framer-ig1kp framer-M8Cnu framer-IOcQc framer-2mBa6 framer-y7uVk framer-Sbx4c framer-DMmux framer-dRcD6 framer-gcKUR framer-YJnEI framer-WfW2b framer-2X779 framer-RNUy2"
+        },
+        "rawBytes": 101009,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 45,
+        "snippet": "html body { background: rgb(255, 255, 255); }"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 58520,
+        "snippet": "{\"1lef3h8\":{\"default\":{\"initial\":{\"opacity\":1,\"rotate\":15,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX\":"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 190,
+        "snippet": "[{\"hash\":\"fk1mso\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"17wdq5j\",\"mediaQuery\":\"(min-width: 81"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "city": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 224,
+        "snippet": "@media(min-width: 1200px){.hidden-faqwma{display:none!important}}@media(min-width: 810px) and (max-w"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-NYCu4 PropertyOverrides framer-JT1sO framer-lib-combinedCSSRules framer-yF5Cc framer-xV8x9 framer-u4CZt framer-7OI3A framer-MEp7n framer-LmNe4 framer-7IAxw framer-37b6A framer-mf1uG framer-UHnLD framer-TbqMA framer-m4q2y framer-Lszbe framer-5gCIX framer-n6tZe framer-Zfszz"
+        },
+        "rawBytes": 105685,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 43,
+        "snippet": "html body { background: rgb(41, 99, 158); }"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      },
+      {
+        "file": "05-unnamed-03.css",
+        "kind": "unnamed-3",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-04.css",
+        "kind": "unnamed-4",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 54952,
+        "snippet": "{\"wva5fq\":{\"default\":{\"initial\":{\"opacity\":1,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX\":0,"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 189,
+        "snippet": "[{\"hash\":\"faqwma\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"4tov0q\",\"mediaQuery\":\"(min-width: 810"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "city-2": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 225,
+        "snippet": "@media(min-width: 1200px){.hidden-140rle5{display:none!important}}@media(min-width: 810px) and (max-"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-UVCK8 PropertyOverrides framer-JT1sO framer-lib-combinedCSSRules framer-yF5Cc framer-aHS66 framer-8G8p9 framer-FqwEu framer-ij9jz framer-aXrkt framer-nva0a framer-eqI5A framer-37b6A framer-cdl7V framer-aHoRy framer-wCsrD framer-m4q2y framer-Lszbe framer-VcSlJ framer-n6tZe"
+        },
+        "rawBytes": 92067,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 124,
+        "snippet": "html body { background: rgb(255, 255, 255); } @media (max-width: 809.98px) { html body { background:"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      },
+      {
+        "file": "05-unnamed-03.css",
+        "kind": "unnamed-3",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-04.css",
+        "kind": "unnamed-4",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 4528,
+        "snippet": "{\"i826jr\":{\"default\":{\"initial\":{\"opacity\":1,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":2,\"skewX\":0,"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 190,
+        "snippet": "[{\"hash\":\"140rle5\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"17nwvis\",\"mediaQuery\":\"(min-width: 8"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "city-3": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 224,
+        "snippet": "@media(min-width: 1400px){.hidden-h384p3{display:none!important}}@media(min-width: 810px) and (max-w"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-v1aEE PropertyOverrides framer-JT1sO framer-lib-combinedCSSRules framer-yF5Cc framer-oUVel framer-xaoW4 framer-xmqZc framer-jVQxA framer-1jIZa framer-SbW8J framer-mKRkD framer-pfyQ5 framer-gxpPM framer-9w4u8 framer-wjVMs framer-Ha0FK framer-kQoej framer-wVzYS framer-4ruyN framer-NyA6M framer-14zUJ framer-OOxL3"
+        },
+        "rawBytes": 93449,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 123,
+        "snippet": "html body { background: rgb(255, 255, 255); } @media (max-width: 809.98px) { html body { background:"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 5175,
+        "snippet": "{\"vro5pp\":{\"default\":{\"initial\":{\"opacity\":0.001,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 189,
+        "snippet": "[{\"hash\":\"h384p3\",\"mediaQuery\":\"(min-width: 1400px)\"},{\"hash\":\"1epvglb\",\"mediaQuery\":\"(min-width: 81"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "laavan": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 226,
+        "snippet": "@media(min-width: 1200px){.hidden-1c5acqi{display:none!important}}@media(min-width: 810px) and (max-"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-GUUMK PropertyOverrides framer-JT1sO framer-lib-combinedCSSRules framer-yF5Cc framer-FPPmb framer-sRB6o framer-ECzCU framer-4xvU8 framer-w2gc8 framer-BGvX8 framer-XvSul framer-ETvPo framer-dRcD6 framer-lDtgh framer-YJnEI framer-PDZ0D framer-ytHj8 framer-RNUy2"
+        },
+        "rawBytes": 107845,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 45,
+        "snippet": "html body { background: rgb(255, 255, 255); }"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 58522,
+        "snippet": "{\"l15021\":{\"default\":{\"initial\":{\"opacity\":1,\"rotate\":15,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX\":0"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 191,
+        "snippet": "[{\"hash\":\"1c5acqi\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"11qgj4d\",\"mediaQuery\":\"(min-width: 8"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "meenaya": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 225,
+        "snippet": "@media(min-width: 1200px){.hidden-1y2hfxk{display:none!important}}@media(min-width: 810px) and (max-"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-KP8HB PropertyOverrides framer-yF5Cc framer-JT1sO framer-lib-combinedCSSRules framer-xrlcc framer-8G8p9 framer-FqwEu framer-ij9jz framer-aXrkt framer-nva0a framer-eqI5A framer-37b6A framer-cdl7V framer-aHoRy framer-PPAEO framer-m4q2y framer-Lszbe framer-VcSlJ framer-n6tZe framer-Zfszz"
+        },
+        "rawBytes": 102796,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 110,
+        "snippet": "html body { background: rgb(255, 255, 255); } @media (max-width: 809.98px) { html body { background:"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      },
+      {
+        "file": "05-unnamed-03.css",
+        "kind": "unnamed-3",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-04.css",
+        "kind": "unnamed-4",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 26150,
+        "snippet": "{\"1cfzdyr\":{\"default\":{\"initial\":{\"opacity\":1,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX\":0"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 190,
+        "snippet": "[{\"hash\":\"1y2hfxk\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"1ix6lmh\",\"mediaQuery\":\"(min-width: 8"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "meenaya-2": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 450,
+        "snippet": "@media(min-width: 1400px){.hidden-nkfgwv{display:none!important}}@media(min-width: 810px) and (max-w"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-59NF7 framer-wmjj7 PropertyOverrides framer-yF5Cc framer-JT1sO framer-lib-combinedCSSRules framer-40KKd framer-xaoW4 framer-xmqZc framer-jVQxA framer-1jIZa framer-SbW8J framer-1K0gv framer-pfyQ5 framer-gxpPM framer-9w4u8 framer-x7i99 framer-Ha0FK framer-kQoej framer-wVzYS framer-4ruyN framer-NyA6M framer-14zUJ framer-OOxL3 framer-EiXEl framer-p7TwT framer-nsjBf"
+        },
+        "rawBytes": 113621,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 97,
+        "snippet": ":root body { background: var(--token-1c21ae32-c50c-4cd6-b383-1ad64b2d123b, rgb(255, 255, 255)); }"
+      },
+      {
+        "file": "04-framer-html-style-dup.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 123,
+        "snippet": "html body { background: rgb(255, 255, 255); } @media (max-width: 809.98px) { html body { background:"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 5182,
+        "snippet": "{\"vhkrr1\":{\"default\":{\"initial\":{\"opacity\":0.001,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 379,
+        "snippet": "[{\"hash\":\"nkfgwv\",\"mediaQuery\":\"(min-width: 1400px)\"},{\"hash\":\"1r8sxvb\",\"mediaQuery\":\"(min-width: 81"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "mountain": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 225,
+        "snippet": "@media(min-width: 1200px){.hidden-3nf04q{display:none!important}}@media(min-width: 810px) and (max-w"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-EZx9L PropertyOverrides framer-yF5Cc framer-JT1sO framer-lib-combinedCSSRules framer-vQzMM framer-9ns4u framer-8n7dF framer-sNC4T framer-k1di0 framer-m4bwU framer-UPjzv framer-TTEX3 framer-7FjqJ framer-KZI34 framer-yKeyE framer-i4223 framer-3XAJW"
+        },
+        "rawBytes": 96583,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 172,
+        "snippet": "html body { background: rgb(255, 255, 255); } @media (max-width: 809.98px) { html body { background:"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 5826,
+        "snippet": "{\"wpigon\":{\"default\":null,\"1l9f9eo\":null,\"124291v\":{\"initial\":{\"opacity\":0.001,\"rotate\":0,\"rotateX\":"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 190,
+        "snippet": "[{\"hash\":\"3nf04q\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"1l9f9eo\",\"mediaQuery\":\"(min-width: 81"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "raabta": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 225,
+        "snippet": "@media(min-width: 1200px){.hidden-x53egn{display:none!important}}@media(min-width: 810px) and (max-w"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-SE5V0 PropertyOverrides framer-yF5Cc framer-JT1sO framer-lib-combinedCSSRules framer-dwcYp framer-KnEQv framer-FqwEu framer-nM9dY framer-aXrkt framer-nva0a framer-oCF9u framer-37b6A framer-cdl7V framer-aHoRy framer-wCsrD framer-m4q2y framer-Lszbe framer-VcSlJ framer-n6tZe framer-Zfszz"
+        },
+        "rawBytes": 107494,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 45,
+        "snippet": "html body { background: rgb(255, 255, 255); }"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      },
+      {
+        "file": "05-unnamed-03.css",
+        "kind": "unnamed-3",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-04.css",
+        "kind": "unnamed-4",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 55011,
+        "snippet": "{\"580408\":{\"default\":{\"initial\":{\"opacity\":1,\"rotate\":-17,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX\":"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 190,
+        "snippet": "[{\"hash\":\"x53egn\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"18cnkkz\",\"mediaQuery\":\"(min-width: 81"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "raabta-2": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 224,
+        "snippet": "@media(min-width: 1400px){.hidden-y9mu8k{display:none!important}}@media(min-width: 810px) and (max-w"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-SLQcQ PropertyOverrides framer-JT1sO framer-lib-combinedCSSRules framer-yF5Cc framer-oUVel framer-VOgCP framer-xmqZc framer-jVQxA framer-1jIZa framer-SbW8J framer-TGqpQ framer-pfyQ5 framer-gxpPM framer-9w4u8 framer-wjVMs framer-Ha0FK framer-kQoej framer-wVzYS framer-4ruyN framer-NyA6M framer-14zUJ framer-OOxL3"
+        },
+        "rawBytes": 92848,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 123,
+        "snippet": "html body { background: rgb(255, 255, 255); } @media (max-width: 809.98px) { html body { background:"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 5177,
+        "snippet": "{\"1b0kpk6\":{\"default\":{\"initial\":{\"opacity\":0.001,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skew"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 189,
+        "snippet": "[{\"hash\":\"y9mu8k\",\"mediaQuery\":\"(min-width: 1400px)\"},{\"hash\":\"6won7l\",\"mediaQuery\":\"(min-width: 810"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "savethedate-city2": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 224,
+        "snippet": "@media(min-width: 1200px){.hidden-19iovep{display:none!important}}@media(min-width: 810px) and (max-"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-hk9xe PropertyOverrides framer-yF5Cc framer-JT1sO framer-lib-combinedCSSRules framer-EevLE framer-a9Vsy"
+        },
+        "rawBytes": 74395,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 124,
+        "snippet": "html body { background: rgb(255, 255, 255); } @media (max-width: 809.98px) { html body { background:"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      },
+      {
+        "file": "05-unnamed-03.css",
+        "kind": "unnamed-3",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 4524,
+        "snippet": "{\"uhwxq9\":{\"default\":{\"initial\":{\"opacity\":1,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":2,\"skewX\":0,"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 189,
+        "snippet": "[{\"hash\":\"19iovep\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"4ksu2c\",\"mediaQuery\":\"(min-width: 81"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "thalassa": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 224,
+        "snippet": "@media(min-width: 1200px){.hidden-jha1kb{display:none!important}}@media(min-width: 810px) and (max-w"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-NSc9X PropertyOverrides framer-JT1sO framer-lib-combinedCSSRules framer-yF5Cc framer-G491L framer-cFHNW framer-6qbaa framer-BGvX8 framer-dZVR1 framer-Odaxx framer-dRcD6 framer-DSDI8 framer-YJnEI framer-PDZ0D framer-ytHj8 framer-RNUy2"
+        },
+        "rawBytes": 109381,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 45,
+        "snippet": "html body { background: rgb(255, 255, 255); }"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 58462,
+        "snippet": "{\"1tiiaeb\":{\"default\":{\"initial\":{\"opacity\":1,\"rotate\":15,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX\":"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 189,
+        "snippet": "[{\"hash\":\"jha1kb\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"x6yb53\",\"mediaQuery\":\"(min-width: 810"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  },
+  "whimsical": {
+    "styles": [
+      {
+        "file": "01-framer-font-css.css",
+        "kind": "data-framer-font-css",
+        "attrs": {
+          "data-framer-font-css": ""
+        },
+        "rawBytes": 39471,
+        "snippet": "/* cyrillic-ext */\r\n@font-face {\r\n  font-family: 'Cormorant';\r\n  font-style: italic;\r\n  font-weight:"
+      },
+      {
+        "file": "02-framer-breakpoint-css.css",
+        "kind": "data-framer-breakpoint-css",
+        "attrs": {
+          "data-framer-breakpoint-css": ""
+        },
+        "rawBytes": 224,
+        "snippet": "@media(min-width: 1200px){.hidden-1457vnl{display:none!important}}@media(min-width: 810px) and (max-"
+      },
+      {
+        "file": "03-framer-css-ssr-minified.css",
+        "kind": "data-framer-css-ssr-minified",
+        "attrs": {
+          "data-framer-css-ssr-minified": "",
+          "data-framer-components": "framer-lib-cursors-host framer-uDcZZ PropertyOverrides framer-yF5Cc framer-JT1sO framer-lib-combinedCSSRules framer-efqxi framer-rwozA framer-IXwZC framer-A9WvR framer-XGSUT framer-0Xp69 framer-K5UcH framer-8KBFL framer-9EeNC framer-loxAh framer-o5VTF framer-3XAJW"
+        },
+        "rawBytes": 95024,
+        "snippet": "html,body,#main{box-sizing:border-box;margin:0;padding:0}:root{-webkit-font-smoothing:antialiased;-m"
+      },
+      {
+        "file": "04-framer-html-style.css",
+        "kind": "data-framer-html-style",
+        "attrs": {
+          "data-framer-html-style": ""
+        },
+        "rawBytes": 172,
+        "snippet": "html body { background: rgb(255, 255, 255); } @media (max-width: 809.98px) { html body { background:"
+      },
+      {
+        "file": "05-unnamed-01.css",
+        "kind": "unnamed-1",
+        "attrs": {},
+        "rawBytes": 307,
+        "snippet": "/* Hide the Made with Framer badge */\n            #__framer-badge-container { display: none !importa"
+      },
+      {
+        "file": "05-unnamed-02.css",
+        "kind": "unnamed-2",
+        "attrs": {},
+        "rawBytes": 101,
+        "snippet": "#__framer-badge-container { display: none !important; }"
+      }
+    ],
+    "inlineScripts": [
+      {
+        "file": "framer-editorbar-preload.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 214,
+        "snippet": "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElemen"
+      },
+      {
+        "file": "thirdparty-pixelflow.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 520,
+        "snippet": "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(argu"
+      },
+      {
+        "file": "thirdparty-gtag-init.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 169,
+        "snippet": "window.dataLayer = window.dataLayer || [];\r\n\t  function gtag(){window.dataLayer.push(arguments);}\r\n\t"
+      },
+      {
+        "file": "schema-org-website.json",
+        "id": "",
+        "type": "application/ld+json",
+        "attrs": {
+          "type": "application/ld+json"
+        },
+        "rawBytes": 469,
+        "snippet": "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"WebSite\",\r\n  \"name\": \"Missing Piece\",\r\n  \"url\": "
+      },
+      {
+        "file": "framer-nested-links-prehydration.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 1140,
+        "snippet": "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,d"
+      },
+      {
+        "file": "framer-preserve-url-params.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 802,
+        "snippet": "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),"
+      },
+      {
+        "file": "framer-appear-animator-engine.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 11437,
+        "snippet": "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void"
+      },
+      {
+        "file": "__framer__appearAnimationsContent.json",
+        "id": "__framer__appearAnimationsContent",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__appearAnimationsContent"
+        },
+        "rawBytes": 5808,
+        "snippet": "{\"1f5j6rf\":{\"default\":null,\"9mx1vi\":null,\"f4nmex\":{\"initial\":{\"opacity\":0.001,\"rotate\":0,\"rotateX\":0"
+      },
+      {
+        "file": "__framer__breakpoints.json",
+        "id": "__framer__breakpoints",
+        "type": "framer/appear",
+        "attrs": {
+          "type": "framer/appear",
+          "id": "__framer__breakpoints"
+        },
+        "rawBytes": 189,
+        "snippet": "[{\"hash\":\"1457vnl\",\"mediaQuery\":\"(min-width: 1200px)\"},{\"hash\":\"9mx1vi\",\"mediaQuery\":\"(min-width: 81"
+      },
+      {
+        "file": "framer-appear-handoff-no-preference.js",
+        "id": "",
+        "type": "",
+        "attrs": {
+          "data-framer-appear-animation": "no-preference"
+        },
+        "rawBytes": 788,
+        "snippet": "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u"
+      },
+      {
+        "file": "framer-process-env-shim.js",
+        "id": "",
+        "type": "",
+        "attrs": {},
+        "rawBytes": 109,
+        "snippet": "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"produc"
+      }
+    ]
+  }
+}

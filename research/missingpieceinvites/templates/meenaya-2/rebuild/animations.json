@@ -1,0 +1,8878 @@
+{
+ "template": "meenaya-2",
+ "notes": [
+  "ssr_appear = Framer 'appear' (on-load) animations serialized in SSR (`__framer__appearAnimationsContent`), keyed by data-framer-appear-id, per breakpoint (null = no animation at that breakpoint).",
+  "js_effects = motion props parsed from the compiled Framer modules (../../framer-source): __framer__styleAppearEffectEnabled = appear-on-scroll-into-view (enter→animate, animateOnce, threshold); __framer__styleTransformEffectEnabled + transformTrigger onScroll/onInView = scroll-linked transform between transformTargets; __framer__loopEffectEnabled = infinite loop (mirror/loop) with loopTransition; parallax = __framer__parallaxTransformEnabled/speed. Identifier values were resolved to module-level literals heuristically (nearest preceding definition).",
+  "in_ssr: true when the entry's class appears in this demo's SSR HTML (entries from other pages bundled in the same module are false).",
+  "scroll_samples = computed transform/opacity at scrollY positions (Playwright); includes time-based loops sampled at arbitrary phases — use js_effects for exact values."
+ ],
+ "breakpoints": [
+  {
+   "name": "Desktop",
+   "hash": "nkfgwv",
+   "mediaQuery": "(min-width: 1400px)"
+  },
+  {
+   "name": "Tablet",
+   "hash": "1r8sxvb",
+   "mediaQuery": "(min-width: 810px) and (max-width: 1399.98px)"
+  },
+  {
+   "name": "Phone",
+   "hash": "1qvbx5z",
+   "mediaQuery": "(max-width: 809.98px)"
+  },
+  {
+   "name": "Desktop",
+   "hash": "1e77eq1",
+   "mediaQuery": "(min-width: 1094px)"
+  },
+  {
+   "name": "Tablet",
+   "hash": "32ruxk",
+   "mediaQuery": "(min-width: 810px) and (max-width: 1093.98px)"
+  },
+  {
+   "name": "Phone",
+   "hash": "1k1qxhe",
+   "mediaQuery": "(max-width: 809.98px)"
+  }
+ ],
+ "ssr_appear": [
+  {
+   "appear_id": "vhkrr1",
+   "elements": [
+    {
+     "name": "Sky 2",
+     "classes": [
+      "framer-vhkrr1"
+     ],
+     "ssr_variant_hidden": [
+      "Phone",
+      "Tablet"
+     ]
+    },
+    {
+     "name": "Sky 2",
+     "classes": [
+      "framer-vhkrr1"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 0.001,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 8.5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 0.001,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 8.5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 0.001,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 8.5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "18gievs",
+   "elements": [
+    {
+     "name": null,
+     "classes": [
+      "framer-18gievs"
+     ],
+     "ssr_variant_hidden": [
+      "Phone",
+      "Tablet"
+     ]
+    },
+    {
+     "name": null,
+     "classes": [
+      "framer-18gievs"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    },
+    {
+     "name": null,
+     "classes": [
+      "framer-18gievs"
+     ],
+     "ssr_variant_hidden": [
+      "Phone",
+      "Desktop"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 12,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 12,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 12,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "11zh7yv",
+   "elements": [
+    {
+     "name": null,
+     "classes": [
+      "framer-11zh7yv"
+     ],
+     "ssr_variant_hidden": [
+      "Phone",
+      "Tablet"
+     ]
+    },
+    {
+     "name": null,
+     "classes": [
+      "framer-11zh7yv"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    },
+    {
+     "name": null,
+     "classes": [
+      "framer-11zh7yv"
+     ],
+     "ssr_variant_hidden": [
+      "Phone",
+      "Desktop"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 15,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 15,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 15,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "1peofkq",
+   "elements": [
+    {
+     "name": null,
+     "classes": [
+      "framer-1peofkq"
+     ],
+     "ssr_variant_hidden": [
+      "Phone",
+      "Tablet"
+     ]
+    },
+    {
+     "name": null,
+     "classes": [
+      "framer-1peofkq"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    },
+    {
+     "name": null,
+     "classes": [
+      "framer-1peofkq"
+     ],
+     "ssr_variant_hidden": [
+      "Phone",
+      "Desktop"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": -10,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": -10,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": -10,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "3xbr8v",
+   "elements": [
+    {
+     "name": "Structure",
+     "classes": [
+      "framer-3xbr8v"
+     ],
+     "ssr_variant_hidden": [
+      "Phone"
+     ]
+    },
+    {
+     "name": "Structure",
+     "classes": [
+      "framer-3xbr8v"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1.5,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 1000
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1.5,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 1000
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1.8,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 5,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  },
+  {
+   "appear_id": "181inpb",
+   "elements": [
+    {
+     "name": "DO NOT EDIT | CHANGES IRREVERSIBLE",
+     "classes": [
+      "framer-181inpb-container"
+     ],
+     "ssr_variant_hidden": [
+      "Phone"
+     ]
+    },
+    {
+     "name": "DO NOT EDIT | CHANGES IRREVERSIBLE",
+     "classes": [
+      "framer-181inpb-container"
+     ],
+     "ssr_variant_hidden": [
+      "Desktop",
+      "Tablet"
+     ]
+    }
+   ],
+   "by_breakpoint": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": -710
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 6,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": -710
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 6,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": -710
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0,
+       "delay": 0,
+       "duration": 6,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     }
+    }
+   }
+  }
+ ],
+ "js_effects": [
+  {
+   "module": "KHQgVYK_f.BtzvXOU1.mjs",
+   "offset": 1530,
+   "name": "Variant 1",
+   "classes": [
+    "framer-15br9zz"
+   ],
+   "layoutId": "bc1LDyZKw",
+   "props": {
+    "...spread": [
+     "x",
+     "R"
+    ],
+    "__framer__animate": {
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 1,
+      "type": "spring"
+     }
+    },
+    "__framer__animateOnce": false,
+    "__framer__enter": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__exit": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 1,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "__framer__styleAppearEffectEnabled": true,
+    "__framer__threshold": 0,
+    "__perspectiveFX": false,
+    "__smartComponentFX": true,
+    "__targetOpacity": 1,
+    "className": "m(G,`framer-15br9zz`,g,I)",
+    "data-framer-name": "Variant 1",
+    "layoutDependency": "W",
+    "layoutId": "bc1LDyZKw",
+    "ref": "r",
+    "style": "{borderBottomLeftRadius:38.81,borderBottomRightRadius:38.81,borderTopLeftRadius:38.81,borderTopRightRadius:38.81,...p}",
+    "children": "<children>"
+   },
+   "summary": "appear-on-view (enter {\"opacity\": 0, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} → animate {\"transition\": {\"bounce\": 0.2, \"delay\": 0, \"duration\": 1, \"type\": \"spring\"}}; once=False, threshold=0)",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 4374,
+   "name": null,
+   "classes": [],
+   "layoutId": "r1U_z2m_h",
+   "props": {
+    "alignment": "center",
+    "arrowOptions": {
+     "arrowFill": "rgba(0, 0, 0, 0.2)",
+     "arrowGap": 10,
+     "arrowPadding": 20,
+     "arrowPaddingBottom": 0,
+     "arrowPaddingLeft": 0,
+     "arrowPaddingRight": 0,
+     "arrowPaddingTop": 0,
+     "arrowPosition": "auto",
+     "arrowRadius": 40,
+     "arrowShouldFadeIn": false,
+     "arrowShouldSpace": true,
+     "arrowSize": 40,
+     "showMouseControls": false
+    },
+    "autoPlayControl": true,
+    "borderRadius": 39,
+    "direction": "left",
+    "dragControl": false,
+    "effectsOptions": {
+     "effectsHover": true,
+     "effectsOpacity": 1,
+     "effectsPerspective": 1200,
+     "effectsRotate": 0,
+     "effectsScale": 1,
+     "playOffscreen": false
+    },
+    "fadeOptions": {
+     "fadeAlpha": 0,
+     "fadeContent": false,
+     "fadeInset": 0,
+     "fadeWidth": 25,
+     "overflow": false
+    },
+    "gap": 0,
+    "height": "100%",
+    "id": "r1U_z2m_h",
+    "intervalControl": 2,
+    "itemAmount": 1,
+    "layoutId": "r1U_z2m_h",
+    "padding": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "paddingPerSide": false,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "progressOptions": {
+     "dotsActiveOpacity": 1,
+     "dotsBackground": "rgba(0, 0, 0, 0.2)",
+     "dotsBlur": 0,
+     "dotsFill": "rgb(255, 255, 255)",
+     "dotsGap": 7,
+     "dotsInset": 40,
+     "dotSize": 6,
+     "dotsOpacity": 0.5,
+     "dotsPadding": 3,
+     "dotsRadius": 165,
+     "showProgressDots": true
+    },
+    "slots": "[/*#__PURE__*/ o(E,{background:{alt:``,fit:`fill`,intrinsicHeight:1385,intrinsicWidth:1080,pixelHeight:1385,pixelWidth:1080,sizes:`268px`,src:`https://framerusercontent.com/images/uhEm2iUtc7w7IbrLvzrqpE1oJdw.webp?width=1080&height=1385`,srcSet:`https://framerusercontent.com/images/uhEm2iUtc7w7IbrLvzrqpE1oJdw.webp?scale-down-to=1024&width=1080&height=1385 798w,https://framerusercontent.com/images/uhEm2iUtc7w7IbrLvzrqpE1oJdw.webp?width=1080&height=1385 1080w`},className:`framer-e7soy4`,\"data-framer-name\":`Wedding shoot 1`,layoutDependency:k,layoutId:`I1yqlTTB7`}),/*#__PURE__*/ o(E,{background:{alt:``,fit:`fill`,intrinsicHeight:1385,intrinsicWidth:1080,pixelHeight:1385,pixelWidth:1080,sizes:`268px`,src:`https://framerusercontent.com/images/ngSCT843FVEhQOyMdlZ2fm6SY.jpg?width=1080&height=1385`,srcSet:`https://framerusercontent.com/images/ngSCT843FVEhQOyMdlZ2fm6SY.jpg?scale-down-to=1024&width=1080&height=1385 798w,https://framerusercontent.com/images/ngSCT843FVEhQOyMdlZ2fm6SY.jpg?width=1080&height=1385 1080w`},className:`framer-9f8rul`,\"data-framer-name\":`Wedding shoot 2`,layoutDependency:k,layoutId:`AIYq0ibtN`}),/*#__PURE__*/ o(E,{background:{alt:``,fit:`fill`,intrinsicHeight:1385,intrinsicWidth:1080,pixelHeight:1385,pixelWidth:1080,sizes:`268px`,src:`https://framerusercontent.com/images/6OxLN7CngtG9QS7YCakB7Tou58.jpg?width=1080&height=1385`,srcSet:`https://framerusercontent.com/images/6OxLN7CngtG9QS7YCakB7Tou58.jpg?scale-down-to=1024&width=1080&height=1385 798w,https://frameruse…",
+    "startFrom": 0,
+    "style": {
+     "height": "100%",
+     "width": "100%"
+    },
+    "transitionControl": {
+     "damping": 40,
+     "delay": 0,
+     "mass": 1,
+     "stiffness": 200,
+     "type": "spring"
+    },
+    "width": "100%",
+    "...spread": [
+     "et({cJ3Hxu0EL:{progressOptions:{dotsActiveOpacity:1,dotsBack"
+    ]
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 11918,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "date": "e",
+    "event": "t",
+    "height": "n",
+    "id": "r",
+    "image": "i",
+    "location": "a",
+    "time": "o",
+    "venue": "s",
+    "width": "c",
+    "...spread": [
+     "l"
+    ]
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 37202,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__loopTransition": {
+     "bounce": 0.1,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    }
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 37261,
+   "name": "Add your music file",
+   "classes": [
+    "framer-1m6livp"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1.1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": false,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "bounce": 0.15,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    },
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-1m6livp-container",
+    "data-framer-name": "Add your music file",
+    "isAuthoredByUser": true,
+    "isModuleExternal": true,
+    "name": "Add your music file",
+    "nodeId": "ZIOwrfFo0",
+    "rendersWithMotion": true,
+    "scopeId": "vuXA8JY3c",
+    "children": "<children>"
+   },
+   "summary": "loop {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1.1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"bounce\": 0.15, \"delay\": 0, \"duration\": 1, \"type\": \"spring\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 37975,
+   "name": "Add your music file",
+   "classes": [],
+   "layoutId": "ZIOwrfFo0",
+   "props": {
+    "background": "rgb(255, 0, 94)",
+    "borderRadius": 8,
+    "bottomLeftRadius": 8,
+    "bottomRightRadius": 8,
+    "font": {},
+    "gap": 15,
+    "height": "100%",
+    "id": "ZIOwrfFo0",
+    "isMixedBorderRadius": false,
+    "layoutId": "ZIOwrfFo0",
+    "loop": true,
+    "name": "Add your music file",
+    "onPlayGlobalPauseOption": "continue",
+    "padding": 14,
+    "paddingBottom": 14,
+    "paddingLeft": 14,
+    "paddingPerSide": false,
+    "paddingRight": 14,
+    "paddingTop": 14,
+    "pauseOnExit": true,
+    "playing": true,
+    "progress": 10.7,
+    "progressColor": "rgb(255, 255, 255)",
+    "showPlayPause": true,
+    "showTime": false,
+    "showTrack": false,
+    "srcFile": "https://framerusercontent.com/assets/cQeuHATI7xbYrbMiTSB0nablWM.mp3",
+    "srcType": "Upload",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "style": {
+     "height": "100%",
+     "width": "100%"
+    },
+    "topLeftRadius": 8,
+    "topRightRadius": 8,
+    "trackColor": "rgb(255, 255, 255)",
+    "volume": 100,
+    "width": "100%"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 43715,
+   "name": "Buy button stack",
+   "classes": [
+    "framer-s19sfb"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__animate": {
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 3,
+      "type": "spring"
+     }
+    },
+    "__framer__animateOnce": false,
+    "__framer__enter": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__exit": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 3,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "__framer__styleAppearEffectEnabled": true,
+    "__framer__threshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-s19sfb",
+    "data-framer-name": "Buy button stack",
+    "children": "<children>"
+   },
+   "summary": "appear-on-view (enter {\"opacity\": 0, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} → animate {\"transition\": {\"bounce\": 0.2, \"delay\": 0, \"duration\": 3, \"type\": \"spring\"}}; once=False, threshold=0)",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 44073,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__animate": {
+     "transition": {
+      "bounce": 0.2,
+      "delay": 2,
+      "duration": 2,
+      "type": "spring"
+     }
+    },
+    "__framer__exit": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 2,
+      "duration": 2,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "transformTemplate": "Z"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 44176,
+   "name": null,
+   "classes": [
+    "framer-bn2ok7"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__animate": {
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 1,
+      "type": "spring"
+     }
+    },
+    "__framer__animateOnce": false,
+    "__framer__enter": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__exit": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 1,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "__framer__styleAppearEffectEnabled": true,
+    "__framer__threshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-bn2ok7-container",
+    "nodeId": "sByzuVNzL",
+    "rendersWithMotion": true,
+    "scopeId": "vuXA8JY3c",
+    "children": "<children>"
+   },
+   "summary": "appear-on-view (enter {\"opacity\": 0, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} → animate {\"transition\": {\"bounce\": 0.2, \"delay\": 0, \"duration\": 1, \"type\": \"spring\"}}; once=False, threshold=0)",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 49377,
+   "name": "Couple's names",
+   "classes": [
+    "framer-aizwwx"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__adjustPosition": false,
+    "__framer__offset": 0,
+    "__framer__parallaxTransformEnabled": true,
+    "__framer__speed": 50,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-aizwwx-container",
+    "data-framer-name": "Couple's names",
+    "isModuleExternal": true,
+    "name": "Couple's names",
+    "nodeId": "IZyBh3QpC",
+    "rendersWithMotion": true,
+    "scopeId": "vuXA8JY3c",
+    "transformTemplate": "Z",
+    "children": "<children>"
+   },
+   "summary": "parallax speed=50 adjustPosition=False offset=0",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 64758,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:R,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:700}}]"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 64989,
+   "name": "CTA - Location",
+   "classes": [
+    "framer-1jotfld"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:R,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:770}}]",
+    "__framer__transformTrigger": "onScrollTarget",
+    "__framer__transformViewportThreshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-1jotfld",
+    "data-framer-name": "CTA - Location",
+    "id": "de",
+    "ref": "R",
+    "children": "<children>"
+   },
+   "summary": "scroll/transform effect trigger=onScrollTarget targets=\"[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:R,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:770}}]\"",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 68505,
+   "name": "Ship",
+   "classes": [
+    "framer-3l8lbp"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 1,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": true,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0.44,
+      0,
+      0.56,
+      1
+     ],
+     "type": "tween"
+    },
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": [
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 0.6,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 440,
+       "y": -300
+      }
+     },
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 1,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 0,
+       "y": 0
+      }
+     }
+    ],
+    "__framer__transformTrigger": "onInView",
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "background": "{alt:``,fit:`fill`,intrinsicHeight:3593,intrinsicWidth:2711,pixelHeight:3593,pixelWidth:2711,sizes:`852px`,src:`https://framerusercontent.com/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png?width=2711&height=3593`,srcSet:`https://framerusercontent.com/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png?scale-down-to=1024&width=2711&height=3593 772w,https://framerusercontent.com/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png?scale-down-to=2048&width=2711&height=3593 1545w,https://framerusercontent.com/images/IhUDN6Bwcj491i9A6OaNfTh4hg.png?width=2711&height=3593 2711w`}",
+    "className": "framer-3l8lbp",
+    "data-framer-name": "Ship",
+    "fitImageDimension": "height",
+    "transformTemplate": "Z"
+   },
+   "summary": "scroll/transform effect trigger=onInView targets=[{\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 0.6, \"skewX\": 0, \"skewY\": 0, \"x\": 440, \"y\": -300}}, {\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0}}]; loop {\"opacity\": 1, \"rotate\": 1, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0.44, 0, 0.56, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 73395,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:z,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:850}}]"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 73626,
+   "name": "CTA - RSVP",
+   "classes": [
+    "framer-r0208o"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:z,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:600}}]",
+    "__framer__transformTrigger": "onScrollTarget",
+    "__framer__transformViewportThreshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-r0208o",
+    "data-framer-name": "CTA - RSVP",
+    "id": "ge",
+    "ref": "z",
+    "children": "<children>"
+   },
+   "summary": "scroll/transform effect trigger=onScrollTarget targets=\"[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:z,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:600}}]\"",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 77295,
+   "name": "Ship",
+   "classes": [
+    "framer-1gylc6e"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 1,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": true,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0.44,
+      0,
+      0.56,
+      1
+     ],
+     "type": "tween"
+    },
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": [
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 0.6,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 440,
+       "y": -300
+      }
+     },
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 1,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 0,
+       "y": 0
+      }
+     }
+    ],
+    "__framer__transformTrigger": "onInView",
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "background": "{alt:``,fit:`fit`,intrinsicHeight:1536,intrinsicWidth:1024,pixelHeight:1536,pixelWidth:1024,positionX:`center`,positionY:`center`,sizes:`1790px`,src:`https://framerusercontent.com/images/TVSK54fqggGzN89RsJ8aYh1izU.png?width=1024&height=1536`,srcSet:`https://framerusercontent.com/images/TVSK54fqggGzN89RsJ8aYh1izU.png?scale-down-to=1024&width=1024&height=1536 682w,https://framerusercontent.com/images/TVSK54fqggGzN89RsJ8aYh1izU.png?width=1024&height=1536 1024w`}",
+    "className": "framer-1gylc6e",
+    "data-framer-name": "Ship",
+    "transformTemplate": "Z"
+   },
+   "summary": "scroll/transform effect trigger=onInView targets=[{\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 0.6, \"skewX\": 0, \"skewY\": 0, \"x\": 440, \"y\": -300}}, {\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0}}]; loop {\"opacity\": 1, \"rotate\": 1, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0.44, 0, 0.56, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 85089,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:B,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:1240}}]"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 85321,
+   "name": "CTA - Instagram",
+   "classes": [
+    "framer-66dogv"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": "[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:B,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:1320}}]",
+    "__framer__transformTrigger": "onScrollTarget",
+    "__framer__transformViewportThreshold": 0,
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "className": "framer-66dogv",
+    "data-framer-name": "CTA - Instagram",
+    "id": "ye",
+    "ref": "B",
+    "children": "<children>"
+   },
+   "summary": "scroll/transform effect trigger=onScrollTarget targets=\"[{target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:0}},{ref:B,target:{opacity:1,rotate:0,rotateX:0,rotateY:0,scale:1,skewX:0,skewY:0,x:0,y:1320}}]\"",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 89259,
+   "name": "Ship",
+   "classes": [
+    "framer-7jzu04"
+   ],
+   "layoutId": null,
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 1,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": true,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0.44,
+      0,
+      0.56,
+      1
+     ],
+     "type": "tween"
+    },
+    "__framer__styleTransformEffectEnabled": true,
+    "__framer__transformTargets": [
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 0.6,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 440,
+       "y": -300
+      }
+     },
+     {
+      "target": {
+       "opacity": 1,
+       "rotate": 0,
+       "rotateX": 0,
+       "rotateY": 0,
+       "scale": 1,
+       "skewX": 0,
+       "skewY": 0,
+       "x": 0,
+       "y": 0
+      }
+     }
+    ],
+    "__framer__transformTrigger": "onInView",
+    "__perspectiveFX": false,
+    "__targetOpacity": 1,
+    "background": "{alt:``,fit:`fit`,intrinsicHeight:1536,intrinsicWidth:1024,pixelHeight:1536,pixelWidth:1024,positionX:`center`,positionY:`center`,sizes:`1680px`,src:`https://framerusercontent.com/images/sGHqwQkhigAeUfsA2LlVMrxjE48.png?width=1024&height=1536`,srcSet:`https://framerusercontent.com/images/sGHqwQkhigAeUfsA2LlVMrxjE48.png?scale-down-to=1024&width=1024&height=1536 682w,https://framerusercontent.com/images/sGHqwQkhigAeUfsA2LlVMrxjE48.png?width=1024&height=1536 1024w`}",
+    "className": "framer-7jzu04",
+    "data-framer-name": "Ship",
+    "transformTemplate": "Z"
+   },
+   "summary": "scroll/transform effect trigger=onInView targets=[{\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 0.6, \"skewX\": 0, \"skewY\": 0, \"x\": 440, \"y\": -300}}, {\"target\": {\"opacity\": 1, \"rotate\": 0, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0}}]; loop {\"opacity\": 1, \"rotate\": 1, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0.44, 0, 0.56, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "offset": 91822,
+   "name": null,
+   "classes": [],
+   "layoutId": "zYmyCWkxn",
+   "props": {
+    "color": "rgb(255, 255, 255)",
+    "date": "2026-03-10T00:00:00.000Z",
+    "displayProps": {
+     "dayLabel": "D",
+     "digitCount": false,
+     "hourLabel": "H",
+     "labelSpace": true,
+     "labelType": false,
+     "minuteLabel": "M",
+     "numberSpace": false,
+     "secondLabel": "S",
+     "showHours": true,
+     "showMinutes": true,
+     "showSeconds": false,
+     "tabularFont": true
+    },
+    "font": {
+     "fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif",
+     "fontSize": "34px",
+     "fontStyle": "normal",
+     "fontWeight": 500,
+     "letterSpacing": "0em",
+     "lineHeight": "1em"
+    },
+    "height": "100%",
+    "id": "zYmyCWkxn",
+    "labelColor": "rgb(255, 255, 255)",
+    "layoutId": "zYmyCWkxn",
+    "pickTime": 0,
+    "width": "100%"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 8575,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "playing": "n",
+    "background": "r",
+    "progressColor": "i",
+    "trackHeight": "a",
+    "gap": "o",
+    "trackColor": "s",
+    "srcUrl": "c",
+    "srcType": "l",
+    "srcFile": "p",
+    "loop": "m",
+    "font": "v",
+    "autoPlay": "y",
+    "progress": "b",
+    "volume": "x",
+    "showTime": "S",
+    "showTrack": "C",
+    "playPauseCursor": "T",
+    "showPlayPause": "E",
+    "onTimeUpdate": "te",
+    "onMetadata": "D",
+    "onPlay": "O",
+    "onPause": "ne",
+    "onEnd": "k",
+    "pauseOnExit": "A",
+    "onPlayGlobalPauseOption": "j"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 10899,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "width": 16,
+    "whileTap": {
+     "scale": 0.9
+    },
+    "onClick": "()=>W()",
+    "style": "Ce",
+    "aria-label": "pause audio"
+   },
+   "summary": "whileTap={\"scale\": 0.9}",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 11002,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "width": 16,
+    "whileTap": {
+     "scale": 0.9
+    },
+    "onClick": "K",
+    "style": "Ce",
+    "aria-label": "play audio"
+   },
+   "summary": "whileTap={\"scale\": 0.9}",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 11909,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "background": "#EBEBEB",
+    "trackColor": "#FFFFFF",
+    "font": {
+     "fontSize": 12
+    },
+    "progressColor": "#333333",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "srcType": "URL",
+    "pauseOnExit": true,
+    "borderRadius": 8,
+    "padding": 15,
+    "progress": 0,
+    "volume": 25,
+    "loop": false,
+    "playing": true,
+    "autoPlay": true,
+    "showTime": true,
+    "showTrack": true,
+    "showPlayPause": true,
+    "onPlayGlobalPauseOption": "continue",
+    "trackHeight": 4,
+    "gap": 15,
+    "height": 50,
+    "width": 240
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 12305,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "srcType": "{type:N.Enum,displaySegmentedControl:!0,title:`Source`,options:[`URL`,`Upload`]}",
+    "srcUrl": "{type:N.String,title:` `,placeholder:`.../example.mp4`,hidden(e){return e.srcType===`Upload`}}",
+    "srcFile": "{type:N.File,title:` `,allowedFileTypes:[`mp4`,`mp3`,`wav`,`m4a`],hidden(e){return e.srcType===`URL`}}",
+    "playing": "{title:`Playing`,type:N.Boolean,enabledTitle:`Yes`,disabledTitle:`No`}",
+    "loop": "{title:`Loop`,type:N.Boolean,enabledTitle:`Yes`,disabledTitle:`No`}",
+    "progress": "{title:`Progress`,type:N.Number,max:100,min:0,unit:`%`}",
+    "volume": "{type:N.Number,max:100,min:0,unit:`%`}",
+    "progressColor": "{title:`Progress`,type:N.Color,defaultValue:q.defaultProps.progressColor}",
+    "trackColor": "{title:`Track`,type:N.Color,defaultValue:q.defaultProps.trackColor}",
+    "background": "{title:`Player`,type:N.Color,defaultValue:q.defaultProps.background}",
+    "font": "{title:`Font`,type:N.Font,displayFontSize:!0}",
+    "...spread": [
+     "ue",
+     "F"
+    ],
+    "gap": "{type:N.Number,min:0,max:100,displayStepper:!0}",
+    "showPlayPause": "{type:N.Boolean,title:`Play/Pause`,enabledTitle:`Show`,disabledTitle:`Hide`}",
+    "showTrack": "{type:N.Boolean,title:`Track`,enabledTitle:`Show`,disabledTitle:`Hide`}",
+    "showTime": "{type:N.Boolean,title:`Time`,enabledTitle:`Show`,disabledTitle:`Hide`}",
+    "pauseOnExit": "{type:N.Boolean,title:`On Leave`,enabledTitle:`Pause`,disabledTitle:`Continue`}",
+    "onPlayGlobalPauseOption": "{type:N.Enum,title:`On Play`,options:[`continue`,`pause`],optionTitles:[`Continue All`,`Pause All`]}",
+    "onPlay": "{type:N.EventHandler}",
+    "onPause": "{type:N.EventHandler}",
+    "onEnd": "{type:N.EventHandler}",
+    "onTimeUpdate": "{type:N.EventHandler}"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 14675,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "date": "t",
+    "pickTime": "n",
+    "font": "r",
+    "color": "i",
+    "labelColor": "o",
+    "displayProps": "s",
+    "onComplete": "c"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 16226,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "date": "{type:N.Date,title:`Date`,defaultValue:Z.toISOString()}",
+    "pickTime": "{type:N.Number,min:0,max:24,defaultValue:0,step:1,displayStepper:!0,title:`UTC`,unit:`:00`}",
+    "displayProps": "{type:N.Object,title:`Style`,buttonTitle:`Dots, Labels`,icon:`boolean`,controls:{digitCount:{title:`Digits`,type:N.Boolean,enabledTitle:`One`,disabledTitle:`Two`,defaultValue:!1},labelType:{title:`Type`,type:N.Boolean,enabledTitle:`Dots`,disabledTitle:`Custom`,defaultValue:!0},numberSpace:{type:N.Boolean,title:`Number`,enabledTitle:`Auto`,disabledTitle:`Space`,defaultValue:!1},labelSpace:{type:N.Boolean,title:`Label`,enabledTitle:`Auto`,disabledTitle:`Space`,defaultValue:!0,hidden:e=>e.labelType},dayLabel:{type:N.String,title:`Days`,defaultValue:`D`,placeholder:`D`,hidden:e=>e.labelType},showHours:{title:`Hours`,type:N.Boolean,enabledTitle:`Show`,disabledTitle:`Hide`,defaultValue:!0},hourLabel:{type:N.String,title:` `,defaultValue:`H`,placeholder:`H`,hidden:e=>e.labelType||!e.showHours},showMinutes:{title:`Minutes`,type:N.Boolean,enabledTitle:`Show`,disabledTitle:`Hide`,defaultValue:!0,hidden:e=>!e.showHours},minuteLabel:{type:N.String,title:` `,defaultValue:`M`,placeholder:`M`,hidden:e=>e.labelType||!e.showHours||!e.showMinutes},showSeconds:{title:`Seconds`,type:N.Boolean,enabledTitle:`Show`,disabledTitle:`Hide`,defaultValue:!0,hidden:e=>!e.showHours||!e.showMinutes},secondLabel:{type:N.String,title:` `,defaultValue:`S`,placeholder:`S`,hidden:e=>e.labelType||!e.showHours||!e.showMinutes||!e.showSeconds},tabularFont:{title:`Tabular`,type:N.Boolean,defaultValue:!0}}}",
+    "font": "{type:N.Font,controls:`extended`}",
+    "color": "{type:N.Color,defaultValue:`#999`}",
+    "labelColor": "{title:`Label`,type:N.Color,defaultValue:`rgba(153,153,153,0.5)`}",
+    "onComplete": "{type:N.EventHandler}"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 18542,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "slots": "n=[]",
+    "startFrom": "i",
+    "direction": "c",
+    "effectsOptions": "p",
+    "autoPlayControl": "m",
+    "dragControl": "h",
+    "alignment": "v",
+    "gap": "S",
+    "padding": "w",
+    "paddingPerSide": "te",
+    "paddingTop": "D",
+    "paddingRight": "O",
+    "paddingBottom": "ne",
+    "paddingLeft": "k",
+    "itemAmount": "A",
+    "fadeOptions": "j",
+    "intervalControl": "N",
+    "transitionControl": "re",
+    "arrowOptions": "ie",
+    "borderRadius": "ae",
+    "progressOptions": "oe",
+    "style": "se"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 24812,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "type": "button",
+    "style": "{...Ge,backgroundColor:ge,width:B,height:B,borderRadius:he,rotate:X?0:90,display:me?`block`:`none`,pointerEvents:`auto`}",
+    "onClick": "()=>jt(-1,!0)",
+    "aria-label": "Previous",
+    "whileTap": {
+     "scale": 0.9
+    },
+    "transition": {
+     "duration": 0.15
+    },
+    "children": "<children>"
+   },
+   "summary": "whileTap={\"scale\": 0.9}",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 25236,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "type": "button",
+    "style": "{...Ge,backgroundColor:ge,width:B,height:B,borderRadius:he,rotate:X?0:90,display:me?`block`:`none`,pointerEvents:`auto`}",
+    "onClick": "()=>jt(1,!0)",
+    "aria-label": "Next",
+    "whileTap": {
+     "scale": 0.9
+    },
+    "transition": {
+     "duration": 0.15
+    },
+    "children": "<children>"
+   },
+   "summary": "whileTap={\"scale\": 0.9}",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 26030,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "direction": "left",
+    "dragControl": false,
+    "startFrom": 0,
+    "itemAmount": 1,
+    "infinity": true,
+    "gap": 10,
+    "padding": 10,
+    "autoPlayControl": true,
+    "effectsOptions": {
+     "effectsOpacity": 1,
+     "effectsScale": 1,
+     "effectsRotate": 0,
+     "effectsPerspective": 1200,
+     "effectsHover": true,
+     "playOffscreen": false
+    },
+    "transitionControl": {
+     "type": "spring",
+     "stiffness": 200,
+     "damping": 40
+    },
+    "fadeOptions": {
+     "fadeContent": false,
+     "overflow": false,
+     "fadeWidth": 25,
+     "fadeAlpha": 0,
+     "fadeInset": 0
+    },
+    "arrowOptions": {
+     "showMouseControls": true,
+     "arrowShouldFadeIn": false,
+     "arrowShouldSpace": true,
+     "arrowFill": "rgba(0,0,0,0.2)",
+     "arrowSize": 40
+    },
+    "progressOptions": {
+     "showProgressDots": true
+    }
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "SlideShow.4lMJrd0i.mjs",
+   "offset": 26557,
+   "name": null,
+   "classes": [],
+   "layoutId": null,
+   "props": {
+    "slots": "{type:N.Array,title:`Content`,control:{type:N.ComponentInstance}}",
+    "direction": "{type:N.Enum,title:`Direction`,options:[`left`,`right`,`top`,`bottom`],optionIcons:[`direction-left`,`direction-right`,`direction-up`,`direction-down`],optionTitles:[`Left`,`Right`,`Top`,`Bottom`],displaySegmentedControl:!0,defaultValue:$.defaultProps.direction}",
+    "autoPlayControl": "{type:N.Boolean,title:`Auto Play`,defaultValue:!0}",
+    "intervalControl": "{type:N.Number,title:`Interval`,defaultValue:1.5,min:.5,max:10,step:.1,displayStepper:!0,unit:`s`,hidden:e=>!e.autoPlayControl}",
+    "dragControl": "{type:N.Boolean,title:`Draggable`,defaultValue:!1}",
+    "startFrom": "{type:N.Number,title:`Current`,min:0,max:10,displayStepper:!0,defaultValue:$.defaultProps.startFrom}",
+    "effectsOptions": "{type:N.Object,title:`Effects`,controls:{effectsOpacity:{type:N.Number,title:`Opacity`,defaultValue:$.defaultProps.effectsOptions.effectsOpacity,min:0,max:1,step:.01,displayStepper:!0},effectsScale:{type:N.Number,title:`Scale`,defaultValue:$.defaultProps.effectsOptions.effectsScale,min:0,max:1,step:.01,displayStepper:!0},effectsPerspective:{type:N.Number,title:`Perspective`,defaultValue:$.defaultProps.effectsOptions.effectsPerspective,min:200,max:2e3,step:1},effectsRotate:{type:N.Number,title:`Rotate`,defaultValue:$.defaultProps.effectsOptions.effectsRotate,min:-180,max:180,step:1},effectsHover:{type:N.Boolean,title:`On Hover`,enabledTitle:`Play`,disabledTitle:`Pause`,defaultValue:$.defaultProps.effectsOptions.effectsHover},playOffscreen:{type:N.Boolean,title:`Offscreen`,enabledTitle:`Play`,disabledTitle:`Pause`,defaultValue:$.defaultProps.effectsOptions.playOffscreen}}}",
+    "alignment": "{type:N.Enum,title:`Align`,options:[`flex-start`,`center`,`flex-end`],optionIcons:{direction:{right:[`align-top`,`align-middle`,`align-bottom`],left:[`align-top`,`align-middle`,`align-bottom`],top:[`align-left`,`align-center`,`align-right`],bottom:[`align-left`,`align-center`,`align-right`]}},defaultValue:`center`,displaySegmentedControl:!0}",
+    "itemAmount": "{type:N.Number,title:`Items`,min:1,max:10,displayStepper:!0,defaultValue:$.defaultProps.itemAmount}",
+    "gap": "{type:N.Number,title:`Gap`,min:0}",
+    "padding": "{title:`Padding`,type:N.FusedNumber,toggleKey:`paddingPerSide`,toggleTitles:[`Padding`,`Padding per side`],defaultValue:0,valueKeys:[`paddingTop`,`paddingRight`,`paddingBottom`,`paddingLeft`],valueLabels:[`T`,`R`,`B`,`L`],min:0}",
+    "borderRadius": "{type:N.Number,title:`Radius`,min:0,max:500,displayStepper:!0,defaultValue:0}",
+    "transitionControl": "{type:N.Transition,defaultValue:$.defaultProps.transitionControl,title:`Transition`}",
+    "fadeOptions": "{type:N.Object,title:`Clipping`,controls:{fadeContent:{type:N.Boolean,title:`Fade`,defaultValue:!1},overflow:{type:N.Boolean,title:`Overflow`,enabledTitle:`Show`,disabledTitle:`Hide`,defaultValue:!1,hidden(e){return e.fadeContent===!0}},fadeWidth:{type:N.Number,title:`Width`,defaultValue:25,min:0,max:100,unit:`%`,hidden(e){return e.fadeContent===!1}},fadeInset:{type:N.Number,title:`Inset`,defaultValue:0,min:0,max:100,unit:`%`,hidden(e){return e.fadeContent===!1}},fadeAlpha:{type:N.Number,title:`Opacity`,defaultValue:0,min:0,max:1,step:.05,hidden(e){return e.fadeContent===!1}}}}",
+    "arrowOptions": "{type:N.Object,title:`Arrows`,controls:{showMouseControls:{type:N.Boolean,title:`Show`,defaultValue:$.defaultProps.arrowOptions.showMouseControls},arrowFill:{type:N.Color,title:`Fill`,hidden:e=>!e.showMouseControls,defaultValue:$.defaultProps.arrowOptions.arrowFill},leftArrow:{type:N.Image,title:`Previous`,hidden:e=>!e.showMouseControls},rightArrow:{type:N.Image,title:`Next`,hidden:e=>!e.showMouseControls},arrowSize:{type:N.Number,title:`Size`,min:0,max:200,displayStepper:!0,defaultValue:$.defaultProps.arrowOptions.arrowSize,hidden:e=>!e.showMouseControls},arrowRadius:{type:N.Number,title:`Radius`,min:0,max:500,defaultValue:40,hidden:e=>!e.showMouseControls},arrowShouldFadeIn:{type:N.Boolean,title:`Fade In`,defaultValue:!1,hidden:e=>!e.showMouseControls},arrowShouldSpace:{type:N.Boolean,title:`Distance`,enabledTitle:`Space`,disabledTitle:`Group`,defaultValue:$.defaultProps.arrowOptions.arrowShouldSpace,hidden:e=>!e.showMouseControls},arrowPosition:{type:N.Enum,title:`Position`,options:[`auto`,`top-left`,`top-mid`,`top-right`,`bottom-left`,`bottom-mid`,`bottom-right`],optionTitles:[`Center`,`Top Left`,`Top Middle`,`Top Right`,`Bottom Left`,`Bottom Middle`,`Bottom Right`],hidden:e=>!e.showMouseControls||e.arrowShouldSpace},arrowPadding:{type:N.Number,title:`Inset`,min:-100,max:100,defaultValue:20,displayStepper:!0,hidden:e=>!e.showMouseControls||!e.arrowShouldSpace},arrowPaddingTop:{type:N.Number,title:`Top`,min:-500,max:500,defaultValue:0,displayStepper:!0,hidden:e=>!e.showMou…",
+    "progressOptions": "{type:N.Object,title:`Dots`,controls:{showProgressDots:{type:N.Boolean,title:`Show`,defaultValue:!1},dotSize:{type:N.Number,title:`Size`,min:1,max:100,defaultValue:10,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsInset:{type:N.Number,title:`Inset`,min:-100,max:100,defaultValue:10,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsGap:{type:N.Number,title:`Gap`,min:0,max:100,defaultValue:10,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsPadding:{type:N.Number,title:`Padding`,min:0,max:100,defaultValue:10,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsFill:{type:N.Color,title:`Fill`,defaultValue:`#fff`,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsBackground:{type:N.Color,title:`Backdrop`,defaultValue:`rgba(0,0,0,0.2)`,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsRadius:{type:N.Number,title:`Radius`,min:0,max:200,defaultValue:50,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsOpacity:{type:N.Number,title:`Opacity`,min:0,max:1,defaultValue:.5,step:.1,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsActiveOpacity:{type:N.Number,title:`Current`,min:0,max:1,defaultValue:1,step:.1,displayStepper:!0,hidden:e=>!e.showProgressDots||e.showScrollbar},dotsBlur:{type:N.Number,title:`Blur`,min:0,max:50,defaultValue:0,step:1,hidden:e=>!e.showProgressDots||e.showScrollbar}}}"
+   },
+   "summary": "",
+   "in_ssr": null
+  },
+  {
+   "module": "gqfz2vchd.C0l3PDtZ.mjs",
+   "offset": 10949,
+   "name": "Ellipse 2",
+   "classes": [
+    "framer-tg6s7x"
+   ],
+   "layoutId": "JSKnn4Qce",
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 360,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1.1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": false,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "type": "tween"
+    },
+    "__perspectiveFX": false,
+    "__smartComponentFX": true,
+    "__targetOpacity": 1,
+    "className": "framer-tg6s7x",
+    "data-border": true,
+    "data-framer-name": "Ellipse 2",
+    "layoutDependency": "A",
+    "layoutId": "JSKnn4Qce",
+    "style": {
+     "--border-bottom-width": "2px",
+     "--border-color": "rgb(255, 255, 255)",
+     "--border-left-width": "2px",
+     "--border-right-width": "2px",
+     "--border-style": "solid",
+     "--border-top-width": "2px",
+     "borderBottomLeftRadius": "100%",
+     "borderBottomRightRadius": "100%",
+     "borderTopLeftRadius": "100%",
+     "borderTopRightRadius": "100%"
+    }
+   },
+   "summary": "loop {\"opacity\": 1, \"rotate\": 360, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1.1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0, 0, 1, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "gqfz2vchd.C0l3PDtZ.mjs",
+   "offset": 41812,
+   "name": "Ellipse 2",
+   "classes": [
+    "framer-f94iam"
+   ],
+   "layoutId": "Nmzejja_r",
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 360,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1.1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": false,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "type": "tween"
+    },
+    "__perspectiveFX": false,
+    "__smartComponentFX": true,
+    "__targetOpacity": 1,
+    "className": "framer-f94iam",
+    "data-border": true,
+    "data-framer-name": "Ellipse 2",
+    "layoutDependency": "A",
+    "layoutId": "Nmzejja_r",
+    "style": {
+     "--border-bottom-width": "2px",
+     "--border-color": "rgb(0, 0, 0)",
+     "--border-left-width": "2px",
+     "--border-right-width": "2px",
+     "--border-style": "solid",
+     "--border-top-width": "2px",
+     "borderBottomLeftRadius": "100%",
+     "borderBottomRightRadius": "100%",
+     "borderTopLeftRadius": "100%",
+     "borderTopRightRadius": "100%"
+    }
+   },
+   "summary": "loop {\"opacity\": 1, \"rotate\": 360, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1.1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0, 0, 1, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  },
+  {
+   "module": "gqfz2vchd.C0l3PDtZ.mjs",
+   "offset": 78025,
+   "name": "Ellipse 2",
+   "classes": [
+    "framer-1pqcfj1"
+   ],
+   "layoutId": "c7mSDYRdM",
+   "props": {
+    "__framer__loop": {
+     "opacity": 1,
+     "rotate": 360,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1.1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "__framer__loopEffectEnabled": true,
+    "__framer__loopPauseOffscreen": false,
+    "__framer__loopRepeatDelay": 0,
+    "__framer__loopRepeatType": "mirror",
+    "__framer__loopTransition": {
+     "delay": 0,
+     "duration": 1,
+     "ease": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "type": "tween"
+    },
+    "__perspectiveFX": false,
+    "__smartComponentFX": true,
+    "__targetOpacity": 1,
+    "className": "framer-1pqcfj1",
+    "data-border": true,
+    "data-framer-name": "Ellipse 2",
+    "layoutDependency": "A",
+    "layoutId": "c7mSDYRdM",
+    "style": {
+     "--border-bottom-width": "2px",
+     "--border-color": "rgb(255, 255, 255)",
+     "--border-left-width": "2px",
+     "--border-right-width": "2px",
+     "--border-style": "solid",
+     "--border-top-width": "2px",
+     "borderBottomLeftRadius": "100%",
+     "borderBottomRightRadius": "100%",
+     "borderTopLeftRadius": "100%",
+     "borderTopRightRadius": "100%"
+    }
+   },
+   "summary": "loop {\"opacity\": 1, \"rotate\": 360, \"rotateX\": 0, \"rotateY\": 0, \"scale\": 1.1, \"skewX\": 0, \"skewY\": 0, \"x\": 0, \"y\": 0} repeat=mirror transition={\"delay\": 0, \"duration\": 1, \"ease\": [0, 0, 1, 1], \"type\": \"tween\"}",
+   "in_ssr": true
+  }
+ ],
+ "code_component_entries": [
+  1,
+  2,
+  5,
+  19,
+  20,
+  23,
+  24,
+  25,
+  26,
+  27,
+  31
+ ],
+ "scroll_samples": {
+  "mobile": {
+   "sticky_or_fixed": [
+    {
+     "name": "",
+     "cls": "framer-wmjj7.framer-nkfgwv",
+     "viewport_top": 0,
+     "wh": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Music",
+     "cls": "framer-s282oj",
+     "viewport_top": 620,
+     "wh": [
+      1,
+      1
+     ]
+    }
+   ],
+   "transform_changes": [
+    {
+     "name": "Add your music file",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1.02152, 0, 0, 1.02152, 0, 0)"
+      ],
+      [
+       422,
+       "matrix(1.07227, 0, 0, 1.07227, 0, 0)"
+      ],
+      [
+       844,
+       "matrix(1.04376, 0, 0, 1.04376, 0, 0)"
+      ],
+      [
+       1266,
+       "matrix(1.02506, 0, 0, 1.02506, 0, 0)"
+      ],
+      [
+       1688,
+       "matrix(1.0673, 0, 0, 1.0673, 0, 0)"
+      ],
+      [
+       2110,
+       "matrix(1.0274, 0, 0, 1.0274, 0, 0)"
+      ],
+      [
+       2532,
+       "matrix(1.02797, 0, 0, 1.02797, 0, 0)"
+      ],
+      [
+       2954,
+       "matrix(1.10011, 0, 0, 1.10011, 0, 0)"
+      ],
+      [
+       3376,
+       "matrix(1.09826, 0, 0, 1.09826, 0, 0)"
+      ],
+      [
+       3798,
+       "matrix(1.03107, 0, 0, 1.03107, 0, 0)"
+      ],
+      [
+       4220,
+       "matrix(1.03923, 0, 0, 1.03923, 0, 0)"
+      ],
+      [
+       4642,
+       "matrix(1.09996, 0, 0, 1.09996, 0, 0)"
+      ],
+      [
+       5064,
+       "matrix(1.09598, 0, 0, 1.09598, 0, 0)"
+      ],
+      [
+       5486,
+       "matrix(0.999918, 0, 0, 0.999918, 0, 0)"
+      ],
+      [
+       5908,
+       "matrix(1.09044, 0, 0, 1.09044, 0, 0)"
+      ],
+      [
+       6330,
+       "matrix(1.09999, 0, 0, 1.09999, 0, 0)"
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       "matrix(1.03736, 0, 0, 1.03736, 0, 0)"
+      ],
+      [
+       7596,
+       "matrix(1.10012, 0, 0, 1.10012, 0, 0)"
+      ],
+      [
+       8018,
+       "matrix(1.01944, 0, 0, 1.01944, 0, 0)"
+      ],
+      [
+       8440,
+       "matrix(1.09651, 0, 0, 1.09651, 0, 0)"
+      ],
+      [
+       8862,
+       "matrix(1.09915, 0, 0, 1.09915, 0, 0)"
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       "matrix(1.10015, 0, 0, 1.10015, 0, 0)"
+      ],
+      [
+       10128,
+       "matrix(0.999958, 0, 0, 0.999958, 0, 0)"
+      ],
+      [
+       10550,
+       "matrix(0.999853, 0, 0, 0.999853, 0, 0)"
+      ],
+      [
+       10972,
+       "matrix(1.00943, 0, 0, 1.00943, 0, 0)"
+      ],
+      [
+       11394,
+       "matrix(1.03225, 0, 0, 1.03225, 0, 0)"
+      ],
+      [
+       11816,
+       "matrix(1.05715, 0, 0, 1.05715, 0, 0)"
+      ],
+      [
+       12238,
+       "matrix(1.10015, 0, 0, 1.10015, 0, 0)"
+      ],
+      [
+       12660,
+       "matrix(1.00028, 0, 0, 1.00028, 0, 0)"
+      ],
+      [
+       13082,
+       "matrix(1.029, 0, 0, 1.029, 0, 0)"
+      ],
+      [
+       13504,
+       "matrix(1.02038, 0, 0, 1.02038, 0, 0)"
+      ],
+      [
+       13926,
+       "matrix(1.10011, 0, 0, 1.10011, 0, 0)"
+      ],
+      [
+       14348,
+       "matrix(1.01332, 0, 0, 1.01332, 0, 0)"
+      ],
+      [
+       14770,
+       "matrix(1.00491, 0, 0, 1.00491, 0, 0)"
+      ],
+      [
+       15192,
+       "matrix(1.10015, 0, 0, 1.10015, 0, 0)"
+      ],
+      [
+       15614,
+       "matrix(1.10012, 0, 0, 1.10012, 0, 0)"
+      ],
+      [
+       16014,
+       "matrix(1.06886, 0, 0, 1.06886, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Couple's names",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1, 0, 0, 1, -600, 0)"
+      ],
+      [
+       422,
+       "matrix(1, 0, 0, 1, -600, 211)"
+      ],
+      [
+       844,
+       "matrix(1, 0, 0, 1, -600, 422)"
+      ],
+      [
+       1266,
+       "matrix(1, 0, 0, 1, -600, 633)"
+      ],
+      [
+       1688,
+       "matrix(1, 0, 0, 1, -600, 844)"
+      ],
+      [
+       2110,
+       "matrix(1, 0, 0, 1, -600, 1055)"
+      ],
+      [
+       2532,
+       "matrix(1, 0, 0, 1, -600, 1266)"
+      ],
+      [
+       2954,
+       "matrix(1, 0, 0, 1, -600, 1477)"
+      ],
+      [
+       3376,
+       "matrix(1, 0, 0, 1, -600, 1688)"
+      ],
+      [
+       3798,
+       "matrix(1, 0, 0, 1, -600, 1899)"
+      ],
+      [
+       4220,
+       "matrix(1, 0, 0, 1, -600, 2110)"
+      ],
+      [
+       4642,
+       "matrix(1, 0, 0, 1, -600, 2321)"
+      ],
+      [
+       5064,
+       "matrix(1, 0, 0, 1, -600, 2532)"
+      ],
+      [
+       5486,
+       "matrix(1, 0, 0, 1, -600, 2743)"
+      ],
+      [
+       5908,
+       "matrix(1, 0, 0, 1, -600, 2954)"
+      ],
+      [
+       6330,
+       "matrix(1, 0, 0, 1, -600, 3165)"
+      ],
+      [
+       6752,
+       "matrix(1, 0, 0, 1, -600, 3376)"
+      ],
+      [
+       7174,
+       "matrix(1, 0, 0, 1, -600, 3587)"
+      ],
+      [
+       7596,
+       "matrix(1, 0, 0, 1, -600, 3798)"
+      ],
+      [
+       8018,
+       "matrix(1, 0, 0, 1, -600, 4009)"
+      ],
+      [
+       8440,
+       "matrix(1, 0, 0, 1, -600, 4220)"
+      ],
+      [
+       8862,
+       "matrix(1, 0, 0, 1, -600, 4431)"
+      ],
+      [
+       9284,
+       "matrix(1, 0, 0, 1, -600, 4642)"
+      ],
+      [
+       9706,
+       "matrix(1, 0, 0, 1, -600, 4853)"
+      ],
+      [
+       10128,
+       "matrix(1, 0, 0, 1, -600, 5064)"
+      ],
+      [
+       10550,
+       "matrix(1, 0, 0, 1, -600, 5275)"
+      ],
+      [
+       10972,
+       "matrix(1, 0, 0, 1, -600, 5486)"
+      ],
+      [
+       11394,
+       "matrix(1, 0, 0, 1, -600, 5697)"
+      ],
+      [
+       11816,
+       "matrix(1, 0, 0, 1, -600, 5908)"
+      ],
+      [
+       12238,
+       "matrix(1, 0, 0, 1, -600, 6119)"
+      ],
+      [
+       12660,
+       "matrix(1, 0, 0, 1, -600, 6330)"
+      ],
+      [
+       13082,
+       "matrix(1, 0, 0, 1, -600, 6541)"
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, -600, 6752)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, -600, 6963)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, -600, 7174)"
+      ],
+      [
+       14770,
+       "matrix(1, 0, 0, 1, -600, 7385)"
+      ],
+      [
+       15192,
+       "matrix(1, 0, 0, 1, -600, 7596)"
+      ],
+      [
+       15614,
+       "matrix(1, 0, 0, 1, -600, 7807)"
+      ],
+      [
+       16014,
+       "matrix(1, 0, 0, 1, -600, 8007)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Location",
+     "cls": "framer-1jotfld",
+     "js_refs": [
+      11
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       422,
+       ""
+      ],
+      [
+       844,
+       ""
+      ],
+      [
+       1266,
+       ""
+      ],
+      [
+       1688,
+       ""
+      ],
+      [
+       2110,
+       ""
+      ],
+      [
+       2532,
+       ""
+      ],
+      [
+       2954,
+       ""
+      ],
+      [
+       3376,
+       ""
+      ],
+      [
+       3798,
+       ""
+      ],
+      [
+       4220,
+       ""
+      ],
+      [
+       4642,
+       ""
+      ],
+      [
+       5064,
+       ""
+      ],
+      [
+       5486,
+       ""
+      ],
+      [
+       5908,
+       ""
+      ],
+      [
+       6330,
+       ""
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       "matrix(1, 0, 0, 1, 0, 60.8963)"
+      ],
+      [
+       7596,
+       "matrix(1, 0, 0, 1, 0, 320.475)"
+      ],
+      [
+       8018,
+       "matrix(1, 0, 0, 1, 0, 580.053)"
+      ],
+      [
+       8440,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       8862,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       9284,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       9706,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       10128,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       10550,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       10972,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       11394,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       11816,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       12238,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       12660,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       13082,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       14770,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       15192,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       15614,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ],
+      [
+       16014,
+       "matrix(1, 0, 0, 1, 0, 700)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-f94iam",
+     "js_refs": [
+      33
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.393525, -0.993931, 0.993931, -0.393525, 0, 0)"
+      ],
+      [
+       422,
+       "matrix(0.807238, -0.729907, 0.729907, 0.807238, 0, 0)"
+      ],
+      [
+       844,
+       "matrix(0.274923, -1.04349, 1.04349, 0.274923, 0, 0)"
+      ],
+      [
+       1266,
+       "matrix(0.782945, 0.639465, -0.639465, 0.782945, 0, 0)"
+      ],
+      [
+       1688,
+       "matrix(-0.0193253, 1.02512, -1.02512, -0.0193253, 0, 0)"
+      ],
+      [
+       2110,
+       "matrix(0.75042, 0.678533, -0.678533, 0.75042, 0, 0)"
+      ],
+      [
+       2532,
+       "matrix(-0.161132, -1.06043, 1.06043, -0.161132, 0, 0)"
+      ],
+      [
+       2954,
+       "matrix(1.08279, -0.178478, 0.178478, 1.08279, 0, 0)"
+      ],
+      [
+       3376,
+       "matrix(-0.969608, -0.419587, 0.419587, -0.969608, 0, 0)"
+      ],
+      [
+       3798,
+       "matrix(0.702532, 0.729529, -0.729529, 0.702532, 0, 0)"
+      ],
+      [
+       4220,
+       "matrix(0.161853, -1.06517, 1.06517, 0.161853, 0, 0)"
+      ],
+      [
+       4642,
+       "matrix(-0.227187, -1.04724, 1.04724, -0.227187, 0, 0)"
+      ],
+      [
+       5064,
+       "matrix(-1.04829, 0.0461357, -0.0461357, -1.04829, 0, 0)"
+      ],
+      [
+       5486,
+       "matrix(0.0578806, 1.02246, -1.02246, 0.0578806, 0, 0)"
+      ],
+      [
+       5908,
+       "matrix(1.01718, -0.402728, 0.402728, 1.01718, 0, 0)"
+      ],
+      [
+       6330,
+       "matrix(-0.167776, -1.0593, 1.0593, -0.167776, 0, 0)"
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       "matrix(0.611793, 0.809522, -0.809522, 0.611793, 0, 0)"
+      ],
+      [
+       7596,
+       "matrix(0.0202677, -1.07511, 1.07511, 0.0202677, 0, 0)"
+      ],
+      [
+       8018,
+       "matrix(0.0675626, -1.07388, 1.07388, 0.0675626, 0, 0)"
+      ],
+      [
+       8440,
+       "matrix(-0.925793, 0.479066, -0.479066, -0.925793, 0, 0)"
+      ],
+      [
+       8862,
+       "matrix(1.09285, -0.110237, 0.110237, 1.09285, 0, 0)"
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       "matrix(0.648846, -0.86986, 0.86986, 0.648846, 0, 0)"
+      ],
+      [
+       10128,
+       "matrix(-0.0579824, 1.02426, -1.02426, -0.0579824, 0, 0)"
+      ],
+      [
+       10550,
+       "matrix(0.75042, 0.678533, -0.678533, 0.75042, 0, 0)"
+      ],
+      [
+       10972,
+       "matrix(-0.883539, -0.584358, 0.584358, -0.883539, 0, 0)"
+      ],
+      [
+       11394,
+       "matrix(0.094563, -1.07224, 1.07224, 0.094563, 0, 0)"
+      ],
+      [
+       11816,
+       "matrix(0.563326, -0.92578, 0.92578, 0.563326, 0, 0)"
+      ],
+      [
+       12238,
+       "matrix(0.807238, -0.729907, 0.729907, 0.807238, 0, 0)"
+      ],
+      [
+       12660,
+       "matrix(-0.486143, 0.91123, -0.91123, -0.486143, 0, 0)"
+      ],
+      [
+       13082,
+       "matrix(-0.127803, -1.06546, 1.06546, -0.127803, 0, 0)"
+      ],
+      [
+       13504,
+       "matrix(-0.43656, -0.975028, 0.975028, -0.43656, 0, 0)"
+      ],
+      [
+       13926,
+       "matrix(1.08399, -0.171687, 0.171687, 1.08399, 0, 0)"
+      ],
+      [
+       14348,
+       "matrix(-0.722858, -0.779524, 0.779524, -0.722858, 0, 0)"
+      ],
+      [
+       14770,
+       "matrix(-1.03954, -0.164647, 0.164647, -1.03954, 0, 0)"
+      ],
+      [
+       15192,
+       "matrix(0.773866, -0.764202, 0.764202, 0.773866, 0, 0)"
+      ],
+      [
+       15614,
+       "matrix(1.052, -0.305635, 0.305635, 1.052, 0, 0)"
+      ],
+      [
+       16014,
+       "matrix(-0.0644231, 1.02398, -1.02398, -0.0644231, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-3l8lbp",
+     "js_refs": [
+      12
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       422,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       844,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       1266,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       1688,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2110,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2532,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2954,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       3376,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       3798,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       4220,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       4642,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       5064,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       5486,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       5908,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       6330,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       6752,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       7174,
+       "matrix(0.782829, 0.0133009, -0.0133009, 0.782829, 238.764, -162.794)"
+      ],
+      [
+       7596,
+       "matrix(0.991468, 0.0158142, -0.0158142, 0.991468, 9.24598, -6.30408)"
+      ],
+      [
+       8018,
+       "matrix(1, 0.000799816, -0.000799816, 1, 0, 0)"
+      ],
+      [
+       8440,
+       "matrix(0.999848, 0.0174513, -0.0174513, 0.999848, 0, 0)"
+      ],
+      [
+       8862,
+       "matrix(1, 7.76497e-06, -7.76497e-06, 1, 0, 0)"
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       ""
+      ],
+      [
+       10128,
+       ""
+      ],
+      [
+       10550,
+       ""
+      ],
+      [
+       10972,
+       ""
+      ],
+      [
+       11394,
+       ""
+      ],
+      [
+       11816,
+       ""
+      ],
+      [
+       12238,
+       ""
+      ],
+      [
+       12660,
+       ""
+      ],
+      [
+       13082,
+       ""
+      ],
+      [
+       13504,
+       ""
+      ],
+      [
+       13926,
+       ""
+      ],
+      [
+       14348,
+       ""
+      ],
+      [
+       14770,
+       ""
+      ],
+      [
+       15192,
+       ""
+      ],
+      [
+       15614,
+       ""
+      ],
+      [
+       16014,
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "CTA - RSVP",
+     "cls": "framer-r0208o",
+     "js_refs": [
+      14
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       422,
+       ""
+      ],
+      [
+       844,
+       ""
+      ],
+      [
+       1266,
+       ""
+      ],
+      [
+       1688,
+       ""
+      ],
+      [
+       2110,
+       ""
+      ],
+      [
+       2532,
+       ""
+      ],
+      [
+       2954,
+       ""
+      ],
+      [
+       3376,
+       ""
+      ],
+      [
+       3798,
+       ""
+      ],
+      [
+       4220,
+       ""
+      ],
+      [
+       4642,
+       ""
+      ],
+      [
+       5064,
+       ""
+      ],
+      [
+       5486,
+       ""
+      ],
+      [
+       5908,
+       ""
+      ],
+      [
+       6330,
+       ""
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       ""
+      ],
+      [
+       7596,
+       ""
+      ],
+      [
+       8018,
+       ""
+      ],
+      [
+       8440,
+       ""
+      ],
+      [
+       8862,
+       ""
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       ""
+      ],
+      [
+       10128,
+       "matrix(1, 0, 0, 1, 0, 189.7)"
+      ],
+      [
+       10550,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       10972,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       11394,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       11816,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       12238,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       12660,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       13082,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       14770,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       15192,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       15614,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ],
+      [
+       16014,
+       "matrix(1, 0, 0, 1, 0, 850)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-tg6s7x",
+     "js_refs": [
+      32
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.292222, -1.02995, 1.02995, -0.292222, 0, 0)"
+      ],
+      [
+       422,
+       "matrix(0.913576, -0.596007, 0.596007, 0.913576, 0, 0)"
+      ],
+      [
+       844,
+       "matrix(0.473047, -0.973336, 0.973336, 0.473047, 0, 0)"
+      ],
+      [
+       1266,
+       "matrix(0.957649, 0.30452, -0.30452, 0.957649, 0, 0)"
+      ],
+      [
+       1688,
+       "matrix(-0.0193253, 1.02512, -1.02512, -0.0193253, 0, 0)"
+      ],
+      [
+       2110,
+       "matrix(0.754594, 0.673738, -0.673738, 0.754594, 0, 0)"
+      ],
+      [
+       2532,
+       "matrix(-0.161132, -1.06043, 1.06043, -0.161132, 0, 0)"
+      ],
+      [
+       2954,
+       "matrix(1.08279, -0.178478, 0.178478, 1.08279, 0, 0)"
+      ],
+      [
+       3376,
+       "matrix(-0.972133, -0.413447, 0.413447, -0.972133, 0, 0)"
+      ],
+      [
+       3798,
+       "matrix(0.702532, 0.729529, -0.729529, 0.702532, 0, 0)"
+      ],
+      [
+       4220,
+       "matrix(0.168558, -1.06423, 1.06423, 0.168558, 0, 0)"
+      ],
+      [
+       4642,
+       "matrix(-0.227187, -1.04724, 1.04724, -0.227187, 0, 0)"
+      ],
+      [
+       5064,
+       "matrix(-1.04829, 0.0461357, -0.0461357, -1.04829, 0, 0)"
+      ],
+      [
+       5486,
+       "matrix(0.0578806, 1.02246, -1.02246, 0.0578806, 0, 0)"
+      ],
+      [
+       5908,
+       "matrix(1.01978, -0.396365, 0.396365, 1.01978, 0, 0)"
+      ],
+      [
+       6330,
+       "matrix(-0.174412, -1.05812, 1.05812, -0.174412, 0, 0)"
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       "matrix(0.616806, 0.805583, -0.805583, 0.616806, 0, 0)"
+      ],
+      [
+       7596,
+       "matrix(0.0202677, -1.07511, 1.07511, 0.0202677, 0, 0)"
+      ],
+      [
+       8018,
+       "matrix(0.094563, -1.07224, 1.07224, 0.094563, 0, 0)"
+      ],
+      [
+       8440,
+       "matrix(-0.875339, 0.563253, -0.563253, -0.875339, 0, 0)"
+      ],
+      [
+       8862,
+       "matrix(1.09285, -0.110237, 0.110237, 1.09285, 0, 0)"
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       "matrix(0.648846, -0.86986, 0.86986, 0.648846, 0, 0)"
+      ],
+      [
+       10128,
+       "matrix(-0.0579824, 1.02426, -1.02426, -0.0579824, 0, 0)"
+      ],
+      [
+       10550,
+       "matrix(0.746216, 0.683302, -0.683302, 0.746216, 0, 0)"
+      ],
+      [
+       10972,
+       "matrix(-0.825793, -0.665855, 0.665855, -0.825793, 0, 0)"
+      ],
+      [
+       11394,
+       "matrix(0.094563, -1.07224, 1.07224, 0.094563, 0, 0)"
+      ],
+      [
+       11816,
+       "matrix(0.61526, -0.893203, 0.893203, 0.61526, 0, 0)"
+      ],
+      [
+       12238,
+       "matrix(0.759115, -0.778438, 0.778438, 0.759115, 0, 0)"
+      ],
+      [
+       12660,
+       "matrix(-0.576032, 0.859168, -0.859168, -0.576032, 0, 0)"
+      ],
+      [
+       13082,
+       "matrix(-0.127803, -1.06546, 1.06546, -0.127803, 0, 0)"
+      ],
+      [
+       13504,
+       "matrix(-0.43656, -0.975028, 0.975028, -0.43656, 0, 0)"
+      ],
+      [
+       13926,
+       "matrix(1.08399, -0.171687, 0.171687, 1.08399, 0, 0)"
+      ],
+      [
+       14348,
+       "matrix(-0.722858, -0.779524, 0.779524, -0.722858, 0, 0)"
+      ],
+      [
+       14770,
+       "matrix(-1.03954, -0.164647, 0.164647, -1.03954, 0, 0)"
+      ],
+      [
+       15192,
+       "matrix(0.773866, -0.764202, 0.764202, 0.773866, 0, 0)"
+      ],
+      [
+       15614,
+       "matrix(1.052, -0.305635, 0.305635, 1.052, 0, 0)"
+      ],
+      [
+       16014,
+       "matrix(-0.0644231, 1.02398, -1.02398, -0.0644231, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-1gylc6e",
+     "js_refs": [
+      15
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       422,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       844,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       1266,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       1688,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       2110,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       2532,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       2954,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       3376,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       3798,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       4220,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       4642,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       5064,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       5486,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       5908,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       6330,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       6752,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       7174,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       7596,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       8018,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       8440,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       8862,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       9284,
+       "matrix(0.6, 0, 0, 0.6, -90, -300)"
+      ],
+      [
+       9706,
+       "matrix(0.599917, 0.00997872, -0.00997872, 0.599917, -90, -300)"
+      ],
+      [
+       10128,
+       "matrix(0.815295, 0.00188733, -0.00188733, 0.815295, -326.827, -138.527)"
+      ],
+      [
+       10550,
+       "matrix(1, 0.000456098, -0.000456098, 1, -530, 0)"
+      ],
+      [
+       10972,
+       "matrix(0.999928, 0.01198, -0.01198, 0.999928, -530, 0)"
+      ],
+      [
+       11394,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       11816,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       12238,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       12660,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       13082,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       14770,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       15192,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       15614,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ],
+      [
+       16014,
+       "matrix(1, 0, 0, 1, -530, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Instagram",
+     "cls": "framer-66dogv",
+     "js_refs": [
+      17
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       422,
+       ""
+      ],
+      [
+       844,
+       ""
+      ],
+      [
+       1266,
+       ""
+      ],
+      [
+       1688,
+       ""
+      ],
+      [
+       2110,
+       ""
+      ],
+      [
+       2532,
+       ""
+      ],
+      [
+       2954,
+       ""
+      ],
+      [
+       3376,
+       ""
+      ],
+      [
+       3798,
+       ""
+      ],
+      [
+       4220,
+       ""
+      ],
+      [
+       4642,
+       ""
+      ],
+      [
+       5064,
+       ""
+      ],
+      [
+       5486,
+       ""
+      ],
+      [
+       5908,
+       ""
+      ],
+      [
+       6330,
+       ""
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       ""
+      ],
+      [
+       7596,
+       ""
+      ],
+      [
+       8018,
+       ""
+      ],
+      [
+       8440,
+       ""
+      ],
+      [
+       8862,
+       ""
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       ""
+      ],
+      [
+       10128,
+       ""
+      ],
+      [
+       10550,
+       ""
+      ],
+      [
+       10972,
+       ""
+      ],
+      [
+       11394,
+       ""
+      ],
+      [
+       11816,
+       ""
+      ],
+      [
+       12238,
+       ""
+      ],
+      [
+       12660,
+       ""
+      ],
+      [
+       13082,
+       ""
+      ],
+      [
+       13504,
+       "matrix(1, 0, 0, 1, 0, 438.593)"
+      ],
+      [
+       13926,
+       "matrix(1, 0, 0, 1, 0, 1240)"
+      ],
+      [
+       14348,
+       "matrix(1, 0, 0, 1, 0, 1240)"
+      ],
+      [
+       14770,
+       "matrix(1, 0, 0, 1, 0, 1240)"
+      ],
+      [
+       15192,
+       "matrix(1, 0, 0, 1, 0, 1240)"
+      ],
+      [
+       15614,
+       "matrix(1, 0, 0, 1, 0, 1240)"
+      ],
+      [
+       16014,
+       "matrix(1, 0, 0, 1, 0, 1240)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-1pqcfj1",
+     "js_refs": [
+      34
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.285772, -1.03186, 1.03186, -0.285772, 0, 0)"
+      ],
+      [
+       422,
+       "matrix(0.913576, -0.596007, 0.596007, 0.913576, 0, 0)"
+      ],
+      [
+       844,
+       "matrix(0.473047, -0.973336, 0.973336, 0.473047, 0, 0)"
+      ],
+      [
+       1266,
+       "matrix(0.957649, 0.30452, -0.30452, 0.957649, 0, 0)"
+      ],
+      [
+       1688,
+       "matrix(-0.0128827, 1.02512, -1.02512, -0.0128827, 0, 0)"
+      ],
+      [
+       2110,
+       "matrix(0.758737, 0.668917, -0.668917, 0.758737, 0, 0)"
+      ],
+      [
+       2532,
+       "matrix(-0.161132, -1.06043, 1.06043, -0.161132, 0, 0)"
+      ],
+      [
+       2954,
+       "matrix(1.08279, -0.178478, 0.178478, 1.08279, 0, 0)"
+      ],
+      [
+       3376,
+       "matrix(-0.972133, -0.413447, 0.413447, -0.972133, 0, 0)"
+      ],
+      [
+       3798,
+       "matrix(0.702532, 0.729529, -0.729529, 0.702532, 0, 0)"
+      ],
+      [
+       4220,
+       "matrix(0.168558, -1.06423, 1.06423, 0.168558, 0, 0)"
+      ],
+      [
+       4642,
+       "matrix(-0.227187, -1.04724, 1.04724, -0.227187, 0, 0)"
+      ],
+      [
+       5064,
+       "matrix(-1.04829, 0.0461357, -0.0461357, -1.04829, 0, 0)"
+      ],
+      [
+       5486,
+       "matrix(0.0578806, 1.02246, -1.02246, 0.0578806, 0, 0)"
+      ],
+      [
+       5908,
+       "matrix(1.01978, -0.396365, 0.396365, 1.01978, 0, 0)"
+      ],
+      [
+       6330,
+       "matrix(-0.174412, -1.05812, 1.05812, -0.174412, 0, 0)"
+      ],
+      [
+       6752,
+       ""
+      ],
+      [
+       7174,
+       "matrix(0.616806, 0.805583, -0.805583, 0.616806, 0, 0)"
+      ],
+      [
+       7596,
+       "matrix(0.0202677, -1.07511, 1.07511, 0.0202677, 0, 0)"
+      ],
+      [
+       8018,
+       "matrix(0.101308, -1.07172, 1.07172, 0.101308, 0, 0)"
+      ],
+      [
+       8440,
+       "matrix(-0.871699, 0.568687, -0.568687, -0.871699, 0, 0)"
+      ],
+      [
+       8862,
+       "matrix(1.09285, -0.110237, 0.110237, 1.09285, 0, 0)"
+      ],
+      [
+       9284,
+       ""
+      ],
+      [
+       9706,
+       "matrix(0.648846, -0.86986, 0.86986, 0.648846, 0, 0)"
+      ],
+      [
+       10128,
+       "matrix(-0.0579824, 1.02426, -1.02426, -0.0579824, 0, 0)"
+      ],
+      [
+       10550,
+       "matrix(0.741981, 0.688045, -0.688045, 0.741981, 0, 0)"
+      ],
+      [
+       10972,
+       "matrix(-0.825793, -0.665855, 0.665855, -0.825793, 0, 0)"
+      ],
+      [
+       11394,
+       "matrix(0.094563, -1.07224, 1.07224, 0.094563, 0, 0)"
+      ],
+      [
+       11816,
+       "matrix(0.61526, -0.893203, 0.893203, 0.61526, 0, 0)"
+      ],
+      [
+       12238,
+       "matrix(0.759115, -0.778438, 0.778438, 0.759115, 0, 0)"
+      ],
+      [
+       12660,
+       "matrix(-0.709875, 0.75594, -0.75594, -0.709875, 0, 0)"
+      ],
+      [
+       13082,
+       "matrix(-0.127803, -1.06546, 1.06546, -0.127803, 0, 0)"
+      ],
+      [
+       13504,
+       "matrix(-0.430465, -0.977844, 0.977844, -0.430465, 0, 0)"
+      ],
+      [
+       13926,
+       "matrix(1.08399, -0.171687, 0.171687, 1.08399, 0, 0)"
+      ],
+      [
+       14348,
+       "matrix(-0.722858, -0.779524, 0.779524, -0.722858, 0, 0)"
+      ],
+      [
+       14770,
+       "matrix(-1.03859, -0.171192, 0.171192, -1.03859, 0, 0)"
+      ],
+      [
+       15192,
+       "matrix(0.773866, -0.764202, 0.764202, 0.773866, 0, 0)"
+      ],
+      [
+       15614,
+       "matrix(1.052, -0.305635, 0.305635, 1.052, 0, 0)"
+      ],
+      [
+       16014,
+       "matrix(-0.0644231, 1.02398, -1.02398, -0.0644231, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-7jzu04",
+     "js_refs": [
+      18
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       422,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       844,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       1266,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       1688,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       2110,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       2532,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       2954,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       3376,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       3798,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       4220,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       4642,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       5064,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       5486,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       5908,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       6330,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       6752,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       7174,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       7596,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       8018,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       8440,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       8862,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       9284,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       9706,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       10128,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       10550,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       10972,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       11394,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       11816,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       12238,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       12660,
+       "matrix(0.6, 0, 0, 0.6, -97.5, -300)"
+      ],
+      [
+       13082,
+       "matrix(0.599933, 0.00897927, -0.00897927, 0.599933, -97.5, -300)"
+      ],
+      [
+       13504,
+       "matrix(0.823942, 0.0114866, -0.0114866, 0.823942, -343.925, -131.983)"
+      ],
+      [
+       13926,
+       "matrix(0.999848, 0.0174333, -0.0174333, 0.999848, -537.5, 0)"
+      ],
+      [
+       14348,
+       "matrix(0.99992, 0.0126386, -0.0126386, 0.99992, -537.5, 0)"
+      ],
+      [
+       14770,
+       "matrix(1, 0, 0, 1, -537.5, 0)"
+      ],
+      [
+       15192,
+       "matrix(1, 0, 0, 1, -537.5, 0)"
+      ],
+      [
+       15614,
+       "matrix(1, 0, 0, 1, -537.5, 0)"
+      ],
+      [
+       16014,
+       "matrix(1, 0, 0, 1, -537.5, 0)"
+      ]
+     ]
+    }
+   ],
+   "opacity_changes": [
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "samples": [
+      [
+       0,
+       "1"
+      ],
+      [
+       422,
+       "1"
+      ],
+      [
+       844,
+       "1"
+      ],
+      [
+       1266,
+       "1"
+      ],
+      [
+       1688,
+       "1"
+      ],
+      [
+       2110,
+       "1"
+      ],
+      [
+       2532,
+       "1"
+      ],
+      [
+       2954,
+       "1"
+      ],
+      [
+       3376,
+       "1"
+      ],
+      [
+       3798,
+       "1"
+      ],
+      [
+       4220,
+       "1"
+      ],
+      [
+       4642,
+       "1"
+      ],
+      [
+       5064,
+       "1"
+      ],
+      [
+       5486,
+       "1"
+      ],
+      [
+       5908,
+       "1"
+      ],
+      [
+       6330,
+       "1"
+      ],
+      [
+       6752,
+       "1"
+      ],
+      [
+       7174,
+       "1"
+      ],
+      [
+       7596,
+       "1"
+      ],
+      [
+       8018,
+       "1"
+      ],
+      [
+       8440,
+       "1"
+      ],
+      [
+       8862,
+       "1"
+      ],
+      [
+       9284,
+       "1"
+      ],
+      [
+       9706,
+       "1"
+      ],
+      [
+       10128,
+       "1"
+      ],
+      [
+       10550,
+       "1"
+      ],
+      [
+       10972,
+       "1"
+      ],
+      [
+       11394,
+       "1"
+      ],
+      [
+       11816,
+       "1"
+      ],
+      [
+       12238,
+       "1"
+      ],
+      [
+       12660,
+       "1"
+      ],
+      [
+       13082,
+       "1"
+      ],
+      [
+       13504,
+       "1"
+      ],
+      [
+       13926,
+       "1"
+      ],
+      [
+       14348,
+       "1"
+      ],
+      [
+       14770,
+       "1"
+      ],
+      [
+       15192,
+       "1"
+      ],
+      [
+       15614,
+       "1"
+      ],
+      [
+       16014,
+       "0"
+      ]
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "samples": [
+      [
+       0,
+       "1"
+      ],
+      [
+       422,
+       "1"
+      ],
+      [
+       844,
+       "1"
+      ],
+      [
+       1266,
+       "1"
+      ],
+      [
+       1688,
+       "1"
+      ],
+      [
+       2110,
+       "1"
+      ],
+      [
+       2532,
+       "1"
+      ],
+      [
+       2954,
+       "1"
+      ],
+      [
+       3376,
+       "1"
+      ],
+      [
+       3798,
+       "1"
+      ],
+      [
+       4220,
+       "1"
+      ],
+      [
+       4642,
+       "1"
+      ],
+      [
+       5064,
+       "1"
+      ],
+      [
+       5486,
+       "1"
+      ],
+      [
+       5908,
+       "1"
+      ],
+      [
+       6330,
+       "1"
+      ],
+      [
+       6752,
+       "1"
+      ],
+      [
+       7174,
+       "1"
+      ],
+      [
+       7596,
+       "1"
+      ],
+      [
+       8018,
+       "1"
+      ],
+      [
+       8440,
+       "1"
+      ],
+      [
+       8862,
+       "1"
+      ],
+      [
+       9284,
+       "1"
+      ],
+      [
+       9706,
+       "1"
+      ],
+      [
+       10128,
+       "1"
+      ],
+      [
+       10550,
+       "1"
+      ],
+      [
+       10972,
+       "1"
+      ],
+      [
+       11394,
+       "1"
+      ],
+      [
+       11816,
+       "1"
+      ],
+      [
+       12238,
+       "1"
+      ],
+      [
+       12660,
+       "1"
+      ],
+      [
+       13082,
+       "1"
+      ],
+      [
+       13504,
+       "1"
+      ],
+      [
+       13926,
+       "1"
+      ],
+      [
+       14348,
+       "1"
+      ],
+      [
+       14770,
+       "1"
+      ],
+      [
+       15192,
+       "1"
+      ],
+      [
+       15614,
+       "1"
+      ],
+      [
+       16014,
+       "0"
+      ]
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "samples": [
+      [
+       0,
+       "1"
+      ],
+      [
+       422,
+       "1"
+      ],
+      [
+       844,
+       "1"
+      ],
+      [
+       1266,
+       "1"
+      ],
+      [
+       1688,
+       "1"
+      ],
+      [
+       2110,
+       "1"
+      ],
+      [
+       2532,
+       "1"
+      ],
+      [
+       2954,
+       "1"
+      ],
+      [
+       3376,
+       "1"
+      ],
+      [
+       3798,
+       "1"
+      ],
+      [
+       4220,
+       "1"
+      ],
+      [
+       4642,
+       "1"
+      ],
+      [
+       5064,
+       "1"
+      ],
+      [
+       5486,
+       "1"
+      ],
+      [
+       5908,
+       "1"
+      ],
+      [
+       6330,
+       "1"
+      ],
+      [
+       6752,
+       "1"
+      ],
+      [
+       7174,
+       "1"
+      ],
+      [
+       7596,
+       "1"
+      ],
+      [
+       8018,
+       "1"
+      ],
+      [
+       8440,
+       "1"
+      ],
+      [
+       8862,
+       "1"
+      ],
+      [
+       9284,
+       "1"
+      ],
+      [
+       9706,
+       "1"
+      ],
+      [
+       10128,
+       "1"
+      ],
+      [
+       10550,
+       "1"
+      ],
+      [
+       10972,
+       "1"
+      ],
+      [
+       11394,
+       "1"
+      ],
+      [
+       11816,
+       "1"
+      ],
+      [
+       12238,
+       "1"
+      ],
+      [
+       12660,
+       "1"
+      ],
+      [
+       13082,
+       "1"
+      ],
+      [
+       13504,
+       "1"
+      ],
+      [
+       13926,
+       "1"
+      ],
+      [
+       14348,
+       "1"
+      ],
+      [
+       14770,
+       "1"
+      ],
+      [
+       15192,
+       "1"
+      ],
+      [
+       15614,
+       "1"
+      ],
+      [
+       16014,
+       "0"
+      ]
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "samples": [
+      [
+       0,
+       "1"
+      ],
+      [
+       422,
+       "1"
+      ],
+      [
+       844,
+       "1"
+      ],
+      [
+       1266,
+       "1"
+      ],
+      [
+       1688,
+       "1"
+      ],
+      [
+       2110,
+       "1"
+      ],
+      [
+       2532,
+       "1"
+      ],
+      [
+       2954,
+       "1"
+      ],
+      [
+       3376,
+       "1"
+      ],
+      [
+       3798,
+       "1"
+      ],
+      [
+       4220,
+       "1"
+      ],
+      [
+       4642,
+       "1"
+      ],
+      [
+       5064,
+       "1"
+      ],
+      [
+       5486,
+       "1"
+      ],
+      [
+       5908,
+       "1"
+      ],
+      [
+       6330,
+       "1"
+      ],
+      [
+       6752,
+       "1"
+      ],
+      [
+       7174,
+       "1"
+      ],
+      [
+       7596,
+       "1"
+      ],
+      [
+       8018,
+       "1"
+      ],
+      [
+       8440,
+       "1"
+      ],
+      [
+       8862,
+       "1"
+      ],
+      [
+       9284,
+       "1"
+      ],
+      [
+       9706,
+       "1"
+      ],
+      [
+       10128,
+       "1"
+      ],
+      [
+       10550,
+       "1"
+      ],
+      [
+       10972,
+       "1"
+      ],
+      [
+       11394,
+       "1"
+      ],
+      [
+       11816,
+       "1"
+      ],
+      [
+       12238,
+       "1"
+      ],
+      [
+       12660,
+       "1"
+      ],
+      [
+       13082,
+       "1"
+      ],
+      [
+       13504,
+       "1"
+      ],
+      [
+       13926,
+       "1"
+      ],
+      [
+       14348,
+       "1"
+      ],
+      [
+       14770,
+       "1"
+      ],
+      [
+       15192,
+       "1"
+      ],
+      [
+       15614,
+       "1"
+      ],
+      [
+       16014,
+       "0"
+      ]
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "samples": [
+      [
+       0,
+       "1"
+      ],
+      [
+       422,
+       "1"
+      ],
+      [
+       844,
+       "1"
+      ],
+      [
+       1266,
+       "1"
+      ],
+      [
+       1688,
+       "1"
+      ],
+      [
+       2110,
+       "1"
+      ],
+      [
+       2532,
+       "1"
+      ],
+      [
+       2954,
+       "1"
+      ],
+      [
+       3376,
+       "1"
+      ],
+      [
+       3798,
+       "1"
+      ],
+      [
+       4220,
+       "1"
+      ],
+      [
+       4642,
+       "1"
+      ],
+      [
+       5064,
+       "1"
+      ],
+      [
+       5486,
+       "1"
+      ],
+      [
+       5908,
+       "1"
+      ],
+      [
+       6330,
+       "1"
+      ],
+      [
+       6752,
+       "1"
+      ],
+      [
+       7174,
+       "1"
+      ],
+      [
+       7596,
+       "1"
+      ],
+      [
+       8018,
+       "1"
+      ],
+      [
+       8440,
+       "1"
+      ],
+      [
+       8862,
+       "1"
+      ],
+      [
+       9284,
+       "1"
+      ],
+      [
+       9706,
+       "1"
+      ],
+      [
+       10128,
+       "1"
+      ],
+      [
+       10550,
+       "1"
+      ],
+      [
+       10972,
+       "1"
+      ],
+      [
+       11394,
+       "1"
+      ],
+      [
+       11816,
+       "1"
+      ],
+      [
+       12238,
+       "1"
+      ],
+      [
+       12660,
+       "1"
+      ],
+      [
+       13082,
+       "1"
+      ],
+      [
+       13504,
+       "1"
+      ],
+      [
+       13926,
+       "1"
+      ],
+      [
+       14348,
+       "1"
+      ],
+      [
+       14770,
+       "1"
+      ],
+      [
+       15192,
+       "1"
+      ],
+      [
+       15614,
+       "1"
+      ],
+      [
+       16014,
+       "0"
+      ]
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "samples": [
+      [
+       0,
+       "1"
+      ],
+      [
+       422,
+       "1"
+      ],
+      [
+       844,
+       "1"
+      ],
+      [
+       1266,
+       "1"
+      ],
+      [
+       1688,
+       "1"
+      ],
+      [
+       2110,
+       "1"
+      ],
+      [
+       2532,
+       "1"
+      ],
+      [
+       2954,
+       "1"
+      ],
+      [
+       3376,
+       "1"
+      ],
+      [
+       3798,
+       "1"
+      ],
+      [
+       4220,
+       "1"
+      ],
+      [
+       4642,
+       "1"
+      ],
+      [
+       5064,
+       "1"
+      ],
+      [
+       5486,
+       "1"
+      ],
+      [
+       5908,
+       "1"
+      ],
+      [
+       6330,
+       "1"
+      ],
+      [
+       6752,
+       "1"
+      ],
+      [
+       7174,
+       "1"
+      ],
+      [
+       7596,
+       "1"
+      ],
+      [
+       8018,
+       "1"
+      ],
+      [
+       8440,
+       "1"
+      ],
+      [
+       8862,
+       "1"
+      ],
+      [
+       9284,
+       "1"
+      ],
+      [
+       9706,
+       "1"
+      ],
+      [
+       10128,
+       "1"
+      ],
+      [
+       10550,
+       "1"
+      ],
+      [
+       10972,
+       "1"
+      ],
+      [
+       11394,
+       "1"
+      ],
+      [
+       11816,
+       "1"
+      ],
+      [
+       12238,
+       "1"
+      ],
+      [
+       12660,
+       "1"
+      ],
+      [
+       13082,
+       "1"
+      ],
+      [
+       13504,
+       "1"
+      ],
+      [
+       13926,
+       "1"
+      ],
+      [
+       14348,
+       "1"
+      ],
+      [
+       14770,
+       "1"
+      ],
+      [
+       15192,
+       "1"
+      ],
+      [
+       15614,
+       "1"
+      ],
+      [
+       16014,
+       "0"
+      ]
+     ]
+    },
+    {
+     "name": "Buy button stack",
+     "cls": "framer-s19sfb",
+     "samples": [
+      [
+       0,
+       "1"
+      ],
+      [
+       422,
+       "1"
+      ],
+      [
+       844,
+       "1"
+      ],
+      [
+       1266,
+       "1"
+      ],
+      [
+       1688,
+       "1"
+      ],
+      [
+       2110,
+       "1"
+      ],
+      [
+       2532,
+       "1"
+      ],
+      [
+       2954,
+       "1"
+      ],
+      [
+       3376,
+       "1"
+      ],
+      [
+       3798,
+       "1"
+      ],
+      [
+       4220,
+       "1"
+      ],
+      [
+       4642,
+       "1"
+      ],
+      [
+       5064,
+       "1"
+      ],
+      [
+       5486,
+       "1"
+      ],
+      [
+       5908,
+       "1"
+      ],
+      [
+       6330,
+       "1"
+      ],
+      [
+       6752,
+       "1"
+      ],
+      [
+       7174,
+       "1"
+      ],
+      [
+       7596,
+       "1"
+      ],
+      [
+       8018,
+       "1"
+      ],
+      [
+       8440,
+       "1"
+      ],
+      [
+       8862,
+       "1"
+      ],
+      [
+       9284,
+       "1"
+      ],
+      [
+       9706,
+       "1"
+      ],
+      [
+       10128,
+       "1"
+      ],
+      [
+       10550,
+       "1"
+      ],
+      [
+       10972,
+       "1"
+      ],
+      [
+       11394,
+       "1"
+      ],
+      [
+       11816,
+       "1"
+      ],
+      [
+       12238,
+       "1"
+      ],
+      [
+       12660,
+       "1"
+      ],
+      [
+       13082,
+       "1"
+      ],
+      [
+       13504,
+       "1"
+      ],
+      [
+       13926,
+       "1"
+      ],
+      [
+       14348,
+       "1"
+      ],
+      [
+       14770,
+       "1"
+      ],
+      [
+       15192,
+       "1"
+      ],
+      [
+       15614,
+       "0"
+      ],
+      [
+       16014,
+       "0"
+      ]
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "samples": [
+      [
+       0,
+       "1"
+      ],
+      [
+       422,
+       "1"
+      ],
+      [
+       844,
+       "1"
+      ],
+      [
+       1266,
+       "1"
+      ],
+      [
+       1688,
+       "1"
+      ],
+      [
+       2110,
+       "1"
+      ],
+      [
+       2532,
+       "1"
+      ],
+      [
+       2954,
+       "1"
+      ],
+      [
+       3376,
+       "1"
+      ],
+      [
+       3798,
+       "1"
+      ],
+      [
+       4220,
+       "1"
+      ],
+      [
+       4642,
+       "1"
+      ],
+      [
+       5064,
+       "1"
+      ],
+      [
+       5486,
+       "1"
+      ],
+      [
+       5908,
+       "1"
+      ],
+      [
+       6330,
+       "1"
+      ],
+      [
+       6752,
+       "1"
+      ],
+      [
+       7174,
+       "1"
+      ],
+      [
+       7596,
+       "1"
+      ],
+      [
+       8018,
+       "1"
+      ],
+      [
+       8440,
+       "1"
+      ],
+      [
+       8862,
+       "1"
+      ],
+      [
+       9284,
+       "1"
+      ],
+      [
+       9706,
+       "1"
+      ],
+      [
+       10128,
+       "1"
+      ],
+      [
+       10550,
+       "1"
+      ],
+      [
+       10972,
+       "1"
+      ],
+      [
+       11394,
+       "1"
+      ],
+      [
+       11816,
+       "1"
+      ],
+      [
+       12238,
+       "1"
+      ],
+      [
+       12660,
+       "1"
+      ],
+      [
+       13082,
+       "1"
+      ],
+      [
+       13504,
+       "1"
+      ],
+      [
+       13926,
+       "1"
+      ],
+      [
+       14348,
+       "1"
+      ],
+      [
+       14770,
+       "1"
+      ],
+      [
+       15192,
+       "1"
+      ],
+      [
+       15614,
+       "1"
+      ],
+      [
+       16014,
+       "0"
+      ]
+     ]
+    }
+   ]
+  },
+  "tablet": {
+   "sticky_or_fixed": [
+    {
+     "name": "",
+     "cls": "framer-wmjj7.framer-nkfgwv",
+     "viewport_top": 0,
+     "wh": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Music",
+     "cls": "framer-s282oj",
+     "viewport_top": 10,
+     "wh": [
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-1uyebmu",
+     "viewport_top": 50,
+     "wh": [
+      1024,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 252,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 252,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 252,
+     "wh": [
+      510,
+      88
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-lpxmvo",
+     "viewport_top": 200,
+     "wh": [
+      1024,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 505,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 505,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 505,
+     "wh": [
+      510,
+      88
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-137s98l",
+     "viewport_top": 100,
+     "wh": [
+      1024,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 191,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 191,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 191,
+     "wh": [
+      510,
+      88
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-iycwg6",
+     "viewport_top": 160,
+     "wh": [
+      1024,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 569,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 569,
+     "wh": [
+      394,
+      88
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 569,
+     "wh": [
+      510,
+      88
+     ]
+    }
+   ],
+   "transform_changes": [
+    {
+     "name": "Add your music file",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1.09038, 0, 0, 1.09038, 0, 0)"
+      ],
+      [
+       683,
+       "matrix(1.1005, 0, 0, 1.1005, 0, 0)"
+      ],
+      [
+       1366,
+       "matrix(1.09818, 0, 0, 1.09818, 0, 0)"
+      ],
+      [
+       2049,
+       "matrix(1.08659, 0, 0, 1.08659, 0, 0)"
+      ],
+      [
+       2732,
+       "matrix(1.01389, 0, 0, 1.01389, 0, 0)"
+      ],
+      [
+       3415,
+       "matrix(1.10043, 0, 0, 1.10043, 0, 0)"
+      ],
+      [
+       4098,
+       "matrix(1.00871, 0, 0, 1.00871, 0, 0)"
+      ],
+      [
+       4781,
+       "matrix(1.10015, 0, 0, 1.10015, 0, 0)"
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       6830,
+       "matrix(1.0614, 0, 0, 1.0614, 0, 0)"
+      ],
+      [
+       7513,
+       "matrix(1.07541, 0, 0, 1.07541, 0, 0)"
+      ],
+      [
+       8196,
+       "matrix(0.999832, 0, 0, 0.999832, 0, 0)"
+      ],
+      [
+       8879,
+       "matrix(1.05967, 0, 0, 1.05967, 0, 0)"
+      ],
+      [
+       9562,
+       "matrix(1.10043, 0, 0, 1.10043, 0, 0)"
+      ],
+      [
+       10245,
+       "matrix(0.999374, 0, 0, 0.999374, 0, 0)"
+      ],
+      [
+       10928,
+       "matrix(1.09888, 0, 0, 1.09888, 0, 0)"
+      ],
+      [
+       11611,
+       "matrix(1.04908, 0, 0, 1.04908, 0, 0)"
+      ],
+      [
+       12294,
+       "matrix(1.09776, 0, 0, 1.09776, 0, 0)"
+      ],
+      [
+       12977,
+       "matrix(1.0927, 0, 0, 1.0927, 0, 0)"
+      ],
+      [
+       13660,
+       "matrix(0.999433, 0, 0, 0.999433, 0, 0)"
+      ],
+      [
+       14343,
+       "matrix(1.10042, 0, 0, 1.10042, 0, 0)"
+      ],
+      [
+       14762,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Couple's names",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1, 0, 0, 1, -600, 0)"
+      ],
+      [
+       683,
+       "matrix(1, 0, 0, 1, -600, 341.5)"
+      ],
+      [
+       1366,
+       "matrix(1, 0, 0, 1, -600, 683)"
+      ],
+      [
+       2049,
+       "matrix(1, 0, 0, 1, -600, 1024.5)"
+      ],
+      [
+       2732,
+       "matrix(1, 0, 0, 1, -600, 1366)"
+      ],
+      [
+       3415,
+       "matrix(1, 0, 0, 1, -600, 1707.5)"
+      ],
+      [
+       4098,
+       "matrix(1, 0, 0, 1, -600, 2049)"
+      ],
+      [
+       4781,
+       "matrix(1, 0, 0, 1, -600, 2390.5)"
+      ],
+      [
+       5464,
+       "matrix(1, 0, 0, 1, -600, 2732)"
+      ],
+      [
+       6147,
+       "matrix(1, 0, 0, 1, -600, 3073.5)"
+      ],
+      [
+       6830,
+       "matrix(1, 0, 0, 1, -600, 3415)"
+      ],
+      [
+       7513,
+       "matrix(1, 0, 0, 1, -600, 3756.5)"
+      ],
+      [
+       8196,
+       "matrix(1, 0, 0, 1, -600, 4098)"
+      ],
+      [
+       8879,
+       "matrix(1, 0, 0, 1, -600, 4439.5)"
+      ],
+      [
+       9562,
+       "matrix(1, 0, 0, 1, -600, 4781)"
+      ],
+      [
+       10245,
+       "matrix(1, 0, 0, 1, -600, 5122.5)"
+      ],
+      [
+       10928,
+       "matrix(1, 0, 0, 1, -600, 5464)"
+      ],
+      [
+       11611,
+       "matrix(1, 0, 0, 1, -600, 5805.5)"
+      ],
+      [
+       12294,
+       "matrix(1, 0, 0, 1, -600, 6147)"
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, -600, 6488.5)"
+      ],
+      [
+       13660,
+       "matrix(1, 0, 0, 1, -600, 6830)"
+      ],
+      [
+       14343,
+       "matrix(1, 0, 0, 1, -600, 7171.5)"
+      ],
+      [
+       14762,
+       "matrix(1, 0, 0, 1, -600, 7381)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Location",
+     "cls": "framer-1jotfld",
+     "js_refs": [
+      11
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       683,
+       ""
+      ],
+      [
+       1366,
+       ""
+      ],
+      [
+       2049,
+       ""
+      ],
+      [
+       2732,
+       ""
+      ],
+      [
+       3415,
+       ""
+      ],
+      [
+       4098,
+       ""
+      ],
+      [
+       4781,
+       ""
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       ""
+      ],
+      [
+       6830,
+       "matrix(1, 0, 0, 1, 0, 329.56)"
+      ],
+      [
+       7513,
+       "matrix(1, 0, 0, 1, 0, 750.288)"
+      ],
+      [
+       8196,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       8879,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       9562,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       10245,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       10928,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       11611,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       12294,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       13660,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       14343,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       14762,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-f94iam",
+     "js_refs": [
+      33
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.709875, 0.75594, -0.75594, -0.709875, 0, 0)"
+      ],
+      [
+       683,
+       "matrix(0.18864, -1.06116, 1.06116, 0.18864, 0, 0)"
+      ],
+      [
+       1366,
+       "matrix(-1.01652, 0.247425, -0.247425, -1.01652, 0, 0)"
+      ],
+      [
+       2049,
+       "matrix(1.03688, -0.351369, 0.351369, 1.03688, 0, 0)"
+      ],
+      [
+       2732,
+       "matrix(-0.349672, -1.01093, 1.01093, -0.349672, 0, 0)"
+      ],
+      [
+       3415,
+       "matrix(-0.914377, -0.533035, 0.533035, -0.914377, 0, 0)"
+      ],
+      [
+       4098,
+       "matrix(0.948083, 0.334617, -0.334617, 0.948083, 0, 0)"
+      ],
+      [
+       4781,
+       "matrix(1.06157, -0.272564, 0.272564, 1.06157, 0, 0)"
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       6830,
+       "matrix(0.676161, -0.849442, 0.849442, 0.676161, 0, 0)"
+      ],
+      [
+       7513,
+       "matrix(-0.147942, 1.01659, -1.01659, -0.147942, 0, 0)"
+      ],
+      [
+       8196,
+       "matrix(-0.916335, 0.496288, -0.496288, -0.916335, 0, 0)"
+      ],
+      [
+       8879,
+       "matrix(0.654359, -0.865846, 0.865846, 0.654359, 0, 0)"
+      ],
+      [
+       9562,
+       "matrix(-0.817515, -0.676307, 0.676307, -0.817515, 0, 0)"
+      ],
+      [
+       10245,
+       "matrix(-0.462911, 0.922802, -0.922802, -0.462911, 0, 0)"
+      ],
+      [
+       10928,
+       "matrix(-1.04922, -0.0593953, 0.0593953, -1.04922, 0, 0)"
+      ],
+      [
+       11611,
+       "matrix(0.461935, 0.906599, -0.906599, 0.461935, 0, 0)"
+      ],
+      [
+       12294,
+       "matrix(-1.03571, 0.157376, -0.157376, -1.03571, 0, 0)"
+      ],
+      [
+       12977,
+       "matrix(-0.817268, 0.642203, -0.642203, -0.817268, 0, 0)"
+      ],
+      [
+       13660,
+       "matrix(-0.038655, 1.02487, -1.02487, -0.038655, 0, 0)"
+      ],
+      [
+       14343,
+       "matrix(-0.82167, -0.671094, 0.671094, -0.82167, 0, 0)"
+      ],
+      [
+       14762,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-3l8lbp",
+     "js_refs": [
+      12
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       683,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       1366,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2049,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       2732,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       3415,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       4098,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       4781,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       5464,
+       "matrix(0.6, 0, 0, 0.6, 440, -300)"
+      ],
+      [
+       6147,
+       "matrix(0.771445, 0.0134656, -0.0134656, 0.771445, 251.281, -171.328)"
+      ],
+      [
+       6830,
+       "matrix(0.984861, 0.0165333, -0.0165333, 0.984861, 16.5, -11.25)"
+      ],
+      [
+       7513,
+       "matrix(0.999997, 0.00258582, -0.00258582, 0.999997, 0, 0)"
+      ],
+      [
+       8196,
+       "matrix(0.99998, 0.00633868, -0.00633868, 0.99998, 0, 0)"
+      ],
+      [
+       8879,
+       "matrix(0.99986, 0.0167557, -0.0167557, 0.99986, 0, 0)"
+      ],
+      [
+       9562,
+       ""
+      ],
+      [
+       10245,
+       ""
+      ],
+      [
+       10928,
+       ""
+      ],
+      [
+       11611,
+       ""
+      ],
+      [
+       12294,
+       ""
+      ],
+      [
+       12977,
+       ""
+      ],
+      [
+       13660,
+       ""
+      ],
+      [
+       14343,
+       ""
+      ],
+      [
+       14762,
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "CTA - RSVP",
+     "cls": "framer-r0208o",
+     "js_refs": [
+      14
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       683,
+       ""
+      ],
+      [
+       1366,
+       ""
+      ],
+      [
+       2049,
+       ""
+      ],
+      [
+       2732,
+       ""
+      ],
+      [
+       3415,
+       ""
+      ],
+      [
+       4098,
+       ""
+      ],
+      [
+       4781,
+       ""
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       ""
+      ],
+      [
+       6830,
+       ""
+      ],
+      [
+       7513,
+       ""
+      ],
+      [
+       8196,
+       ""
+      ],
+      [
+       8879,
+       ""
+      ],
+      [
+       9562,
+       ""
+      ],
+      [
+       10245,
+       "matrix(1, 0, 0, 1, 0, 264.447)"
+      ],
+      [
+       10928,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       11611,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       12294,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       13660,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       14343,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       14762,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-tg6s7x",
+     "js_refs": [
+      32
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.709875, 0.75594, -0.75594, -0.709875, 0, 0)"
+      ],
+      [
+       683,
+       "matrix(0.18864, -1.06116, 1.06116, 0.18864, 0, 0)"
+      ],
+      [
+       1366,
+       "matrix(-1.01652, 0.247425, -0.247425, -1.01652, 0, 0)"
+      ],
+      [
+       2049,
+       "matrix(1.03917, -0.344879, 0.344879, 1.03917, 0, 0)"
+      ],
+      [
+       2732,
+       "matrix(-0.349672, -1.01093, 1.01093, -0.349672, 0, 0)"
+      ],
+      [
+       3415,
+       "matrix(-0.914377, -0.533035, 0.533035, -0.914377, 0, 0)"
+      ],
+      [
+       4098,
+       "matrix(0.950072, 0.328621, -0.328621, 0.950072, 0, 0)"
+      ],
+      [
+       4781,
+       "matrix(1.06157, -0.272564, 0.272564, 1.06157, 0, 0)"
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       6830,
+       "matrix(0.676161, -0.849442, 0.849442, 0.676161, 0, 0)"
+      ],
+      [
+       7513,
+       "matrix(-0.147942, 1.01659, -1.01659, -0.147942, 0, 0)"
+      ],
+      [
+       8196,
+       "matrix(-0.916335, 0.496288, -0.496288, -0.916335, 0, 0)"
+      ],
+      [
+       8879,
+       "matrix(0.654359, -0.865846, 0.865846, 0.654359, 0, 0)"
+      ],
+      [
+       9562,
+       "matrix(-0.817515, -0.676307, 0.676307, -0.817515, 0, 0)"
+      ],
+      [
+       10245,
+       "matrix(-0.468745, 0.919964, -0.919964, -0.468745, 0, 0)"
+      ],
+      [
+       10928,
+       "matrix(-1.04922, -0.0593953, 0.0593953, -1.04922, 0, 0)"
+      ],
+      [
+       11611,
+       "matrix(0.461935, 0.906599, -0.906599, 0.461935, 0, 0)"
+      ],
+      [
+       12294,
+       "matrix(-1.0346, 0.163865, -0.163865, -1.0346, 0, 0)"
+      ],
+      [
+       12977,
+       "matrix(-0.813139, 0.647263, -0.647263, -0.813139, 0, 0)"
+      ],
+      [
+       13660,
+       "matrix(-0.038655, 1.02487, -1.02487, -0.038655, 0, 0)"
+      ],
+      [
+       14343,
+       "matrix(-0.841947, -0.644649, 0.644649, -0.841947, 0, 0)"
+      ],
+      [
+       14762,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-1gylc6e",
+     "js_refs": [
+      15
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       683,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       1366,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       2049,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       2732,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       3415,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       4098,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       4781,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       5464,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       6147,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       6830,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       7513,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       8196,
+       "matrix(0.6, 0, 0, 0.6, -572.5, -300)"
+      ],
+      [
+       8879,
+       "matrix(0.6, 2.19602e-06, -2.19602e-06, 0.6, -572.5, -300)"
+      ],
+      [
+       9562,
+       "matrix(0.795689, 0.00433253, -0.00433253, 0.795689, -787.771, -153.225)"
+      ],
+      [
+       10245,
+       "matrix(0.998127, 0.0137035, -0.0137035, 0.998127, -1010.54, -1.33432)"
+      ],
+      [
+       10928,
+       "matrix(0.999964, 0.00844611, -0.00844611, 0.999964, -1012.5, 0)"
+      ],
+      [
+       11611,
+       "matrix(0.999865, 0.0164481, -0.0164481, 0.999865, -1012.5, 0)"
+      ],
+      [
+       12294,
+       "matrix(1, 0, 0, 1, -1012.5, 0)"
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, -1012.5, 0)"
+      ],
+      [
+       13660,
+       "matrix(1, 0, 0, 1, -1012.5, 0)"
+      ],
+      [
+       14343,
+       "matrix(1, 0, 0, 1, -1012.5, 0)"
+      ],
+      [
+       14762,
+       "matrix(1, 0, 0, 1, -1012.5, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Instagram",
+     "cls": "framer-66dogv",
+     "js_refs": [
+      17
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       683,
+       ""
+      ],
+      [
+       1366,
+       ""
+      ],
+      [
+       2049,
+       ""
+      ],
+      [
+       2732,
+       ""
+      ],
+      [
+       3415,
+       ""
+      ],
+      [
+       4098,
+       ""
+      ],
+      [
+       4781,
+       ""
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       ""
+      ],
+      [
+       6830,
+       ""
+      ],
+      [
+       7513,
+       ""
+      ],
+      [
+       8196,
+       ""
+      ],
+      [
+       8879,
+       ""
+      ],
+      [
+       9562,
+       ""
+      ],
+      [
+       10245,
+       ""
+      ],
+      [
+       10928,
+       ""
+      ],
+      [
+       11611,
+       ""
+      ],
+      [
+       12294,
+       ""
+      ],
+      [
+       12977,
+       "matrix(1, 0, 0, 1, 0, 555.576)"
+      ],
+      [
+       13660,
+       "matrix(1, 0, 0, 1, 0, 1320)"
+      ],
+      [
+       14343,
+       "matrix(1, 0, 0, 1, 0, 1320)"
+      ],
+      [
+       14762,
+       "matrix(1, 0, 0, 1, 0, 1320)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-1pqcfj1",
+     "js_refs": [
+      34
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(-0.705044, 0.760313, -0.760313, -0.705044, 0, 0)"
+      ],
+      [
+       683,
+       "matrix(0.18864, -1.06116, 1.06116, 0.18864, 0, 0)"
+      ],
+      [
+       1366,
+       "matrix(-1.01485, 0.253783, -0.253783, -1.01485, 0, 0)"
+      ],
+      [
+       2049,
+       "matrix(1.03917, -0.344879, 0.344879, 1.03917, 0, 0)"
+      ],
+      [
+       2732,
+       "matrix(-0.349672, -1.01093, 1.01093, -0.349672, 0, 0)"
+      ],
+      [
+       3415,
+       "matrix(-0.914377, -0.533035, 0.533035, -0.914377, 0, 0)"
+      ],
+      [
+       4098,
+       "matrix(0.950072, 0.328621, -0.328621, 0.950072, 0, 0)"
+      ],
+      [
+       4781,
+       "matrix(1.06157, -0.272564, 0.272564, 1.06157, 0, 0)"
+      ],
+      [
+       5464,
+       ""
+      ],
+      [
+       6147,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       6830,
+       "matrix(0.676161, -0.849442, 0.849442, 0.676161, 0, 0)"
+      ],
+      [
+       7513,
+       "matrix(-0.147942, 1.01659, -1.01659, -0.147942, 0, 0)"
+      ],
+      [
+       8196,
+       "matrix(-0.916335, 0.496288, -0.496288, -0.916335, 0, 0)"
+      ],
+      [
+       8879,
+       "matrix(0.659848, -0.861797, 0.861797, 0.659848, 0, 0)"
+      ],
+      [
+       9562,
+       "matrix(-0.82167, -0.671094, 0.671094, -0.82167, 0, 0)"
+      ],
+      [
+       10245,
+       "matrix(-0.468745, 0.919964, -0.919964, -0.468745, 0, 0)"
+      ],
+      [
+       10928,
+       "matrix(-1.04922, -0.0593953, 0.0593953, -1.04922, 0, 0)"
+      ],
+      [
+       11611,
+       "matrix(0.467577, 0.90359, -0.90359, 0.467577, 0, 0)"
+      ],
+      [
+       12294,
+       "matrix(-1.03345, 0.170346, -0.170346, -1.03345, 0, 0)"
+      ],
+      [
+       12977,
+       "matrix(-0.554045, 0.873035, -0.873035, -0.554045, 0, 0)"
+      ],
+      [
+       13660,
+       "matrix(-0.038655, 1.02487, -1.02487, -0.038655, 0, 0)"
+      ],
+      [
+       14343,
+       "matrix(-1.05007, -0.0263967, 0.0263967, -1.05007, 0, 0)"
+      ],
+      [
+       14762,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-7jzu04",
+     "js_refs": [
+      18
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       683,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       1366,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       2049,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       2732,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       3415,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       4098,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       4781,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       5464,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       6147,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       6830,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       7513,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       8196,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       8879,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       9562,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       10245,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       10928,
+       "matrix(0.6, 0, 0, 0.6, -315, -300)"
+      ],
+      [
+       11611,
+       "matrix(0.59997, 0.00598035, -0.00598035, 0.59997, -315, -300)"
+      ],
+      [
+       12294,
+       "matrix(0.870696, 0.0117431, -0.0117431, 0.870696, -612.853, -96.9185)"
+      ],
+      [
+       12977,
+       "matrix(0.999974, 0.00717973, -0.00717973, 0.999974, -755, 0)"
+      ],
+      [
+       13660,
+       "matrix(0.999999, 0.00133046, -0.00133046, 0.999999, -755, 0)"
+      ],
+      [
+       14343,
+       "matrix(1, 0, 0, 1, -755, 0)"
+      ],
+      [
+       14762,
+       "matrix(1, 0, 0, 1, -755, 0)"
+      ]
+     ]
+    }
+   ],
+   "opacity_changes": []
+  },
+  "desktop": {
+   "sticky_or_fixed": [
+    {
+     "name": "",
+     "cls": "framer-wmjj7.framer-nkfgwv",
+     "viewport_top": 0,
+     "wh": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Music",
+     "cls": "framer-s282oj",
+     "viewport_top": 10,
+     "wh": [
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-1uyebmu",
+     "viewport_top": 130,
+     "wh": [
+      1440,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 334,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 334,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 334,
+     "wh": [
+      423,
+      73
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 568,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 568,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 568,
+     "wh": [
+      423,
+      73
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 567,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 567,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 567,
+     "wh": [
+      423,
+      73
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-137s98l",
+     "viewport_top": 100,
+     "wh": [
+      1440,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 188,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 188,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 188,
+     "wh": [
+      423,
+      73
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 417,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 417,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 417,
+     "wh": [
+      423,
+      73
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 299,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 299,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 299,
+     "wh": [
+      423,
+      73
+     ]
+    },
+    {
+     "name": "Watermark",
+     "cls": "framer-iycwg6",
+     "viewport_top": 150,
+     "wh": [
+      1440,
+      1
+     ]
+    },
+    {
+     "name": "",
+     "cls": "",
+     "viewport_top": 670,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Variant 1",
+     "cls": "framer-15br9zz",
+     "viewport_top": 670,
+     "wh": [
+      327,
+      73
+     ]
+    },
+    {
+     "name": "Missing Piece Logo",
+     "cls": "framer-1ecq5nh",
+     "viewport_top": 670,
+     "wh": [
+      423,
+      73
+     ]
+    }
+   ],
+   "transform_changes": [
+    {
+     "name": "Add your music file",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1.05353, 0, 0, 1.05353, 0, 0)"
+      ],
+      [
+       450,
+       "matrix(1.10059, 0, 0, 1.10059, 0, 0)"
+      ],
+      [
+       900,
+       "matrix(0.999418, 0, 0, 0.999418, 0, 0)"
+      ],
+      [
+       1350,
+       "matrix(1.10047, 0, 0, 1.10047, 0, 0)"
+      ],
+      [
+       1800,
+       "matrix(0.99942, 0, 0, 0.99942, 0, 0)"
+      ],
+      [
+       2250,
+       "matrix(1.09017, 0, 0, 1.09017, 0, 0)"
+      ],
+      [
+       2700,
+       "matrix(0.9995, 0, 0, 0.9995, 0, 0)"
+      ],
+      [
+       3150,
+       "matrix(1.09102, 0, 0, 1.09102, 0, 0)"
+      ],
+      [
+       3600,
+       "matrix(1.10056, 0, 0, 1.10056, 0, 0)"
+      ],
+      [
+       4050,
+       "matrix(1.04835, 0, 0, 1.04835, 0, 0)"
+      ],
+      [
+       4500,
+       "matrix(1.10063, 0, 0, 1.10063, 0, 0)"
+      ],
+      [
+       4950,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       5400,
+       "matrix(0.999558, 0, 0, 0.999558, 0, 0)"
+      ],
+      [
+       5850,
+       "matrix(1.00712, 0, 0, 1.00712, 0, 0)"
+      ],
+      [
+       6300,
+       "matrix(1.02256, 0, 0, 1.02256, 0, 0)"
+      ],
+      [
+       6750,
+       "matrix(1.10018, 0, 0, 1.10018, 0, 0)"
+      ],
+      [
+       7200,
+       "matrix(0.999633, 0, 0, 0.999633, 0, 0)"
+      ],
+      [
+       7650,
+       "matrix(1.00051, 0, 0, 1.00051, 0, 0)"
+      ],
+      [
+       8100,
+       "matrix(1.00311, 0, 0, 1.00311, 0, 0)"
+      ],
+      [
+       8550,
+       "matrix(0.99985, 0, 0, 0.99985, 0, 0)"
+      ],
+      [
+       9000,
+       "matrix(1.07693, 0, 0, 1.07693, 0, 0)"
+      ],
+      [
+       9450,
+       "matrix(1.1005, 0, 0, 1.1005, 0, 0)"
+      ],
+      [
+       9900,
+       "matrix(1.0976, 0, 0, 1.0976, 0, 0)"
+      ],
+      [
+       10350,
+       "matrix(0.999882, 0, 0, 0.999882, 0, 0)"
+      ],
+      [
+       10800,
+       "matrix(1.03214, 0, 0, 1.03214, 0, 0)"
+      ],
+      [
+       11250,
+       "matrix(1.05165, 0, 0, 1.05165, 0, 0)"
+      ],
+      [
+       11700,
+       "matrix(0.999741, 0, 0, 0.999741, 0, 0)"
+      ],
+      [
+       12150,
+       "matrix(1.10015, 0, 0, 1.10015, 0, 0)"
+      ],
+      [
+       12600,
+       "matrix(0.999763, 0, 0, 0.999763, 0, 0)"
+      ],
+      [
+       13050,
+       "matrix(1.09994, 0, 0, 1.09994, 0, 0)"
+      ],
+      [
+       13500,
+       "matrix(1.00293, 0, 0, 1.00293, 0, 0)"
+      ],
+      [
+       13950,
+       "matrix(1.00216, 0, 0, 1.00216, 0, 0)"
+      ],
+      [
+       14400,
+       "matrix(0.999527, 0, 0, 0.999527, 0, 0)"
+      ],
+      [
+       14850,
+       "matrix(1.08533, 0, 0, 1.08533, 0, 0)"
+      ],
+      [
+       15164,
+       "matrix(1.03825, 0, 0, 1.03825, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Couple's names",
+     "cls": "",
+     "js_refs": [],
+     "samples": [
+      [
+       0,
+       "matrix(1, 0, 0, 1, -600, 0)"
+      ],
+      [
+       450,
+       "matrix(1, 0, 0, 1, -600, 225)"
+      ],
+      [
+       900,
+       "matrix(1, 0, 0, 1, -600, 450)"
+      ],
+      [
+       1350,
+       "matrix(1, 0, 0, 1, -600, 675)"
+      ],
+      [
+       1800,
+       "matrix(1, 0, 0, 1, -600, 900)"
+      ],
+      [
+       2250,
+       "matrix(1, 0, 0, 1, -600, 1125)"
+      ],
+      [
+       2700,
+       "matrix(1, 0, 0, 1, -600, 1350)"
+      ],
+      [
+       3150,
+       "matrix(1, 0, 0, 1, -600, 1575)"
+      ],
+      [
+       3600,
+       "matrix(1, 0, 0, 1, -600, 1800)"
+      ],
+      [
+       4050,
+       "matrix(1, 0, 0, 1, -600, 2025)"
+      ],
+      [
+       4500,
+       "matrix(1, 0, 0, 1, -600, 2250)"
+      ],
+      [
+       4950,
+       "matrix(1, 0, 0, 1, -600, 2475)"
+      ],
+      [
+       5400,
+       "matrix(1, 0, 0, 1, -600, 2700)"
+      ],
+      [
+       5850,
+       "matrix(1, 0, 0, 1, -600, 2925)"
+      ],
+      [
+       6300,
+       "matrix(1, 0, 0, 1, -600, 3150)"
+      ],
+      [
+       6750,
+       "matrix(1, 0, 0, 1, -600, 3375)"
+      ],
+      [
+       7200,
+       "matrix(1, 0, 0, 1, -600, 3600)"
+      ],
+      [
+       7650,
+       "matrix(1, 0, 0, 1, -600, 3825)"
+      ],
+      [
+       8100,
+       "matrix(1, 0, 0, 1, -600, 4050)"
+      ],
+      [
+       8550,
+       "matrix(1, 0, 0, 1, -600, 4275)"
+      ],
+      [
+       9000,
+       "matrix(1, 0, 0, 1, -600, 4500)"
+      ],
+      [
+       9450,
+       "matrix(1, 0, 0, 1, -600, 4725)"
+      ],
+      [
+       9900,
+       "matrix(1, 0, 0, 1, -600, 4950)"
+      ],
+      [
+       10350,
+       "matrix(1, 0, 0, 1, -600, 5175)"
+      ],
+      [
+       10800,
+       "matrix(1, 0, 0, 1, -600, 5400)"
+      ],
+      [
+       11250,
+       "matrix(1, 0, 0, 1, -600, 5625)"
+      ],
+      [
+       11700,
+       "matrix(1, 0, 0, 1, -600, 5850)"
+      ],
+      [
+       12150,
+       "matrix(1, 0, 0, 1, -600, 6075)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, -600, 6300)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, -600, 6525)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, -600, 6750)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, -600, 6975)"
+      ],
+      [
+       14400,
+       "matrix(1, 0, 0, 1, -600, 7200)"
+      ],
+      [
+       14850,
+       "matrix(1, 0, 0, 1, -600, 7425)"
+      ],
+      [
+       15164,
+       "matrix(1, 0, 0, 1, -600, 7582)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Location",
+     "cls": "framer-1jotfld",
+     "js_refs": [
+      11
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       450,
+       ""
+      ],
+      [
+       900,
+       ""
+      ],
+      [
+       1350,
+       ""
+      ],
+      [
+       1800,
+       ""
+      ],
+      [
+       2250,
+       ""
+      ],
+      [
+       2700,
+       ""
+      ],
+      [
+       3150,
+       ""
+      ],
+      [
+       3600,
+       ""
+      ],
+      [
+       4050,
+       ""
+      ],
+      [
+       4500,
+       ""
+      ],
+      [
+       4950,
+       ""
+      ],
+      [
+       5400,
+       ""
+      ],
+      [
+       5850,
+       ""
+      ],
+      [
+       6300,
+       ""
+      ],
+      [
+       6750,
+       "matrix(1, 0, 0, 1, 0, 41.888)"
+      ],
+      [
+       7200,
+       "matrix(1, 0, 0, 1, 0, 319.088)"
+      ],
+      [
+       7650,
+       "matrix(1, 0, 0, 1, 0, 596.288)"
+      ],
+      [
+       8100,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       8550,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       9000,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       9450,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       9900,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       10350,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       10800,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       11250,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       11700,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       12150,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       14400,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       14850,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ],
+      [
+       15164,
+       "matrix(1, 0, 0, 1, 0, 770)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-f94iam",
+     "js_refs": [
+      33
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.381027, 0.944974, -0.944974, 0.381027, 0, 0)"
+      ],
+      [
+       450,
+       "matrix(-0.121117, -1.06634, 1.06634, -0.121117, 0, 0)"
+      ],
+      [
+       900,
+       "matrix(-0.629451, 0.822098, -0.822098, -0.629451, 0, 0)"
+      ],
+      [
+       1350,
+       "matrix(0.2815, -1.04184, 1.04184, 0.2815, 0, 0)"
+      ],
+      [
+       1800,
+       "matrix(-0.0773004, 1.02328, -1.02328, -0.0773004, 0, 0)"
+      ],
+      [
+       2250,
+       "matrix(-0.700185, 0.764654, -0.764654, -0.700185, 0, 0)"
+      ],
+      [
+       2700,
+       "matrix(0.178909, 1.00642, -1.00642, 0.178909, 0, 0)"
+      ],
+      [
+       3150,
+       "matrix(1.02979, -0.370749, 0.370749, 1.02979, 0, 0)"
+      ],
+      [
+       3600,
+       "matrix(-0.013506, -1.07472, 1.07472, -0.013506, 0, 0)"
+      ],
+      [
+       4050,
+       "matrix(0.448271, -0.984553, 0.984553, 0.448271, 0, 0)"
+      ],
+      [
+       4500,
+       "matrix(-0.430465, -0.977844, 0.977844, -0.430465, 0, 0)"
+      ],
+      [
+       4950,
+       "matrix(1.09988, -0.00691083, 0.00691083, 1.09988, 0, 0)"
+      ],
+      [
+       5400,
+       "matrix(0.345343, 0.959228, -0.959228, 0.345343, 0, 0)"
+      ],
+      [
+       5850,
+       "matrix(0.957649, 0.30452, -0.30452, 0.957649, 0, 0)"
+      ],
+      [
+       6300,
+       "matrix(-0.220623, -1.04875, 1.04875, -0.220623, 0, 0)"
+      ],
+      [
+       6750,
+       "matrix(1.01978, -0.396365, 0.396365, 1.01978, 0, 0)"
+      ],
+      [
+       7200,
+       "matrix(0.539052, 0.861326, -0.861326, 0.539052, 0, 0)"
+      ],
+      [
+       7650,
+       "matrix(0.998355, 0.0754172, -0.0754172, 0.998355, 0, 0)"
+      ],
+      [
+       8100,
+       "matrix(0.984132, 0.194149, -0.194149, 0.984132, 0, 0)"
+      ],
+      [
+       8550,
+       "matrix(0.975324, 0.237398, -0.237398, 0.975324, 0, 0)"
+      ],
+      [
+       9000,
+       "matrix(0.885918, -0.635191, 0.635191, 0.885918, 0, 0)"
+      ],
+      [
+       9450,
+       "matrix(0.201997, -1.05891, 1.05891, 0.201997, 0, 0)"
+      ],
+      [
+       9900,
+       "matrix(-1.02977, 0.189741, -0.189741, -1.02977, 0, 0)"
+      ],
+      [
+       10350,
+       "matrix(0.99871, 0.069136, -0.069136, 0.99871, 0, 0)"
+      ],
+      [
+       10800,
+       "matrix(0.0743155, -1.07353, 1.07353, 0.0743155, 0, 0)"
+      ],
+      [
+       11250,
+       "matrix(0.421917, 0.92667, -0.92667, 0.421917, 0, 0)"
+      ],
+      [
+       11700,
+       "matrix(0.790762, 0.629452, -0.629452, 0.790762, 0, 0)"
+      ],
+      [
+       12150,
+       "matrix(1.05787, -0.28583, 0.28583, 1.05787, 0, 0)"
+      ],
+      [
+       12600,
+       "matrix(0.834938, 0.567423, -0.567423, 0.834938, 0, 0)"
+      ],
+      [
+       13050,
+       "matrix(1.09925, -0.0276331, 0.0276331, 1.09925, 0, 0)"
+      ],
+      [
+       13500,
+       "matrix(0.985234, 0.187943, -0.187943, 0.985234, 0, 0)"
+      ],
+      [
+       13950,
+       "matrix(-1.04133, -0.151543, 0.151543, -1.04133, 0, 0)"
+      ],
+      [
+       14400,
+       "matrix(0.260095, 0.987212, -0.987212, 0.260095, 0, 0)"
+      ],
+      [
+       14850,
+       "matrix(0.97976, -0.483802, 0.483802, 0.97976, 0, 0)"
+      ],
+      [
+       15164,
+       "matrix(0.746216, 0.683302, -0.683302, 0.746216, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-3l8lbp",
+     "js_refs": [
+      12
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       450,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       900,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       1350,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       1800,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       2250,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       2700,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       3150,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       3600,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       4050,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       4500,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       4950,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       5400,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       5850,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       6300,
+       "matrix(0.6, 0, 0, 0.6, 14, -300)"
+      ],
+      [
+       6750,
+       "matrix(0.705934, 0, 0, 0.705934, -102.528, -220.549)"
+      ],
+      [
+       7200,
+       "matrix(0.865245, 0.0145824, -0.0145824, 0.865245, -277.904, -100.974)"
+      ],
+      [
+       7650,
+       "matrix(0.99999, 0.00452395, -0.00452395, 0.99999, -426, 0)"
+      ],
+      [
+       8100,
+       "matrix(0.999995, 0.00319578, -0.00319578, 0.999995, -426, 0)"
+      ],
+      [
+       8550,
+       "matrix(0.999848, 0.0174104, -0.0174104, 0.999848, -426, 0)"
+      ],
+      [
+       9000,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       9450,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       9900,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       10350,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       10800,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       11250,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       11700,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       12150,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       14400,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       14850,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ],
+      [
+       15164,
+       "matrix(1, 0, 0, 1, -426, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - RSVP",
+     "cls": "framer-r0208o",
+     "js_refs": [
+      14
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       450,
+       ""
+      ],
+      [
+       900,
+       ""
+      ],
+      [
+       1350,
+       ""
+      ],
+      [
+       1800,
+       ""
+      ],
+      [
+       2250,
+       ""
+      ],
+      [
+       2700,
+       ""
+      ],
+      [
+       3150,
+       ""
+      ],
+      [
+       3600,
+       ""
+      ],
+      [
+       4050,
+       ""
+      ],
+      [
+       4500,
+       ""
+      ],
+      [
+       4950,
+       ""
+      ],
+      [
+       5400,
+       ""
+      ],
+      [
+       5850,
+       ""
+      ],
+      [
+       6300,
+       ""
+      ],
+      [
+       6750,
+       ""
+      ],
+      [
+       7200,
+       ""
+      ],
+      [
+       7650,
+       ""
+      ],
+      [
+       8100,
+       ""
+      ],
+      [
+       8550,
+       ""
+      ],
+      [
+       9000,
+       ""
+      ],
+      [
+       9450,
+       ""
+      ],
+      [
+       9900,
+       ""
+      ],
+      [
+       10350,
+       "matrix(1, 0, 0, 1, 0, 53.5286)"
+      ],
+      [
+       10800,
+       "matrix(1, 0, 0, 1, 0, 413.049)"
+      ],
+      [
+       11250,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       11700,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       12150,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       14400,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       14850,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ],
+      [
+       15164,
+       "matrix(1, 0, 0, 1, 0, 600)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-tg6s7x",
+     "js_refs": [
+      32
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.386919, 0.942469, -0.942469, 0.386919, 0, 0)"
+      ],
+      [
+       450,
+       "matrix(-0.121117, -1.06634, 1.06634, -0.121117, 0, 0)"
+      ],
+      [
+       900,
+       "matrix(-0.634665, 0.818206, -0.818206, -0.634665, 0, 0)"
+      ],
+      [
+       1350,
+       "matrix(0.2815, -1.04184, 1.04184, 0.2815, 0, 0)"
+      ],
+      [
+       1800,
+       "matrix(-0.0773004, 1.02328, -1.02328, -0.0773004, 0, 0)"
+      ],
+      [
+       2250,
+       "matrix(-0.700185, 0.764654, -0.764654, -0.700185, 0, 0)"
+      ],
+      [
+       2700,
+       "matrix(0.178909, 1.00642, -1.00642, 0.178909, 0, 0)"
+      ],
+      [
+       3150,
+       "matrix(1.0322, -0.364304, 0.364304, 1.0322, 0, 0)"
+      ],
+      [
+       3600,
+       "matrix(-0.013506, -1.07472, 1.07472, -0.013506, 0, 0)"
+      ],
+      [
+       4050,
+       "matrix(0.448271, -0.984553, 0.984553, 0.448271, 0, 0)"
+      ],
+      [
+       4500,
+       "matrix(-0.43656, -0.975028, 0.975028, -0.43656, 0, 0)"
+      ],
+      [
+       4950,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       5400,
+       "matrix(0.345343, 0.959228, -0.959228, 0.345343, 0, 0)"
+      ],
+      [
+       5850,
+       "matrix(0.959448, 0.298467, -0.298467, 0.959448, 0, 0)"
+      ],
+      [
+       6300,
+       "matrix(-0.214049, -1.05021, 1.05021, -0.214049, 0, 0)"
+      ],
+      [
+       6750,
+       "matrix(1.01978, -0.396365, 0.396365, 1.01978, 0, 0)"
+      ],
+      [
+       7200,
+       "matrix(0.539052, 0.861326, -0.861326, 0.539052, 0, 0)"
+      ],
+      [
+       7650,
+       "matrix(0.998355, 0.0754172, -0.0754172, 0.998355, 0, 0)"
+      ],
+      [
+       8100,
+       "matrix(0.985234, 0.187943, -0.187943, 0.985234, 0, 0)"
+      ],
+      [
+       8550,
+       "matrix(0.975324, 0.237398, -0.237398, 0.975324, 0, 0)"
+      ],
+      [
+       9000,
+       "matrix(0.885918, -0.635191, 0.635191, 0.885918, 0, 0)"
+      ],
+      [
+       9450,
+       "matrix(0.201997, -1.05891, 1.05891, 0.201997, 0, 0)"
+      ],
+      [
+       9900,
+       "matrix(-1.0271, 0.202627, -0.202627, -1.0271, 0, 0)"
+      ],
+      [
+       10350,
+       "matrix(0.99871, 0.069136, -0.069136, 0.99871, 0, 0)"
+      ],
+      [
+       10800,
+       "matrix(0.353137, -1.02095, 1.02095, 0.353137, 0, 0)"
+      ],
+      [
+       11250,
+       "matrix(0.421917, 0.92667, -0.92667, 0.421917, 0, 0)"
+      ],
+      [
+       11700,
+       "matrix(0.78687, 0.63447, -0.63447, 0.78687, 0, 0)"
+      ],
+      [
+       12150,
+       "matrix(1.05787, -0.28583, 0.28583, 1.05787, 0, 0)"
+      ],
+      [
+       12600,
+       "matrix(0.834938, 0.567423, -0.567423, 0.834938, 0, 0)"
+      ],
+      [
+       13050,
+       "matrix(1.09925, -0.0276331, 0.0276331, 1.09925, 0, 0)"
+      ],
+      [
+       13500,
+       "matrix(0.985234, 0.187943, -0.187943, 0.985234, 0, 0)"
+      ],
+      [
+       13950,
+       "matrix(-1.04133, -0.151543, 0.151543, -1.04133, 0, 0)"
+      ],
+      [
+       14400,
+       "matrix(0.260095, 0.987212, -0.987212, 0.260095, 0, 0)"
+      ],
+      [
+       14850,
+       "matrix(0.985942, -0.471538, 0.471538, 0.985942, 0, 0)"
+      ],
+      [
+       15164,
+       "matrix(0.75042, 0.678533, -0.678533, 0.75042, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-1gylc6e",
+     "js_refs": [
+      15
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       450,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       900,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       1350,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       1800,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       2250,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       2700,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       3150,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       3600,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       4050,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       4500,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       4950,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       5400,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       5850,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       6300,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       6750,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       7200,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       7650,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       8100,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       8550,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       9000,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       9450,
+       "matrix(0.6, 0, 0, 0.6, -455, -300)"
+      ],
+      [
+       9900,
+       "matrix(0.621383, 0.0107982, -0.0107982, 0.621383, -478.624, -283.893)"
+      ],
+      [
+       10350,
+       "matrix(0.772435, 0.0086312, -0.0086312, 0.772435, -644.732, -170.638)"
+      ],
+      [
+       10800,
+       "matrix(0.92349, 0.000167641, -0.000167641, 0.92349, -810.839, -57.3825)"
+      ],
+      [
+       11250,
+       "matrix(0.999858, 0.0168233, -0.0168233, 0.999858, -895, 0)"
+      ],
+      [
+       11700,
+       "matrix(0.999858, 0.0168327, -0.0168327, 0.999858, -895, 0)"
+      ],
+      [
+       12150,
+       "matrix(1, 0.000123799, -0.000123799, 1, -895, 0)"
+      ],
+      [
+       12600,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       14400,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       14850,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ],
+      [
+       15164,
+       "matrix(1, 0, 0, 1, -895, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "CTA - Instagram",
+     "cls": "framer-66dogv",
+     "js_refs": [
+      17
+     ],
+     "samples": [
+      [
+       0,
+       ""
+      ],
+      [
+       450,
+       ""
+      ],
+      [
+       900,
+       ""
+      ],
+      [
+       1350,
+       ""
+      ],
+      [
+       1800,
+       ""
+      ],
+      [
+       2250,
+       ""
+      ],
+      [
+       2700,
+       ""
+      ],
+      [
+       3150,
+       ""
+      ],
+      [
+       3600,
+       ""
+      ],
+      [
+       4050,
+       ""
+      ],
+      [
+       4500,
+       ""
+      ],
+      [
+       4950,
+       ""
+      ],
+      [
+       5400,
+       ""
+      ],
+      [
+       5850,
+       ""
+      ],
+      [
+       6300,
+       ""
+      ],
+      [
+       6750,
+       ""
+      ],
+      [
+       7200,
+       ""
+      ],
+      [
+       7650,
+       ""
+      ],
+      [
+       8100,
+       ""
+      ],
+      [
+       8550,
+       ""
+      ],
+      [
+       9000,
+       ""
+      ],
+      [
+       9450,
+       ""
+      ],
+      [
+       9900,
+       ""
+      ],
+      [
+       10350,
+       ""
+      ],
+      [
+       10800,
+       ""
+      ],
+      [
+       11250,
+       ""
+      ],
+      [
+       11700,
+       ""
+      ],
+      [
+       12150,
+       ""
+      ],
+      [
+       12600,
+       ""
+      ],
+      [
+       13050,
+       "matrix(1, 0, 0, 1, 0, 582.415)"
+      ],
+      [
+       13500,
+       "matrix(1, 0, 0, 1, 0, 1320)"
+      ],
+      [
+       13950,
+       "matrix(1, 0, 0, 1, 0, 1320)"
+      ],
+      [
+       14400,
+       "matrix(1, 0, 0, 1, 0, 1320)"
+      ],
+      [
+       14850,
+       "matrix(1, 0, 0, 1, 0, 1320)"
+      ],
+      [
+       15164,
+       "matrix(1, 0, 0, 1, 0, 1320)"
+      ]
+     ]
+    },
+    {
+     "name": "Ellipse 2",
+     "cls": "framer-1pqcfj1",
+     "js_refs": [
+      34
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.386919, 0.942469, -0.942469, 0.386919, 0, 0)"
+      ],
+      [
+       450,
+       "matrix(-0.127803, -1.06546, 1.06546, -0.127803, 0, 0)"
+      ],
+      [
+       900,
+       "matrix(-0.634665, 0.818206, -0.818206, -0.634665, 0, 0)"
+      ],
+      [
+       1350,
+       "matrix(0.2815, -1.04184, 1.04184, 0.2815, 0, 0)"
+      ],
+      [
+       1800,
+       "matrix(-0.0837364, 1.02288, -1.02288, -0.0837364, 0, 0)"
+      ],
+      [
+       2250,
+       "matrix(-0.6953, 0.768964, -0.768964, -0.6953, 0, 0)"
+      ],
+      [
+       2700,
+       "matrix(0.178909, 1.00642, -1.00642, 0.178909, 0, 0)"
+      ],
+      [
+       3150,
+       "matrix(1.0322, -0.364304, 0.364304, 1.0322, 0, 0)"
+      ],
+      [
+       3600,
+       "matrix(-0.013506, -1.07472, 1.07472, -0.013506, 0, 0)"
+      ],
+      [
+       4050,
+       "matrix(0.448271, -0.984553, 0.984553, 0.448271, 0, 0)"
+      ],
+      [
+       4500,
+       "matrix(-0.43656, -0.975028, 0.975028, -0.43656, 0, 0)"
+      ],
+      [
+       4950,
+       "matrix(1.1, 0, 0, 1.1, 0, 0)"
+      ],
+      [
+       5400,
+       "matrix(0.339343, 0.961473, -0.961473, 0.339343, 0, 0)"
+      ],
+      [
+       5850,
+       "matrix(0.959448, 0.298467, -0.298467, 0.959448, 0, 0)"
+      ],
+      [
+       6300,
+       "matrix(-0.214049, -1.05021, 1.05021, -0.214049, 0, 0)"
+      ],
+      [
+       6750,
+       "matrix(1.01978, -0.396365, 0.396365, 1.01978, 0, 0)"
+      ],
+      [
+       7200,
+       "matrix(0.539052, 0.861326, -0.861326, 0.539052, 0, 0)"
+      ],
+      [
+       7650,
+       "matrix(0.998355, 0.0754172, -0.0754172, 0.998355, 0, 0)"
+      ],
+      [
+       8100,
+       "matrix(0.985234, 0.187943, -0.187943, 0.985234, 0, 0)"
+      ],
+      [
+       8550,
+       "matrix(0.975324, 0.237398, -0.237398, 0.975324, 0, 0)"
+      ],
+      [
+       9000,
+       "matrix(0.89798, -0.61855, 0.61855, 0.89798, 0, 0)"
+      ],
+      [
+       9450,
+       "matrix(0.201997, -1.05891, 1.05891, 0.201997, 0, 0)"
+      ],
+      [
+       9900,
+       "matrix(-1.0271, 0.202627, -0.202627, -1.0271, 0, 0)"
+      ],
+      [
+       10350,
+       "matrix(0.99871, 0.069136, -0.069136, 0.99871, 0, 0)"
+      ],
+      [
+       10800,
+       "matrix(0.353137, -1.02095, 1.02095, 0.353137, 0, 0)"
+      ],
+      [
+       11250,
+       "matrix(0.421917, 0.92667, -0.92667, 0.421917, 0, 0)"
+      ],
+      [
+       11700,
+       "matrix(0.78687, 0.63447, -0.63447, 0.78687, 0, 0)"
+      ],
+      [
+       12150,
+       "matrix(1.05787, -0.28583, 0.28583, 1.05787, 0, 0)"
+      ],
+      [
+       12600,
+       "matrix(0.831439, 0.572715, -0.572715, 0.831439, 0, 0)"
+      ],
+      [
+       13050,
+       "matrix(1.09925, -0.0276331, 0.0276331, 1.09925, 0, 0)"
+      ],
+      [
+       13500,
+       "matrix(0.986297, 0.181731, -0.181731, 0.986297, 0, 0)"
+      ],
+      [
+       13950,
+       "matrix(-1.04133, -0.151543, 0.151543, -1.04133, 0, 0)"
+      ],
+      [
+       14400,
+       "matrix(0.260095, 0.987212, -0.987212, 0.260095, 0, 0)"
+      ],
+      [
+       14850,
+       "matrix(0.988976, -0.465377, 0.465377, 0.988976, 0, 0)"
+      ],
+      [
+       15164,
+       "matrix(0.75042, 0.678533, -0.678533, 0.75042, 0, 0)"
+      ]
+     ]
+    },
+    {
+     "name": "Ship",
+     "cls": "framer-7jzu04",
+     "js_refs": [
+      18
+     ],
+     "samples": [
+      [
+       0,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       450,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       900,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       1350,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       1800,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       2250,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       2700,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       3150,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       3600,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       4050,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       4500,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       4950,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       5400,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       5850,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       6300,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       6750,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       7200,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       7650,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       8100,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       8550,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       9000,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       9450,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       9900,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       10350,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       10800,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       11250,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       11700,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       12150,
+       "matrix(0.6, 0, 0, 0.6, -400, -300)"
+      ],
+      [
+       12600,
+       "matrix(0.713603, 0.0100141, -0.0100141, 0.713603, -525.04, -214.745)"
+      ],
+      [
+       13050,
+       "matrix(0.87453, 0.00087844, -0.00087844, 0.87453, -701.984, -94.1019)"
+      ],
+      [
+       13500,
+       "matrix(0.999856, 0.0169723, -0.0169723, 0.999856, -840, 0)"
+      ],
+      [
+       13950,
+       "matrix(0.999995, 0.00319578, -0.00319578, 0.999995, -840, 0)"
+      ],
+      [
+       14400,
+       "matrix(1, 0, 0, 1, -840, 0)"
+      ],
+      [
+       14850,
+       "matrix(1, 0, 0, 1, -840, 0)"
+      ],
+      [
+       15164,
+       "matrix(1, 0, 0, 1, -840, 0)"
+      ]
+     ]
+    }
+   ],
+   "opacity_changes": []
+  }
+ },
+ "modules": [
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/react.BaQrxSvd.mjs",
+   "local_path": "../../framer-source/react.BaQrxSvd.mjs",
+   "bytes": 145081,
+   "error": null,
+   "runtime": true,
+   "role": "runtime library (react)",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [
+    "audio",
+    "hover"
+   ],
+   "size": 145081
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/toplevel-deps.D9ZY1xlT.mjs",
+   "local_path": "../../framer-source/toplevel-deps.D9ZY1xlT.mjs",
+   "bytes": 77430,
+   "error": null,
+   "runtime": true,
+   "role": "runtime/bootstrap",
+   "layer_names": [
+    "Variant 1",
+    "Variant 4",
+    "Home-Desktop-Scroll",
+    "White and black",
+    "Home-Phone-Sroll",
+    "Phone View",
+    "See Wedding Templates",
+    "Phone - Discount Button",
+    "Couple ad",
+    "Pressed",
+    "Variant 3",
+    "Ellipse 2",
+    "Main - Desktop",
+    "Footer",
+    "Footer - Phone",
+    "Product card",
+    "Phone - White ",
+    "MP Logo",
+    "Logo",
+    "Content",
+    "Center line",
+    "NB Part 3 (CTA)",
+    "Main CTA",
+    "NB Menu",
+    "NB Part 4 (Menu)",
+    "Mp Logo Single",
+    "5 2",
+    "®",
+    "Section 7",
+    "Main Footer",
+    "Footer - left side stack",
+    "Get in touch stack",
+    "Need Help? WhatsApp Us",
+    "hello@missingpiecedesign.com",
+    "Social",
+    "Instagram",
+    "Information Stack",
+    "Get in touch",
+    "Footer - Right Side"
+   ],
+   "scope_classes": [
+    "framer-p7TwT",
+    "framer-EiXEl",
+    "framer-7uPOn",
+    "framer-nsjBf",
+    "framer-qoU2h"
+   ],
+   "variant_maps": [
+    "Desktop:`iOqY39SDY`,Phone:`C71cKSVP5`,Tablet:`lJnlU637I`"
+   ],
+   "features": [
+    "hover",
+    "tap"
+   ],
+   "size": 77426
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/rolldown-runtime.Bi-D_2cA.mjs",
+   "local_path": "../../framer-source/rolldown-runtime.Bi-D_2cA.mjs",
+   "bytes": 244,
+   "error": null,
+   "runtime": true,
+   "role": "runtime/bootstrap",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [],
+   "size": 244
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/KHQgVYK_f.BtzvXOU1.mjs",
+   "local_path": "../../framer-source/KHQgVYK_f.BtzvXOU1.mjs",
+   "bytes": 4142,
+   "error": null,
+   "runtime": false,
+   "role": "Framer smart component",
+   "layer_names": [
+    "Variant 1",
+    "Missing Piece Logo"
+   ],
+   "scope_classes": [
+    "framer-yF5Cc"
+   ],
+   "variant_maps": [],
+   "features": [
+    "appear"
+   ],
+   "size": 4142
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/motion.DWIk71gU.mjs",
+   "local_path": "../../framer-source/motion.DWIk71gU.mjs",
+   "bytes": 154944,
+   "error": null,
+   "runtime": true,
+   "role": "runtime library (motion)",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [
+    "hover",
+    "tap"
+   ],
+   "size": 154944
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "local_path": "../../framer-source/DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c.BOL1CXZ7.mjs",
+   "bytes": 123224,
+   "error": null,
+   "runtime": false,
+   "role": "page component (route) – contains the page layer tree + motion props",
+   "layer_names": [
+    "Desktop",
+    "Phone",
+    "The frame",
+    "Wedding shoot 1",
+    "Wedding shoot 2",
+    "Wedding shoot 3",
+    "Wedding shoot 4",
+    "Wedding shoot 5",
+    "Wedding shoot 6",
+    "Event Card - Desktop ",
+    "Tablet",
+    "Event Card - Phone",
+    "All elements",
+    "Cane border",
+    "Inside",
+    "Event name",
+    "Date and day",
+    "Venue",
+    "Time",
+    "Location",
+    "Map link",
+    "Music",
+    "Add your music file",
+    "Main Container",
+    "Watermark",
+    "Trans",
+    "Buy button stack",
+    "Section 1",
+    "Sky 1",
+    "Sky 2",
+    "Couple's names",
+    "Structure",
+    "DO NOT EDIT | CHANGES IRREVERSIBLE",
+    "Invite",
+    "Mantra",
+    "Ganesha ji",
+    "Middle text",
+    "INVITE",
+    "Family names 2",
+    "Events"
+   ],
+   "scope_classes": [
+    "framer-x7i99",
+    "framer-umirp",
+    "framer-1K0gv",
+    "framer-40KKd",
+    "framer-wmjj7"
+   ],
+   "variant_maps": [
+    "Desktop:`XogZcgkKF`,Phone:`cJ3Hxu0EL`",
+    "Desktop:`QLl3RmOS1`,Phone:`W23n6W6Ao`,Tablet:`UZaFW3_yR`",
+    "Desktop:`vFJPPNUJz`,Phone:`FjHTM2Ghv`,Tablet:`xTdmaSCPb`"
+   ],
+   "features": [
+    "audio",
+    "countdown",
+    "slideshow",
+    "appear",
+    "scroll-transform",
+    "loop",
+    "parallax"
+   ],
+   "size": 123189
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/SlideShow.4lMJrd0i.mjs",
+   "local_path": "../../framer-source/SlideShow.4lMJrd0i.mjs",
+   "bytes": 36776,
+   "error": null,
+   "runtime": false,
+   "role": "Framer SlideShow code component (carousel: autoplay, interval, drag, arrows, dots)",
+   "layer_names": [],
+   "scope_classes": [
+    "framer-audio"
+   ],
+   "variant_maps": [],
+   "features": [
+    "audio",
+    "countdown",
+    "slideshow",
+    "hover",
+    "tap"
+   ],
+   "size": 36772
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/index.es.Dpw95zhL.mjs",
+   "local_path": "../../framer-source/index.es.Dpw95zhL.mjs",
+   "bytes": 4570,
+   "error": null,
+   "runtime": true,
+   "role": "runtime/bootstrap",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [],
+   "size": 4570
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/Combined.DfG0gInA.mjs",
+   "local_path": "../../framer-source/Combined.DfG0gInA.mjs",
+   "bytes": 651,
+   "error": null,
+   "runtime": false,
+   "role": "shared helper/code component",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [],
+   "size": 651
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/OIjZRBmWDcIE2B6qgG1j.BbHRswbJ.mjs",
+   "local_path": "../../framer-source/OIjZRBmWDcIE2B6qgG1j.BbHRswbJ.mjs",
+   "bytes": 4095,
+   "error": null,
+   "runtime": false,
+   "role": "shared helper/code component",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [
+    "hover"
+   ],
+   "size": 4095
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/LpQMHSxlP.BV_TjaQH.mjs",
+   "local_path": "../../framer-source/LpQMHSxlP.BV_TjaQH.mjs",
+   "bytes": 6545,
+   "error": null,
+   "runtime": false,
+   "role": "Framer smart component",
+   "layer_names": [
+    "Variant 1",
+    "Buy button - 1999",
+    "₹ 5999"
+   ],
+   "scope_classes": [
+    "framer-JT1sO"
+   ],
+   "variant_maps": [],
+   "features": [],
+   "size": 6541
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/O_RrSeicO.Cz2LaqKI.mjs",
+   "local_path": "../../framer-source/O_RrSeicO.Cz2LaqKI.mjs",
+   "bytes": 515,
+   "error": null,
+   "runtime": false,
+   "role": "shared helper/code component",
+   "layer_names": [],
+   "scope_classes": [
+    "framer-kC1M3"
+   ],
+   "variant_maps": [],
+   "features": [],
+   "size": 515
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/rwZOO6yQ4.Do3AXNbj.mjs",
+   "local_path": "../../framer-source/rwZOO6yQ4.Do3AXNbj.mjs",
+   "bytes": 515,
+   "error": null,
+   "runtime": false,
+   "role": "shared helper/code component",
+   "layer_names": [],
+   "scope_classes": [
+    "framer-t6aoY"
+   ],
+   "variant_maps": [],
+   "features": [],
+   "size": 515
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/gqfz2vchd.C0l3PDtZ.mjs",
+   "local_path": "../../framer-source/gqfz2vchd.C0l3PDtZ.mjs",
+   "bytes": 81196,
+   "error": null,
+   "runtime": false,
+   "role": "page component (route) – contains the page layer tree + motion props",
+   "layer_names": [
+    "Desktop",
+    "Phone",
+    "ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1",
+    "Hashtag",
+    "#BadriKiDulhania",
+    "Section 1",
+    "Section 2",
+    "Section 3",
+    "Ellipse 2",
+    "Ellipse 1",
+    "Variant 1",
+    "ॐ श्री गणेशाय नम",
+    "You to join us...",
+    "CTA - 1",
+    "join our journey",
+    "Click to open the map",
+    "Variant 2",
+    "Variant 3",
+    "Tablet",
+    "Desktop + tablet",
+    "Daughter of...",
+    "Names",
+    "You to join us in the wedding celebrations of",
+    "With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri",
+    "and",
+    "Mrs. Lata & Mr. Kishore Kapoor",
+    "Aaditya",
+    "&",
+    "Veera"
+   ],
+   "scope_classes": [
+    "framer-4ruyN",
+    "framer-wVzYS",
+    "framer-xaoW4",
+    "framer-jVQxA",
+    "framer-NyA6M"
+   ],
+   "variant_maps": [
+    "Desktop:`F2LkLbDUN`,Phone:`xgbAc6Pfi`",
+    "Desktop:`OcgNPAuOi`,Phone:`IijW7BPhQ`",
+    "Desktop:`XcgE2jJrv`,Phone:`DvEPdPZAI`",
+    "Desktop:`TPF1S6QwD`,Phone:`xabR43QaW`,Tablet:`kdnSj5bZc`",
+    "Desktop:`XHWMpaVpj`,Phone:`BRRWC0O3H`"
+   ],
+   "features": [
+    "loop"
+   ],
+   "size": 81084
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/Fx74wAGLE.BWxE_tS7.mjs",
+   "local_path": "../../framer-source/Fx74wAGLE.BWxE_tS7.mjs",
+   "bytes": 5543,
+   "error": null,
+   "runtime": false,
+   "role": "Framer smart component",
+   "layer_names": [
+    "Desktop",
+    "Phone",
+    "CTA - 1",
+    "join our journey",
+    "Click to open the map"
+   ],
+   "scope_classes": [
+    "framer-kQoej"
+   ],
+   "variant_maps": [
+    "Desktop:`pG1SNaLTZ`,Phone:`dzmm2CaUo`"
+   ],
+   "features": [],
+   "size": 5543
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/vuXA8JY3c.CGuKTy-c.mjs",
+   "local_path": "../../framer-source/vuXA8JY3c.CGuKTy-c.mjs",
+   "bytes": 1061,
+   "error": null,
+   "runtime": false,
+   "role": "page metadata (breakpoints, section anchors, SEO)",
+   "layer_names": [],
+   "scope_classes": [
+    "framer-wmjj7"
+   ],
+   "variant_maps": [],
+   "features": [],
+   "size": 1061
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/siteMetadata.CQB96fIh.mjs",
+   "local_path": "../../framer-source/siteMetadata.CQB96fIh.mjs",
+   "bytes": 581,
+   "error": null,
+   "runtime": true,
+   "role": "page metadata (breakpoints, section anchors, SEO)",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [],
+   "size": 579
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs",
+   "local_path": "../../framer-source/script_main.dJOktoGP.mjs",
+   "bytes": 17253,
+   "error": null,
+   "runtime": true,
+   "role": "runtime/bootstrap",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [],
+   "size": 17253
+  },
+  {
+   "url": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/framer.CkRZfaDr.mjs",
+   "local_path": "../../framer-source/framer.CkRZfaDr.mjs",
+   "bytes": 431260,
+   "error": null,
+   "runtime": true,
+   "role": "runtime library (framer)",
+   "layer_names": [],
+   "scope_classes": [],
+   "variant_maps": [],
+   "features": [
+    "hover",
+    "tap"
+   ],
+   "size": 431242
+  }
+ ]
+}

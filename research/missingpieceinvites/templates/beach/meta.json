@@ -1,0 +1,387 @@
+{
+ "slug": "beach",
+ "template_name": "Beach",
+ "demo_url": "https://www.missingpieceinvites.com/demos/beach",
+ "product_card_url": "https://www.missingpieceinvites.com/product-cards/product-card-beach",
+ "page_title": "Beach – Indian Wedding Invitation Website Template",
+ "meta_description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+ "og_demo": {
+  "og:url": "https://www.missingpieceinvites.com/demos/beach",
+  "og:type": "website",
+  "og:title": "Beach – Indian Wedding Invitation Website Template",
+  "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Beach – Indian Wedding Invitation Website Template",
+  "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+ },
+ "product_card_title": "Beach – Indian Wedding Invitation Website Template",
+ "product_card_meta_description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+ "og_product_card": {
+  "og:url": "https://www.missingpieceinvites.com/product-cards/product-card-beach",
+  "og:type": "website",
+  "og:title": "Beach – Indian Wedding Invitation Website Template",
+  "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Beach – Indian Wedding Invitation Website Template",
+  "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+ },
+ "html_lang": null,
+ "json_ld_demo": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "json_ld_product_card": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  },
+  {
+   "_unparsed": "\n{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"Product\",\n  \"name\": “Beach – Wedding Website Invite\",\n  \"image\": \"https://framerusercontent.com/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png?width=1024&height=1024\", \n  \"video\": \"https://framerusercontent.com/assets/CAeYFU2aZAIAlTTLj8boiKfg.mp4\": \"A modern wedding invite that opens as a website, updates anytime, and shares instantly on WhatsApp.\",\n  \"brand\": {\n    \"@type\": \"Brand\",\n    \"name\": \"Missing Piece\"\n  },\n  \"offers\": {\n    \"@type\": \"Offer\",\n    \"priceCurrency\": \"INR\",\n    \"price\": \"3999\",\n    \"availability\": \"https://schema.org/InStock\",\n    \"url\": \"https://www.missingpieceinvites.com/product-card-beach\"\n  }\n}\n"
+  }
+ ],
+ "price": [
+  "INR 3999"
+ ],
+ "strikethrough_price_hint": [
+  "₹ 5999"
+ ],
+ "buy_links": [
+  "https://rzp.io/rzp/beach"
+ ],
+ "category_description": "Perfect for beach, Indian-Hindu  weddings. Easy to edit and share.",
+ "fonts_used_demo": [
+  {
+   "family": "Cormorant Upright",
+   "chars": 921
+  },
+  {
+   "family": "Cormorant",
+   "chars": 801
+  },
+  {
+   "family": "Cormorant Infant",
+   "chars": 220
+  },
+  {
+   "family": "Gotu",
+   "chars": 16
+  },
+  {
+   "family": "Manrope",
+   "chars": 15
+  }
+ ],
+ "fonts_used_product_card": [
+  {
+   "family": "Manrope",
+   "chars": 7187
+  }
+ ],
+ "palette_css_background_demo": [
+  {
+   "hex": "#ffffff",
+   "share": 0.987
+  },
+  {
+   "hex": "#44a5ad",
+   "share": 0.004
+  },
+  {
+   "hex": "#000000",
+   "share": 0.004
+  },
+  {
+   "hex": "#3fa0ab",
+   "share": 0.003
+  },
+  {
+   "hex": "#fd3a99",
+   "share": 0.002
+  }
+ ],
+ "palette_css_text_demo": [
+  {
+   "hex": "#e6d3ff",
+   "share": 0.402
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.335
+  },
+  {
+   "hex": "#e6d2ff",
+   "share": 0.199
+  },
+  {
+   "hex": "#4e3474",
+   "share": 0.036
+  },
+  {
+   "hex": "#000000",
+   "share": 0.006
+  },
+  {
+   "hex": "#343434",
+   "share": 0.005
+  },
+  {
+   "hex": "#eeff08",
+   "share": 0.004
+  },
+  {
+   "hex": "#adbaff",
+   "share": 0.004
+  },
+  {
+   "hex": "#3fa9ff",
+   "share": 0.003
+  },
+  {
+   "hex": "#eb3db9",
+   "share": 0.003
+  }
+ ],
+ "palette_screenshot_demo_mobile": [
+  {
+   "hex": "#432b6a",
+   "share": 0.189
+  },
+  {
+   "hex": "#3e2766",
+   "share": 0.169
+  },
+  {
+   "hex": "#ae684c",
+   "share": 0.148
+  },
+  {
+   "hex": "#deba78",
+   "share": 0.131
+  },
+  {
+   "hex": "#4fb3b3",
+   "share": 0.123
+  },
+  {
+   "hex": "#2d285c",
+   "share": 0.103
+  },
+  {
+   "hex": "#314e73",
+   "share": 0.086
+  },
+  {
+   "hex": "#6d3060",
+   "share": 0.05
+  }
+ ],
+ "sections_demo_mobile": [
+  "Main  › Buy button stack › Variant 1",
+  "Main  › Section 1  › Structure",
+  "Main  › Section 2 › Structure",
+  "Main  › Section 2 › The wall",
+  "Main  › Section 3 › Things to know - Title",
+  "Main  › Section 3 › Information",
+  "Main  › Section 3 › Moon",
+  "Main  › Section 4 › Window display",
+  "Main  › Section 4 › Footer"
+ ],
+ "has_music": true,
+ "has_countdown": true,
+ "has_rsvp": true,
+ "has_map": true,
+ "has_gallery": true,
+ "has_video": false,
+ "has_watermark_overlay": true,
+ "scripts_used_demo": {
+  "Latin": 3138,
+  "Devanagari": 26
+ },
+ "page_height_px": {
+  "demo_mobile": 14920,
+  "demo_desktop": 11768,
+  "product_card_mobile": 10194,
+  "product_card_desktop": 8118
+ },
+ "demo_external_links": [
+  "https://missingpiecedesign.com/",
+  "https://rzp.io/rzp/beach",
+  "https://wa.me/91XXXXXXXXXX"
+ ],
+ "framer_site_modules_loaded": [
+  "AnimatedLiquidBackground_Prod",
+  "Badge",
+  "EBlrL22b5PqfNJep30oV3tvNabRQOBE_h2VH_veMZ10",
+  "GsFmABblP",
+  "KHQgVYK_f",
+  "LpQMHSxlP",
+  "OIjZRBmWDcIE2B6qgG1j",
+  "S31szeQ8U",
+  "SlideShow",
+  "SmoothScroll_Prod",
+  "TfVJaka8I",
+  "Ui__iBMEi",
+  "WCpNorLVw",
+  "ZesZMpwC0",
+  "framer",
+  "hPo7KB9jd",
+  "index",
+  "lPJHaqiBB",
+  "motion",
+  "react",
+  "rolldown-runtime",
+  "rwZOO6yQ4",
+  "s7VVVL2vcScGUiNfwNwqmCAMt59i8Da1Cikiodoh3pk",
+  "script_main",
+  "toplevel-deps",
+  "uPJGykgEo"
+ ],
+ "third_party_scripts": [
+  "https://app.framerstatic.com/chunk-42WXH4JZ.mjs",
+  "https://app.framerstatic.com/chunk-5QSN7R54.mjs",
+  "https://app.framerstatic.com/chunk-MXNP2GM4.mjs",
+  "https://app.framerstatic.com/chunk-RYY4FSEL.mjs",
+  "https://app.framerstatic.com/chunk-WLHSDIGQ.mjs",
+  "https://app.framerstatic.com/editorbar.YBGK7A4L.mjs",
+  "https://framer.com/bootstrap.0d9ff52aacfb7b20c8f88f2b5de5bb21be3eb433.js",
+  "https://framer.com/edit/init.mjs",
+  "https://slrgkgulru.pixelflow.so/pfm.js",
+  "https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js",
+  "https://t.contentsquare.net/uxa/ce8a8d35ab051.js"
+ ],
+ "framer_layer_names_demo_mobile": {
+  "Main ": 1,
+  "Music": 1,
+  "Add your music file": 1,
+  "Watermark": 5,
+  "Variant 1": 9,
+  "Missing Piece Logo": 5,
+  "Trans": 1,
+  "Buy button stack": 1,
+  "₹ 5999": 2,
+  "Section 1 ": 1,
+  "Structure": 2,
+  "Lanterns": 9,
+  "Lantern": 64,
+  "Lanter stack": 1,
+  "Heading + Lanterns": 1,
+  "Couple's names": 1,
+  "Phone": 12,
+  "Lantern stack": 8,
+  "Invite": 1,
+  "Mantra": 1,
+  "ॐ श्री गणेशाय नम": 1,
+  "Ganesha ji": 1,
+  "With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri": 2,
+  "and": 1,
+  "Mrs. Lata & Mr. Kishore Kapoor": 1,
+  "Middle text": 1,
+  "INVITE": 1,
+  "You to join us...": 1,
+  "Aaditya": 1,
+  "&": 3,
+  "Veera": 1,
+  "Family names 2": 1,
+  "Daughter of...": 1,
+  "Names": 1,
+  "You to join us in the wedding celebrations of": 1,
+  "Events": 1,
+  "Event Card - Phone": 1,
+  "All elements": 6,
+  "Event card": 6,
+  "Inside": 6,
+  "Cane border": 6,
+  "Left gold leaves": 6,
+  "Right gold leaves": 6,
+  "Event name": 6,
+  "Date and day": 6,
+  "Venue": 6,
+  "Time": 6,
+  "Location": 6,
+  "Map link": 6,
+  "Event Card - Desktop ": 5,
+  "CTA 1 - Location": 1,
+  "Google Maps link": 1,
+  "See the route": 1,
+  "Click to open the map": 1,
+  "ChatGPT Image Aug 20, 2025 at 01_02_57 PM 1": 2,
+  "Section 2": 1,
+  "Window display": 2,
+  "Meet the bride & groom": 2,
+  "MEET THE": 1,
+  "Bride": 2,
+  "Groom": 2,
+  "The wall": 1,
+  "Pattern image": 1,
+  "Message": 3,
+  "Content": 2,
+  "Title": 2,
+  "Wedding shoot (Do not delete)": 5,
+  "CTA 2 - WhatsApp": 1,
+  "WhatsApp link": 1,
+  "Looking forward to see you": 1,
+  "Click the link to RSVP": 1,
+  "WhatsApp Link": 1,
+  "Section 3": 1,
+  "Things to know - Title": 1,
+  "Thing to know": 1,
+  "Information": 1,
+  "ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1": 4,
+  "Hashtag": 4,
+  "#BadriKiDulhania": 4,
+  "Moon": 1,
+  "Follow the action": 1,
+  "Click to open Instagram": 1,
+  "Section 4": 1,
+  "Couple's names 3": 1,
+  "Footer": 1,
+  "Heading + Timer": 1,
+  "Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.": 1,
+  "Copyright": 1
+ },
+ "assets": {
+  "count": 173,
+  "bytes": 38806648,
+  "by_type": {
+   "audio": {
+    "count": 1,
+    "bytes": 1448344
+   },
+   "fonts": {
+    "count": 100,
+    "bytes": 1669356
+   },
+   "images": {
+    "count": 71,
+    "bytes": 25463952
+   },
+   "video": {
+    "count": 1,
+    "bytes": 10224996
+   }
+  },
+  "errors": []
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "slug": "savethedate-city2",
+ "template_name": "Save the date",
+ "demo_url": "https://www.missingpieceinvites.com/demos/savethedate-city2",
+ "product_card_url": "https://www.missingpieceinvites.com/product-cards/product-card-save-the-date-city-2",
+ "page_title": "Save the date (City 2) – Indian Wedding Invitation Website Template",
+ "meta_description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+ "og_demo": {
+  "og:url": "https://www.missingpieceinvites.com/demos/savethedate-city2",
+  "og:type": "website",
+  "og:title": "Save the date (City 2) – Indian Wedding Invitation Website Template",
+  "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Save the date (City 2) – Indian Wedding Invitation Website Template",
+  "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+ },
+ "product_card_title": "Save the date (City 2) - Wedding Invitation Website Template",
+ "product_card_meta_description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+ "og_product_card": {
+  "og:url": "https://www.missingpieceinvites.com/product-cards/product-card-save-the-date-city-2",
+  "og:type": "website",
+  "og:title": "Save the date (City 2) - Wedding Invitation Website Template",
+  "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Save the date (City 2) - Wedding Invitation Website Template",
+  "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+ },
+ "html_lang": null,
+ "json_ld_demo": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "json_ld_product_card": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "price": [
+  "INR 1999"
+ ],
+ "strikethrough_price_hint": [
+  "₹ 5999"
+ ],
+ "buy_links": [
+  "https://rzp.io/rzp/savethedatecity2"
+ ],
+ "category_description": "Perfect for any wedding, Based on City 2. Easy to edit, share, and make uniquely yours.",
+ "fonts_used_demo": [
+  {
+   "family": "Cormorant",
+   "chars": 304
+  },
+  {
+   "family": "Aboreto",
+   "chars": 105
+  },
+  {
+   "family": "Manrope",
+   "chars": 15
+  }
+ ],
+ "fonts_used_product_card": [
+  {
+   "family": "Manrope",
+   "chars": 6989
+  }
+ ],
+ "palette_css_background_demo": [
+  {
+   "hex": "#7e8da8",
+   "share": 0.984
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.012
+  },
+  {
+   "hex": "#000000",
+   "share": 0.004
+  }
+ ],
+ "palette_css_text_demo": [
+  {
+   "hex": "#820050",
+   "share": 0.88
+  },
+  {
+   "hex": "#f3ecba",
+   "share": 0.085
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.019
+  },
+  {
+   "hex": "#000000",
+   "share": 0.017
+  }
+ ],
+ "palette_screenshot_demo_mobile": [
+  {
+   "hex": "#d5abbf",
+   "share": 0.195
+  },
+  {
+   "hex": "#cccf91",
+   "share": 0.183
+  },
+  {
+   "hex": "#c69cb3",
+   "share": 0.146
+  },
+  {
+   "hex": "#e8e5af",
+   "share": 0.137
+  },
+  {
+   "hex": "#2c262d",
+   "share": 0.118
+  },
+  {
+   "hex": "#675861",
+   "share": 0.114
+  },
+  {
+   "hex": "#a18b98",
+   "share": 0.098
+  },
+  {
+   "hex": "#c3abb2",
+   "share": 0.01
+  }
+ ],
+ "sections_demo_mobile": [
+  "Buy button stack › Buy button - 1999 › ₹ 5999",
+  "Section 1 › Content › Names + Lanterns 2",
+  "Section 2 › Save the date › Content",
+  "Section 2 › Events › Card 1",
+  "Section 2 › Events › Card 2",
+  "Section 2 › Events › Card 3",
+  "Section 2 › Events › Card 4",
+  "Section 2 › Events › Card 5",
+  "Section 2 › Events › Card 6",
+  "Section 2 › Title",
+  "Footer › Content › Names + Lanterns 2"
+ ],
+ "has_music": false,
+ "has_countdown": false,
+ "has_rsvp": false,
+ "has_map": true,
+ "has_gallery": false,
+ "has_video": false,
+ "has_watermark_overlay": true,
+ "scripts_used_demo": {
+  "Latin": 672
+ },
+ "page_height_px": {
+  "demo_mobile": 5438,
+  "demo_desktop": 4389,
+  "product_card_mobile": 9075,
+  "product_card_desktop": 7458
+ },
+ "demo_external_links": [
+  "https://rzp.io/rzp/savethedatecity2"
+ ],
+ "framer_site_modules_loaded": [
+  "AiXqSsjUI",
+  "AnimatedLiquidBackground_Prod",
+  "Badge",
+  "Combined",
+  "GsFmABblP",
+  "KHQgVYK_f",
+  "LpQMHSxlP",
+  "S31szeQ8U",
+  "SmoothScroll_Prod",
+  "WCpNorLVw",
+  "ZesZMpwC0",
+  "bt5lUyjLv",
+  "framer",
+  "fuKaX0xNTpfD20C0tbLCacIHnDkaOiy8nYJMUcwcyJM",
+  "index",
+  "lPJHaqiBB",
+  "motion",
+  "pWWN09KvQ_hFW0QV_ivMbvbaQHprlK67i2-So5-rOzQ",
+  "react",
+  "rolldown-runtime",
+  "rwZOO6yQ4",
+  "script_main",
+  "siteMetadata",
+  "toplevel-deps",
+  "uPJGykgEo"
+ ],
+ "third_party_scripts": [
+  "https://app.framerstatic.com/chunk-42WXH4JZ.mjs",
+  "https://app.framerstatic.com/chunk-5QSN7R54.mjs",
+  "https://app.framerstatic.com/chunk-MXNP2GM4.mjs",
+  "https://app.framerstatic.com/chunk-RYY4FSEL.mjs",
+  "https://app.framerstatic.com/chunk-WLHSDIGQ.mjs",
+  "https://app.framerstatic.com/editorbar.YBGK7A4L.mjs",
+  "https://framer.com/bootstrap.0d9ff52aacfb7b20c8f88f2b5de5bb21be3eb433.js",
+  "https://framer.com/edit/init.mjs",
+  "https://slrgkgulru.pixelflow.so/pfm.js",
+  "https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js",
+  "https://t.contentsquare.net/uxa/ce8a8d35ab051.js"
+ ],
+ "framer_layer_names_demo_mobile": {
+  "Main Container": 1,
+  "Watermark": 5,
+  "Variant 1": 5,
+  "Missing Piece Logo": 5,
+  "Trans": 1,
+  "Buy button stack": 1,
+  "Buy button - 1999": 1,
+  "₹ 5999": 2,
+  "Section 1": 1,
+  "Content": 3,
+  "CAR": 2,
+  "SKY": 2,
+  "Names + Lanterns 2": 2,
+  "Phone": 2,
+  "Section 2": 1,
+  "Breaker": 1,
+  "Save the date": 1,
+  "Heading": 1,
+  "Title": 2,
+  "Sub-heading": 1,
+  "Events": 1,
+  "Card 1": 1,
+  "Event Card - Phone": 6,
+  "All elements": 6,
+  "Event card": 6,
+  "Cane border": 6,
+  "Event name": 6,
+  "Date and day": 6,
+  "Time": 6,
+  "Location": 6,
+  "Card 2": 1,
+  "Venue": 5,
+  "Card 3": 1,
+  "Card 4": 1,
+  "Card 5": 1,
+  "Card 6": 1,
+  "Footer": 1
+ },
+ "assets": {
+  "count": 139,
+  "bytes": 13201719,
+  "by_type": {
+   "fonts": {
+    "count": 100,
+    "bytes": 1669356
+   },
+   "images": {
+    "count": 39,
+    "bytes": 11532363
+   }
+  },
+  "errors": []
+ }
+}

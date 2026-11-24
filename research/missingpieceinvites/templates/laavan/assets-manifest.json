@@ -1,0 +1,1703 @@
+[
+ {
+  "url": "https://fonts.gstatic.com/s/aboreto/v2/5DCXAKLhwDDQ4N8bpK3UAlyu.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__aboreto_v2_5DCXAKLhwDDQ4N8bpK3UAlyu.woff2",
+  "type": "fonts",
+  "bytes": 7784,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Aboreto"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/aboreto/v2/5DCXAKLhwDDQ4N8bpKPUAg.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__aboreto_v2_5DCXAKLhwDDQ4N8bpKPUAg.woff2",
+  "type": "fonts",
+  "bytes": 15324,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Aboreto"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6qu7oqOOag.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4cjBXOCl9bbnla_nHIq6qu7oqOOag.woff2",
+  "type": "fonts",
+  "bytes": 22208,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6qu_oqM.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4cjBXOCl9bbnla_nHIq6qu_oqM.woff2",
+  "type": "fonts",
+  "bytes": 38140,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6quwoqOOag.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4cjBXOCl9bbnla_nHIq6quwoqOOag.woff2",
+  "type": "fonts",
+  "bytes": 9836,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6quxoqOOag.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4cjBXOCl9bbnla_nHIq6quxoqOOag.woff2",
+  "type": "fonts",
+  "bytes": 31360,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6quyoqOOag.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4cjBXOCl9bbnla_nHIq6quyoqOOag.woff2",
+  "type": "fonts",
+  "bytes": 24876,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Ju9uqc.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4clBXOCl9bbnla_nHIq4Ju9uqc.woff2",
+  "type": "fonts",
+  "bytes": 9312,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2",
+  "type": "fonts",
+  "bytes": 30344,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4pu9uqc.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4clBXOCl9bbnla_nHIq4pu9uqc.woff2",
+  "type": "fonts",
+  "bytes": 23100,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq65u9uqc.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4clBXOCl9bbnla_nHIq65u9uqc.woff2",
+  "type": "fonts",
+  "bytes": 22048,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4clBXOCl9bbnla_nHIq75u9.woff2",
+  "type": "fonts",
+  "bytes": 35340,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Cormorant; network (font)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWQjjhzkQ.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantinfant_v22_HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWQjjhzkQ.woff2",
+  "type": "fonts",
+  "bytes": 10852,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Infant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWUjjg.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantinfant_v22_HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWUjjg.woff2",
+  "type": "fonts",
+  "bytes": 21644,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Cormorant Infant; network (font)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWZjjhzkQ.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantinfant_v22_HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWZjjhzkQ.woff2",
+  "type": "fonts",
+  "bytes": 13896,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Infant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWajjhzkQ.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantinfant_v22_HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWajjhzkQ.woff2",
+  "type": "fonts",
+  "bytes": 18116,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Infant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWbjjhzkQ.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantinfant_v22_HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWbjjhzkQ.woff2",
+  "type": "fonts",
+  "bytes": 6524,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Infant"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vQlMIXxw.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantunicase_v25_HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vQlMIXxw.woff2",
+  "type": "fonts",
+  "bytes": 10908,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Unicase"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vUlMI.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantunicase_v25_HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vUlMI.woff2",
+  "type": "fonts",
+  "bytes": 21112,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Unicase"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vZlMIXxw.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantunicase_v25_HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vZlMIXxw.woff2",
+  "type": "fonts",
+  "bytes": 13400,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Unicase"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9valMIXxw.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantunicase_v25_HI_QiZUaILtOqhqgDeXoF_n1_fTGX9valMIXxw.woff2",
+  "type": "fonts",
+  "bytes": 19740,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Unicase"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vblMIXxw.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantunicase_v25_HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vblMIXxw.woff2",
+  "type": "fonts",
+  "bytes": 6428,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Unicase"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJrdM3I2Y35poFONtLdafkUCHw1y1vShDU.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantupright_v19_VuJrdM3I2Y35poFONtLdafkUCHw1y1vShDU.woff2",
+  "type": "fonts",
+  "bytes": 34700,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Cormorant Upright; network (font)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJrdM3I2Y35poFONtLdafkUCHw1y1vchDXUeA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantupright_v19_VuJrdM3I2Y35poFONtLdafkUCHw1y1vchDXUeA.woff2",
+  "type": "fonts",
+  "bytes": 26592,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Upright"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJrdM3I2Y35poFONtLdafkUCHw1y1vdhDXUeA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantupright_v19_VuJrdM3I2Y35poFONtLdafkUCHw1y1vdhDXUeA.woff2",
+  "type": "fonts",
+  "bytes": 9416,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Upright"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDkWdTKRA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantupright_v19_VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDkWdTKRA.woff2",
+  "type": "fonts",
+  "bytes": 9316,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Upright"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDlWdTKRA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantupright_v19_VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDlWdTKRA.woff2",
+  "type": "fonts",
+  "bytes": 26748,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Cormorant Upright"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDrWdQ.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantupright_v19_VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDrWdQ.woff2",
+  "type": "fonts",
+  "bytes": 34736,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Cormorant Upright; network (font)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/gotu/v18/o-0FIpksx3QOpHQBi7h6.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__gotu_v18_o-0FIpksx3QOpHQBi7h6.woff2",
+  "type": "fonts",
+  "bytes": 28208,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Gotu"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/gotu/v18/o-0FIpksx3QOpHUBi7h6.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__gotu_v18_o-0FIpksx3QOpHUBi7h6.woff2",
+  "type": "fonts",
+  "bytes": 10728,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Gotu"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/gotu/v18/o-0FIpksx3QOpHoBiw.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__gotu_v18_o-0FIpksx3QOpHoBiw.woff2",
+  "type": "fonts",
+  "bytes": 33600,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Gotu; network (font)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/gotu/v18/o-0FIpksx3QOpHsBi7h6.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__gotu_v18_o-0FIpksx3QOpHsBi7h6.woff2",
+  "type": "fonts",
+  "bytes": 111776,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Gotu"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_A87jxeN7B.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v20_xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_A87jxeN7B.woff2",
+  "type": "fonts",
+  "bytes": 31268,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Manrope; network (font)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E-_A87jxeN7B.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v20_xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E-_A87jxeN7B.woff2",
+  "type": "fonts",
+  "bytes": 29784,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Manrope; network (font)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_A87jxeN7B.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v20_xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_A87jxeN7B.woff2",
+  "type": "fonts",
+  "bytes": 30976,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Manrope; network (font)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v23_xn7gYHE41ni1AdIRggOxSuXd.woff2",
+  "type": "fonts",
+  "bytes": 14352,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Manrope"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v23_xn7gYHE41ni1AdIRggSxSuXd.woff2",
+  "type": "fonts",
+  "bytes": 9268,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Manrope"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v23_xn7gYHE41ni1AdIRggexSg.woff2",
+  "type": "fonts",
+  "bytes": 24532,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Manrope; network (font)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v23_xn7gYHE41ni1AdIRggixSuXd.woff2",
+  "type": "fonts",
+  "bytes": 8388,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Manrope"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v23_xn7gYHE41ni1AdIRggmxSuXd.woff2",
+  "type": "fonts",
+  "bytes": 15160,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Manrope"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v23_xn7gYHE41ni1AdIRggqxSuXd.woff2",
+  "type": "fonts",
+  "bytes": 2588,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Manrope"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/yaldevi/v17/cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvhZRPyBA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__yaldevi_v17_cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvhZRPyBA.woff2",
+  "type": "fonts",
+  "bytes": 5748,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Yaldevi"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/yaldevi/v17/cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvvZRM.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__yaldevi_v17_cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvvZRM.woff2",
+  "type": "fonts",
+  "bytes": 11876,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Yaldevi"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/yaldevi/v17/cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvyZRPyBA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__yaldevi_v17_cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvyZRPyBA.woff2",
+  "type": "fonts",
+  "bytes": 51416,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Yaldevi"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/05KsVHGDmqXSBXM4yRZ65P8i0s.woff2",
+  "local_path": "assets/fonts/05KsVHGDmqXSBXM4yRZ65P8i0s.woff2",
+  "type": "fonts",
+  "bytes": 9444,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/1K3W8DizY3v4emK8Mb08YHxTbs.woff2",
+  "local_path": "assets/fonts/1K3W8DizY3v4emK8Mb08YHxTbs.woff2",
+  "type": "fonts",
+  "bytes": 4628,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/2A4Xx7CngadFGlVV4xrO06OBHY.woff2",
+  "local_path": "assets/fonts/2A4Xx7CngadFGlVV4xrO06OBHY.woff2",
+  "type": "fonts",
+  "bytes": 4236,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/3ZmXbBKToJifDV9gwcifVd1tEY.woff2",
+  "local_path": "assets/fonts/3ZmXbBKToJifDV9gwcifVd1tEY.woff2",
+  "type": "fonts",
+  "bytes": 7208,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2",
+  "local_path": "assets/fonts/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2",
+  "type": "fonts",
+  "bytes": 4960,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2",
+  "local_path": "assets/fonts/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2",
+  "type": "fonts",
+  "bytes": 7080,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/5A3Ce6C9YYmCjpQx9M4inSaKU.woff2",
+  "local_path": "assets/fonts/5A3Ce6C9YYmCjpQx9M4inSaKU.woff2",
+  "type": "fonts",
+  "bytes": 8956,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/5HcVoGak8k5agFJSaKa4floXVu0.woff2",
+  "local_path": "assets/fonts/5HcVoGak8k5agFJSaKa4floXVu0.woff2",
+  "type": "fonts",
+  "bytes": 25276,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2",
+  "local_path": "assets/fonts/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2",
+  "type": "fonts",
+  "bytes": 8896,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/6mJuEAguuIuMog10gGvH5d3cl8.woff2",
+  "local_path": "assets/fonts/6mJuEAguuIuMog10gGvH5d3cl8.woff2",
+  "type": "fonts",
+  "bytes": 4644,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "local_path": "assets/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "type": "images",
+  "bytes": 111456,
+  "content_type": null,
+  "used_on": "both",
+  "context": "raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/867QObYax8ANsfX4TGEVU9YiCM.woff2",
+  "local_path": "assets/fonts/867QObYax8ANsfX4TGEVU9YiCM.woff2",
+  "type": "fonts",
+  "bytes": 7408,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/A0Wcc7NgXMjUuFdquHDrIZpzZw0.woff2",
+  "local_path": "assets/fonts/A0Wcc7NgXMjUuFdquHDrIZpzZw0.woff2",
+  "type": "fonts",
+  "bytes": 4316,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/CfMzU8w2e7tHgF4T4rATMPuWosA.woff2",
+  "local_path": "assets/fonts/CfMzU8w2e7tHgF4T4rATMPuWosA.woff2",
+  "type": "fonts",
+  "bytes": 9500,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/DOfvtmE1UplCq161m6Hj8CSQYg.woff2",
+  "local_path": "assets/fonts/DOfvtmE1UplCq161m6Hj8CSQYg.woff2",
+  "type": "fonts",
+  "bytes": 26696,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/DolVirEGb34pEXEp8t8FQBSK4.woff2",
+  "local_path": "assets/fonts/DolVirEGb34pEXEp8t8FQBSK4.woff2",
+  "type": "fonts",
+  "bytes": 4288,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2",
+  "local_path": "assets/fonts/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2",
+  "type": "fonts",
+  "bytes": 8892,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2",
+  "local_path": "assets/fonts/EOr0mi4hNtlgWNn9if640EZzXCo.woff2",
+  "type": "fonts",
+  "bytes": 7116,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/FNfhX3dt4ChuLJq2PwdlxHO7PU.woff2",
+  "local_path": "assets/fonts/FNfhX3dt4ChuLJq2PwdlxHO7PU.woff2",
+  "type": "fonts",
+  "bytes": 27036,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/GIryZETIX4IFypco5pYZONKhJIo.woff2",
+  "local_path": "assets/fonts/GIryZETIX4IFypco5pYZONKhJIo.woff2",
+  "type": "fonts",
+  "bytes": 4268,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+  "local_path": "assets/fonts/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+  "type": "fonts",
+  "bytes": 27380,
+  "content_type": "font/woff2",
+  "used_on": "both",
+  "context": "font: Inter; network (font)"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/H89BbHkbHDzlxZzxi8uPzTsp90.woff2",
+  "local_path": "assets/fonts/H89BbHkbHDzlxZzxi8uPzTsp90.woff2",
+  "type": "fonts",
+  "bytes": 9564,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/IqXTXCM6kJAiPMm70RAYfMDDgo.mp3",
+  "local_path": "assets/audio/IqXTXCM6kJAiPMm70RAYfMDDgo.mp3",
+  "type": "audio",
+  "bytes": 7739042,
+  "content_type": "audio/mpeg",
+  "used_on": "demo",
+  "context": "audio: Main  > Music > Add your music file; network (media); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2",
+  "local_path": "assets/fonts/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2",
+  "type": "fonts",
+  "bytes": 25348,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/NeGmSOXrPBfEFIy5YZeHq17LEDA.woff2",
+  "local_path": "assets/fonts/NeGmSOXrPBfEFIy5YZeHq17LEDA.woff2",
+  "type": "fonts",
+  "bytes": 7152,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2",
+  "local_path": "assets/fonts/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2",
+  "type": "fonts",
+  "bytes": 6652,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2",
+  "local_path": "assets/fonts/Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2",
+  "type": "fonts",
+  "bytes": 4756,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/P2Bw01CtL0b9wqygO0sSVogWbo.woff2",
+  "local_path": "assets/fonts/P2Bw01CtL0b9wqygO0sSVogWbo.woff2",
+  "type": "fonts",
+  "bytes": 4168,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/Qx95Xyt0Ka3SGhinnbXIGpEIyP4.woff2",
+  "local_path": "assets/fonts/Qx95Xyt0Ka3SGhinnbXIGpEIyP4.woff2",
+  "type": "fonts",
+  "bytes": 7176,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2",
+  "local_path": "assets/fonts/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2",
+  "type": "fonts",
+  "bytes": 27996,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/VgYFWiwsAC5OYxAycRXXvhze58.woff2",
+  "local_path": "assets/fonts/VgYFWiwsAC5OYxAycRXXvhze58.woff2",
+  "type": "fonts",
+  "bytes": 26076,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2",
+  "local_path": "assets/fonts/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2",
+  "type": "fonts",
+  "bytes": 27736,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/X5hj6qzcHUYv7h1390c8Rhm6550.woff2",
+  "local_path": "assets/fonts/X5hj6qzcHUYv7h1390c8Rhm6550.woff2",
+  "type": "fonts",
+  "bytes": 6984,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2",
+  "local_path": "assets/fonts/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2",
+  "type": "fonts",
+  "bytes": 4504,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2",
+  "local_path": "assets/fonts/b6Y37FthZeALduNqHicBT6FutY.woff2",
+  "type": "fonts",
+  "bytes": 4168,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/cRJyLNuTJR5jbyKzGi33wU9cqIQ.woff2",
+  "local_path": "assets/fonts/cRJyLNuTJR5jbyKzGi33wU9cqIQ.woff2",
+  "type": "fonts",
+  "bytes": 26280,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/cdAe8hgZ1cMyLu9g005pAW3xMo.woff2",
+  "local_path": "assets/fonts/cdAe8hgZ1cMyLu9g005pAW3xMo.woff2",
+  "type": "fonts",
+  "bytes": 7228,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/cugnVhSraaRyANCaUtI5FV17wk.woff2",
+  "local_path": "assets/fonts/cugnVhSraaRyANCaUtI5FV17wk.woff2",
+  "type": "fonts",
+  "bytes": 6572,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/efTfQcBJ53kM2pB1hezSZ3RDUFs.woff2",
+  "local_path": "assets/fonts/efTfQcBJ53kM2pB1hezSZ3RDUFs.woff2",
+  "type": "fonts",
+  "bytes": 4172,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/gQhNpS3tN86g8RcVKYUUaKt2oMQ.woff2",
+  "local_path": "assets/fonts/gQhNpS3tN86g8RcVKYUUaKt2oMQ.woff2",
+  "type": "fonts",
+  "bytes": 4528,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/gcnfba68tfm7qAyrWRCf9r34jg.woff2",
+  "local_path": "assets/fonts/gcnfba68tfm7qAyrWRCf9r34jg.woff2",
+  "type": "fonts",
+  "bytes": 29692,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/hyOgCu0Xnghbimh0pE8QTvtt2AU.woff2",
+  "local_path": "assets/fonts/hyOgCu0Xnghbimh0pE8QTvtt2AU.woff2",
+  "type": "fonts",
+  "bytes": 8908,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/ia3uin3hQWqDrVloC1zEtYHWw.woff2",
+  "local_path": "assets/fonts/ia3uin3hQWqDrVloC1zEtYHWw.woff2",
+  "type": "fonts",
+  "bytes": 30368,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/ky8ovPukK4dJ1Pxq74qGhOqCYI.woff2",
+  "local_path": "assets/fonts/ky8ovPukK4dJ1Pxq74qGhOqCYI.woff2",
+  "type": "fonts",
+  "bytes": 7376,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/lEJLP4R0yuCaMCjSXYHtJw72M.woff2",
+  "local_path": "assets/fonts/lEJLP4R0yuCaMCjSXYHtJw72M.woff2",
+  "type": "fonts",
+  "bytes": 6668,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/mkY5Sgyq51ik0AMrSBwhm9DJg.woff2",
+  "local_path": "assets/fonts/mkY5Sgyq51ik0AMrSBwhm9DJg.woff2",
+  "type": "fonts",
+  "bytes": 8716,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/oYaAX5himiTPYuN8vLWnqBbfD2s.woff2",
+  "local_path": "assets/fonts/oYaAX5himiTPYuN8vLWnqBbfD2s.woff2",
+  "type": "fonts",
+  "bytes": 4660,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/otTaNuNpVK4RbdlT7zDDdKvQBA.woff2",
+  "local_path": "assets/fonts/otTaNuNpVK4RbdlT7zDDdKvQBA.woff2",
+  "type": "fonts",
+  "bytes": 26264,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/pKRFNWFoZl77qYCAIp84lN1h944.woff2",
+  "local_path": "assets/fonts/pKRFNWFoZl77qYCAIp84lN1h944.woff2",
+  "type": "fonts",
+  "bytes": 29380,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/rZ5DdENNqIdFTIyQQiP5isO7M.woff2",
+  "local_path": "assets/fonts/rZ5DdENNqIdFTIyQQiP5isO7M.woff2",
+  "type": "fonts",
+  "bytes": 27436,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2",
+  "local_path": "assets/fonts/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2",
+  "type": "fonts",
+  "bytes": 27900,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/tKtBcDnBMevsEEJKdNGhhkLzYo.woff2",
+  "local_path": "assets/fonts/tKtBcDnBMevsEEJKdNGhhkLzYo.woff2",
+  "type": "fonts",
+  "bytes": 4052,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2",
+  "local_path": "assets/fonts/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2",
+  "type": "fonts",
+  "bytes": 6672,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2",
+  "local_path": "assets/fonts/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2",
+  "type": "fonts",
+  "bytes": 7556,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/vvNSqIj42qeQ2bvCRBIWKHscrc.woff2",
+  "local_path": "assets/fonts/vvNSqIj42qeQ2bvCRBIWKHscrc.woff2",
+  "type": "fonts",
+  "bytes": 4828,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2",
+  "local_path": "assets/fonts/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2",
+  "type": "fonts",
+  "bytes": 7360,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/xYYWaj7wCU5zSQH0eXvSaS19wo.woff2",
+  "local_path": "assets/fonts/xYYWaj7wCU5zSQH0eXvSaS19wo.woff2",
+  "type": "fonts",
+  "bytes": 6676,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/yDtI2UI8XcEg1W2je9XPN3Noo.woff2",
+  "local_path": "assets/fonts/yDtI2UI8XcEg1W2je9XPN3Noo.woff2",
+  "type": "fonts",
+  "bytes": 28088,
+  "content_type": null,
+  "used_on": "both",
+  "context": "font: Inter"
+ },
+ {
+  "url": "https://framerusercontent.com/images/0OP0chhTYt5XIODuolhFrRLMEXI.png",
+  "local_path": "assets/images/0OP0chhTYt5XIODuolhFrRLMEXI.png",
+  "type": "images",
+  "bytes": 38901,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: CTA 2 - WhatsApp > WhatsApp link > Variant 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/11KSGbIZoRSg4pjdnUoif6MKHI.svg",
+  "local_path": "assets/images/11KSGbIZoRSg4pjdnUoif6MKHI.svg",
+  "type": "images",
+  "bytes": 215,
+  "content_type": "image/svg+xml",
+  "used_on": "demo",
+  "context": "img: Main  > Section 2 > The wall (alt: Next Arrow); network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png",
+  "local_path": "assets/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png",
+  "type": "images",
+  "bytes": 7568,
+  "content_type": "image/avif",
+  "used_on": "both",
+  "context": "img: Desktop + tablet > Variant 1 > Missing Piece Logo; img: Phone > Variant 1 > Missing Piece Logo; img: Watermark > Variant 1 > Missing Piece Logo; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/4dydUMBRLyD5YW08DNbgDrBidc8.png",
+  "local_path": "assets/images/4dydUMBRLyD5YW08DNbgDrBidc8.png",
+  "type": "images",
+  "bytes": 77586,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/6tTbkXggWgQCAJ4DO2QEdXXmgM.svg",
+  "local_path": "assets/images/6tTbkXggWgQCAJ4DO2QEdXXmgM.svg",
+  "type": "images",
+  "bytes": 214,
+  "content_type": "image/svg+xml",
+  "used_on": "demo",
+  "context": "img: Main  > Section 2 > The wall (alt: Back Arrow); network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/6tUL6N8p40INoMoTwAhxIStFQEM.png",
+  "local_path": "assets/images/6tUL6N8p40INoMoTwAhxIStFQEM.png",
+  "type": "images",
+  "bytes": 646231,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Heading + Lanterns > Lanterns > Lantern; img: Lanterns > Lanter stack > Lantern; img: Lanterns > Lantern stack > Lantern; img: Lanterns > Lanterns > Lantern; img: Structure > Lanterns > Lantern; raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/74reY2Vpn1YIv8KL8jTK3LIUxg.png",
+  "local_path": "assets/images/74reY2Vpn1YIv8KL8jTK3LIUxg.png",
+  "type": "images",
+  "bytes": 243862,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 2 > Structure > Window display; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/8YSEn4D0tRyFHFKfcRIGppPe8A.png",
+  "local_path": "assets/images/8YSEn4D0tRyFHFKfcRIGppPe8A.png",
+  "type": "images",
+  "bytes": 69086,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/9dYO8hkwMMVI342dnInQ8krMc.png",
+  "local_path": "assets/images/9dYO8hkwMMVI342dnInQ8krMc.png",
+  "type": "images",
+  "bytes": 4747,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Information > Desktop > ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1; img: Information > Phone > ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/9qyFowmWCdxRd52a0dKfyImp5M.jpeg",
+  "local_path": "assets/images/9qyFowmWCdxRd52a0dKfyImp5M.jpeg",
+  "type": "images",
+  "bytes": 450726,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 2 > The wall > Wedding shoot (Do not delete); network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/BkwbwIfolLqYWa1u9mm168cHs.png",
+  "local_path": "assets/images/BkwbwIfolLqYWa1u9mm168cHs.png",
+  "type": "images",
+  "bytes": 1972232,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: All elements > Event card > Inside; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/CBRvhSX1IHhCQuqx9c44KxUN0.png",
+  "local_path": "assets/images/CBRvhSX1IHhCQuqx9c44KxUN0.png",
+  "type": "images",
+  "bytes": 43061,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png",
+  "local_path": "assets/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png",
+  "type": "images",
+  "bytes": 454,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Main  > Watermark > Trans; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/Fb8XSevLh9X0FexiidVHO2hlUQs.png",
+  "local_path": "assets/images/Fb8XSevLh9X0FexiidVHO2hlUQs.png",
+  "type": "images",
+  "bytes": 98343,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/Hqp19sry3DdwTtTbTv2gEMe5t20.png",
+  "local_path": "assets/images/Hqp19sry3DdwTtTbTv2gEMe5t20.png",
+  "type": "images",
+  "bytes": 1622834,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: All elements > Event card > Inside; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/ILYwQmiM0BwCQXyWZOmYDs1das.png",
+  "local_path": "assets/images/ILYwQmiM0BwCQXyWZOmYDs1das.png",
+  "type": "images",
+  "bytes": 694770,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Lanterns > Lantern stack > Lantern; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/IyfoMSldPC65lQYlITBQfTn6SwI.png",
+  "local_path": "assets/images/IyfoMSldPC65lQYlITBQfTn6SwI.png",
+  "type": "images",
+  "bytes": 3214488,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Main  > Section 1  > Structure; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/JMNW65TcFnbnqk7tvvcKTE1FFY.png",
+  "local_path": "assets/images/JMNW65TcFnbnqk7tvvcKTE1FFY.png",
+  "type": "images",
+  "bytes": 7374,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Information > Desktop > ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1; img: Information > Phone > ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/K9zXod95Wrluc03jEnUcJtpsOdU.png",
+  "local_path": "assets/images/K9zXod95Wrluc03jEnUcJtpsOdU.png",
+  "type": "images",
+  "bytes": 2238158,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: All elements > Event card > Inside; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/LAq7ikMXO2kR1yUiEj44PKUSMy4.png",
+  "local_path": "assets/images/LAq7ikMXO2kR1yUiEj44PKUSMy4.png",
+  "type": "images",
+  "bytes": 2041721,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: All elements > Event card > Inside; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/Ll3AkjNQPG5FE4fAFFP6La9Wovg.jpeg",
+  "local_path": "assets/images/Ll3AkjNQPG5FE4fAFFP6La9Wovg.jpeg",
+  "type": "images",
+  "bytes": 204379,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 2 > The wall > Wedding shoot (Do not delete); network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/MDjh07cCYp1wRSb0h5rH8i5P19Y.png",
+  "local_path": "assets/images/MDjh07cCYp1wRSb0h5rH8i5P19Y.png",
+  "type": "images",
+  "bytes": 270561,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Section 6 > Testimonial > Variant 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/OGdcK3gtEDeF1FrTmHRq5lEI0mA.png",
+  "local_path": "assets/images/OGdcK3gtEDeF1FrTmHRq5lEI0mA.png",
+  "type": "images",
+  "bytes": 233953,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Section 6 > Testimonial > Variant 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/OxRO3oUWt0EScTi1KodSd5l3HLw.png",
+  "local_path": "assets/images/OxRO3oUWt0EScTi1KodSd5l3HLw.png",
+  "type": "images",
+  "bytes": 88690,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/PpDOAtRRmJAFcwJ6sAgU3ABnM.png",
+  "local_path": "assets/images/PpDOAtRRmJAFcwJ6sAgU3ABnM.png",
+  "type": "images",
+  "bytes": 254,
+  "content_type": "image/png",
+  "used_on": "product-card",
+  "context": "img: Template name > Bottom > Framer logo; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/QNWyxO7ohG1ZMr5UKOTyKFVvzE.png",
+  "local_path": "assets/images/QNWyxO7ohG1ZMr5UKOTyKFVvzE.png",
+  "type": "images",
+  "bytes": 273358,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Main: Card + Buy  > Desktop + tablet > Hand and the phone; img: Main: Card + Buy  > Phone > Hand and the phone; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/QenpdsxekcGblQYXRuoiDLSOABs.png",
+  "local_path": "assets/images/QenpdsxekcGblQYXRuoiDLSOABs.png",
+  "type": "images",
+  "bytes": 6503,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Footer - Phone > MP Logo > Logo; img: Footer > MP Logo > Logo; img: Navigation Bar > MP Logo > Logo; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/RttAsgUe3QcIagbPWF96SYxFYE.png",
+  "local_path": "assets/images/RttAsgUe3QcIagbPWF96SYxFYE.png",
+  "type": "images",
+  "bytes": 124203,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Main  > Section 4 > Footer; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/Sc3RrKld8zd9RW0wpyXcomYA.png",
+  "local_path": "assets/images/Sc3RrKld8zd9RW0wpyXcomYA.png",
+  "type": "images",
+  "bytes": 4788024,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Main  > Section 1  > Structure; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/UWzBar8B6jQAr3CPunXl0A1v6ks.jpeg",
+  "local_path": "assets/images/UWzBar8B6jQAr3CPunXl0A1v6ks.jpeg",
+  "type": "images",
+  "bytes": 259017,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 2 > The wall > Wedding shoot (Do not delete); network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/VPPmj0Wcky7kfa50gTmHcEOdKZ0.png",
+  "local_path": "assets/images/VPPmj0Wcky7kfa50gTmHcEOdKZ0.png",
+  "type": "images",
+  "bytes": 46494,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
+  "local_path": "assets/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
+  "type": "images",
+  "bytes": 385,
+  "content_type": null,
+  "used_on": "both",
+  "context": "raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/W3kVdpEt6KuqhX6Dxab44m2MUI.png",
+  "local_path": "assets/images/W3kVdpEt6KuqhX6Dxab44m2MUI.png",
+  "type": "images",
+  "bytes": 201205,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Section 6 > Testimonial > Variant 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/WBNu88fD4JvKYxXAijXm25zYg.png",
+  "local_path": "assets/images/WBNu88fD4JvKYxXAijXm25zYg.png",
+  "type": "images",
+  "bytes": 226080,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Section 6 > Testimonial > Variant 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/Y8frmGz0CqAJLK8Glu5ZGGVYaw.png",
+  "local_path": "assets/images/Y8frmGz0CqAJLK8Glu5ZGGVYaw.png",
+  "type": "images",
+  "bytes": 1821115,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: All elements > Event card > Inside; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/Zkho1ZBitcL8cRrDurkSmMrxx20.png",
+  "local_path": "assets/images/Zkho1ZBitcL8cRrDurkSmMrxx20.png",
+  "type": "images",
+  "bytes": 470,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Get in touch stack > Social > Instagram; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/ZnidS036a8UqYja8gs8MubQg0E.jpeg",
+  "local_path": "assets/images/ZnidS036a8UqYja8gs8MubQg0E.jpeg",
+  "type": "images",
+  "bytes": 221070,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 2 > The wall > Wedding shoot (Do not delete); network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/a419J1KdzVtZR9Jh5dZ3Lyu6RU.png",
+  "local_path": "assets/images/a419J1KdzVtZR9Jh5dZ3Lyu6RU.png",
+  "type": "images",
+  "bytes": 4759,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Moon > Desktop > ChatGPT Image Aug 20, 2025 at 01_02_57 PM 1; img: Moon > Phone > ChatGPT Image Aug 20, 2025 at 01_02_57 PM 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/bbXAAzsExp5vPy06xJZXgW2bU.png",
+  "local_path": "assets/images/bbXAAzsExp5vPy06xJZXgW2bU.png",
+  "type": "images",
+  "bytes": 321595,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Main  > Section 4 > Window display; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/chDjPL92lmPT9dHpXHtoIJLC78.png",
+  "local_path": "assets/images/chDjPL92lmPT9dHpXHtoIJLC78.png",
+  "type": "images",
+  "bytes": 292822,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 2 > Structure > Window display; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/chyfkzvFYqewsJvNlLYuO8.png",
+  "local_path": "assets/images/chyfkzvFYqewsJvNlLYuO8.png",
+  "type": "images",
+  "bytes": 244951,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Section 6 > Testimonial > Variant 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/crQk5UzfRd9W9n54FdrUY2WUTU.png",
+  "local_path": "assets/images/crQk5UzfRd9W9n54FdrUY2WUTU.png",
+  "type": "images",
+  "bytes": 752,
+  "content_type": null,
+  "used_on": "both",
+  "context": "raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/d2mMdXwYnYdHtJmbHSD77JJutw.png",
+  "local_path": "assets/images/d2mMdXwYnYdHtJmbHSD77JJutw.png",
+  "type": "images",
+  "bytes": 103858,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/eJP5CWHTXk7vpBFwgKNnevhWwso.png",
+  "local_path": "assets/images/eJP5CWHTXk7vpBFwgKNnevhWwso.png",
+  "type": "images",
+  "bytes": 76768,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: CTA 1 - Location > Google Maps link > Desktop; img: CTA 1 - Location > Google Maps link > Phone; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/gYxSKLCJy8Xs1gIdjFV7kTHs.png",
+  "local_path": "assets/images/gYxSKLCJy8Xs1gIdjFV7kTHs.png",
+  "type": "images",
+  "bytes": 5756,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Section 5 > Desktop > Missing Piece Logo - PNG; img: Section 5 > Phone View > Missing Piece Logo - PNG; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/h7sJuMqjPfzWI1l6hGcwGXuMWA.png",
+  "local_path": "assets/images/h7sJuMqjPfzWI1l6hGcwGXuMWA.png",
+  "type": "images",
+  "bytes": 2074416,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: All elements > Event card > Inside; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/hQ7kq7nwm4rhjd0QsyrxKmHaUk.png",
+  "local_path": "assets/images/hQ7kq7nwm4rhjd0QsyrxKmHaUk.png",
+  "type": "images",
+  "bytes": 784370,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Footer - Right Side > Phone - Discount Button > Couple ad; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/hxjL00Qnc9Wnqtr7NLYzzspyw.jpeg",
+  "local_path": "assets/images/hxjL00Qnc9Wnqtr7NLYzzspyw.jpeg",
+  "type": "images",
+  "bytes": 244332,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 2 > The wall > Wedding shoot (Do not delete); network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY.png",
+  "local_path": "assets/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY.png",
+  "type": "images",
+  "bytes": 125277,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Google Maps link > Desktop > ChatGPT Image Aug 20, 2025 at 01_02_57 PM 1; img: Google Maps link > Phone > ChatGPT Image Aug 20, 2025 at 01_02_57 PM 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/iWobU73DxUodk4WEwzkuzjCsk6s.png",
+  "local_path": "assets/images/iWobU73DxUodk4WEwzkuzjCsk6s.png",
+  "type": "images",
+  "bytes": 3419,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: NB Part 4 (Menu) > Mp Logo Single > 5 2; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/igxDnCEjBozB9NGYPnTUlljFk.png",
+  "local_path": "assets/images/igxDnCEjBozB9NGYPnTUlljFk.png",
+  "type": "images",
+  "bytes": 396371,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: All elements > Event card > Cane border; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/j68BDq7YeiaNnAtBVMjMNHJ6go.png",
+  "local_path": "assets/images/j68BDq7YeiaNnAtBVMjMNHJ6go.png",
+  "type": "images",
+  "bytes": 225935,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/jRv3citjjCaUtyE1WmIVbP6aGzw.png",
+  "local_path": "assets/images/jRv3citjjCaUtyE1WmIVbP6aGzw.png",
+  "type": "images",
+  "bytes": 70186,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc.png",
+  "local_path": "assets/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc.png",
+  "type": "images",
+  "bytes": 1047216,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: All elements > Event card > Right gold leaves; img: Event card > Cane border > Left gold leaves; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/mIfP03UzgOnprLEtDTQ5yFV30Ow.png",
+  "local_path": "assets/images/mIfP03UzgOnprLEtDTQ5yFV30Ow.png",
+  "type": "images",
+  "bytes": 226445,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Testimonial > Testimonial card > Variant 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/mTNpaCYEtvbU38EdLAwWSkz3I.png",
+  "local_path": "assets/images/mTNpaCYEtvbU38EdLAwWSkz3I.png",
+  "type": "images",
+  "bytes": 457,
+  "content_type": "image/png",
+  "used_on": "product-card",
+  "context": "img: Get in touch stack > Social > Instagram; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc.png",
+  "local_path": "assets/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc.png",
+  "type": "images",
+  "bytes": 87393,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: WhatsApp link > Variant 1 > WhatsApp Link; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/oDfqDoiDX0dMRwVXeNONWD873Rw.png",
+  "local_path": "assets/images/oDfqDoiDX0dMRwVXeNONWD873Rw.png",
+  "type": "images",
+  "bytes": 174683,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/oF4EOl0T8L2z0USZyrooFg4yvUo.png",
+  "local_path": "assets/images/oF4EOl0T8L2z0USZyrooFg4yvUo.png",
+  "type": "images",
+  "bytes": 331118,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Main  > Section 3; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/qraZ9cooD6FoAzJUgoy7YLY3g.jpeg",
+  "local_path": "assets/images/qraZ9cooD6FoAzJUgoy7YLY3g.jpeg",
+  "type": "images",
+  "bytes": 270765,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 2 > The wall > Wedding shoot (Do not delete); network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/trrcGmnZNE98GqZNMGRxrszIfs.png",
+  "local_path": "assets/images/trrcGmnZNE98GqZNMGRxrszIfs.png",
+  "type": "images",
+  "bytes": 222561,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 2 > The wall > Pattern image; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/uGHncfJq3tUQqa9fsqp6EyVhXc.png",
+  "local_path": "assets/images/uGHncfJq3tUQqa9fsqp6EyVhXc.png",
+  "type": "images",
+  "bytes": 203151,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Structure > Invite > Ganesha ji; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/unZZWhOkyxdkg8F1mKw33yJK5pQ.png",
+  "local_path": "assets/images/unZZWhOkyxdkg8F1mKw33yJK5pQ.png",
+  "type": "images",
+  "bytes": 96485,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Section 3 > Moon > Desktop; img: Section 3 > Moon > Phone; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/uvtfU55yBafBFhT3feL3T68KJs.png",
+  "local_path": "assets/images/uvtfU55yBafBFhT3feL3T68KJs.png",
+  "type": "images",
+  "bytes": 702012,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Footer - Right Side > Variant 1 > Couple ad; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/v9jhccrgysVwRTdG4f3mxuVOOz0.png",
+  "local_path": "assets/images/v9jhccrgysVwRTdG4f3mxuVOOz0.png",
+  "type": "images",
+  "bytes": 5830,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Information > Desktop > ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1; img: Information > Phone > ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/vdVphtFiFBO7J9Cp6KNITM9eY.png",
+  "local_path": "assets/images/vdVphtFiFBO7J9Cp6KNITM9eY.png",
+  "type": "images",
+  "bytes": 121056,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/vmiHxRiVTiLBELBYKuhh4QTUn4.png",
+  "local_path": "assets/images/vmiHxRiVTiLBELBYKuhh4QTUn4.png",
+  "type": "images",
+  "bytes": 210896,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Main  > Section 2 > The wall; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/vqNg8mNroPNlpAOMAK02feK2gc.png",
+  "local_path": "assets/images/vqNg8mNroPNlpAOMAK02feK2gc.png",
+  "type": "images",
+  "bytes": 389,
+  "content_type": null,
+  "used_on": "both",
+  "context": "raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/wYUMC2CMHthH4EodL4wpVx5k7s.png",
+  "local_path": "assets/images/wYUMC2CMHthH4EodL4wpVx5k7s.png",
+  "type": "images",
+  "bytes": 274268,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Main  > Section 4 > Window display; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/wZIvJqhyfz1r9yBcRoELP1gcVOY.png",
+  "local_path": "assets/images/wZIvJqhyfz1r9yBcRoELP1gcVOY.png",
+  "type": "images",
+  "bytes": 5829,
+  "content_type": "image/avif",
+  "used_on": "demo",
+  "context": "img: Information > Desktop > ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1; img: Information > Phone > ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/y07sKvxRMlRLLtlHvxo2fK8dc.png",
+  "local_path": "assets/images/y07sKvxRMlRLLtlHvxo2fK8dc.png",
+  "type": "images",
+  "bytes": 447839,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Main: Card + Buy  > Desktop + tablet > Hand and the phone; img: Main: Card + Buy  > Phone > Hand and the phone; network (image); raw-html reference"
+ },
+ {
+  "url": "https://framerusercontent.com/images/yRVenB9VCKfSkz7j16aCMm3c.png",
+  "local_path": "assets/images/yRVenB9VCKfSkz7j16aCMm3c.png",
+  "type": "images",
+  "bytes": 123961,
+  "content_type": "image/avif",
+  "used_on": "product-card",
+  "context": "img: Desktop > Pointers > IMG_8247 1; img: Phone - new > Pointers > IMG_8247 1; network (image); raw-html reference"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v23/H4c0BXOCl9bbnla_nHIq6oGzilJm9otsA9kQTPBq7S-r0YvxdA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v23_H4c0BXOCl9bbnla_nHIq6oGzilJm9otsA9kQTPBq7S-r0YvxdA.woff2",
+  "type": "fonts",
+  "bytes": 74344,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (rq8ScqC49.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v23/H4c0BXOCl9bbnla_nHIq6oGzilJm9otsA9kQq_dq7S-r0YvxdA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v23_H4c0BXOCl9bbnla_nHIq6oGzilJm9otsA9kQq_dq7S-r0YvxdA.woff2",
+  "type": "fonts",
+  "bytes": 76732,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (rq8ScqC49.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v23/H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFhFTQ7Fg7A2uwYs.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v23_H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFhFTQ7Fg7A2uwYs.woff2",
+  "type": "fonts",
+  "bytes": 109728,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (rq8ScqC49.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v23/H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFvZUQ7Fg7A2uwYs.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v23_H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFvZUQ7Fg7A2uwYs.woff2",
+  "type": "fonts",
+  "bytes": 107752,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (rq8ScqC49.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4c0BXOCl9bbnla_nHIq6oGzilJm9otsA9kQTPBq7S-r0YvxdA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4c0BXOCl9bbnla_nHIq6oGzilJm9otsA9kQTPBq7S-r0YvxdA.woff2",
+  "type": "fonts",
+  "bytes": 74340,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (BlJD2usrt.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4c0BXOCl9bbnla_nHIq6oGzilJm9otsA9kQq_dq7S-r0YvxdA.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4c0BXOCl9bbnla_nHIq6oGzilJm9otsA9kQq_dq7S-r0YvxdA.woff2",
+  "type": "fonts",
+  "bytes": 76620,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (BlJD2usrt.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFhFTQ7Fg7A2uwYs.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFhFTQ7Fg7A2uwYs.woff2",
+  "type": "fonts",
+  "bytes": 109860,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (zGcOoJ4TF.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFvZUQ7Fg7A2uwYs.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorant_v24_H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFvZUQ7Fg7A2uwYs.woff2",
+  "type": "fonts",
+  "bytes": 107812,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (mCeRK9wPT.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYOWWhDlDkWSy.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantinfant_v22_HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYOWWhDlDkWSy.woff2",
+  "type": "fonts",
+  "bytes": 109568,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (UDi18XZOt.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJrdM3I2Y35poFONtLdafkUCHw1y2vQjjTkeMnz.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantupright_v19_VuJrdM3I2Y35poFONtLdafkUCHw1y2vQjjTkeMnz.woff2",
+  "type": "fonts",
+  "bytes": 73764,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (zGcOoJ4TF.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJudM3I2Y35poFONtLdafkUCHw1y1MhpxDpU9X6RPzQ.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__cormorantupright_v19_VuJudM3I2Y35poFONtLdafkUCHw1y1MhpxDpU9X6RPzQ.woff2",
+  "type": "fonts",
+  "bytes": 73868,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (UDi18XZOt.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/gotu/v18/o-0FIpksx3QOlHgLioh6-hU.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__gotu_v18_o-0FIpksx3QOlHgLioh6-hU.woff2",
+  "type": "fonts",
+  "bytes": 186676,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (YR50a2vE3.js)"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE-_A87jxeN7B.woff2",
+  "local_path": "assets/fonts/fonts_gstatic_com__manrope_v20_xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE-_A87jxeN7B.woff2",
+  "type": "fonts",
+  "bytes": 30980,
+  "content_type": "font/woff2",
+  "used_on": "demo",
+  "context": "source-closure download (YbkYfURP1.js)"
+ },
+ {
+  "url": "https://framerusercontent.com/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.png",
+  "local_path": "assets/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.png",
+  "type": "images",
+  "bytes": 33812,
+  "content_type": "image/png",
+  "used_on": "demo",
+  "context": "source-closure download (OsVK1nfP_.js)"
+ },
+ {
+  "url": "https://framerusercontent.com/images/zUjMeX1Vi81LrP1ei9hBLurabM.png",
+  "local_path": "assets/images/zUjMeX1Vi81LrP1ei9hBLurabM.png",
+  "type": "images",
+  "bytes": 722344,
+  "content_type": "image/png",
+  "used_on": "demo",
+  "context": "source-closure (copied from existing local capture)"
+ }
+]

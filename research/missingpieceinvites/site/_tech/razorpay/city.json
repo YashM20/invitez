@@ -1,0 +1,120 @@
+{
+ "url": "https://pages.razorpay.com/city",
+ "title": "City - Wedding Invite Template",
+ "text": "missingpieceinvites.com\n Payment Details\nAmount *\n₹\n3,999.01\nFirst Name *\nLast Name *\nEmail *\nPhone *\nIN +91\nAD +376\nAE +971\nAF +93\nAG +1\nAI +1\nAL +355\nAM +374\nAO +244\nAQ +672\nAR +54\nAS +1\nAT +43\nAU +61\nAW +297\nAX +358\nAZ +994\nBA +387\nBB +1\nBD +880\nBE +32\nBF +226\nBG +359\nBH +973\nBI +257\nBJ +229\nBL +590\nBM +1\nBN +673\nBO +591\nBQ +599\nBQ-BO +599\nBQ-SA +599\nBQ-SE +599\nBR +55\nBS +1\nBT +975\nBV +47\nBW +267\nBY +375\nBZ +501\nCA +1\nCC +61\nCD +243\nCF +236\nCG +242\nCH +41\nCI +225\nCK +682\nCL +56\nCM +237\nCN +86\nCO +57\nCR +506\nCU +53\nCV +238\nCW +599\nCX +61\nCY +357\nCZ +420\nDE +49\nDJ +253\nDK +45\nDM +1\nDO +1\nDZ +213\nEC +593\nEE +372\nEG +20\nEH +212\nER +291\nES +34\nET +251\nFI +358\nFJ +679\nFK +500\nFM +691\nFO +298\nFR +33\nFW +590\nGA +241\nGB +44\nGB-ENG +44\nGB-NIR +44\nGB-SCT +44\nGB-UKM +44\nGB-WLS +44\nGD +1\nGE +995\nGF +594\nGG +44\nGH +233\nGI +350\nGL +299\nGM +220\nGN +224\nGP +590\nGQ +240\nGR +30\nGS +500\nGT +502\nGU +1\nGW +245\nGY +592\nHK +852\nHM +672\nHN +504\nHR +385\nHT +509\nHU +36\nID +62\nIE +353\nIL +972\nIM +44\nIO +246\nIQ +964\nIR +98\nIS +354\nIT +39\nJE +44\nJM +1\nJO +962\nJP +81\nKE +254\nKG +996\nKH +855\nKI +686\nKM +269\nKN +1\nKP +850\nKR +82\nKW +965\nKY +1\nKZ +7\nLA +856\nLB +961\nLC +1\nLI +423\nLK +94\nLR +231\nLS +266\nLT +370\nLU +352\nLV +371\nLY +218\nMA +212\nMC +377\nMD +373\nME +382\nMF +590\nMG +261\nMH +692\nMK +389\nML +223\nMM +95\nMN +976\nMO +853\nMP +1\nMQ +596\nMR +222\nMS +1\nMT +356\nMU +230\nMV +960\nMW +265\nMX +52\nMY +60\nMZ +258\nNA +264\nNC +687\nNE +227\nNF +672\nNG +234\nNI +505\nNL +31\nNO +47\nNP +977\nNR +674\nNU +683\nNZ +64\nOM +968\nPA +507\nPE +51\nPF +689\nPG +675\nPH +63\nPK +92\nPL +48\nPM +508\nPN +64\nPR +1\nPS +970\nPT +351\nPW +680\nPY +595\nQA +974\nRE +262\nRO +40\nRS +381\nRU +7\nRW +250\nSA +966\nSB +677\nSC +248\nSD +249\nSE +46\nSG +65\nSH +290\nSI +386\nSJ +47\nSK +421\nSL +232\nSM +378\nSN +221\nSO +252\nSR +597\nSS +211\nST +239\nSV +503\nSX +1\nSY +963\nSZ +268\nTC +1\nTD +235\nTF +1\nTG +228\nTH +66\nTJ +992\nTK +690\nTL +670\nTM +993\nTN +216\nTO +676\nTR +90\nTT +1\nTV +688\nTW +886\nTZ +255\nUA +380\nUG +256\nUM +1\nUS +1\nUY +598\nUZ +998\nVA +39\nVC +1\nVE +58\nVG +1\nVI +1\nVN +84\nVU +678\nWF +681\nWS +685\nXK +383\nYE +967\nYT +262\nYT-UNF +262\nZA +27\nZM +260\nZW +263\nCity *\nBuy ₹ 3,999.01\nCity - Wedding Invite Template\n\nPerfect for city weddings—easy to edit and share.\n\nContact Us:\n hello@missingpieceinvites.com\n +919599386003\nTerms & Conditions:\nAll templates, designs and digital content on this site are the exclusive property of Blue Beryl Enterprise and are protected by the Copyright Act, 1957, the Information Technology Act, 2000, and international treaties. Any unauthorized copying, resale, modification, distribution, reverse-engineering, or sharing — in India or abroad — will invite legal action including civil damages, criminal prosecution, and injunctions. Claims will be pursued in the courts of Delhi and enforced internationally where applicable.\n\n      \nYou agree to share information entered on this page with missingpieceinvites.com (owner of this page) and Razorpay, adhering to applicable laws.\nMerchant’s business policies \nWant to create page like this for your Business? Visit Razorpay Payment Pages  to get started!\n Report Page",
+ "inputs": [
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "first_name",
+   "id": "",
+   "placeholder": "",
+   "required": true,
+   "value": "",
+   "label": ""
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "last_name",
+   "id": "",
+   "placeholder": "",
+   "required": true,
+   "value": "",
+   "label": ""
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "email",
+   "id": "",
+   "placeholder": "",
+   "required": true,
+   "value": "",
+   "label": ""
+  },
+  {
+   "tag": "SELECT",
+   "type": "select-one",
+   "name": "",
+   "id": "",
+   "placeholder": null,
+   "required": false,
+   "value": "IN",
+   "label": "IN +91\nAD +376\nAE +971\nAF +93\nAG +1\nAI +1\nAL +355\nAM +374\nAO +244\nAQ +672\nAR +54"
+  },
+  {
+   "tag": "INPUT",
+   "type": "tel",
+   "name": "",
+   "id": "",
+   "placeholder": "",
+   "required": true,
+   "value": "",
+   "label": "IN +91\nAD +376\nAE +971\nAF +93\nAG +1\nAI +1\nAL +355\nAM +374\nAO +244\nAQ +672\nAR +54"
+  },
+  {
+   "tag": "INPUT",
+   "type": "hidden",
+   "name": "phone",
+   "id": "",
+   "placeholder": "",
+   "required": false,
+   "value": "",
+   "label": "IN +91\nAD +376\nAE +971\nAF +93\nAG +1\nAI +1\nAL +355\nAM +374\nAO +244\nAQ +672\nAR +54"
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "city",
+   "id": "",
+   "placeholder": "",
+   "required": true,
+   "value": "",
+   "label": ""
+  }
+ ],
+ "buttons": [
+  "Buy ₹ 3,999.01"
+ ],
+ "links": [
+  [
+   "",
+   "https://pages.razorpay.com/city#"
+  ],
+  [
+   "hello@missingpieceinvites.com",
+   "mailto:hello@missingpieceinvites.com?subject=Query%20for%20Payment%20Page%20Id:%20pl_RKazLLl7805pZk"
+  ],
+  [
+   "+919599386003",
+   "tel:+919599386003"
+  ],
+  [
+   "Merchant’s business policies",
+   "https://merchant.razorpay.com/policy/RGty3bjJOQllRJ"
+  ],
+  [
+   "Razorpay Payment Pages",
+   "https://razorpay.com/payment-pages/?utm_source=hostedpage&utm_medium=footer&utm_campaign=paymentpage"
+  ],
+  [
+   "Report Page",
+   "https://razorpay.com/support/payments/report-merchant/?e=cGxfUkthekxMbDc4MDVwWms=&s=aG9zdGVk"
+  ]
+ ],
+ "redirect_chain": [
+  [
+   302,
+   "https://rzp.io/rzp/city"
+  ],
+  [
+   200,
+   "https://pages.razorpay.com/city"
+  ],
+  [
+   200,
+   "https://api.razorpay.com/v1/checkout/public?keyless_header=nocodeapps_10000%3Axg67eQtaY%2FcdsoxjnUC8wRJ%2FPXU9gzFrczMbnev%2FN0e2uIRw77I%2BcsI70NaKXRzJ7TIkghqEp%2FzYp74Fv8eYbJBlzHUvafga4S%2B%2BrsI6Iw%3"
+  ]
+ ]
+}

@@ -1,0 +1,631 @@
+# ayodhya — Framer layer tree
+
+Demo: https://www.missingpieceinvites.com/demos/ayodhya · page source: `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js`
+
+Breakpoints: **Tablet** `(min-width: 810px) and (max-width: 1199.98px)` (`.framer-v-1re4p6l`), **Desktop** `(min-width: 1200px)` (`.framer-v-kzhmkl`), **Phone** `(max-width: 809.98px)` (`.framer-v-1coqv81`)
+
+Page height: mobile 15822px · desktop 11676px
+
+Legend: `M`/`D` = measured box on mobile (390w) / desktop (1440w) as `x,y w×h` in document px; `css` = authored Framer CSS (Desktop base → `Phone:` overrides); trivial unnamed wrappers are collapsed. Full data incl. computed styles: `layer-tree.json`.
+
+## Page
+- **(unnamed)** _frame_ `.framer-kzhmkl` — M 0,0 390×15822 · D 0,0 1440×11676
+  - css: background-color:#9e7eaf; display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:1200px; · Phone: background-color:#9576a5; width:390px
+  - computed(M): overflow:clip; backgroundColor:rgb(149, 118, 165)
+  - **Smooth Scroll** _code-component: Smooth Scroll_ `.framer-6ei5yd-container` — M hidden · D hidden
+    - css: height:auto; position:relative; width:auto
+    - props: Intensity=0
+    - props by breakpoint: {"Phone": {"intensity": 20}}
+  - **Main Container** _frame_ `.framer-1kgf9z` — M 0,0 390×15822 · D 0,0 1440×11676
+    - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:100%
+    - computed(M): overflow:clip
+    - **Watermark** _frame_ `.framer-1p73rcv` — M 0,843 390×1 · D 0,130 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:130px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - **Watermark** _component: Watermark_ `.framer-bt99xj-container` — M 24,1340 343×77 · D 163,539 327×73
+        - css: height:73px; left:calc(22.66666666666669% - 327px / 2); position:absolute; top:calc(44500% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(53500% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:496.5px; zIndex:3; opacity:0.37
+    - **Watermark** _frame_ `.framer-1ee1h2g` — M 0,843 390×1 · D – · hidden on Desktop,Tablet
+      - css: bottom:0px; display:flex; flex-direction:row; gap:10px; height:1px; padding:0px; position:sticky; top:10px; width:100%; z-index:10
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - **Watermark** _component: Watermark_ `.framer-154i3z2-container` — M 24,1503 343×77 · D –
+        - css: height:77px; left:calc(50.00000000000002% - 343px / 2); position:absolute; top:calc(69800% - 77px / 2); width:343px; z-index:3
+        - computed(M): position:absolute; top:659.5px; zIndex:3; opacity:0.37
+      - **Trans** _image_ `.framer-1wd0bbs` — M 0,843 392×850 · D –
+        - css: aspect-ratio:0.4612676056338028 / 1; height:auto; left:0px; position:absolute; right:-2px; top:0px; z-index:9
+        - computed(M): position:absolute; top:0px; zIndex:9
+        - asset: `assets/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png` (393×852, fit fill)
+    - **Watermark** _frame_ `.framer-13yb212` — M 0,843 390×1 · D 0,150 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:150px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - **Watermark** _component: Watermark_ `.framer-94dn2f-container` — M 24,887 343×77 · D 881,720 327×73
+        - css: height:73px; left:calc(72.50000000000001% - 327px / 2); position:absolute; top:calc(60600% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(8200% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:43.5px; zIndex:3; opacity:0.37
+    - **Watermark** _frame_ `.framer-htarma` — M 0,843 390×1 · D 0,150 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:150px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - **Watermark** _component: Watermark_ `.framer-hja0tp-container` — M – · D 316,670 327×73 · hidden on Phone
+        - css: height:73px; left:calc(33.33333333333336% - 327px / 2); position:absolute; top:calc(55600% - 73px / 2); width:327px; z-index:3
+    - **Watermark** _frame_ `.framer-znmv61` — M 0,843 390×1 · D 0,130 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:130px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - **Watermark** _component: Watermark_ `.framer-1jxikz8-container` — M 24,1190 343×77 · D 647,438 327×73
+        - css: height:73px; left:calc(56.25000000000002% - 327px / 2); position:absolute; top:calc(34400% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(38500% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:346.5px; zIndex:3; opacity:0.37
+    - **Watermark** _frame_ `.framer-13497uy` — M 0,843 390×1 · D 0,100 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:100px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - **Watermark** _component: Watermark_ `.framer-ytshw1-container` — M 24,1062 343×77 · D 233,168 327×73
+        - css: height:73px; left:calc(27.500000000000025% - 327px / 2); position:absolute; top:calc(10400% - 73px / 2); width:327px; z-index:3; · Phone: height:77px; left:calc(50.00000000000002% - 343px / 2); top:calc(25700% - 77px / 2); width:343px
+        - computed(M): position:absolute; top:218.5px; zIndex:3; opacity:0.37
+    - **Buy button stack** _frame_ `.framer-hphrkk` — M 0,833 390×1 · D 0,5 1440×1
+      - css: bottom:10px; display:flex; flex-direction:row; gap:10px; height:1px; padding:0px; position:sticky; top:0px; width:100%; z-index:10; · Phone: top:620px
+      - computed(M): position:sticky; top:620px; zIndex:10
+      - fx: in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+      - **Floating button** _component: Floating button_ `.framer-1hqs1ma-container` — M 72,849 246×48 · D 1094,27 246×48
+        - css: height:48px; position:absolute; right:100px; top:22px; width:auto; z-index:3; · Phone: left:50%; right:unset; top:16px
+        - computed(M): position:absolute; top:16px; zIndex:3; opacity:0; transform:matrix(1, 0, 0, 1, -123, 0)
+        - fx: in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+        - props: Link=https://rzp.io/rzp/ayodhyaa; Variant=Variant 1
+        - props by breakpoint: {"Phone": {"oYsZVBOnc": "https://rzp.io/rzp/mountain"}}
+    - **Watermark** _frame_ `.framer-1prg4x9` — M 0,843 390×1 · D 0,100 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:100px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - **Watermark** _component: Watermark_ `.framer-155p2e0-container` — M – · D 869,228 327×73 · hidden on Phone
+        - css: height:73px; left:calc(71.66666666666669% - 327px / 2); position:absolute; top:calc(16400% - 73px / 2); width:327px; z-index:3
+    - **Watermark** _frame_ `.framer-kxxrnv` — M 0,843 390×1 · D 0,150 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:150px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - **Watermark** _component: Watermark_ `.framer-12wxv9x-container` — M – · D 316,360 327×73 · hidden on Phone
+        - css: height:73px; left:calc(33.33333333333336% - 327px / 2); position:absolute; top:calc(24600% - 73px / 2); width:327px; z-index:3
+    - **Watermark** _frame_ `.framer-dt0jnx` — M 0,843 390×1 · D 0,150 1440×1
+      - css: bottom:0px; display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:150px; width:100%; z-index:10; · Phone: gap:10px; top:10px
+      - computed(M): position:sticky; top:10px; zIndex:10
+      - **Watermark** _component: Watermark_ `.framer-1yltmap-container` — M – · D 989,556 327×73 · hidden on Phone
+        - css: height:73px; left:calc(80.00000000000003% - 327px / 2); position:absolute; top:calc(44200% - 73px / 2); width:327px; z-index:3
+    - **Music** _frame_ `.framer-56dvpr` — M 195,620 1×1 · D 720,10 1×1
+      - css: display:flex; flex-direction:row; gap:0px; height:1px; padding:0px; position:sticky; top:10px; width:min-content; z-index:10; · Phone: top:620px
+      - computed(M): position:sticky; top:620px; zIndex:10
+      - **Add your music file** _code-component: Audio_ `.framer-thelnv-container` — M 322,639 39×39 · D 1240,40 1×29
+        - css: height:29px; position:absolute; right:-520px; top:30px; width:1px; · Phone: height:39px; right:-165px; top:19px; width:39px
+        - computed(M): position:absolute; top:19px; transform:matrix(0.999916, 0, 0, 0.999916, 0, 0)
+        - fx: loop: to {scale:1.1} [type=spring duration=1 bounce=0.15 delay=0] repeatType=mirror repeatDelay=0 pauseOffscreen=False
+        - props: Player=rgb(1, 255, 60); borderRadius=8; bottomLeftRadius=8; bottomRightRadius=8; Font={}; gap=15; isMixedBorderRadius=False; Loop=True; padding=14; paddingBottom=14; paddingLeft=14; paddingPerSide=False; paddingRight=14; paddingTop=14; On Leave=True; Playing=True; Progress=0; Progress=rgb(255, 255, 255); Play/Pause=True; Time=False; Track=False; srcFile=https://framerusercontent.com/assets/jvNWZpzIVC6ztmWqc4f1j7AFNC0.mp3; Source=Upload; srcUrl=https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3; topLeftRadius=8; topRightRadius=8; Track=rgb(255, 255, 255); volume=100
+        - props by breakpoint: {"Phone": {"background": "rgb(0, 255, 60)", "borderRadius": 20, "bottomLeftRadius": 20, "bottomRightRadius": 20, "onPlayGlobalPauseOption": "pause", "padding": 10, "paddingBottom": 10, "paddingLeft": 10, "paddingRight": 10, "paddingTop": 10, "srcUrl": "", "topLeftRadius": 20, "topRightRadius": 20}}
+    - **Section 1** _frame_ `.framer-73padj` — M 0,1 390×1429 · D 0,10 1440×900
+      - css: display:flex; flex-direction:column; gap:10px; height:100vh; padding:0px; position:relative; width:100%; · Phone: gap:93px; height:min-content; z-index:1
+      - computed(M): zIndex:1
+      - fx: parallax: speed=70% offset=0 adjustPosition=False
+      - fx on Phone: {"__framer__parallaxTransformEnabled": null}
+      - **(unnamed)** _frame_ `.framer-129wup4` — M 0,371 390×1059 · D 0,-187 1440×1294
+        - css: display:flex; flex-direction:row; gap:10px; height:1294px; left:0px; padding:490px 0px 0px 0px; position:absolute; right:0px; top:calc(50.00000000000002% - 1294px / 2); z-index:1; · Phone: height:min-content; left:unset; padding:0px; position:relative; right:unset; top:unset; width:100%
+        - computed(M): zIndex:1; overflow:clip
+        - **Mandir** _image_ `.framer-1a5xx1u` — M 0,371 390×1059 · D 0,303 1440×804
+          - css: height:100%; position:relative; width:1px; z-index:1; · Phone: height:auto; z-index:10
+          - computed(M): zIndex:10
+          - asset: `assets/images/666jIu8GqJkTAxsEQ3cH5muauI.png` (1740×1179, fit fill)
+          - fx: appear(on load, optimized): {scale:2, y:520} -> {identity} [type=spring duration=3.6 bounce=0 delay=0]
+      - **SKY** _image_ `.framer-2sc94e` — M 0,1 390×1057 · D 0,10 1440×900
+        - css: height:100vh; left:0px; position:absolute; right:0px; top:calc(50.00000000000002% - 100vh / 2); z-index:0; · Phone: height:auto; top:0px
+        - computed(M): position:absolute; top:0px; zIndex:0
+        - asset: `assets/images/029a9GHX2dVCFCMm9hyBUsUfK8Y.png` (1661×959, fit fill)
+      - **Content** _frame_ `.framer-snzu6u` — M 0,1 390×277 · D 0,10 1440×424
+        - css: display:flex; flex-direction:column; gap:36px; height:min-content; padding:0px; position:relative; width:100%; · Phone: gap:0px
+        - **Names** _frame_ `.framer-3bge7t` — M 0,1 390×277 · D 0,10 1440×424
+          - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:122px 0px 122px 0px; position:relative; width:100%; · Phone: padding:110px 0px 0px 0px; z-index:1
+          - computed(M): zIndex:1; mixBlendMode:hard-light
+          - fx: parallax: speed=80% offset=0 adjustPosition=False
+          - fx on Phone: {"__framer__parallaxTransformEnabled": null}
+          - **Couple's names** _component: Couple's names 3_ `.framer-15lov7h-container` — M 0,111 390×167 · D 0,132 1440×180
+            - css: height:auto; position:relative; width:1px
+            - props: Name 2=KANIKA; Name 1=ABHISHEK; Variant=Desktop
+            - props by breakpoint: {"Phone": {"variant": "Phone"}}
+        - **DO NOT EDIT** _code-component: Animated Gradient Background_ `.framer-easnpm-container` — M 0,1 390×613 · D 0,10 1440×601
+          - css: height:601px; left:0px; position:absolute; right:0px; top:0px; z-index:0; · Phone: bottom:-336px; height:unset
+          - computed(M): position:absolute; top:0px; zIndex:0
+          - fx: appear(on load, optimized): {opacity:0.001} -> {identity} [type=spring duration=3 bounce=0.2 delay=1.4]
+          - props: color1=rgb(0, 194, 194); color2=rgb(93, 255, 84); color3=rgba(194, 89, 180, 0.23); Colors=custom; distortion=12; offset=0; preset=Lava; preview=True; proportion=35; radius=0px; rotation=0; scale=1; shape=Checks; shapeSize=10; softness=100; speed=40; swirl=80; Iterations=10
+    - **Section 2** _image_ `.framer-1isa6os` — M 0,1430 390×7199 · D 0,910 1440×4834
+      - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:92px 0px 0px 0px; position:relative; width:100%; z-index:2
+      - computed(M): zIndex:2; overflow:clip
+      - asset: `assets/images/sJqR6OVqniA4os9dxzynmhlLp8.png` (1165×14867, fit fill)
+      - **Content** _frame_ `.framer-1abfn70` — M 0,1522 390×5594 · D 0,1002 1440×3134
+        - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:100%
+        - **Invite** _frame_ `.framer-1rpjfqx` — M 0,1522 390×1053 · D 0,1002 1440×1612
+          - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:84px 0px 100px 0px; position:relative; width:100%; · Phone: padding:0px; z-index:2
+          - computed(M): zIndex:2; overflow:clip
+          - **Mantra 2** _component: Mantra 2_ `.framer-kd8rjl-container` — M 133,1522 124×23 · D 658,1086 124×23
+            - css: height:auto; position:relative; width:124px
+            - props: Mantra=ॐ श्री गणेशाय नम
+          - **Ganesha ji** _image_ `.framer-1dhgkyf` — M 128,1555 134×134 · D 637,1119 166×166
+            - css: aspect-ratio:1 / 1; height:auto; position:relative; width:166px; · Phone: width:134px
+            - asset: `assets/images/tjsmDC8g305SmMs98B3ABqR5QE.png` (279×296, fit fill)
+          - **Groom's family names** _component: Groom's family names_ `.framer-1ybioom-container` — M 0,1699 390×206 · D 0,1295 1440×256
+            - css: height:auto; position:relative; width:100%
+            - props: Grandparents=Smt. Lata Devi & Sm. Kamal Kapoor; Blessing of=With the heavenly blessings of ; Parents=Mrs. Reena & Mr. Rajiv Kapoor; Variant=Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Phone"}}
+          - **Middle text** _frame_ `.framer-1rr25jv` — M 0,1915 390×163 · D 0,1561 1440×116
+            - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:100%; · Phone: height:163px
+            - computed(M): overflow:clip
+            - **INVITE** _text_ `.framer-1fbiu5o` — M 66,1938 258×116 · D 559,1561 323×116
+              - css: height:116px; position:relative; width:auto
+              - text: “INVITE” — font(M): Cormorant Infant 80px/96px w400 ls normal #f3ecba — font(D): Cormorant Infant 100px/70px w400 ls normal #f3ecba
+          - **Join us** _component: Join us_ `.framer-q6j7gc-container` — M -28,2088 446×31 · D 497,1687 446×31
+            - css: height:31px; position:relative; width:446px
+            - props: Join us=You to join us in the wedding celebrations of; Variant=Desktop
+            - props by breakpoint: {"Phone": {"variant": "Phone"}}
+          - **Bride & Groom** _component: Bride & Groom_ `.framer-s3utki-container` — M 0,2129 390×257 · D 0,1728 1440×568
+            - css: height:auto; position:relative; width:100%
+            - props: Name 2=Kanika; Name 1=Abhishek; Variant=Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Phone"}}
+          - **Bride's family names** _component: Bride's family names_ `.framer-18oemec-container` — M 0,2396 390×179 · D 0,2305 1440×209
+            - css: height:auto; position:relative; width:100%
+            - props: Parents=Mrs. Shalini & Mr. Aakash Mittal,; Relation=Daughter of; Variant=Desktop
+            - props by breakpoint: {"Phone": {"variant": "Phone"}}
+        - **Events** _frame_ `.framer-1kde5jj` — M 0,2575 390×4241 · D 0,2614 1440×1460
+          - css: display:flex; flex-direction:row; gap:130px 10px; height:min-content; padding:0px; position:relative; width:100%; · Phone: gap:260px 0px; padding:90px 0px 0px 0px
+          - **Card 1** _component: Event Card_ `.framer-u3skmi-container` — M -109,2665 608×491 · D 235,2614 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:491px; width:608px; z-index:2
+            - computed(M): zIndex:2
+            - props: Date=Thursday, January 25th ; Time=6pm Onwards; Venue=JW Mariott, Mussoorie; Event=Mehendi; Cover=assets/images/zUjMeX1Vi81LrP1ei9hBLurabM.png; Variant=Event Card - Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 2** _component: Event Card_ `.framer-1eb643v-container` — M -93,3416 577×472 · D 725,2614 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Date=Thursday, January 25th ; Time=6pm Onwards; Venue=JW Mariott, Mussoorie; Event=Haldi; Cover=assets/images/OAlIzV1uu4EeCKNBuX4cLuLn8Y.png; Variant=Event Card - Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 3** _component: Event Card_ `.framer-ajg8wz-container` — M -93,4148 577×472 · D 235,3144 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Date=Thursday, January 25th ; Time=6pm Onwards; Venue=JW Mariott, Mussoorie; Event=Cocktail; Cover=assets/images/jxOPDatjtvJcg2C0syqwr1WsHs.png; Variant=Event Card - Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 4** _component: Event Card_ `.framer-eqoms6-container` — M -93,4880 577×472 · D 725,3144 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Date=Thursday, January 25th ; Time=6pm Onwards; Venue=JW Mariott, Mussoorie; Event=Pre-Wedding; Cover=assets/images/5Y33OmbtexJusMZ1fuDscjVQE.png; Variant=Event Card - Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 5** _component: Event Card_ `.framer-1kleti1-container` — M -93,5612 577×472 · D 235,3674 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Date=Thursday, January 25th ; Time=6pm Onwards; Venue=JW Mariott, Mussoorie; Event=Shaadi; Cover=assets/images/CQsVmcAHAC441rJAPrhg4DpJavM.png; Variant=Event Card - Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+          - **Card 6** _component: Event Card_ `.framer-6ennrt-container` — M -93,6344 577×472 · D 725,3674 480×400
+            - css: height:400px; position:relative; width:480px; · Phone: height:auto; width:577px; z-index:2
+            - computed(M): zIndex:2
+            - props: Date=Thursday, January 25th ; Time=6pm Onwards; Venue=JW Mariott, Mussoorie; Event=Reception; Cover=assets/images/MxqBet0Uv03GGWcbtvsTlDhkVA.png; Variant=Event Card - Desktop
+            - props by breakpoint: {"Tablet": {"variant": "Tablet"}, "Phone": {"variant": "Event Card - Phone"}}
+        - **Spacer** _frame_ `.framer-1jzr18e` — M 0,6816 390×300 · D 0,4074 1440×62
+          - css: display:flex; flex-direction:column; gap:10px; height:62px; padding:0px; position:relative; width:100%; z-index:2; · Phone: height:239px; padding:0px 0px 300px 0px; z-index:3
+          - computed(M): zIndex:3
+          - fx on Phone: scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}
+      - **Paper and envelope** _frame_ `.framer-ihg9pi` — M 0,7126 390×1503 · D 525,4146 390×1598
+        - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:26px 0px 30px 0px; position:relative; width:390px; z-index:9
+        - computed(M): zIndex:9
+        - **(unnamed)** _frame_ `.framer-1joa6vh` — M 0,7152 390×897 · D 525,4172 390×897
+          - css: display:flex; flex-direction:row; gap:10px; height:897px; padding:0px; position:sticky; width:390px; z-index:8
+          - computed(M): position:sticky; zIndex:8
+          - **Paper CTA** _frame_ `.framer-1dhtsls` — M 0,7212 390×777 · D 525,4358 390×526
+            - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px 0px 98px 0px; position:sticky; top:0px; width:min-content; z-index:2; · Phone: padding:0px 0px 129px 0px
+            - computed(M): position:sticky; top:0px; zIndex:2
+            - fx: scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}
+            - **(unnamed)** _frame_ `.framer-1uizx46` — M 0,7212 390×648 · D 525,4358 390×428
+              - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:sticky; top:0px; width:390px
+              - computed(M): position:sticky; top:0px
+              - **CTA - Map location** _component: CTA - 1_ `.framer-4howh9-container` — M 0,7212 390×648 · D 525,4358 390×428
+                - css: height:auto; position:relative; width:100%
+                - props: Location=missingpieceinvites.com; Variant=Desktop
+                - props by breakpoint: {"Phone": {"variant": "Phone"}}
+        - **Envelope** _frame_ `.framer-1giayzl` — M -5,8049 400×550 · D 486,5069 469×645
+          - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:min-content
+          - **Upper** _image_ `.framer-lsrbpl` — M -7,8058 402×532 · D 486,5082 468×619
+            - css: height:619px; left:calc(49.89339019189767% - 468px / 2); position:absolute; top:13px; width:468px; z-index:9; · Phone: height:532px; left:calc(49.75000000000002% - 402px / 2); top:9px; width:402px
+            - computed(M): position:absolute; top:9px; zIndex:9
+            - asset: `assets/images/XwSCDVqVhhtF52j1Mhe9pVs31M.png` (938×1290, fit fill)
+          - **Inner** _image_ `.framer-1mgdjzo` — M -5,8049 400×550 · D 486,5069 469×645
+            - css: aspect-ratio:0.7271317829457364 / 1; height:auto; position:relative; width:469px; z-index:2; · Phone: width:400px; z-index:1
+            - computed(M): zIndex:1
+            - asset: `assets/images/mMubCJzGVyMYNAhiO2JLkyiGgw.png` (938×1290, fit fill)
+    - **Section 3** _frame_ `.framer-1d4iyl4` — M 0,8629 390×2812 · D 0,5744 1440×3111
+      - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:100%; · Phone: height:2812px; z-index:0
+      - computed(M): zIndex:0; overflow:clip
+      - **Structure** _frame_ `.framer-156lmra` — M 0,8629 390×947 · D 0,5744 1440×1238
+        - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:relative; width:100%; z-index:2
+        - computed(M): zIndex:2; overflow:clip
+        - **Window display** _image_ `.framer-1wg280t` — M 0,8629 390×947 · D 0,5744 1440×1238
+          - css: display:flex; flex-direction:column; gap:10px; height:auto; padding:0px; position:relative; width:100%; z-index:2; · Phone: height:947px
+          - computed(M): zIndex:2
+          - asset: `assets/images/Up2dmqG7VgOf4btMkhyEeOTbR44.png` (1349×1160, fit fill)
+          - **Meet the bride & groom** _frame_ `.framer-1r5c7hb` — M 0,8629 390×246 · D 0,5744 1440×415
+            - css: display:flex; flex-direction:column; gap:38px; height:min-content; padding:260px 0px 0px 0px; position:relative; width:100%; z-index:10; · Phone: gap:48px; padding:97px 0px 0px 0px
+            - computed(M): zIndex:10
+            - **(unnamed)** _frame_ `.framer-3ftjw1` — M 0,8726 390×8 · D 0,6004 1440×12
+              - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px; position:relative; width:100%
+              - **MEET THE** _text_ `.framer-161nxr5` — M 147,8726 97×8 · D 647,6004 145×12
+                - css: height:auto; position:relative; width:auto
+                - text: “ MEET THE” — font(M): Cormorant Upright 20px/8.02px w400 ls normal #8a0045 — font(D): Cormorant Upright 30px/12.03px w400 ls normal #8a0045
+            - **(unnamed)** _frame_ `.framer-1x1c669` — M 0,8782 390×93 · D 0,6054 1440×105
+              - css: display:flex; flex-direction:column; gap:0px; height:min-content; padding:0px; position:relative; width:100%
+              - **Bride** _text_ `.framer-jwhlrd` — M 114,8782 162×24 · D 619,6054 202×30
+                - css: height:auto; position:relative; width:auto
+                - text: “Bride” — font(M): Cormorant Upright 80px/24.08px w400 ls normal #eb3db9 — font(D): Cormorant Upright 100px/30.1px w400 ls normal #eb3db9
+              - **&** _text_ `.framer-i8hpeh` — M 139,8806 113×45 · D 664,6084 113×45
+                - css: height:auto; position:relative; width:auto
+                - text: “&” — font(M): Cormorant Upright 150px/45.15px w400 ls normal #ffffff
+              - **Groom** _text_ `.framer-9jhsah` — M 90,8851 209×24 · D 589,6129 261×30
+                - css: height:auto; position:relative; width:auto
+                - text: “Groom” — font(M): Cormorant Upright 80px/24.08px w400 ls normal #f18bbd — font(D): Cormorant Upright 100px/30.1px w400 ls normal #f18bbd
+      - **The wall** _image_ `.framer-10jwz3j` — M 0,9576 390×1865 · D 0,6982 1440×1873
+        - css: display:flex; flex-direction:column; gap:0px; height:1873px; padding:0px 0px 200px 0px; position:relative; width:100%; z-index:0; · Phone: height:1865px
+        - computed(M): zIndex:0; overflow:clip
+        - asset: `assets/images/uZiaiEL4J3lPM2aXG9YlWEMZKY.png` (1349×2022, fit fill)
+        - **Pattern image** _image_ `.framer-db69ga` — M 0,9576 390×1865 · D 0,6982 1440×1873
+          - css: display:flex; flex-direction:column; gap:67px; height:100%; left:calc(50.00000000000002% - 100% / 2); padding:170px 300px 170px 300px; position:absolute; top:0px; width:100%; z-index:0; · Phone: padding:170px 40px 170px 40px
+          - computed(M): position:absolute; top:0px; zIndex:0; opacity:0.52
+          - asset: `assets/images/trrcGmnZNE98GqZNMGRxrszIfs.png` (1349×2024, fit fill)
+        - **Message** _frame_ `.framer-1xdb8sc` — M 0,9576 390×614 · D 0,6982 1440×612
+          - css: display:flex; flex-direction:column; gap:67px; height:min-content; padding:128px 300px 95px 300px; position:relative; width:100%; z-index:2; · Phone: padding:86px 40px 73px 40px
+          - computed(M): zIndex:2
+          - **Content** _frame_ `.framer-1qfxvkq` — M 40,9662 310×455 · D 300,7110 840×389
+            - css: display:flex; flex-direction:column; gap:52px; height:min-content; padding:0px; position:relative; width:100%; z-index:1
+            - computed(M): zIndex:1; mixBlendMode:multiply
+            - **Title** _text_ `.framer-1qrn6w9` — M 40,9662 310×106 · D 300,7110 840×40
+              - css: height:auto; position:relative; width:100%
+              - text: “A message from the couple” — font(M): Cormorant Upright 53px/53.053px w400 ls normal #ffffff — font(D): Cormorant Upright 40px/40.04px w400 ls normal #ffffff
+            - **Message** _component: Message_ `.framer-qlbhm7-container` — M 40,9820 310×297 · D 300,7202 840×297
+              - css: height:297px; position:relative; width:100%
+              - props: Message=We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness.We are looking forward to see you at the wedding.; Variant=Desktop + tablet
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+        - **Slideshow** _code-component: Slideshow_ `.framer-ysiviy-container` — M 0,10190 390×528 · D 0,7594 1440×588
+          - css: height:588px; position:relative; width:100%; z-index:4; · Phone: height:528px
+          - computed(M): zIndex:4
+          - props: Align=center; Arrows={"arrowFill": "rgba(0, 0, 0, 0.2)", "arrowGap": 10, "arrowPadding": 20, "arrowPaddingBottom": 0, "arrowPaddingLeft": 0, "arrowPaddingRight":…; Auto Play=True; Radius=0; Direction=left; Draggable=True; Effects={"effectsHover": true, "effectsOpacity": 1, "effectsPerspective": 1200, "effectsRotate": 0, "effectsScale": 1, "playOffscreen": false}; Clipping={"fadeAlpha": 0, "fadeContent": false, "fadeInset": 0, "fadeWidth": 25, "overflow": false}; Gap=10; Interval=3; Items=3; Padding=47; paddingBottom=47; paddingLeft=47; paddingPerSide=False; paddingRight=47; paddingTop=47; Dots={"dotsActiveOpacity": 1, "dotsBackground": "rgba(0, 0, 0, 0.2)", "dotsBlur": 0, "dotsFill": "rgb(255, 255, 255)", "dotsGap": 10, "dotsInset"…; Content=[{"$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:734.5,intrinsicWidth:589.5,pixelHeight:1469,pixelWidth:1179,sizes…; Curre
+          - props by breakpoint: {"Tablet": {"arrowOptions": {"arrowFill": "rgba(0, 0, 0, 0.2)", "arrowGap": 10, "arrowPadding": 20, "arrowPaddingBottom": 0, "arrowPaddingLeft": 0, "arrowPaddingRight": 0, "arrowPaddingTop": 0, "arrowPosition": "auto", "arrowRadius": 40, "arrowShouldFadeIn": false, "arrowShouldSpace": true, "arrowSi
+        - **CTA 2 - WhatsApp** _frame_ `.framer-bd4afs` — M 0,10718 390×651 · D 0,8182 1440×606
+          - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:50px 0px 0px 0px; position:relative; width:100%; z-index:3; · Phone: padding:95px 0px 0px 0px; z-index:1
+          - computed(M): zIndex:1; overflow:clip
+          - **WhatsApp link** _component: WhatsApp link_ `.framer-8ysdhn-container` — M -83,10813 556×556 · D 442,8232 556×556
+            - css: height:556px; position:relative; width:556px
+            - props: WhatsApp=https://wa.me/91XXXXXXXXXX
+    - **Section 4** _image_ `.framer-1e0t2r1` — M 0,11441 390×3096 · D 0,8855 1440×1964
+      - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px 0px 150px 0px; position:relative; width:100%; z-index:3
+      - computed(M): zIndex:3
+      - asset: `assets/images/n1TeM36NsKhaZDeeSh0GRzTTlPU.png` (1350×3716, fit fill)
+      - **Breaker** _frame_ `.framer-9yf4dk` — M 0,11441 390×9 · D 0,8855 1440×200
+        - css: display:flex; flex-direction:column; gap:10px; height:72px; padding:160px 0px 40px 0px; position:relative; width:100%; z-index:4; · Phone: height:9px; padding:0px; z-index:3
+        - computed(M): zIndex:3
+      - **Things to know section** _frame_ `.framer-1j376sq` — M 0,11460 390×2113 · D 0,9065 1440×822
+        - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:relative; width:100%; z-index:2; · Phone: padding:0px 0px 340px 0px
+        - computed(M): zIndex:2
+        - **Combined** _frame_ `.framer-1eapup` — M 0,11460 390×1773 · D 0,9065 1440×822
+          - css: display:flex; flex-direction:column; gap:97px; height:min-content; padding:64px 0px 0px 0px; position:relative; width:100%; z-index:2; · Phone: height:1773px; padding:160px 30px 0px 30px
+          - computed(M): zIndex:2
+          - **Heading** _frame_ `.framer-cg74zq` — M 30,11620 330×249 · D 0,9129 1440×273
+            - css: display:flex; flex-direction:column; gap:57px; height:min-content; padding:0px 300px 0px 300px; position:relative; width:100%; · Phone: padding:0px 30px 0px 30px
+            - **Things to know** _text_ `.framer-ihseam` — M 60,11620 270×120 · D 481,9129 479×168
+              - css: height:auto; position:relative; width:479px; · Phone: width:100%
+              - text: “Things to know” — font(M): Aboreto 50px/60px w400 ls normal #ffffff — font(D): Aboreto 70px/84px w400 ls normal #ffffff
+            - **We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding.** _text_ `.framer-1u7su84` — M 60,11797 270×72 · D 300,9354 840×48
+              - css: height:auto; position:relative; width:100%
+              - text: “To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.” — font(M): Yaldevi 15px/18px w400 ls normal #ffffff — font(D): Yaldevi 20px/24px w400 ls normal #ffffff
+          - **Information** _frame_ `.framer-15oqa2e` — M 30,11966 330×1660 · D 0,9499 1440×388
+            - css: display:flex; flex-direction:row; gap:10px; height:min-content; padding:0px 0px 200px 0px; position:relative; width:100%; · Phone: flex-direction:column; gap:236px; padding:80px 0px 261px 0px; z-index:2
+            - computed(M): zIndex:2
+            - **Hashtag** _component: Thing to know - Info_ `.framer-1306d9j-container` — M 79,12046 233×141 · D 239,9523 233×141
+              - css: height:141px; position:relative; width:233px
+              - props: Info=While posting photos on social media please use the hashtag - #abkan; Title=Hashtag; Icon=assets/images/qQsLMWCbeOJm50MQ7EuHoJbNBIE.png; Variant=Desktop
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+            - **Weather** _component: Thing to know - Info_ `.framer-oje6ul-container` — M 79,12423 233×141 · D 482,9523 233×141
+              - css: height:141px; position:relative; width:233px
+              - props: Info=It will be mostly sunny with temperature reaching up to 28 degrees at the venue; Title=Weather; Icon=assets/images/eh0MXMgJNdCezSv38vDmJz4Z8.png; Variant=Desktop
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+            - **Staff** _component: Thing to know - Info_ `.framer-147ki0t-container` — M 79,12800 233×141 · D 725,9523 233×141
+              - css: height:141px; position:relative; width:233px
+              - props: Info=We recommend the nearby hotel called Bhola Bhawan near the venue for the staff members; Title=Staff; Icon=assets/images/H1XLZBrqJXvldiwuiLJhdAgmoA.png; Variant=Desktop
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+            - **Parking** _component: Thing to know - Info_ `.framer-1mrvwz1-container` — M 79,13177 233×188 · D 968,9499 233×188
+              - css: height:188px; position:relative; width:233px
+              - props: Info=Valet parking for all our guests will be available at the venue; Title=Parking; Icon=assets/images/GlxAM5HHeTA4mv2kx1b6sMBouc.png; Variant=Desktop
+              - props by breakpoint: {"Phone": {"variant": "Phone"}}
+      - **Stack** _frame_ `.framer-dsks2b` — M 0,13583 390×804 · D 0,9897 1440×772
+        - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:relative; width:100%; z-index:1; · Phone: position:sticky; top:10px
+        - computed(M): position:sticky; top:10px; zIndex:1
+        - **CTA - Instagram** _component: CTA - 3_ `.framer-qy9n8v-container` — M 0,13583 390×695 · D 0,9897 1440×663
+          - css: height:auto; position:relative; width:100%; z-index:1; · Phone: height:695px
+          - computed(M): zIndex:1
+          - props: Variant=Desktop
+          - props by breakpoint: {"Phone": {"variant": "Phone"}}
+        - **Button** _component: Button_ `.framer-5gzxhi-container` — M 0,14288 390×99 · D 0,10570 1440×99
+          - css: height:auto; position:relative; width:100%; z-index:1; · Phone: position:sticky; top:10px
+          - computed(M): position:sticky; top:10px; zIndex:1
+          - props: Link=https://missingpieceinvites.com; Variant=Section 3
+    - **Footer** _frame_ `.framer-qevy0i` — M 0,14537 390×1275 · D 0,10819 1440×857
+      - css: display:flex; flex-direction:column; gap:10px; height:min-content; padding:0px; position:relative; width:100%; z-index:3; · Phone: z-index:4
+      - computed(M): zIndex:4
+      - **Content** _frame_ `.framer-1snw9pk` — M 0,14537 390×1275 · D 0,10819 1440×857
+        - css: display:flex; flex-direction:column; gap:36px; height:857px; padding:0px; position:relative; width:100%; · Phone: gap:0px; height:1275px
+        - **(unnamed)** _frame_ `.framer-1xmue5l` — M 0,14537 390×401 · D 0,10819 1440×291
+          - css: display:flex; flex-direction:column; gap:39px; height:min-content; padding:77px 0px 77px 0px; position:relative; width:100%; z-index:1; · Phone: padding:84px 0px 84px 0px; z-index:10
+          - computed(M): zIndex:10
+          - **Heading and countdown** _frame_ `.framer-netbk5` — M 0,14621 390×233 · D 0,10896 1440×137
+            - css: display:flex; flex-direction:column; gap:3px; height:min-content; padding:0px; position:relative; width:100%; · Phone: gap:28px
+            - **Title** _text_ `.framer-drseup` — M 0,14621 390×106 · D 0,10896 1440×60
+              - css: height:auto; position:relative; width:100%
+              - text: “The countdown begins” — font(M): Cormorant Upright 53px/53.053px w400 ls normal #ffffff — font(D): Cormorant Upright 60px/60.06px w400 ls normal #ffffff
+            - **Countdown** _code-component: Countdown_ `.framer-fmmelr-container` — M 72,14755 246×54 · D 597,10959 246×54
+              - css: height:auto; position:relative; width:auto
+              - props: color=rgb(255, 255, 255); Date=2026-03-10T00:00:00.000Z; Style={"dayLabel": "D", "digitCount": false, "hourLabel": "H", "labelSpace": true, "labelType": false, "minuteLabel": "M", "numberSpace": false, "…; font={"fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif", "fontSize": "54px", "fontStyle": "normal", "fontWeight": 5…; Label=rgb(255, 255, 255); UTC=0
+            - **(unnamed)** _frame_ `.framer-1lxtl42` — M 0,14837 390×17 · D 0,11016 1440×17
+              - css: display:flex; flex-direction:row; gap:44px; height:min-content; padding:0px; position:relative; width:100%
+              - computed(M): overflow:clip
+        - **SKY** _image_ `.framer-1x1ysyi` — M -32,14480 456×1099 · D 0,10794 1440×987
+          - css: height:109.70149253731343vh; left:0px; position:absolute; right:0px; top:-25px; z-index:0; · Phone: height:1099px; left:-32px; right:-34px; top:-57px
+          - computed(M): position:absolute; top:-57px; zIndex:0
+          - asset: `assets/images/gMTHcVijsFNGaCi4D30lqpfszs.png` (1006×744, fit fill)
+        - **DO NOT EDIT** _code-component: Animated Gradient Background_ `.framer-1fw1gcj-container` — M 0,14481 390×1051 · D 0,10794 1440×564
+          - css: height:564px; left:0px; position:absolute; right:0px; top:-25px; z-index:0; · Phone: height:1051px; top:-56px
+          - computed(M): position:absolute; top:-56px; zIndex:0
+          - fx: appear(on load, optimized): {opacity:0.001} -> {identity} [type=spring duration=3 bounce=0.2 delay=1.4]
+          - props: color1=rgb(0, 194, 194); color2=rgb(93, 255, 84); color3=rgba(194, 89, 180, 0.23); Colors=custom; distortion=12; offset=0; preset=Lava; preview=True; proportion=35; radius=0px; rotation=0; scale=1; shape=Checks; shapeSize=10; softness=100; speed=40; swirl=80; Iterations=10
+        - **Painting** _image_ `.framer-dhp0bf` — M 0,14938 390×874 · D 0,10794 1440×987
+          - css: height:109.70149253731343vh; left:0px; position:absolute; right:0px; top:-25px; z-index:0; · Phone: height:1px; left:unset; position:relative; right:unset; top:unset; width:100%
+          - computed(M): zIndex:0
+          - asset: `assets/images/ETMXcrWF2ZKOfWgem8WdNS7O4o.png` (1185×875, fit fill)
+
+## Components used (internal layer trees)
+
+### Groom's family names — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/5M7lBWa31dsMLOPAQJ0G/F4mYBZ0WabDuLyHZWqc3/Xr_Hx494q.js`
+- variants: Desktop (`U543eEOLW`), Tablet (`tJrmyz9FV`), Phone (`txFgeW4EE`)
+- editable props: Blessing of: String = “With the heavenly blessings of ”; Grandparents: String = “Smt. Lata Devi & Sm. Kamal Kapoor”; Parents: String = “Mrs. Reena & Mr. Rajiv Kapoor”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-175wcop` — M 0,1699 390×206 · D 0,1295 1440×256
+    - computed(M): overflow:clip
+    - **With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri** _text_ `.framer-3xglzy` — M 40,1737 310×20 · D 0,1333 1440×30
+      - text: “With the heavenly blessings of  / With the heavenly blessings of ” — font(M): Cormorant Upright 20px/20px w400 ls -0.6px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -0.9px #f3ecba
+    - **With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri** _text_ `.framer-19djrwi` — M 40,1767 310×20 · D 0,1373 1440×30
+      - text: “Smt. Sita Devi & Sm. Kamal Mittal / Smt. Sita Devi & Sm. Kamal Mittal” — font(M): Cormorant Upright 20px/20px w400 ls -0.6px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -0.9px #f3ecba
+    - **and** _text_ `.framer-1k1fru6` — M 179,1797 32×30 · D 696,1413 48×45
+      - text: “—— / ——” — font(M): Cormorant Upright 20px/30px w400 ls -0.6px #f3ecba — font(D): Cormorant Upright 30px/45px w400 ls -0.9px #f3ecba
+    - **Mrs. Lata & Mr. Kishore Kapoor** _text_ `.framer-ximwwv` — M 83,1837 225×30 · D 551,1468 337×45
+      - text: “Mrs. Lata & Mr. Kishore Kapoor / Mrs. Lata & Mr. Kishore Kapoor” — font(M): Cormorant Upright 20px/30px w400 ls -0.6px #f3ecba — font(D): Cormorant Upright 30px/45px w400 ls -0.9px #f3ecba
+
+### withoutFramerUI — code · `../../framer-source/src/Combined/framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js`
+- `withoutFramerUI` code override (HOC): injects a <style> hiding `#__framer-badge-container` and the Framer editor bar. Not needed in a rebuild.
+
+### Bride's family names — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/BN48kMn1XWPb30CS9IWC/ypi6yubeah0E0FG2zYfh/ATw0jP31y.js`
+- variants: Desktop (`wkFtyVQ7o`), Tablet (`xegNn3FSd`), Phone (`L0bJxYHja`)
+- editable props: Relation: String = “Daughter of”; Parents: String = “Mrs. Reena & Mr. Kamal Mittal,”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-yerj29` — M 0,2396 390×179 · D 0,2305 1440×209
+    - computed(M): overflow:clip
+    - **(unnamed)** _frame_ `.framer-f11cs3` — M 0,2428 390×49 · D 0,2337 1440×69
+      - **You to join us in the wedding celebrations of** _text_ `.framer-fsyar` — M 0,2428 390×20 · D 0,2337 1440×30
+        - text: “Daughter of / Daughter of” — font(M): Cormorant Upright 20px/20px w400 ls -1px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -1.5px #f3ecba
+      - **You to join us in the wedding celebrations of** _text_ `.framer-10pnu1m` — M 0,2457 390×20 · D 0,2376 1440×30
+        - text: “Mrs. Reena & Mr. Kamal Mittal, / Mrs. Reena & Mr. Kamal Mittal,” — font(M): Cormorant Upright 20px/20px w400 ls -1px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -1.5px #f3ecba
+    - **You to join us in the wedding celebrations of** _text_ `.framer-12rhqe6` — M 0,2523 390×20 · D 0,2452 1440×30
+      - text: “On the following events / On the following events” — font(M): Cormorant Upright 20px/20px w400 ls -1px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -1.5px #f3ecba
+
+### Couple's names 3 — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/dtrP5QgHcTlZgUsLOalJ/eRhJSY8luzXNX56Zq8mJ/I34x2gSub.js`
+- variants: Desktop (`xXq9MBcr1`), Tablet (`R6asHZkLV`), Phone (`CQmKGPsK9`)
+- editable props: Name 1: String = “ABHISHEK”; Name 2: String = “KANIKA”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-3lhjik` — M 0,111 390×167 · D 0,132 1440×180
+    - computed(M): mixBlendMode:hard-light
+    - fx: parallax: speed=70% offset=0 adjustPosition=False
+    - **(unnamed)** _frame_ `.framer-s9ty28` — M 54,111 282×60 · D 532,132 377×60
+      - fx: appear(on load, optimized): {rotate:12, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “ABHISHEK”
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “ABHISHEK”
+    - **(unnamed)** _frame_ `.framer-6owqow` — M 141,181 108×27 · D 629,192 182×60
+      - fx: appear(on load, optimized): {rotate:15, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “WEDS”
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “WEDS”
+    - **(unnamed)** _frame_ `.framer-yowxns` — M 84,218 222×60 · D 572,252 296×60
+      - fx: appear(on load, optimized): {rotate:-10, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “KANIKA”
+      - **(unnamed)** _text-fragment_ `` — M – · D –
+        - text: “KANIKA”
+
+### Mantra 2 — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/HeV83KyWePEoDT7geuDk/zXzyWKbMQCttkeprtn6t/YR50a2vE3.js`
+- editable props: Mantra: String = “ॐ श्री गणेशाय नम”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Variant 1** _frame_ `.framer-1xvuffd` — M 133,1522 124×23 · D 658,1086 124×23
+    - computed(M): overflow:clip
+    - **ॐ श्री गणेशाय नम** _text_ `.framer-q8es40` — M 133,1522 124×23 · D 658,1086 124×23
+      - text: “ॐ श्री गणेशाय नम” — font(M): Gotu 15px/22.5px w400 ls normal #f3ecba
+
+### Bride & Groom — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/i22s5ayFQn0qk5Nxrt77/RzJ3eLaHzQHDnGQZdDBA/zy6YBh8Kk.js`
+- variants: Desktop (`Y6unreR3_`), Tablet (`p1zFxwbGv`), Phone (`uByGehVIJ`)
+- editable props: Name 1: String = “Abhishek”; Name 2: String = “Kanika”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1p3qhwc` — M 0,2129 390×257 · D 0,1728 1440×568
+    - **Aaditya** _text_ `.framer-11ag0sw` — M 73,2129 243×104 · D 459,1728 521×210
+      - text: “Abhishek / Abhishek” — font(M): Cormorant Upright 70px/133.07px w400 ls normal #f3ecba — font(D): Cormorant Upright 150px/285.15px w400 ls normal #f3ecba
+    - **&** _text_ `.framer-rtadh1` — M 169,2233 53×77 · D 661,1938 117×172
+      - text: “& / &” — font(M): Cormorant Upright 70px/77px w400 ls normal #f3ecba — font(D): Cormorant Upright 156px/171.6px w400 ls normal #f3ecba
+    - **Veera** _text_ `.framer-13k4cyv` — M 98,2310 193×76 · D 513,2109 414×186
+      - text: “Kanika / Kanika” — font(M): Cormorant 70px/42.07px w400 ls normal #f3ecba — font(D): Cormorant 150px/90.15px w400 ls normal #f3ecba
+
+### Join us — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/k9sLHZeMsSYJvyFSN8VL/URrfiUM05LQ3E9LevgCA/QgMbyvyd3.js`
+- variants: Desktop (`bAmhJlmUV`), Phone (`Q5T22NMeC`)
+- editable props: Join us: String = “You to join us in the wedding celebrations of”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-ky7q6d` — M -28,2088 446×31 · D 497,1687 446×31
+    - computed(M): overflow:clip
+    - **You to join us in the wedding celebrations of** _text_ `.framer-1sgfkcc` — M -27,2093 445×20 · D 498,1686 445×30
+      - computed(M): position:absolute; top:14.875px; transform:matrix(1, 0, 0, 1, -222.5, -10)
+      - text: “You to join us in the wedding celebrations of / You to join us in the wedding celebrations of” — font(M): Cormorant Upright 20px/20px w400 ls -1px #f3ecba — font(D): Cormorant Upright 30px/30px w400 ls -1.5px #f3ecba
+      - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translate(-50%, -50%) ${t}`'}
+
+### Event Card — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/mZUBSwmaq03oooQLqf18/AxHiGOfbofvICmbQuiHU/WI5oxQl6s.js`
+- variants: Event Card - Desktop (`tsVqQQAfI`), Event Card - Phone (`AIjz9vwh9`), Tablet (`w9qUKjynT`)
+- editable props: Event: String = “Mehendi”; Date: String = “Thursday, January 25th ”; Time: String = “6pm Onwards”; Venue: String = “JW Mariott, Mussoorie”; Cover: ResponsiveImage; Location: Link
+- uses: sharedStyle
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Event Card - Desktop ** _frame_ `.framer-1m1xn83` — M -109,2665 608×491 · D 235,2614 480×400
+    - fx: presence: {opacity:0.001} -> {identity} [type=spring duration=0.4 bounce=0.2 delay=0]
+    - **All elements** _frame_ `.framer-1sj7bxg` — M -285,2692 961×484 · D 96,2572 758×484
+      - **Event card** _frame_ `.framer-vjr4e` — M -114,2602 618×435 · D 235,2576 480×338
+        - **(unnamed)** _frame_ `.framer-21z3c` — M -114,2698 618×262 · D 235,2621 480×262
+          - computed(M): position:absolute; top:226.188px; transform:matrix(1, 0, 0, 1, 0, -131)
+          - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateY(-50%) ${t}`'}
+          - **Inside** _image_ `.framer-qtkr1u` — M 38,2725 313×348 · D 371,2655 206×229
+            - computed(M): position:absolute; top:27px; zIndex:1; borderTopLeftRadius:102.96px
+        - **Cane border** _image_ `.framer-7zi3aw` — M -16,2602 422×515 · D 336,2576 278×339
+          - asset: `assets/images/z5W1OnFP0tsTwdOyKZIKloLXPN4.png` (1235×1646, fit fill)
+      - **(unnamed)** _frame_ `.framer-1y72ygk` — M -285,3037 961×200 · D 96,2914 758×110
+        - **Event name** _text_ `.framer-1b3yhm3` — M 117,3127 155×68 · D 397,2914 155×68
+          - text: “Mehendi” — font(M): Cormorant Infant 45px/67.5px w400 ls normal #f3ecba
+        - **Date and day** _text_ `.framer-t9x8jy` — M -285,3195 961×14 · D 96,2982 758×14
+          - text: “Thursday, January 25th ” — font(M): Cormorant 14px/14px w400 ls normal #f3ecba
+        - **Venue** _text_ `.framer-xh99a9` — M -285,3209 961×14 · D 96,2996 758×14
+          - text: “JW Mariott, Mussoorie” — font(M): Cormorant 14px/14px w400 ls normal #f3ecba
+        - **Time** _text_ `.framer-1omarjm` — M -285,3223 961×14 · D 96,3010 758×14
+          - text: “6pm Onwards” — font(M): Cormorant 14px/14px w400 ls normal #f3ecba
+      - **Location** _frame_ `.framer-muryeq` — M -285,3237 961×28 · D 96,3024 758×28
+        - **Map link** _text_ `.framer-1hgedki` — M -285,3237 961×28 · D 96,3024 758×28
+          - text: “See the route” — font(M): Cormorant 14px/28px w700 ls normal #e6d3ff
+
+### sharedStyle — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/slesSBzffGIwlMmYalGI/emxxYyzgfNmXZE0hjxXI/O_RrSeicO.js`
+
+### Audio — code · `../../framer-source/src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js`
+- editable props: Source: Enum;  : String;  : File; Playing: Boolean; Loop: Boolean; Progress: Number; volume: Number; Progress: Color = “{'$expr': 'Audio.defaultProps.progressColor'}”; Track: Color = “{'$expr': 'Audio.defaultProps.trackColor'}”; Player: Color = “{'$expr': 'Audio.defaultProps.background'}”; Font: None; gap: Number; Play/Pause: Boolean; Track: Boolean; Time: Boolean; On Leave: Boolean; On Play: Enum; onPlay: EventHandler; onPause: EventHandler; onEnd: EventHandler; onTimeUpdate: EventHandler
+- Framer's stock Audio player (default-utils). Renders a <div> (background colour, padding, radius) containing `<audio class='framer-audio' preload='metadata' loop>` and a 16px play/pause SVG icon (no track/time in these templates: showTrack=false, showTime=false). Starts paused (`playing:false`; autoplay is blocked anyway); clicking the icon toggles `audio.play()`/`pause()`; `pauseOnExit:true` pauses it when the player scrolls out of view (the player sits in a sticky 'Music' frame so it stays in view); `onPlayGlobalPauseOption` 'continue'. Rebuild: a fixed round button toggling a looping <audio>.
+
+### Thing to know - Info — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/qNqSpEU7waXCIk5OvP7e/0d6YDVydeLLtLburTMYI/OsVK1nfP_.js`
+- variants: Desktop (`RKg0uWW9B`), Phone (`Qt4zKMLat`)
+- editable props: Icon: ResponsiveImage; Title: String = “Hashtag”; Info: String = “While posting photos on social media please use the hashtag ”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1ar8i4h` — M 79,12046 233×141 · D 239,9523 233×141
+    - **(unnamed)** _frame_ `.framer-1x8nr7w` — M 95,12046 200×141 · D 256,9523 200×141
+      - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _image_ `.framer-1jzdh0c` — M 97,11961 197×197 · D 287,9483 137×137
+      - **(unnamed)** _frame_ `.framer-1my436s` — M 95,12158 200×114 · D 256,9628 200×75
+        - **Hashtag** _text_ `.framer-v0c8nb` — M 95,12158 200×48 · D 239,9628 234×38
+          - text: “Hashtag / Hashtag” — font(M): Aboreto 40px/48px w400 ls normal #ffffff — font(D): Aboreto 32px/38.4px w400 ls normal #ffffff
+        - **#BadriKiDulhania** _text_ `.framer-1ilsgfh` — M 95,12218 200×54 · D 256,9675 200×29
+          - text: “While posting photos on social media please use the hashtag - #BadriKiDulhania / While posting photos on social media please use the hashtag - #BadriKiDulhania” — font(M): Yaldevi 15px/18px w400 ls normal #ffffff — font(D): Yaldevi 12px/14.4px w400 ls normal #ffffff
+
+### Message — generated · `../../framer-source/src/TfVJaka8I/framerusercontent.com/modules/uW5Un89YTutKb6sGfGjA/1WoDXFG06n37K31QVWae/TfVJaka8I.js`
+- variants: Desktop + tablet (`uhz8VnBzv`), Phone (`S9MRRk9Jl`)
+- editable props: Message: String = “We are both so delighted that you are able to join us in cel”
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop + tablet** _frame_ `.framer-2fnoyj` — M 40,9820 310×297 · D 300,7202 840×297
+    - computed(M): overflow:clip
+    - **Message** _text_ `.framer-u7ok4r` — M 40,9847 310×242 · D 300,7252 840×198
+
+### Animated Gradient Background — code · `../../framer-source/src/AnimatedLiquidBackground_Prod/framerusercontent.com/modules/xx99X8dO7V1Egbc8GwnH/ghH1aHLmGZ0iE7qXDFVk/AnimatedLiquidBackground_Prod.js`
+- editable props: preset: Enum = “{'$expr': 'Object.keys(templates)[0]'}”; preview: Boolean = “False”; Colors: Enum = “preset”; color1: Color = “#262626”; color2: Color = “#75c1f0”; color3: Color = “#ffffff”; noise: Object; rotation: Number = “0”; proportion: Number = “35”; scale: Number = “1”; speed: Number = “25”; distortion: Number = “12”; swirl: Number = “80”; Iterations: Number = “10”; softness: Number = “100”; offset: Number = “0”; shape: Enum = “Checks”; shapeSize: Number = “10”; radius: BorderRadius = “0px”
+- Framer-University 'Animated Gradient Background' (layer named 'DO NOT EDIT'): a WebGL warp shader (Paper Shaders `ShaderMount` + `warpFragmentShader`) with presets Prism/Lava/Plasma/Pulse/Vortex/Mist or custom colours (color1-3, proportion, softness, distortion, swirl, shape Checks/Stripes/Edge, scale, rotation, speed). Animates only while in view (useInView amount 0.1); speed = cubicBezier(.65,0,.88,.77)(speed/100)*5. Rebuild: `@paper-design/shaders-react` <Warp/> with the same params, or a pre-rendered looping video/gradient.
+
+### CTA - 1 — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/y7lZAeYvuNnyyhgFDdHU/YrvcosOf57rr3k2hiUJY/LaZ7mwlwJ.js`
+- variants: Desktop (`lr8le1kO5`), Phone (`XUwHzQMHS`)
+- editable props: Location: Link
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-1x9ovf3` — M 0,7212 390×648 · D 525,4358 390×428
+    - computed(M): overflow:clip
+    - **join our journey** _text_ `.framer-78j2p3` — M 106,7466 179×139 · D 606,4397 229×167
+      - computed(M): position:absolute; top:323.922px; zIndex:1; transform:matrix(1, 0, 0, 1, -89.5, -69.4375)
+      - text: “Click below to open the map / Click below to open the map” — font(M): Aboreto 30px/34.722px w400 ls normal #754875 — font(D): Aboreto 36px/41.6664px w400 ls normal #754875
+      - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+    - **Paperr** _image_ `.framer-bocgww` — M 38,7412 315×404 · D 563,4366 315×404
+      - asset: `assets/images/0fSxrRtMEUfItl1Bb3JHmmb8E.png` (1237×1586, fit fill)
+    - **Arroww** _image_ `.framer-jcxodx` — M 132,7605 127×190 · D 657,4561 127×190
+      - computed(M): position:absolute; top:393.531px; zIndex:1; transform:matrix(1, 0, 0, 1, -63.5, 0)
+      - asset: `assets/images/otI5vKCMNuewnDAktHQdLYLRo.png` (1024×1535, fit fill)
+      - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+      - link: {'$ref': 'UbADtvSRG', '$expr': 'undefined'}
+
+### Countdown — code · `../../framer-source/src/SlideShow/framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js`
+- editable props: Date: Date = “{'$expr': 'defaultDate.toISOString()'}”; UTC: Number = “0”; Style: Object; font: Font; color: Color = “#999”; Label: Color = “rgba(153,153,153,0.5)”; onComplete: EventHandler
+- Benjamin den Boer's Countdown. `difference = new Date(date).setUTCHours(pickTime) - now`; re-renders every second (setTimeout aligned to the next whole second); renders `<p>` with days/hours/minutes(/seconds) and either ':' separators (labelType=true) or custom labels D/H/M/S (labelType=false) coloured with labelColor; tabular-nums; when the date has passed it renders the literal string `00:00:00:00`. Hidden (visibility) until first client render.
+
+### CTA - 3 — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/ykOHDzX6ibJe6mXSLTZD/fHYn1ZbY3Z42t41x2HN7/uLaYJJx25.js`
+- variants: Desktop (`rfiMFH_Cu`), Phone (`ajdNH6oKk`)
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Desktop** _frame_ `.framer-12yuojt` — M 0,13583 390×695 · D 0,9897 1440×663
+    - **CTA - 1** _frame_ `.framer-ajbebj` — M -118,13578 627×704 · D 407,9897 627×663
+      - computed(M): overflow:clip
+      - **join our journey** _text_ `.framer-1lynk1q` — M -118,13588 627×243 · D 407,9947 627×162
+        - text: “Follow  / the action / Follow  / the  / action” — font(M): Aboreto 70px/81.018px w400 ls normal #ffffff — font(D): Cormorant Infant 70px/81.018px w400 ls normal #ffffff
+      - **Closet closed** _image_ `.framer-jvi5bt` — M 33,13867 325×325 · D 558,10145 325×325
+        - asset: `assets/images/i9mzQVB91YuRUv5dhawpHUCyqHk.png` (749×749, fit fill)
+      - **Closet open** _image_ `.framer-bfecvp` — M 33,13867 325×325 · D 558,10145 325×325
+        - computed(M): position:absolute; top:289.047px; zIndex:1; opacity:0; transform:matrix(1, 0, 0, 1, -162.5, 0)
+        - asset: `assets/images/ezHuLUaEmZ3hLtrt1ytSN3PKsk.png` (749×749, fit fill)
+        - fx: loop: to {opacity:0} [type=tween duration=1 delay=2 ease=[0.7, -0.35, 0.3, 1.35]] repeatType=loop repeatDelay=0 pauseOffscreen=False
+        - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+      - **Click to open the map** _text_ `.framer-1tv2weq` — M -44,14228 479×24 · D 481,10506 479×24
+        - text: “Click to open our Instagram page” — font(M): Yaldevi 20px/24px w400 ls normal #ffffff
+
+### Smooth Scroll — code · `../../framer-source/src/SmoothScroll_Prod/framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js`
+- editable props: Intensity: Number = “10”
+- Framer-University 'Smooth Scroll' code component. Instantiates Lenis 1.1.9 (`new Lenis({duration: intensity/10})`, so intensity 10 -> duration 1.0s), drives it with a requestAnimationFrame loop, scrolls to top on mount, stops Lenis when any element has `data-frameruni-stop-scroll` or <html> has overflow:hidden (MutationObserver), adds `data-lenis-prevent` to every element with overflow:auto, and hijacks same-page #anchor links to `lenis.scrollTo(hash, {offset: -scrollMarginTop})`. Injects CSS: `html.lenis{height:auto}`, `.lenis.lenis-smooth{scroll-behavior:auto!important}`, `.lenis.lenis-stopped{overflow:hidden}`. Rebuild: `new Lenis({ duration: 1 })` + rAF loop (or lenis/react).
+
+### WhatsApp link — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/zfO33XHWW5OtJyel2tY1/51PSapffpvjEWdVDIuQW/lvb3P08z7.js`
+- editable props: WhatsApp: Link
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Variant 1** _frame_ `.framer-q0hl2b` — M -83,10813 556×556 · D 442,8232 556×556
+    - **Star 1** _image_ `.framer-rpiiew` — M -83,10813 556×556 · D 442,8232 556×556
+      - computed(M): position:absolute; top:0px
+      - asset: `assets/images/kwDgQJJIoQUMh4EQa0jLWY6k3g.png` (1629×1629, fit fill)
+    - **Star 2** _image_ `.framer-tphhzz` — M -83,10813 556×556 · D 442,8232 556×556
+      - computed(M): position:absolute; top:0px
+      - asset: `assets/images/mnKDrhmNAfykkUDLPYspcycaPTQ.png` (1600×1600, fit fill)
+      - fx: scroll-transform (trigger=onScroll, viewportThreshold=None): @start {identity} -> @start {rotate:580}
+    - **Looking forward to see you** _text_ `.framer-15rh2is` — M 46,10947 298×144 · D 571,8366 298×144
+      - computed(M): position:absolute; top:134px; transform:matrix(1, 0, 0, 1, -149, 0)
+      - text: “Looking forward to see you” — font(M): Cormorant Upright 60px/48px w400 ls normal #ffffff
+      - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+    - **Click the link to RSVP** _text_ `.framer-mr9uck` — M 41,11123 308×21 · D 566,8542 308×21
+      - computed(M): position:absolute; top:309.875px; transform:matrix(1, 0, 0, 1, -154, 0)
+      - text: “Click the link to RSVP” — font(M): Cormorant 17.61px/21.132px w400 ls normal #ffffff
+      - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+    - **WhatsApp Link** _image_ `.framer-1l1mau6` — M 136,11150 119×119 · D 661,8569 119×119
+      - computed(M): position:absolute; top:337px; transform:matrix(1, 0, 0, 1, -59.5, 0)
+      - asset: `assets/images/8FJQqkFNbRpmhzcmWTKfUIcre8.png` (321×321, fit fill)
+      - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+      - link: {'$ref': 'nJ7HcFiVz', '$expr': 'undefined'}
+
+### Slideshow — code · `../../framer-source/src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js`
+- editable props: Content: Array; Direction: Enum = “{'$expr': 'Slideshow.defaultProps.direction'}”; Auto Play: Boolean = “True”; Interval: Number = “1.5”; Draggable: Boolean = “False”; Current: Number = “{'$expr': 'Slideshow.defaultProps.startFrom'}”; Effects: Object; Align: Enum = “center”; Items: Number = “{'$expr': 'Slideshow.defaultProps.itemAmount'}”; Gap: Number; Padding: FusedNumber = “0”; Radius: Number = “0”; Transition: Transition = “{'$expr': 'Slideshow.defaultProps.transitionControl'}”; Clipping: Object; Arrows: Object; Dots: Object
+- Framer's stock Slideshow (v2) code component: infinite looping carousel of slot children with autoplay every `intervalControl` seconds, spring transition (`transitionControl`), optional drag, arrows (arrowOptions), progress dots (progressOptions), fade/clipping (fadeOptions), 3D effects (effectsOptions: scale/rotate/opacity/perspective for non-active slides), pauses when off-screen unless playOffscreen. Rebuild: Embla/Swiper/Keen with loop+autoplay, or a small custom Motion carousel.
+
+### Button — generated · `../../framer-source/src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/zY3Zu4ItpHvbw9MytMg9/Bs5Q3UxIR07MjMYZiw6P/EZuXxhgL1.js`
+- variants: Section 1 (`FJ46gfTZ2`), Section 3 (`JbnpMq1o9`)
+- editable props: Link: Link
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Section 1** _frame_ `.framer-10bgcqa` — M 0,14288 390×99 · D 0,10570 1440×99
+    - link: {'$ref': 'i9HrUZDnv', '$expr': 'undefined'}
+    - **Ellipse 2** _frame_ `.framer-1vsrqv2` — M 138,14281 114×114 · D 650,10550 140×140
+      - computed(M): position:absolute; top:0px; zIndex:1; borderTopLeftRadius:100%; transform:matrix(0.0743155, -1.07353, 1.07353, 0.0743155, 0, 0)
+      - fx: loop: to {rotate:360, scale:1.1} [type=tween duration=1 delay=0 ease=[0, 0, 1, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=False
+    - **Ellipse 1** _frame_ `.framer-stgyg9` — M 162,14305 66×66 · D 687,10587 66×66
+      - computed(M): position:absolute; top:17px; zIndex:1; borderTopLeftRadius:100%; transform:matrix(1, 0, 0, 1, -33, 0)
+      - fx: transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}
+
+### Watermark — generated · `../../framer-source/src/KHQgVYK_f/framerusercontent.com/modules/9385S7VAUetG1ggUmXL4/hGAkpfybG30whn3MqLVP/KHQgVYK_f.js`
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Variant 1** _frame_ `.framer-15br9zz` — M 24,1340 343×77 · D 163,539 327×73
+    - computed(M): borderTopLeftRadius:38.81px; opacity:0
+    - fx: in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0
+    - **Missing Piece Logo** _image_ `.framer-1ecq5nh` — M -30,1340 446×77 · D 112,539 423×73
+      - computed(M): mixBlendMode:exclusion
+      - asset: `assets/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png` (1024×1024, fit fill)
+
+### Floating button — generated · `../../framer-source/src/LpQMHSxlP/framerusercontent.com/modules/EKd50zxPNo2T6wjYZo90/9v2Dq260MavxErwySvDN/LpQMHSxlP.js`
+- variants: Variant 1 (`PeCAeFQ05`), Buy button - 1999 (`L2SppujR3`)
+- editable props: Link: Link
+- **(unnamed)** _frame_ `` — M – · D –
+  - **Variant 1** _text-fragment_ `.framer-149jzij` — M 72,849 246×48 · D 1094,27 246×48
+    - computed(M): backgroundColor:rgba(255, 255, 255, 0.73); borderTopLeftRadius:38.81px
+    - text: “Buy Now  / INR 3999 / INR 1999” — font(M): Manrope 22px/26.4px w600 ls -0.44px #000000
+    - link: {'$ref': 'oYsZVBOnc', '$expr': 'undefined'}
+    - **₹ 5999** _text_ `.framer-z9wsth` — M 106,860 91×26 · D 1128,38 91×26
+      - text: “Buy Now ” — font(M): Manrope 22px/26.4px w600 ls -0.44px #000000
+    - **₹ 5999** _text_ `.framer-1uyt5ek` — M 229,862 74×22 · D 1251,40 74×22
+      - text: “INR 3999 / INR 1999” — font(M): Manrope 18px/21.6px w600 ls -0.36px #ffffff

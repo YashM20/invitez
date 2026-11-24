@@ -1,0 +1,1885 @@
+{
+  "slug": "ayodhya",
+  "summary": {
+    "total_media_assets": 51,
+    "missing_local_files": 0,
+    "images_verified_full_res": 48,
+    "images_smaller_than_declared": 0,
+    "distinct_scale_down_to_values": [
+      512,
+      1024,
+      2048
+    ],
+    "total_srcset_variants": 87
+  },
+  "assets": [
+    {
+      "url": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "local_path": "assets/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "type": "images",
+      "bytes": 111456,
+      "local_dimensions": {
+        "width": 1200,
+        "height": 630
+      },
+      "source_declared_dimensions": null,
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [],
+      "srcset_variants": [],
+      "referenced_by": [
+        "src/siteMetadata/framerusercontent.com/modules/zxW7uTDQCU5UYUcSUmbQ/x5B3OJr9aDhNs52xL2D8/siteMetadata.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/assets/D5ULUO8JsVhrbAWeEfIit1XNbg.png",
+      "local_path": "assets/images/D5ULUO8JsVhrbAWeEfIit1XNbg.png",
+      "type": "images",
+      "bytes": 418556,
+      "local_dimensions": {
+        "width": 1200,
+        "height": 630
+      },
+      "source_declared_dimensions": null,
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [],
+      "srcset_variants": [],
+      "referenced_by": [
+        "src/dazcvoWKb/framerusercontent.com/modules/ugQPAS2Zapu4Wfmch4Nu/FIvBRl9MNK3SzqKXldT0/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/assets/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
+      "local_path": "assets/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
+      "type": "images",
+      "bytes": 1561,
+      "local_dimensions": {
+        "width": 64,
+        "height": 64
+      },
+      "source_declared_dimensions": null,
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [],
+      "srcset_variants": [],
+      "referenced_by": [
+        "src/siteMetadata/framerusercontent.com/modules/zxW7uTDQCU5UYUcSUmbQ/x5B3OJr9aDhNs52xL2D8/siteMetadata.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/assets/jvNWZpzIVC6ztmWqc4f1j7AFNC0.mp3",
+      "local_path": "assets/audio/jvNWZpzIVC6ztmWqc4f1j7AFNC0.mp3",
+      "type": "audio",
+      "bytes": 5326870,
+      "local_dimensions": null,
+      "source_declared_dimensions": null,
+      "is_full_resolution": null,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [],
+      "srcset_variants": [],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/029a9GHX2dVCFCMm9hyBUsUfK8Y.png",
+      "local_path": "assets/images/029a9GHX2dVCFCMm9hyBUsUfK8Y.png",
+      "type": "images",
+      "bytes": 1117357,
+      "local_dimensions": {
+        "width": 1661,
+        "height": 959
+      },
+      "source_declared_dimensions": {
+        "width": 1661,
+        "height": 959
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512,
+        1024
+      ],
+      "srcset_widths": [
+        "512w",
+        "1024w",
+        "1661w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/029a9GHX2dVCFCMm9hyBUsUfK8Y.png?scale-down-to=512&width=1661&height=959"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/029a9GHX2dVCFCMm9hyBUsUfK8Y.png?scale-down-to=1024&width=1661&height=959"
+        },
+        {
+          "descriptor": "1661w",
+          "width_px": 1661,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/029a9GHX2dVCFCMm9hyBUsUfK8Y.png?width=1661&height=959"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/0fSxrRtMEUfItl1Bb3JHmmb8E.png",
+      "local_path": "assets/images/0fSxrRtMEUfItl1Bb3JHmmb8E.png",
+      "type": "images",
+      "bytes": 413934,
+      "local_dimensions": {
+        "width": 1237,
+        "height": 1586
+      },
+      "source_declared_dimensions": {
+        "width": 1237,
+        "height": 1586
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "798w",
+        "1237w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "798w",
+          "width_px": 798,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/0fSxrRtMEUfItl1Bb3JHmmb8E.png?scale-down-to=1024&width=1237&height=1586"
+        },
+        {
+          "descriptor": "1237w",
+          "width_px": 1237,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/0fSxrRtMEUfItl1Bb3JHmmb8E.png?width=1237&height=1586"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/y7lZAeYvuNnyyhgFDdHU/YrvcosOf57rr3k2hiUJY/LaZ7mwlwJ.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/11KSGbIZoRSg4pjdnUoif6MKHI.svg",
+      "local_path": "assets/images/11KSGbIZoRSg4pjdnUoif6MKHI.svg",
+      "type": "images",
+      "bytes": 215,
+      "local_dimensions": null,
+      "source_declared_dimensions": null,
+      "is_full_resolution": null,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [],
+      "srcset_variants": [],
+      "referenced_by": [
+        "src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png",
+      "local_path": "assets/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png",
+      "type": "images",
+      "bytes": 7568,
+      "local_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "source_declared_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": true,
+      "scale_down_to": [
+        512
+      ],
+      "srcset_widths": [
+        "512w",
+        "1024w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png?scale-down-to=512&width=1024&height=1024"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png?width=1024&height=1024"
+        }
+      ],
+      "referenced_by": [
+        "src/KHQgVYK_f/framerusercontent.com/modules/9385S7VAUetG1ggUmXL4/hGAkpfybG30whn3MqLVP/KHQgVYK_f.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/5Y33OmbtexJusMZ1fuDscjVQE.png",
+      "local_path": "assets/images/5Y33OmbtexJusMZ1fuDscjVQE.png",
+      "type": "images",
+      "bytes": 950189,
+      "local_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "source_declared_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "682w",
+        "1024w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "682w",
+          "width_px": 682,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/5Y33OmbtexJusMZ1fuDscjVQE.png?scale-down-to=1024&width=1024&height=1536"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/5Y33OmbtexJusMZ1fuDscjVQE.png?width=1024&height=1536"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/666jIu8GqJkTAxsEQ3cH5muauI.png",
+      "local_path": "assets/images/666jIu8GqJkTAxsEQ3cH5muauI.png",
+      "type": "images",
+      "bytes": 1315299,
+      "local_dimensions": {
+        "width": 1740,
+        "height": 1179
+      },
+      "source_declared_dimensions": {
+        "width": 1740,
+        "height": 1179
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512,
+        1024
+      ],
+      "srcset_widths": [
+        "512w",
+        "1024w",
+        "1740w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/666jIu8GqJkTAxsEQ3cH5muauI.png?scale-down-to=512&width=1740&height=1179"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/666jIu8GqJkTAxsEQ3cH5muauI.png?scale-down-to=1024&width=1740&height=1179"
+        },
+        {
+          "descriptor": "1740w",
+          "width_px": 1740,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/666jIu8GqJkTAxsEQ3cH5muauI.png?width=1740&height=1179"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/6tTbkXggWgQCAJ4DO2QEdXXmgM.svg",
+      "local_path": "assets/images/6tTbkXggWgQCAJ4DO2QEdXXmgM.svg",
+      "type": "images",
+      "bytes": 214,
+      "local_dimensions": null,
+      "source_declared_dimensions": null,
+      "is_full_resolution": null,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [],
+      "srcset_variants": [],
+      "referenced_by": [
+        "src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/8FJQqkFNbRpmhzcmWTKfUIcre8.png",
+      "local_path": "assets/images/8FJQqkFNbRpmhzcmWTKfUIcre8.png",
+      "type": "images",
+      "bytes": 20653,
+      "local_dimensions": {
+        "width": 321,
+        "height": 321
+      },
+      "source_declared_dimensions": {
+        "width": 321,
+        "height": 321
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [],
+      "srcset_variants": [],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/zfO33XHWW5OtJyel2tY1/51PSapffpvjEWdVDIuQW/lvb3P08z7.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/CQsVmcAHAC441rJAPrhg4DpJavM.png",
+      "local_path": "assets/images/CQsVmcAHAC441rJAPrhg4DpJavM.png",
+      "type": "images",
+      "bytes": 1060808,
+      "local_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "source_declared_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "682w",
+        "1024w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "682w",
+          "width_px": 682,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/CQsVmcAHAC441rJAPrhg4DpJavM.png?scale-down-to=1024&width=1024&height=1536"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/CQsVmcAHAC441rJAPrhg4DpJavM.png?width=1024&height=1536"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png",
+      "local_path": "assets/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png",
+      "type": "images",
+      "bytes": 454,
+      "local_dimensions": {
+        "width": 393,
+        "height": 852
+      },
+      "source_declared_dimensions": {
+        "width": 393,
+        "height": 852
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [
+        "393w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "393w",
+          "width_px": 393,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png?width=393&height=852"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/ETMXcrWF2ZKOfWgem8WdNS7O4o.png",
+      "local_path": "assets/images/ETMXcrWF2ZKOfWgem8WdNS7O4o.png",
+      "type": "images",
+      "bytes": 636359,
+      "local_dimensions": {
+        "width": 1185,
+        "height": 875
+      },
+      "source_declared_dimensions": {
+        "width": 1185,
+        "height": 875
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512,
+        1024
+      ],
+      "srcset_widths": [
+        "512w",
+        "1024w",
+        "1185w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/ETMXcrWF2ZKOfWgem8WdNS7O4o.png?scale-down-to=512&width=1185&height=875"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/ETMXcrWF2ZKOfWgem8WdNS7O4o.png?scale-down-to=1024&width=1185&height=875"
+        },
+        {
+          "descriptor": "1185w",
+          "width_px": 1185,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/ETMXcrWF2ZKOfWgem8WdNS7O4o.png?width=1185&height=875"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/EUxHEIyQa74rSBaqcJl1ymac.png",
+      "local_path": "assets/images/EUxHEIyQa74rSBaqcJl1ymac.png",
+      "type": "images",
+      "bytes": 658274,
+      "local_dimensions": {
+        "width": 1116,
+        "height": 1409
+      },
+      "source_declared_dimensions": {
+        "width": 1116,
+        "height": 1409
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "811w",
+        "1116w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "811w",
+          "width_px": 811,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/EUxHEIyQa74rSBaqcJl1ymac.png?scale-down-to=1024&width=1116&height=1409"
+        },
+        {
+          "descriptor": "1116w",
+          "width_px": 1116,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/EUxHEIyQa74rSBaqcJl1ymac.png?width=1116&height=1409"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/GlxAM5HHeTA4mv2kx1b6sMBouc.png",
+      "local_path": "assets/images/GlxAM5HHeTA4mv2kx1b6sMBouc.png",
+      "type": "images",
+      "bytes": 54330,
+      "local_dimensions": {
+        "width": 621,
+        "height": 414
+      },
+      "source_declared_dimensions": {
+        "width": 621,
+        "height": 414
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512
+      ],
+      "srcset_widths": [
+        "512w",
+        "621w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/GlxAM5HHeTA4mv2kx1b6sMBouc.png?scale-down-to=512&width=621&height=414"
+        },
+        {
+          "descriptor": "621w",
+          "width_px": 621,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/GlxAM5HHeTA4mv2kx1b6sMBouc.png?width=621&height=414"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/H1XLZBrqJXvldiwuiLJhdAgmoA.png",
+      "local_path": "assets/images/H1XLZBrqJXvldiwuiLJhdAgmoA.png",
+      "type": "images",
+      "bytes": 61875,
+      "local_dimensions": {
+        "width": 621,
+        "height": 414
+      },
+      "source_declared_dimensions": {
+        "width": 621,
+        "height": 414
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512
+      ],
+      "srcset_widths": [
+        "512w",
+        "621w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/H1XLZBrqJXvldiwuiLJhdAgmoA.png?scale-down-to=512&width=621&height=414"
+        },
+        {
+          "descriptor": "621w",
+          "width_px": 621,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/H1XLZBrqJXvldiwuiLJhdAgmoA.png?width=621&height=414"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/MxqBet0Uv03GGWcbtvsTlDhkVA.png",
+      "local_path": "assets/images/MxqBet0Uv03GGWcbtvsTlDhkVA.png",
+      "type": "images",
+      "bytes": 936417,
+      "local_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "source_declared_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "682w",
+        "1024w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "682w",
+          "width_px": 682,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/MxqBet0Uv03GGWcbtvsTlDhkVA.png?scale-down-to=1024&width=1024&height=1536"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/MxqBet0Uv03GGWcbtvsTlDhkVA.png?width=1024&height=1536"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/OAlIzV1uu4EeCKNBuX4cLuLn8Y.png",
+      "local_path": "assets/images/OAlIzV1uu4EeCKNBuX4cLuLn8Y.png",
+      "type": "images",
+      "bytes": 1006922,
+      "local_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "source_declared_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "682w",
+        "1024w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "682w",
+          "width_px": 682,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/OAlIzV1uu4EeCKNBuX4cLuLn8Y.png?scale-down-to=1024&width=1024&height=1536"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/OAlIzV1uu4EeCKNBuX4cLuLn8Y.png?width=1024&height=1536"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/SAiqx4062cIfrUZAKXHjclFjemk.png",
+      "local_path": "assets/images/SAiqx4062cIfrUZAKXHjclFjemk.png",
+      "type": "images",
+      "bytes": 1243077,
+      "local_dimensions": {
+        "width": 1459,
+        "height": 1078
+      },
+      "source_declared_dimensions": {
+        "width": 1459,
+        "height": 1078
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512,
+        1024
+      ],
+      "srcset_widths": [
+        "512w",
+        "1024w",
+        "1459w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/SAiqx4062cIfrUZAKXHjclFjemk.png?scale-down-to=512&width=1459&height=1078"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/SAiqx4062cIfrUZAKXHjclFjemk.png?scale-down-to=1024&width=1459&height=1078"
+        },
+        {
+          "descriptor": "1459w",
+          "width_px": 1459,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/SAiqx4062cIfrUZAKXHjclFjemk.png?width=1459&height=1078"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/Up2dmqG7VgOf4btMkhyEeOTbR44.png",
+      "local_path": "assets/images/Up2dmqG7VgOf4btMkhyEeOTbR44.png",
+      "type": "images",
+      "bytes": 186879,
+      "local_dimensions": {
+        "width": 1349,
+        "height": 1160
+      },
+      "source_declared_dimensions": {
+        "width": 1349,
+        "height": 1160
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512,
+        1024
+      ],
+      "srcset_widths": [
+        "512w",
+        "1024w",
+        "1349w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/Up2dmqG7VgOf4btMkhyEeOTbR44.png?scale-down-to=512&width=1349&height=1160"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/Up2dmqG7VgOf4btMkhyEeOTbR44.png?scale-down-to=1024&width=1349&height=1160"
+        },
+        {
+          "descriptor": "1349w",
+          "width_px": 1349,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/Up2dmqG7VgOf4btMkhyEeOTbR44.png?width=1349&height=1160"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.png",
+      "local_path": "assets/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.png",
+      "type": "images",
+      "bytes": 33812,
+      "local_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "source_declared_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512
+      ],
+      "srcset_widths": [
+        "512w",
+        "1024w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.png?scale-down-to=512&width=1024&height=1024"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.png?width=1024&height=1024"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/qNqSpEU7waXCIk5OvP7e/0d6YDVydeLLtLburTMYI/OsVK1nfP_.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/WxfMbWWVqbjMdJ05uYHtlO6Gs.jpg",
+      "local_path": "assets/images/WxfMbWWVqbjMdJ05uYHtlO6Gs.jpg",
+      "type": "images",
+      "bytes": 472146,
+      "local_dimensions": {
+        "width": 1179,
+        "height": 1524
+      },
+      "source_declared_dimensions": {
+        "width": 1179,
+        "height": 1524
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "792w",
+        "1179w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "792w",
+          "width_px": 792,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/WxfMbWWVqbjMdJ05uYHtlO6Gs.jpg?scale-down-to=1024&width=1179&height=1524"
+        },
+        {
+          "descriptor": "1179w",
+          "width_px": 1179,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/WxfMbWWVqbjMdJ05uYHtlO6Gs.jpg?width=1179&height=1524"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/XwSCDVqVhhtF52j1Mhe9pVs31M.png",
+      "local_path": "assets/images/XwSCDVqVhhtF52j1Mhe9pVs31M.png",
+      "type": "images",
+      "bytes": 360774,
+      "local_dimensions": {
+        "width": 938,
+        "height": 1290
+      },
+      "source_declared_dimensions": {
+        "width": 938,
+        "height": 1290
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "744w",
+        "938w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "744w",
+          "width_px": 744,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/XwSCDVqVhhtF52j1Mhe9pVs31M.png?scale-down-to=1024&width=938&height=1290"
+        },
+        {
+          "descriptor": "938w",
+          "width_px": 938,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/XwSCDVqVhhtF52j1Mhe9pVs31M.png?width=938&height=1290"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/YSN8jyDT7Ocn99jskpAataqlrQc.png",
+      "local_path": "assets/images/YSN8jyDT7Ocn99jskpAataqlrQc.png",
+      "type": "images",
+      "bytes": 394421,
+      "local_dimensions": {
+        "width": 613,
+        "height": 1089
+      },
+      "source_declared_dimensions": {
+        "width": 613,
+        "height": 1089
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "576w",
+        "613w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "576w",
+          "width_px": 576,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/YSN8jyDT7Ocn99jskpAataqlrQc.png?scale-down-to=1024&width=613&height=1089"
+        },
+        {
+          "descriptor": "613w",
+          "width_px": 613,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/YSN8jyDT7Ocn99jskpAataqlrQc.png?width=613&height=1089"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/aGCqWofeFZ6J5J3lbNgVZIlbxw.png",
+      "local_path": "assets/images/aGCqWofeFZ6J5J3lbNgVZIlbxw.png",
+      "type": "images",
+      "bytes": 575170,
+      "local_dimensions": {
+        "width": 596,
+        "height": 3288
+      },
+      "source_declared_dimensions": {
+        "width": 596,
+        "height": 3288
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [
+        "596w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "596w",
+          "width_px": 596,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/aGCqWofeFZ6J5J3lbNgVZIlbxw.png?width=596&height=3288"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/c69vfepRrwo1082y4Ab2XioZY.jpg",
+      "local_path": "assets/images/c69vfepRrwo1082y4Ab2XioZY.jpg",
+      "type": "images",
+      "bytes": 131144,
+      "local_dimensions": {
+        "width": 1179,
+        "height": 1502
+      },
+      "source_declared_dimensions": {
+        "width": 1179,
+        "height": 1502
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "803w",
+        "1179w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "803w",
+          "width_px": 803,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/c69vfepRrwo1082y4Ab2XioZY.jpg?scale-down-to=1024&width=1179&height=1502"
+        },
+        {
+          "descriptor": "1179w",
+          "width_px": 1179,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/c69vfepRrwo1082y4Ab2XioZY.jpg?width=1179&height=1502"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/eh0MXMgJNdCezSv38vDmJz4Z8.png",
+      "local_path": "assets/images/eh0MXMgJNdCezSv38vDmJz4Z8.png",
+      "type": "images",
+      "bytes": 66280,
+      "local_dimensions": {
+        "width": 621,
+        "height": 414
+      },
+      "source_declared_dimensions": {
+        "width": 621,
+        "height": 414
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512
+      ],
+      "srcset_widths": [
+        "512w",
+        "621w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/eh0MXMgJNdCezSv38vDmJz4Z8.png?scale-down-to=512&width=621&height=414"
+        },
+        {
+          "descriptor": "621w",
+          "width_px": 621,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/eh0MXMgJNdCezSv38vDmJz4Z8.png?width=621&height=414"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/ezHuLUaEmZ3hLtrt1ytSN3PKsk.png",
+      "local_path": "assets/images/ezHuLUaEmZ3hLtrt1ytSN3PKsk.png",
+      "type": "images",
+      "bytes": 266011,
+      "local_dimensions": {
+        "width": 749,
+        "height": 749
+      },
+      "source_declared_dimensions": {
+        "width": 749,
+        "height": 749
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512
+      ],
+      "srcset_widths": [
+        "512w",
+        "749w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/ezHuLUaEmZ3hLtrt1ytSN3PKsk.png?scale-down-to=512&width=749&height=749"
+        },
+        {
+          "descriptor": "749w",
+          "width_px": 749,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/ezHuLUaEmZ3hLtrt1ytSN3PKsk.png?width=749&height=749"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/ykOHDzX6ibJe6mXSLTZD/fHYn1ZbY3Z42t41x2HN7/uLaYJJx25.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/g0QcWrxr87K0ufOxIUFBakwYA8.png",
+      "local_path": "assets/images/g0QcWrxr87K0ufOxIUFBakwYA8.png",
+      "type": "images",
+      "bytes": 82262,
+      "local_dimensions": {
+        "width": 400,
+        "height": 400
+      },
+      "source_declared_dimensions": null,
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [],
+      "srcset_variants": [],
+      "referenced_by": [
+        "src/AnimatedLiquidBackground_Prod/framerusercontent.com/modules/xx99X8dO7V1Egbc8GwnH/ghH1aHLmGZ0iE7qXDFVk/AnimatedLiquidBackground_Prod.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/gMTHcVijsFNGaCi4D30lqpfszs.png",
+      "local_path": "assets/images/gMTHcVijsFNGaCi4D30lqpfszs.png",
+      "type": "images",
+      "bytes": 565074,
+      "local_dimensions": {
+        "width": 1006,
+        "height": 744
+      },
+      "source_declared_dimensions": {
+        "width": 1006,
+        "height": 744
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512
+      ],
+      "srcset_widths": [
+        "512w",
+        "1006w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/gMTHcVijsFNGaCi4D30lqpfszs.png?scale-down-to=512&width=1006&height=744"
+        },
+        {
+          "descriptor": "1006w",
+          "width_px": 1006,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/gMTHcVijsFNGaCi4D30lqpfszs.png?width=1006&height=744"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/hATwib79CnRg9mDgysjB68PceU.png",
+      "local_path": "assets/images/hATwib79CnRg9mDgysjB68PceU.png",
+      "type": "images",
+      "bytes": 2127751,
+      "local_dimensions": {
+        "width": 1187,
+        "height": 3216
+      },
+      "source_declared_dimensions": {
+        "width": 1187,
+        "height": 3216
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        2048
+      ],
+      "srcset_widths": [
+        "755w",
+        "1187w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "755w",
+          "width_px": 755,
+          "scale_down_to": 2048,
+          "url": "https://framerusercontent.com/images/hATwib79CnRg9mDgysjB68PceU.png?scale-down-to=2048&width=1187&height=3216"
+        },
+        {
+          "descriptor": "1187w",
+          "width_px": 1187,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/hATwib79CnRg9mDgysjB68PceU.png?width=1187&height=3216"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/i9mzQVB91YuRUv5dhawpHUCyqHk.png",
+      "local_path": "assets/images/i9mzQVB91YuRUv5dhawpHUCyqHk.png",
+      "type": "images",
+      "bytes": 340862,
+      "local_dimensions": {
+        "width": 749,
+        "height": 749
+      },
+      "source_declared_dimensions": {
+        "width": 749,
+        "height": 749
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512
+      ],
+      "srcset_widths": [
+        "512w",
+        "749w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/i9mzQVB91YuRUv5dhawpHUCyqHk.png?scale-down-to=512&width=749&height=749"
+        },
+        {
+          "descriptor": "749w",
+          "width_px": 749,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/i9mzQVB91YuRUv5dhawpHUCyqHk.png?width=749&height=749"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/ykOHDzX6ibJe6mXSLTZD/fHYn1ZbY3Z42t41x2HN7/uLaYJJx25.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/jxOPDatjtvJcg2C0syqwr1WsHs.png",
+      "local_path": "assets/images/jxOPDatjtvJcg2C0syqwr1WsHs.png",
+      "type": "images",
+      "bytes": 1042664,
+      "local_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "source_declared_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "682w",
+        "1024w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "682w",
+          "width_px": 682,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/jxOPDatjtvJcg2C0syqwr1WsHs.png?scale-down-to=1024&width=1024&height=1536"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/jxOPDatjtvJcg2C0syqwr1WsHs.png?width=1024&height=1536"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/kwDgQJJIoQUMh4EQa0jLWY6k3g.png",
+      "local_path": "assets/images/kwDgQJJIoQUMh4EQa0jLWY6k3g.png",
+      "type": "images",
+      "bytes": 111696,
+      "local_dimensions": {
+        "width": 1629,
+        "height": 1629
+      },
+      "source_declared_dimensions": {
+        "width": 1629,
+        "height": 1629
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512,
+        1024
+      ],
+      "srcset_widths": [
+        "512w",
+        "1024w",
+        "1629w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/kwDgQJJIoQUMh4EQa0jLWY6k3g.png?scale-down-to=512&width=1629&height=1629"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/kwDgQJJIoQUMh4EQa0jLWY6k3g.png?scale-down-to=1024&width=1629&height=1629"
+        },
+        {
+          "descriptor": "1629w",
+          "width_px": 1629,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/kwDgQJJIoQUMh4EQa0jLWY6k3g.png?width=1629&height=1629"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/zfO33XHWW5OtJyel2tY1/51PSapffpvjEWdVDIuQW/lvb3P08z7.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/mMubCJzGVyMYNAhiO2JLkyiGgw.png",
+      "local_path": "assets/images/mMubCJzGVyMYNAhiO2JLkyiGgw.png",
+      "type": "images",
+      "bytes": 507329,
+      "local_dimensions": {
+        "width": 938,
+        "height": 1290
+      },
+      "source_declared_dimensions": {
+        "width": 938,
+        "height": 1290
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "744w",
+        "938w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "744w",
+          "width_px": 744,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/mMubCJzGVyMYNAhiO2JLkyiGgw.png?scale-down-to=1024&width=938&height=1290"
+        },
+        {
+          "descriptor": "938w",
+          "width_px": 938,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/mMubCJzGVyMYNAhiO2JLkyiGgw.png?width=938&height=1290"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/mnKDrhmNAfykkUDLPYspcycaPTQ.png",
+      "local_path": "assets/images/mnKDrhmNAfykkUDLPYspcycaPTQ.png",
+      "type": "images",
+      "bytes": 396619,
+      "local_dimensions": {
+        "width": 1600,
+        "height": 1600
+      },
+      "source_declared_dimensions": {
+        "width": 1600,
+        "height": 1600
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512,
+        1024
+      ],
+      "srcset_widths": [
+        "512w",
+        "1024w",
+        "1600w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/mnKDrhmNAfykkUDLPYspcycaPTQ.png?scale-down-to=512&width=1600&height=1600"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/mnKDrhmNAfykkUDLPYspcycaPTQ.png?scale-down-to=1024&width=1600&height=1600"
+        },
+        {
+          "descriptor": "1600w",
+          "width_px": 1600,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/mnKDrhmNAfykkUDLPYspcycaPTQ.png?width=1600&height=1600"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/zfO33XHWW5OtJyel2tY1/51PSapffpvjEWdVDIuQW/lvb3P08z7.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/n1TeM36NsKhaZDeeSh0GRzTTlPU.png",
+      "local_path": "assets/images/n1TeM36NsKhaZDeeSh0GRzTTlPU.png",
+      "type": "images",
+      "bytes": 1459342,
+      "local_dimensions": {
+        "width": 1350,
+        "height": 3716
+      },
+      "source_declared_dimensions": {
+        "width": 1350,
+        "height": 3716
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        2048
+      ],
+      "srcset_widths": [
+        "744w",
+        "1350w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "744w",
+          "width_px": 744,
+          "scale_down_to": 2048,
+          "url": "https://framerusercontent.com/images/n1TeM36NsKhaZDeeSh0GRzTTlPU.png?scale-down-to=2048&width=1350&height=3716"
+        },
+        {
+          "descriptor": "1350w",
+          "width_px": 1350,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/n1TeM36NsKhaZDeeSh0GRzTTlPU.png?width=1350&height=3716"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg",
+      "local_path": "assets/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg",
+      "type": "images",
+      "bytes": 256341,
+      "local_dimensions": {
+        "width": 1179,
+        "height": 1469
+      },
+      "source_declared_dimensions": {
+        "width": 1179,
+        "height": 1469
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "821w",
+        "1179w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "821w",
+          "width_px": 821,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg?scale-down-to=1024&width=1179&height=1469"
+        },
+        {
+          "descriptor": "1179w",
+          "width_px": 1179,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg?width=1179&height=1469"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/otI5vKCMNuewnDAktHQdLYLRo.png",
+      "local_path": "assets/images/otI5vKCMNuewnDAktHQdLYLRo.png",
+      "type": "images",
+      "bytes": 57127,
+      "local_dimensions": {
+        "width": 1024,
+        "height": 1535
+      },
+      "source_declared_dimensions": {
+        "width": 1024,
+        "height": 1535
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "683w",
+        "1024w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "683w",
+          "width_px": 683,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/otI5vKCMNuewnDAktHQdLYLRo.png?scale-down-to=1024&width=1024&height=1535"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/otI5vKCMNuewnDAktHQdLYLRo.png?width=1024&height=1535"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/y7lZAeYvuNnyyhgFDdHU/YrvcosOf57rr3k2hiUJY/LaZ7mwlwJ.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/qQsLMWCbeOJm50MQ7EuHoJbNBIE.png",
+      "local_path": "assets/images/qQsLMWCbeOJm50MQ7EuHoJbNBIE.png",
+      "type": "images",
+      "bytes": 77331,
+      "local_dimensions": {
+        "width": 621,
+        "height": 414
+      },
+      "source_declared_dimensions": {
+        "width": 621,
+        "height": 414
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        512
+      ],
+      "srcset_widths": [
+        "512w",
+        "621w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "512w",
+          "width_px": 512,
+          "scale_down_to": 512,
+          "url": "https://framerusercontent.com/images/qQsLMWCbeOJm50MQ7EuHoJbNBIE.png?scale-down-to=512&width=621&height=414"
+        },
+        {
+          "descriptor": "621w",
+          "width_px": 621,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/qQsLMWCbeOJm50MQ7EuHoJbNBIE.png?width=621&height=414"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/sJqR6OVqniA4os9dxzynmhlLp8.png",
+      "local_path": "assets/images/sJqR6OVqniA4os9dxzynmhlLp8.png",
+      "type": "images",
+      "bytes": 4462401,
+      "local_dimensions": {
+        "width": 1165,
+        "height": 14867
+      },
+      "source_declared_dimensions": {
+        "width": 1165,
+        "height": 14867
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [
+        "1165w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "1165w",
+          "width_px": 1165,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/sJqR6OVqniA4os9dxzynmhlLp8.png?width=1165&height=14867"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/tXna2Dh4YtGJ9FfDGqaTr9FknA.png",
+      "local_path": "assets/images/tXna2Dh4YtGJ9FfDGqaTr9FknA.png",
+      "type": "images",
+      "bytes": 2956353,
+      "local_dimensions": {
+        "width": 1500,
+        "height": 4074
+      },
+      "source_declared_dimensions": {
+        "width": 1500,
+        "height": 4074
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        2048
+      ],
+      "srcset_widths": [
+        "754w",
+        "1500w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "754w",
+          "width_px": 754,
+          "scale_down_to": 2048,
+          "url": "https://framerusercontent.com/images/tXna2Dh4YtGJ9FfDGqaTr9FknA.png?scale-down-to=2048&width=1500&height=4074"
+        },
+        {
+          "descriptor": "1500w",
+          "width_px": 1500,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/tXna2Dh4YtGJ9FfDGqaTr9FknA.png?width=1500&height=4074"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/tjsmDC8g305SmMs98B3ABqR5QE.png",
+      "local_path": "assets/images/tjsmDC8g305SmMs98B3ABqR5QE.png",
+      "type": "images",
+      "bytes": 13441,
+      "local_dimensions": {
+        "width": 279,
+        "height": 296
+      },
+      "source_declared_dimensions": {
+        "width": 279,
+        "height": 296
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [],
+      "srcset_variants": [],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/trrcGmnZNE98GqZNMGRxrszIfs.png",
+      "local_path": "assets/images/trrcGmnZNE98GqZNMGRxrszIfs.png",
+      "type": "images",
+      "bytes": 222561,
+      "local_dimensions": {
+        "width": 1349,
+        "height": 2024
+      },
+      "source_declared_dimensions": {
+        "width": 1349,
+        "height": 2024
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "682w",
+        "1349w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "682w",
+          "width_px": 682,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/trrcGmnZNE98GqZNMGRxrszIfs.png?scale-down-to=1024&width=1349&height=2024"
+        },
+        {
+          "descriptor": "1349w",
+          "width_px": 1349,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/trrcGmnZNE98GqZNMGRxrszIfs.png?width=1349&height=2024"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/uJKgPT7SENQpK20aAFKh15taw.png",
+      "local_path": "assets/images/uJKgPT7SENQpK20aAFKh15taw.png",
+      "type": "images",
+      "bytes": 257731,
+      "local_dimensions": {
+        "width": 693,
+        "height": 1633
+      },
+      "source_declared_dimensions": {
+        "width": 693,
+        "height": 1633
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [],
+      "srcset_widths": [
+        "693w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "693w",
+          "width_px": 693,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/uJKgPT7SENQpK20aAFKh15taw.png?width=693&height=1633"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/uZiaiEL4J3lPM2aXG9YlWEMZKY.png",
+      "local_path": "assets/images/uZiaiEL4J3lPM2aXG9YlWEMZKY.png",
+      "type": "images",
+      "bytes": 157904,
+      "local_dimensions": {
+        "width": 1349,
+        "height": 2022
+      },
+      "source_declared_dimensions": {
+        "width": 1349,
+        "height": 2022
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "683w",
+        "1349w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "683w",
+          "width_px": 683,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/uZiaiEL4J3lPM2aXG9YlWEMZKY.png?scale-down-to=1024&width=1349&height=2022"
+        },
+        {
+          "descriptor": "1349w",
+          "width_px": 1349,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/uZiaiEL4J3lPM2aXG9YlWEMZKY.png?width=1349&height=2022"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/z2dp08I4oxMD54tEsBtbsgHf8gA.jpg",
+      "local_path": "assets/images/z2dp08I4oxMD54tEsBtbsgHf8gA.jpg",
+      "type": "images",
+      "bytes": 438772,
+      "local_dimensions": {
+        "width": 1098,
+        "height": 1638
+      },
+      "source_declared_dimensions": {
+        "width": 1098,
+        "height": 1638
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "686w",
+        "1098w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "686w",
+          "width_px": 686,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/z2dp08I4oxMD54tEsBtbsgHf8gA.jpg?scale-down-to=1024&width=1098&height=1638"
+        },
+        {
+          "descriptor": "1098w",
+          "width_px": 1098,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/z2dp08I4oxMD54tEsBtbsgHf8gA.jpg?width=1098&height=1638"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/z5W1OnFP0tsTwdOyKZIKloLXPN4.png",
+      "local_path": "assets/images/z5W1OnFP0tsTwdOyKZIKloLXPN4.png",
+      "type": "images",
+      "bytes": 543429,
+      "local_dimensions": {
+        "width": 1235,
+        "height": 1646
+      },
+      "source_declared_dimensions": {
+        "width": 1235,
+        "height": 1646
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "768w",
+        "1235w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "768w",
+          "width_px": 768,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/z5W1OnFP0tsTwdOyKZIKloLXPN4.png?scale-down-to=1024&width=1235&height=1646"
+        },
+        {
+          "descriptor": "1235w",
+          "width_px": 1235,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/z5W1OnFP0tsTwdOyKZIKloLXPN4.png?width=1235&height=1646"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/mZUBSwmaq03oooQLqf18/AxHiGOfbofvICmbQuiHU/WI5oxQl6s.js"
+      ]
+    },
+    {
+      "url": "https://framerusercontent.com/images/zUjMeX1Vi81LrP1ei9hBLurabM.png",
+      "local_path": "assets/images/zUjMeX1Vi81LrP1ei9hBLurabM.png",
+      "type": "images",
+      "bytes": 722344,
+      "local_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "source_declared_dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "is_full_resolution": true,
+      "demo_only_ref_only": false,
+      "scale_down_to": [
+        1024
+      ],
+      "srcset_widths": [
+        "682w",
+        "1024w"
+      ],
+      "srcset_variants": [
+        {
+          "descriptor": "682w",
+          "width_px": 682,
+          "scale_down_to": 1024,
+          "url": "https://framerusercontent.com/images/zUjMeX1Vi81LrP1ei9hBLurabM.png?scale-down-to=1024&width=1024&height=1536"
+        },
+        {
+          "descriptor": "1024w",
+          "width_px": 1024,
+          "scale_down_to": null,
+          "url": "https://framerusercontent.com/images/zUjMeX1Vi81LrP1ei9hBLurabM.png?width=1024&height=1536"
+        }
+      ],
+      "referenced_by": [
+        "src/igys2CUm39kITUVt4mAiEvP2jdk8CbNQhUUMkAJn8aY/framerusercontent.com/modules/APKZN71QXS1oss0PlvF6/QUp5h6afFL7YXLvhLI6n/dazcvoWKb.js"
+      ]
+    }
+  ]
+}

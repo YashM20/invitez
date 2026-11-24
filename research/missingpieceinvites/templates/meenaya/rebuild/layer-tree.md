@@ -1,0 +1,908 @@
+# meenaya — Framer layer tree
+
+Generated from `raw/layers-*.json` (Playwright computed geometry) + SSR `raw/demo.html`. Rects are `[x,y w×h]` in CSS px, page coordinates. `m` = mobile 390, `t` = tablet 1024, `d` = desktop 1440 (only shown when the same layer exists there). `⟲n` = motion entry n in `animations.json → js_effects`. Full data incl. all styles: `layer-tree.json`.
+
+Breakpoints: Desktop `(min-width: 1200px)` (hash 1y2hfxk), Tablet `(min-width: 810px) and (max-width: 1199.98px)` (hash 1ix6lmh), Phone `(max-width: 809.98px)` (hash rw19y8)
+
+Page heights: mobile 14216px, tablet 12498px, desktop 12923px
+
+
+## Mobile (390px) — overlays / sticky layers
+
+- **Watermark** _stack_ `framer-facrej` m:[0,10 390×1] t:[0,50 1024×1] d:[0,130 1440×1] — sticky top=10px; z=10; flex row gap=10px pad=0
+  - **·** _frame_ `framer-1pwutxb-container` m:[24,507 343×77] t:[419,252 394×88] d:[991,449 327×73] — absolute; z=3; opacity=0.37
+    - **Variant 1** _stack_ `framer-yF5Cc` m:[24,507 343×77] t:[419,252 394×88] d:[991,449 327×73] — radius=38.81px; flex row gap=0 pad=0px 5px 0px 0px — ⟲0
+      - **Missing Piece Logo** _stack_ `framer-1ecq5nh` m:[-30,507 446×77] t:[358,252 510×88] d:[940,449 423×73] — blend=exclusion; flex row gap=10px pad=0
+        - **·** _image-wrapper_ `div` m:[-30,507 446×77] t:[358,252 510×88] d:[940,449 423×73] — absolute
+          - … 1 deeper children (see JSON)
+- **Watermark** _stack_ `framer-dmgyni` m:[0,10 390×1] — sticky top=10px; z=10; flex row gap=10px pad=0
+  - **·** _frame_ `framer-asimf7-container` m:[24,670 343×77] — absolute; z=3; opacity=0.37
+    - **Variant 1** _stack_ `framer-yF5Cc` m:[24,670 343×77] — radius=38.81px; flex row gap=0 pad=0px 5px 0px 0px — ⟲0
+      - **Missing Piece Logo** _stack_ `framer-1ecq5nh` m:[-30,670 446×77] — blend=exclusion; flex row gap=10px pad=0
+        - **·** _image-wrapper_ `div` m:[-30,670 446×77] — absolute
+          - … 1 deeper children (see JSON)
+  - **Trans** _frame_ `framer-ecnzf2` m:[0,10 392×850] — absolute; z=9
+    - **·** _image-wrapper_ `div` m:[0,10 392×850] — absolute
+      - **·** _image_ `img` m:[0,10 392×850] — overflow=clip; fit=cover — `assets/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png`
+- **Watermark** _stack_ `framer-17sr7rc` m:[0,10 390×1] t:[0,200 1024×1] d:[0,130 1440×1] — sticky top=10px; z=10; flex row gap=10px pad=0
+  - **·** _frame_ `framer-m5kgdq-container` m:[24,357 343×77] t:[194,505 394×88] d:[167,448 327×73] — absolute; z=3; opacity=0.37
+    - **Variant 1** _stack_ `framer-yF5Cc` m:[24,357 343×77] t:[194,505 394×88] d:[167,448 327×73] — radius=38.81px; flex row gap=0 pad=0px 5px 0px 0px — ⟲0
+      - **Missing Piece Logo** _stack_ `framer-1ecq5nh` m:[-30,357 446×77] t:[133,505 510×88] d:[116,448 423×73] — blend=exclusion; flex row gap=10px pad=0
+        - **·** _image-wrapper_ `div` m:[-30,357 446×77] t:[133,505 510×88] d:[116,448 423×73] — absolute
+          - … 1 deeper children (see JSON)
+- **Watermark** _stack_ `framer-1ol0rqu` m:[0,10 390×1] t:[0,100 1024×1] d:[0,100 1440×1] — sticky top=10px; z=10; flex row gap=10px pad=0
+  - **·** _frame_ `framer-4mfgs5-container` m:[24,229 343×77] t:[184,191 394×88] d:[557,208 327×73] — absolute; z=3; opacity=0.37
+    - **Variant 1** _stack_ `framer-yF5Cc` m:[24,229 343×77] t:[184,191 394×88] d:[557,208 327×73] — radius=38.81px; flex row gap=0 pad=0px 5px 0px 0px — ⟲0
+      - **Missing Piece Logo** _stack_ `framer-1ecq5nh` m:[-30,229 446×77] t:[123,191 510×88] d:[506,208 423×73] — blend=exclusion; flex row gap=10px pad=0
+        - **·** _image-wrapper_ `div` m:[-30,229 446×77] t:[123,191 510×88] d:[506,208 423×73] — absolute
+          - … 1 deeper children (see JSON)
+- **Watermark** _stack_ `framer-jf58r0` m:[0,10 390×1] t:[0,160 1024×1] d:[0,150 1440×1] — sticky top=10px; z=10; flex row gap=10px pad=0
+  - **·** _frame_ `framer-k68k8a-container` m:[24,54 343×77] t:[469,569 394×88] d:[557,670 327×73] — absolute; z=3; opacity=0.37
+    - **Variant 1** _stack_ `framer-yF5Cc` m:[24,54 343×77] t:[469,569 394×88] d:[557,670 327×73] — radius=38.81px; flex row gap=0 pad=0px 5px 0px 0px — ⟲0
+      - **Missing Piece Logo** _stack_ `framer-1ecq5nh` m:[-30,54 446×77] t:[409,569 510×88] d:[506,670 423×73] — blend=exclusion; flex row gap=10px pad=0
+        - **·** _image-wrapper_ `div` m:[-30,54 446×77] t:[409,569 510×88] d:[506,670 423×73] — absolute
+          - … 1 deeper children (see JSON)
+- **Buy button stack** _stack_ `framer-16hiv7y` m:[0,620 390×1] t:[0,650 1024×1] d:[0,4 1440×1] — sticky top=620px; z=10; flex row gap=10px pad=0 — ⟲20
+  - **·** _frame_ `framer-u6ph2m-container` m:[72,636 246×48] t:[738,679 246×48] d:[1154,31 246×48] — absolute; z=3; transform=matrix(1, 0, 0, 1, -123, 0) — ⟲22
+    - **Variant 1** _stack_ `framer-JT1sO` m:[72,636 246×48] t:[738,679 246×48] d:[1154,31 246×48] — radius=38.81px; bg=rgba(255, 255, 255, 0.73); flex row gap=0 pad=0px 5px 0px 0px — → https://rzp.io/rzp/meenaaya
+      - **₹ 5999** _text_ `framer-z9wsth` m:[106,647 91×26] t:[772,690 91×26] d:[1188,42 91×26] — flex column gap=0 pad=0; font=Manrope 22px/26.4px w600 ls=-0.44px rgb(0, 0, 0) — "Buy Now"
+      - **·** _stack_ `framer-tabn6s` m:[219,640 94×40] t:[885,683 94×40] d:[1301,35 94×40] — radius=90px; bg=rgb(0, 0, 0); flex column gap=10px pad=0px 10px
+        - **₹ 5999** _text_ `framer-1uyt5ek` m:[229,649 74×22] t:[895,692 74×22] d:[1311,44 74×22] — flex column gap=0 pad=0; font=Manrope 18px/21.6px w600 ls=-0.36px rgb(255, 255, 255) — "INR 3999"
+- **Music** _stack_ `framer-mf6nqm` m:[195,620 1×1] t:[512,10 1×1] d:[720,10 1×1] — sticky top=620px; z=10; flex row gap=0 pad=0
+  - **Add your music file** _component_ `framer-1uf8w4p-container` m:[321,638 40×40] t:[853,34 1×32] d:[1240,110 1×29] — absolute; z=10; transform=matrix(1.02673, 0, 0, 1.02673, 0, 0) — ⟲26
+    - **·** _stack_ `div` m:[321,638 40×40] t:[853,34 31×32] d:[1240,110 28×29] — radius=20px; overflow=hidden; bg=rgb(207, 47, 42); flex row gap=0 pad=10px
+      - **·** _svg_ `framer-audio-icon` m:[333,650 16×16] t:[860,41 18×18] d:[1245,117 16×16] — overflow=hidden
+
+## Mobile — sections
+
+
+### m0. Section 1 [0,7 390×6797]
+
+- **Section 1** _stack_ `framer-smbn1s` m:[0,7 390×6797] t:[0,6 1024×5098] d:[0,6 1440×6283] — flex column gap=10px pad=0px 0px 150px
+  - **Content** _stack_ `framer-aogsz` m:[0,7 390×6647] t:[0,6 1024×5098] d:[0,6 1440×6283] — flex column gap=0 pad=0
+    - **Tomb** _frame_ `framer-1cfzdyr` m:[-188,344 766×6673] — absolute; z=2 — appear:1cfzdyr
+      - **·** _image-wrapper_ `div` m:[-188,344 766×6673] — absolute
+        - **·** _image_ `img` m:[-188,344 766×6673] — overflow=clip; fit=cover — `assets/images/uQ5GdDW5jaPT8LYNBYabSn2bj0.png`
+    - **Sky** _frame_ `framer-vj5zi` m:[0,7 390×1108] — absolute; z=0 — ⟲28
+      - **·** _image-wrapper_ `div` m:[0,7 390×1108] — absolute
+        - **·** _image_ `img` m:[0,7 390×1108] — overflow=clip; fit=cover — `assets/images/j3yL0WY8Jp0Fudn00prE6XsVACw.png`
+    - **Lanterns 1** _stack_ `framer-edu77q` m:[0,7 390×124] t:[0,6 1024×172] d:[0,6 1440×172] — z=2; blend=hard-light; flex row gap=10px pad=0
+      - **Lanter stack** _stack_ `framer-zf6cev` m:[0,-17 190×172] t:[0,6 482×172] d:[0,6 740×172] — z=2; blend=hard-light; flex row gap=0 pad=0px 0px 0px 10px
+        - **Lantern** _frame_ `framer-12wpmed` m:[38,-5 101×148] t:[45,49 60×87] d:[145,49 60×87] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲29 · appear:12wpmed
+          - **·** _image-wrapper_ `div` m:[38,-5 101×148] t:[45,49 60×87] d:[145,49 60×87] — absolute
+            - **·** _image_ `img` m:[38,-5 101×148] t:[45,49 60×87] d:[145,49 60×87] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-2bl6fw` m:[129,50 27×38] t:[93,35 79×114] d:[193,35 79×114] — transform=matrix(0.990268, -0.139173, 0.139173, 0. — ⟲30 · appear:2bl6fw
+          - **·** _image-wrapper_ `div` m:[129,50 27×38] t:[93,35 79×114] d:[193,35 79×114] — absolute
+            - **·** _image_ `img` m:[129,50 27×38] t:[93,35 79×114] d:[193,35 79×114] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1siadhm` m:[151,85 41×60] t:[303,4 42×61] d:[482,4 42×61] — transform=matrix(0.994522, 0.104528, -0.104528, 0. — ⟲31 · appear:1siadhm
+          - **·** _image-wrapper_ `div` m:[151,85 41×60] t:[303,4 42×61] d:[482,4 42×61] — absolute
+            - **·** _image_ `img` m:[151,85 41×60] t:[303,4 42×61] d:[482,4 42×61] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1xpipw5` m:[13,-18 30×47] — transform=matrix(0.99863, -0.052336, 0.052336, 0.9 — ⟲32 · appear:1xpipw5
+          - **·** _image-wrapper_ `div` m:[13,-18 30×47] — absolute
+            - **·** _image_ `img` m:[13,-18 30×47] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+      - **Lanter stack** _stack_ `framer-1dd84uq` m:[200,-17 190×172] t:[492,6 532×172] d:[750,6 690×172] — z=2; blend=hard-light; flex row gap=0 pad=0px 0px 0px 10px
+        - **Lantern** _frame_ `framer-1r3tcz` m:[240,19 69×101] t:[588,56 50×73] d:[845,46 63×92] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲33 · appear:1r3tcz
+          - **·** _image-wrapper_ `div` m:[240,19 69×101] t:[588,56 50×73] d:[845,46 63×92] — absolute
+            - **·** _image_ `img` m:[240,19 69×101] t:[588,56 50×73] d:[845,46 63×92] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-c1i2v5` m:[207,38 43×62] t:[628,36 76×111] d:[897,36 76×111] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲34 · appear:c1i2v5
+          - **·** _image-wrapper_ `div` m:[207,38 43×62] t:[628,36 76×111] d:[897,36 76×111] — absolute
+            - **·** _image_ `img` m:[207,38 43×62] t:[628,36 76×111] d:[897,36 76×111] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1bwprq9` m:[324,1 45×66] t:[807,1 108×158] d:[1149,1 108×158] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲35 · appear:1bwprq9
+          - **·** _image-wrapper_ `div` m:[324,1 45×66] t:[807,1 108×158] d:[1149,1 108×158] — absolute
+            - **·** _image_ `img` m:[324,1 45×66] t:[807,1 108×158] d:[1149,1 108×158] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+    - **Names + Lanterns 2** _stack_ `framer-suy8ia` m:[0,131 390×216] t:[0,214 1024×200] d:[0,214 1440×200] — z=1; blend=hard-light; flex row gap=10px pad=0
+      - **Lantern stack** _stack_ `framer-bvspd` m:[0,131 120×216] t:[0,228 335×172] d:[0,228 473×172] — z=2; blend=hard-light; flex row gap=0 pad=44px 0px 0px
+        - **Lantern** _frame_ `framer-kszaj6` m:[-7,199 86×125] t:[-7,252 85×123] d:[-10,222 126×184] — z=1; transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲37 · appear:kszaj6
+          - **·** _image-wrapper_ `div` m:[-7,199 86×125] t:[-7,252 85×123] d:[-10,222 126×184] — absolute
+            - **·** _image_ `img` m:[-7,199 86×125] t:[-7,252 85×123] d:[-10,222 126×184] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1bk4qhm` m:[67,223 52×75] t:[66,274 56×80] d:[99,257 79×114] — transform=matrix(0.990268, -0.139173, 0.139173, 0. — ⟲38 · appear:1bk4qhm
+          - **·** _image-wrapper_ `div` m:[67,223 52×75] t:[66,274 56×80] d:[99,257 79×114] — absolute
+            - **·** _image_ `img` m:[67,223 52×75] t:[66,274 56×80] d:[99,257 79×114] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **·** _stack_ `framer-i9rr3h` m:[118,236 3×50] t:[117,289 109×50] d:[171,289 151×50] — overflow=clip; flex column gap=10px pad=0
+        - **·** _stack_ `framer-z7l0yl` m:[115,175 3×172] — z=10; flex row gap=10px pad=0
+      - **Phone** _stack_ `framer-xrlcc` m:[130,166 120×147] — flex column gap=0 pad=0 — ⟲17
+        - **·** _text_ `framer-t7d3wo` m:[116,166 148×60] t:[396,214 232×60] d:[575,214 290×60] — flex column gap=0 pad=0; font=Cormorant 51px/60px w400 ls=-0.51px rgb(255, 253, 235) — "VISHU" · appear:t7d3wo
+        - **·** _text_ `framer-1p5h4t7` m:[136,226 108×27] t:[421,284 182×60] d:[629,284 182×60] — flex column gap=0 pad=0; font=Cormorant 25px/27px w400 ls=10.5px rgb(255, 253, 235) — "WEDS" · appear:1p5h4t7
+        - **·** _text_ `framer-11b7scn` m:[110,253 160×60] t:[386,354 252×60] d:[563,354 314×60] — flex column gap=0 pad=0; font=Cormorant 51px/60px w400 ls=-0.51px rgb(255, 253, 235) — "KAVYA" · appear:11b7scn
+      - **Lantern stack** _stack_ `framer-10tzl9r` m:[260,153 130×172] t:[689,228 335×172] d:[967,228 473×172] — z=2; blend=hard-light; flex row gap=0 pad=0px 0px 0px 10px
+        - **Lantern** _frame_ `framer-biwwie` m:[267,270 38×57] t:[685,272 57×83] d:[962,268 63×92] — z=-1; blend=hard-light; transform=matrix(0.994522, 0.104528, -0.104528, 0. — ⟲40 · appear:biwwie
+          - **·** _image-wrapper_ `div` m:[267,270 38×57] t:[685,272 57×83] d:[962,268 63×92] — absolute
+            - **·** _image_ `img` m:[267,270 38×57] t:[685,272 57×83] d:[962,268 63×92] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-q69f1i` m:[294,232 72×98] t:[730,282 50×65] d:[1008,265 76×98] — transform=matrix(0.97437, -0.224951, 0.224951, 0.9 — ⟲41 · appear:q69f1i
+          - **·** _image-wrapper_ `div` m:[294,232 72×98] t:[730,282 50×65] d:[1008,265 76×98] — absolute
+            - **·** _image_ `img` m:[294,232 72×98] t:[730,282 50×65] d:[1008,265 76×98] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-163otf3` m:[347,151 36×52] t:[831,225 63×92] d:[1172,225 63×92] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲42 · appear:163otf3
+          - **·** _image-wrapper_ `div` m:[347,151 36×52] t:[831,225 63×92] d:[1172,225 63×92] — absolute
+            - **·** _image_ `img` m:[347,151 36×52] t:[831,225 63×92] d:[1172,225 63×92] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1o9oje1` m:[371,296 20×29] t:[946,252 85×123] d:[1324,222 126×184] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲43 · appear:1o9oje1
+          - **·** _image-wrapper_ `div` m:[371,296 20×29] t:[946,252 85×123] d:[1324,222 126×184] — absolute
+            - **·** _image_ `img` m:[371,296 20×29] t:[946,252 85×123] d:[1324,222 126×184] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+    - **Invite** _stack_ `framer-1smbvfa` m:[0,347 390×2347] t:[0,658 1024×2508] d:[0,704 1440×3133] — z=2; overflow=clip; flex column gap=10px pad=1294px 0px 0px
+      - **Variant 1** _stack_ `framer-8G8p9` m:[133,1641 124×23] t:[450,1588 124×23] d:[658,2309 124×23] — overflow=clip; flex column gap=10px pad=0
+        - **ॐ श्री गणेशाय नम** _text_ `framer-q8es40` m:[133,1641 124×23] t:[450,1588 124×23] d:[658,2309 124×23] — flex column gap=0 pad=0; font=Gotu 15px/22.5px w400 ls=normal rgb(243, 236, 186) — "ॐ श्री गणेशाय नम"
+      - **Ganesha ji** _frame_ `framer-11cf3vz` m:[128,1674 134×134] t:[429,1621 166×166] d:[637,2341 166×166]
+        - **·** _image-wrapper_ `div` m:[128,1674 134×134] t:[429,1621 166×166] d:[637,2341 166×166] — absolute
+          - **·** _image_ `img` m:[128,1674 134×134] t:[429,1621 166×166] d:[637,2341 166×166] — overflow=clip; fit=cover — `assets/images/tjsmDC8g305SmMs98B3ABqR5QE.png`
+      - **Phone** _stack_ `framer-FqwEu` m:[0,1818 390×206] — overflow=clip; flex column gap=10px pad=38px 40px
+        - **With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri** _text_ `framer-3xglzy` m:[40,1856 310×20] t:[180,1835 664×30] d:[0,2555 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 20px/20px w400 ls=-0.6px rgb(243, 236, 186) — "With the heavenly blessings of"
+        - **With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri** _text_ `framer-19djrwi` m:[40,1886 310×20] t:[180,1875 664×30] d:[0,2595 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 20px/20px w400 ls=-0.6px rgb(243, 236, 186) — "Smt. Parvathi Ammal & Shri Krishnan Iyer"
+        - **and** _text_ `framer-1k1fru6` m:[179,1916 32×30] t:[488,1915 48×45] d:[696,2635 48×45] — flex column gap=0 pad=0; font="Cormorant Upright" 20px/30px w400 ls=-0.6px rgb(243, 236, 186) — "——"
+        - **Mrs. Lata & Mr. Kishore Kapoor** _text_ `framer-ximwwv` m:[30,1956 330×30] t:[265,1970 495×45] d:[473,2690 495×45] — flex column gap=0 pad=0; font="Cormorant Upright" 20px/30px w400 ls=-0.6px rgb(243, 236, 186) — "Smt. Kamakshi Ammal & Shri Srinivasan Iyer"
+      - **Middle text** _stack_ `framer-se9gog` m:[0,2034 390×163] t:[0,2063 1024×116] d:[0,2783 1440×116] — overflow=clip; flex column gap=0 pad=0
+        - **INVITE** _text_ `framer-1bk5mtr` m:[66,2057 258×116] t:[351,2063 323×116] d:[559,2783 323×116] — flex column gap=0 pad=0; font="Cormorant Infant" 80px/96px w400 ls=normal rgb(243, 236, 186) — "INVITE"
+      - **Phone** _frame_ `framer-ij9jz` m:[-28,2207 446×31] — overflow=clip
+        - **You to join us in the wedding celebrations of** _text_ `framer-1sgfkcc` m:[-27,2211 445×20] t:[290,2188 445×30] d:[498,2909 445×30] — absolute; transform=matrix(1, 0, 0, 1, -222.5, -10); flex column gap=0 pad=0; font="Cormorant Upright" 20px/20px w400 ls=-1px rgb(243, 236, 186) — "You to join us in the wedding celebrations of"
+      - **Phone** _stack_ `framer-aXrkt` m:[0,2248 390×257] — flex column gap=0 pad=0
+        - **Aaditya** _text_ `framer-11ag0sw` m:[119,2248 152×104] t:[349,2230 327×210] d:[557,2950 327×210] — flex column gap=0 pad=0; font="Cormorant Upright" 70px/133.07px w400 ls=normal rgb(243, 236, 186) — "Vishu"
+        - **&** _text_ `framer-rtadh1` m:[169,2352 53×77] t:[453,2440 117×172] d:[661,3160 117×172] — flex column gap=0 pad=0; font="Cormorant Upright" 70px/77px w400 ls=normal rgb(243, 236, 186) — "&"
+        - **Veera** _text_ `framer-13k4cyv` m:[114,2429 163×76] t:[338,2611 349×186] d:[546,3332 349×186] — flex column gap=0 pad=0; font=Cormorant 70px/42.07px w400 ls=normal rgb(243, 236, 186) — "Kavya"
+      - **Phone** _stack_ `framer-nva0a` m:[0,2515 390×179] — overflow=clip; flex column gap=46px pad=32px 0px
+        - **·** _stack_ `framer-f11cs3` m:[0,2547 390×49] t:[0,2839 1024×69] d:[0,3560 1440×69] — flex column gap=9px pad=0
+          - **You to join us in the wedding celebrations of** _text_ `framer-fsyar` m:[0,2547 390×20] t:[0,2839 1024×30] d:[0,3560 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 20px/20px w400 ls=-1px rgb(243, 236, 186) — "Daughter of"
+          - **You to join us in the wedding celebrations of** _text_ `framer-10pnu1m` m:[0,2576 390×20] t:[0,2878 1024×30] d:[0,3599 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 20px/20px w400 ls=-1px rgb(243, 236, 186) — "Smt. Parvathi & Shri K. Ramaswamy"
+        - **You to join us in the wedding celebrations of** _text_ `framer-12rhqe6` m:[0,2642 390×20] t:[0,2954 1024×30] d:[0,3675 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 20px/20px w400 ls=-1px rgb(243, 236, 186) — "On the following events"
+    - **Events** _stack_ `framer-j8hyz8` m:[0,2694 390×2832] t:[0,3202 1024×706] d:[0,3873 1440×1220] — flex row gap=0 pad=0
+      - **Card 1** _component_ `framer-b1933w-container` m:[-93,2694 577×472] t:[19,3202 322×348] d:[235,3873 480×400] — z=2
+        - **Event Card - Phone** _stack_ `framer-eqI5A` m:[-93,2694 577×472] — flex column gap=10.7px pad=46.73px 0px 0px — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` m:[-79,2739 548×427] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` m:[-79,2739 549×427]
+              - **·** _stack_ `framer-1d4vdt3` m:[-79,2739 549×431] — absolute; flex row gap=9.35px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` m:[31,2739 328×431] — radius=158.24px
+                  - **·** _image-wrapper_ `div` m:[31,2739 328×431] — absolute; radius=158.24px
+                    - **·** _image_ `img` m:[31,2739 328×431] — radius=158.24px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` m:[210,2674 198×211] — absolute
+                    - **·** _image-wrapper_ `div` m:[210,2674 198×211] — absolute
+                      - **·** _image_ `img` m:[210,2674 198×211] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` m:[-4,3019 194×201] — absolute; transform=matrix(0.970296, -0.241922, 0.241922, 0.
+                - **·** _image-wrapper_ `div` m:[-4,3019 194×201] — absolute
+                  - **·** _image_ `img` m:[-4,3019 194×201] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` m:[-79,2829 548×312] — absolute; z=1; flex column gap=69.16px pad=49.54px 0px
+              - **Event name** _text_ `framer-d9o4fp` m:[129,2879 133×42] — flex column gap=0 pad=0; font=Aboreto 28px/42px w400 ls=normal rgb(69, 160, 134) — "Mehendi"
+              - **·** _stack_ `framer-6bsqeg` m:[-79,2990 548×101] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` m:[-79,2990 548×88] — flex column gap=0.93px pad=17.76px 0px
+                  - **Date and day** _text_ `framer-inj5oz` m:[-79,3008 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Friday, March 9th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` m:[-79,3026 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` m:[-79,3044 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` m:[-79,3078 548×13] — flex column gap=9.35px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` m:[-79,3078 548×13] — flex column gap=0 pad=0; font=Cormorant 13px/13px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 2** _component_ `framer-10jdy65-container` m:[-93,3166 577×472] t:[351,3202 322×348] d:[725,3873 480×400] — z=2
+        - **Event Card - Phone** _stack_ `framer-eqI5A` m:[-93,3166 577×472] — flex column gap=10.7px pad=46.73px 0px 0px — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` m:[-79,3211 548×427] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` m:[-79,3211 549×427]
+              - **·** _stack_ `framer-1d4vdt3` m:[-79,3211 549×431] — absolute; flex row gap=9.35px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` m:[31,3211 328×431] — radius=158.24px
+                  - **·** _image-wrapper_ `div` m:[31,3211 328×431] — absolute; radius=158.24px
+                    - **·** _image_ `img` m:[31,3211 328×431] — radius=158.24px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` m:[210,3146 198×211] — absolute
+                    - **·** _image-wrapper_ `div` m:[210,3146 198×211] — absolute
+                      - **·** _image_ `img` m:[210,3146 198×211] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` m:[-4,3491 194×201] — absolute; transform=matrix(0.970296, -0.241922, 0.241922, 0.
+                - **·** _image-wrapper_ `div` m:[-4,3491 194×201] — absolute
+                  - **·** _image_ `img` m:[-4,3491 194×201] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` m:[-79,3301 548×312] — absolute; z=1; flex column gap=69.16px pad=49.54px 0px
+              - **Event name** _text_ `framer-d9o4fp` m:[152,3351 86×42] — flex column gap=0 pad=0; font=Aboreto 28px/42px w400 ls=normal rgb(69, 160, 134) — "Haldi"
+              - **·** _stack_ `framer-6bsqeg` m:[-79,3462 548×101] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` m:[-79,3462 548×88] — flex column gap=0.93px pad=17.76px 0px
+                  - **Date and day** _text_ `framer-inj5oz` m:[-79,3480 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Friday, March 10th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` m:[-79,3498 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` m:[-79,3516 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` m:[-79,3550 548×13] — flex column gap=9.35px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` m:[-79,3550 548×13] — flex column gap=0 pad=0; font=Cormorant 13px/13px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 3** _component_ `framer-tmc5at-container` m:[-93,3638 577×472] t:[683,3202 322×348] d:[235,4283 480×400] — z=2
+        - **Event Card - Phone** _stack_ `framer-eqI5A` m:[-93,3638 577×472] — flex column gap=10.7px pad=46.73px 0px 0px — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` m:[-79,3683 548×427] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` m:[-79,3683 549×427]
+              - **·** _stack_ `framer-1d4vdt3` m:[-79,3683 549×431] — absolute; flex row gap=9.35px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` m:[31,3683 328×431] — radius=158.24px
+                  - **·** _image-wrapper_ `div` m:[31,3683 328×431] — absolute; radius=158.24px
+                    - **·** _image_ `img` m:[31,3683 328×431] — radius=158.24px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` m:[210,3618 198×211] — absolute
+                    - **·** _image-wrapper_ `div` m:[210,3618 198×211] — absolute
+                      - **·** _image_ `img` m:[210,3618 198×211] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` m:[-4,3963 194×201] — absolute; transform=matrix(0.970296, -0.241922, 0.241922, 0.
+                - **·** _image-wrapper_ `div` m:[-4,3963 194×201] — absolute
+                  - **·** _image_ `img` m:[-4,3963 194×201] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` m:[-79,3773 548×312] — absolute; z=1; flex column gap=69.16px pad=49.54px 0px
+              - **Event name** _text_ `framer-d9o4fp` m:[131,3823 127×42] — flex column gap=0 pad=0; font=Aboreto 28px/42px w400 ls=normal rgb(69, 160, 134) — "Sangeet"
+              - **·** _stack_ `framer-6bsqeg` m:[-79,3934 548×101] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` m:[-79,3934 548×88] — flex column gap=0.93px pad=17.76px 0px
+                  - **Date and day** _text_ `framer-inj5oz` m:[-79,3952 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Friday, March 10th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` m:[-79,3970 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` m:[-79,3988 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` m:[-79,4022 548×13] — flex column gap=9.35px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` m:[-79,4022 548×13] — flex column gap=0 pad=0; font=Cormorant 13px/13px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 4** _component_ `framer-1oamzkx-container` m:[-93,4110 577×472] t:[19,3560 322×348] d:[725,4283 480×400] — z=2
+        - **Event Card - Phone** _stack_ `framer-eqI5A` m:[-93,4110 577×472] — flex column gap=10.7px pad=46.73px 0px 0px — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` m:[-79,4155 548×427] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` m:[-79,4155 549×427]
+              - **·** _stack_ `framer-1d4vdt3` m:[-79,4155 549×431] — absolute; flex row gap=9.35px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` m:[31,4155 328×431] — radius=158.24px
+                  - **·** _image-wrapper_ `div` m:[31,4155 328×431] — absolute; radius=158.24px
+                    - **·** _image_ `img` m:[31,4155 328×431] — radius=158.24px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` m:[210,4090 198×211] — absolute
+                    - **·** _image-wrapper_ `div` m:[210,4090 198×211] — absolute
+                      - **·** _image_ `img` m:[210,4090 198×211] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` m:[-4,4435 194×201] — absolute; transform=matrix(0.970296, -0.241922, 0.241922, 0.
+                - **·** _image-wrapper_ `div` m:[-4,4435 194×201] — absolute
+                  - **·** _image_ `img` m:[-4,4435 194×201] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` m:[-79,4245 548×312] — absolute; z=1; flex column gap=69.16px pad=49.54px 0px
+              - **Event name** _text_ `framer-d9o4fp` m:[96,4295 198×42] — flex column gap=0 pad=0; font=Aboreto 28px/42px w400 ls=normal rgb(69, 160, 134) — "Engagement"
+              - **·** _stack_ `framer-6bsqeg` m:[-79,4406 548×101] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` m:[-79,4406 548×88] — flex column gap=0.93px pad=17.76px 0px
+                  - **Date and day** _text_ `framer-inj5oz` m:[-79,4424 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Friday, March 11th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` m:[-79,4442 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` m:[-79,4460 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` m:[-79,4494 548×13] — flex column gap=9.35px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` m:[-79,4494 548×13] — flex column gap=0 pad=0; font=Cormorant 13px/13px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 5** _component_ `framer-fpqfdb-container` m:[-93,4582 577×472] t:[351,3560 322×348] d:[235,4693 480×400] — z=2
+        - **Event Card - Phone** _stack_ `framer-eqI5A` m:[-93,4582 577×472] — flex column gap=10.7px pad=46.73px 0px 0px — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` m:[-79,4627 548×427] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` m:[-79,4627 549×427]
+              - **·** _stack_ `framer-1d4vdt3` m:[-79,4627 549×431] — absolute; flex row gap=9.35px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` m:[31,4627 328×431] — radius=158.24px
+                  - **·** _image-wrapper_ `div` m:[31,4627 328×431] — absolute; radius=158.24px
+                    - **·** _image_ `img` m:[31,4627 328×431] — radius=158.24px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` m:[210,4562 198×211] — absolute
+                    - **·** _image-wrapper_ `div` m:[210,4562 198×211] — absolute
+                      - **·** _image_ `img` m:[210,4562 198×211] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` m:[-4,4907 194×201] — absolute; transform=matrix(0.970296, -0.241922, 0.241922, 0.
+                - **·** _image-wrapper_ `div` m:[-4,4907 194×201] — absolute
+                  - **·** _image_ `img` m:[-4,4907 194×201] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` m:[-79,4717 548×312] — absolute; z=1; flex column gap=69.16px pad=49.54px 0px
+              - **Event name** _text_ `framer-d9o4fp` m:[97,4767 195×42] — flex column gap=0 pad=0; font=Aboreto 28px/42px w400 ls=normal rgb(69, 160, 134) — "Muhurtham"
+              - **·** _stack_ `framer-6bsqeg` m:[-79,4878 548×101] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` m:[-79,4878 548×88] — flex column gap=0.93px pad=17.76px 0px
+                  - **Date and day** _text_ `framer-inj5oz` m:[-79,4896 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Friday, March 12th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` m:[-79,4914 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` m:[-79,4932 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` m:[-79,4966 548×13] — flex column gap=9.35px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` m:[-79,4966 548×13] — flex column gap=0 pad=0; font=Cormorant 13px/13px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 6** _component_ `framer-h1jz8-container` m:[-93,5054 577×472] t:[683,3560 322×348] d:[725,4693 480×400] — z=2
+        - **Event Card - Phone** _stack_ `framer-eqI5A` m:[-93,5054 577×472] — flex column gap=10.7px pad=46.73px 0px 0px — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` m:[-79,5099 548×427] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` m:[-79,5099 549×427]
+              - **·** _stack_ `framer-1d4vdt3` m:[-79,5099 549×431] — absolute; flex row gap=9.35px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` m:[31,5099 328×431] — radius=158.24px
+                  - **·** _image-wrapper_ `div` m:[31,5099 328×431] — absolute; radius=158.24px
+                    - **·** _image_ `img` m:[31,5099 328×431] — radius=158.24px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` m:[210,5034 198×211] — absolute
+                    - **·** _image-wrapper_ `div` m:[210,5034 198×211] — absolute
+                      - **·** _image_ `img` m:[210,5034 198×211] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` m:[-4,5379 194×201] — absolute; transform=matrix(0.970296, -0.241922, 0.241922, 0.
+                - **·** _image-wrapper_ `div` m:[-4,5379 194×201] — absolute
+                  - **·** _image_ `img` m:[-4,5379 194×201] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` m:[-79,5189 548×312] — absolute; z=1; flex column gap=69.16px pad=49.54px 0px
+              - **Event name** _text_ `framer-d9o4fp` m:[115,5239 159×42] — flex column gap=0 pad=0; font=Aboreto 28px/42px w400 ls=normal rgb(69, 160, 134) — "Reception"
+              - **·** _stack_ `framer-6bsqeg` m:[-79,5350 548×101] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` m:[-79,5350 548×88] — flex column gap=0.93px pad=17.76px 0px
+                  - **Date and day** _text_ `framer-inj5oz` m:[-79,5368 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Friday, March 17th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` m:[-79,5386 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` m:[-79,5404 548×17] — flex column gap=0 pad=0; font=Cormorant 17px/17px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` m:[-79,5438 548×13] — flex column gap=9.35px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` m:[-79,5438 548×13] — flex column gap=0 pad=0; font=Cormorant 13px/13px w700 ls=normal rgb(230, 211, 255) — "See the route"
+    - **CTA - Location** _stack_ `framer-b539n1` m:[0,5526 390×828] t:[0,3944 1024×577] d:[0,5129 1440×577] — sticky top=10px; z=3; flex column gap=10px pad=0px 0px 300px — ⟲56
+      - **·** _stack_ `framer-1d20frh` m:[0,5526 390×528] t:[0,4043 1024×378] d:[0,5228 1440×378] — sticky top=50px; z=2; flex column gap=10px pad=0
+        - **CTA - Maps** _component_ `framer-5ugetn-container` m:[0,5525 390×420] t:[0,4043 1024×269] d:[0,5228 1440×269] — z=2
+          - **Phone** _stack_ `framer-37b6A` m:[0,5525 390×420] — overflow=clip; flex column gap=36px pad=200px 0px 44px
+            - **join our journey** _text_ `framer-78j2p3` m:[17,5725 357×116] t:[273,4060 479×162] d:[481,5245 479×162] — flex column gap=0 pad=0; font=Aboreto 50px/57.87px w400 ls=normal rgb(220, 221, 166) — "See the route"
+            - **Click to open the map** _text_ `framer-131sa28` m:[-44,5877 479×24] t:[273,4258 479×24] d:[481,5443 479×24] — flex column gap=0 pad=0; font=Yaldevi 20px/24px w400 ls=normal rgb(218, 220, 163) — "Click to open the map"
+        - **·** _frame_ `framer-ldfa85-container` m:[0,5955 390×99] — z=2
+          - **Section 1** _stack_ `framer-cdl7V` m:[0,5955 390×99] t:[0,4322 1024×99] d:[0,5507 1440×99] — flex column gap=10px pad=0 — → https://missingpiecevites.com/
+            - **Ellipse 2** _shape_ `framer-1vsrqv2` m:[124,5934 141×141] t:[445,4304 135×135] d:[659,5495 122×122] — absolute; z=1; radius=100%; transform=matrix(0.76285, 0.664071, -0.664071, 0.7 — ⟲15
+            - **Ellipse 1** _shape_ `framer-stgyg9` m:[162,5972 66×66] t:[479,4339 66×66] d:[687,5524 66×66] — absolute; z=1; radius=100%; transform=matrix(1, 0, 0, 1, -33, 0)
+    - **Spacer** _stack_ `framer-a1aztp` m:[0,6354 390×300] t:[0,4557 1024×547] d:[0,5742 1440×547] — z=3; flex column gap=10px pad=0px 0px 300px
+
+### m1. Section 2 [0,6804 390×2781]
+
+- **Section 2** _stack_ `framer-wdqv3w` m:[0,6804 390×2781] t:[0,5104 1024×3270] d:[0,6289 1440×3252] — z=3; flex column gap=10px pad=0px 0px 700px
+  - **·** _image-wrapper_ `div` m:[0,6804 390×2781] t:[0,5104 1024×3270] d:[0,6289 1440×3252] — absolute
+    - **·** _image_ `img` m:[0,6804 390×2781] t:[0,5104 1024×3270] d:[0,6289 1440×3252] — overflow=clip; fit=cover — `assets/images/CxMq9eNVYFWeipRkOH7L6BF7EV4.png`
+  - **Breaker** _stack_ `framer-emwbx8` m:[0,6804 390×12] t:[0,5104 1024×130] d:[0,6289 1440×26] — z=2; flex column gap=10px pad=0
+    - **Vintage car** _frame_ `framer-1cnx52s` m:[-79,6516 548×365] t:[-142,4612 1309×872] d:[226,5797 988×658] — absolute; z=2; transform=matrix(1, 0, 0, 1, -274, 0)
+      - **·** _image-wrapper_ `div` m:[-79,6516 548×365] t:[-142,4612 1309×872] d:[226,5797 988×658] — absolute
+        - **·** _image_ `img` m:[-79,6516 548×365] t:[-142,4612 1309×872] d:[226,5797 988×658] — overflow=clip; fit=cover — `assets/images/T1dORVl8kMLXNd7ShMJWzCpoHtM.png`
+  - **Meet the bride and groom** _stack_ `framer-h3v254` m:[0,6826 390×1583] t:[0,5244 1024×2009] d:[0,6325 1440×2095] — z=2; flex column gap=97px pad=125px 30px 200px
+    - **Content** _stack_ `framer-gn3bc7` m:[30,6951 330×578] t:[0,5458 1024×463] d:[0,6625 1440×463] — overflow=clip; flex column gap=45px pad=0px 30px
+      - **Heading** _stack_ `framer-1vz893v` m:[60,6951 270×143] t:[100,5458 824×214] d:[300,6625 840×214] — overflow=clip; flex column gap=10px pad=0
+        - **meet the** _text_ `framer-68fu2t` m:[60,6951 270×25] t:[273,5458 479×36] d:[481,6625 479×36] — flex column gap=0 pad=0; font=Aboreto 21px/25.2px w400 ls=normal rgb(251, 237, 226) — "meet the"
+        - **bride and groom** _text_ `framer-szz3ew` m:[60,6986 270×108] t:[273,5504 479×168] d:[481,6671 479×168] — flex column gap=0 pad=0; font=Aboreto 45px/54px w400 ls=normal rgb(251, 237, 226) — "bride and groom"
+      - **Variant 1** _stack_ `framer-aHoRy` m:[60,7139 270×390] t:[100,5729 824×192] d:[300,6896 840×192] — overflow=clip; flex row gap=10px pad=0
+        - **We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding.** _text_ `framer-ijl5j3` m:[60,7139 270×390] t:[100,5760 824×130] d:[300,6927 840×130] — flex column gap=0 pad=0; font=Yaldevi 20px/26px w400 ls=normal rgb(251, 237, 226) — "We are both so delighted that you are able to join us in celebrating what we hope will be "
+    - **Phone** _stack_ `framer-PPAEO` m:[30,7626 330×583] — flex row gap=15.41px pad=0
+      - **·** _stack_ `framer-1b8vhu9` m:[30,7625 330×584] t:[0,6018 1024×1035] d:[0,7185 1440×1035] — flex row gap=15.41px pad=0
+        - **The frame** _frame_ `framer-4rlk9i` m:[0,7625 390×584] t:[167,6018 691×1035] d:[375,7185 691×1035] — z=1
+          - **·** _image-wrapper_ `div` m:[0,7625 390×584] t:[167,6018 691×1035] d:[375,7185 691×1035] — absolute
+            - **·** _image_ `img` m:[0,7625 390×584] t:[167,6018 691×1035] d:[375,7185 691×1035] — overflow=clip; fit=cover — `assets/images/54JwjUrKR8txnFhN4dFmme3FzoQ.png`
+        - **·** _frame_ `framer-1ozbtfd-container` m:[99,7841 197×299] t:[345,6400 350×530] d:[557,7567 350×530] — absolute; z=0
+          - **·** _stack_ `section` m:[99,7841 197×299] t:[345,6400 350×530] d:[557,7567 350×530] — flex row gap=0 pad=0
+            - **·** _frame_ `div` m:[99,7841 197×299] t:[345,6400 350×530] d:[557,7567 350×530] — absolute; radius=39px; overflow=hidden
+              - **·** _stack_ `ul` m:[-1280,7841 197×299] t:[-2105,6400 350×530] d:[-1543,7567 350×530] — transform=matrix(1, 0, 0, 1, -1379, 0); flex row gap=0 pad=0
+                - **Wedding shoot 6** _frame_ `framer-l15e94` m:[-295,7841 197×299] t:[-355,6400 350×530]
+                  - **·** _image-wrapper_ `div` m:[-295,7841 197×299] t:[-355,6400 350×530] — absolute
+                    - **·** _image_ `img` m:[-295,7841 197×299] t:[-355,6400 350×530] — overflow=clip; fit=cover — `assets/images/gXWpfu1hEOSPMvZeJtINB07pfJU.png`
+                - **Wedding shoot 1** _frame_ `framer-679jd` m:[-98,7841 197×299] t:[-5,6400 350×530] d:[557,7567 350×530]
+                  - **·** _image-wrapper_ `div` m:[-98,7841 197×299] t:[-5,6400 350×530] d:[557,7567 350×530] — absolute
+                    - **·** _image_ `img` m:[-98,7841 197×299] t:[-5,6400 350×530] d:[557,7567 350×530] — overflow=clip; fit=cover — `assets/images/HbWyQm5QqRuXQY7LxMf5kx10akU.png`
+                - **Wedding shoot 2** _frame_ `framer-sif4cl` m:[99,7841 197×299] t:[345,6400 350×530]
+                  - **·** _image-wrapper_ `div` m:[99,7841 197×299] t:[345,6400 350×530] — absolute
+                    - **·** _image_ `img` m:[99,7841 197×299] t:[345,6400 350×530] — overflow=clip; fit=cover — `assets/images/gXWpfu1hEOSPMvZeJtINB07pfJU.png`
+                - **Wedding shoot 3** _frame_ `framer-1w6qfi3` m:[296,7841 197×299] t:[695,6400 350×530]
+                  - **·** _image-wrapper_ `div` m:[296,7841 197×299] t:[695,6400 350×530] — absolute
+                    - **·** _image_ `img` m:[296,7841 197×299] t:[695,6400 350×530] — overflow=clip; fit=cover — `assets/images/VgBpHrwsihOjP7HT4E3SSrxEs0.png`
+                - **Wedding shoot 4** _frame_ `framer-1qvpcia` m:[493,7841 197×299] t:[1045,6400 350×530]
+                  - **·** _image-wrapper_ `div` m:[493,7841 197×299] t:[1045,6400 350×530] — absolute
+                    - **·** _image_ `img` m:[493,7841 197×299] t:[1045,6400 350×530] — overflow=clip; fit=cover — `assets/images/4moRDGJdHuGozf1nEo8Y2t4pdw.png`
+            - **·** _stack_ `framer--slideshow-controls` m:[99,7841 197×299] t:[345,6400 350×530] d:[557,7567 350×530] — absolute; flex row gap=0 pad=0
+              - **·** _stack_ `div` m:[119,7861 157×259] t:[365,6420 310×490] d:[577,7587 310×490] — absolute; flex row gap=0 pad=0
+              - **·** _stack_ `div` m:[159,8088 77×12] t:[482,6878 77×12] d:[693,8045 77×12] — absolute; radius=165px; overflow=hidden; bg=rgba(0, 0, 0, 0.2); transform=matrix(1, 0, 0, 1, -38.5, 0); flex row gap=0 pad=0
+                - **·** _stack_ `button` m:[159,8088 13×12] t:[482,6878 13×12] d:[693,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px 3px 3px
+                  - **·** _shape_ `div` m:[162,8091 6×6] t:[485,6881 6×6] d:[696,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[172,8088 13×12] t:[494,6878 13×12] d:[706,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px
+                  - **·** _shape_ `div` m:[175,8091 6×6] t:[498,6881 6×6] d:[709,8048 6×6] — radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[185,8088 13×12] t:[507,6878 13×12] d:[719,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px
+                  - **·** _shape_ `div` m:[188,8091 6×6] t:[511,6881 6×6] d:[722,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[198,8088 13×12] t:[520,6878 13×12] d:[732,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px
+                  - **·** _shape_ `div` m:[201,8091 6×6] t:[524,6881 6×6] d:[735,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[211,8088 13×12] t:[533,6878 13×12] d:[745,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px
+                  - **·** _shape_ `div` m:[214,8091 6×6] t:[537,6881 6×6] d:[748,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[224,8088 13×12] t:[546,6878 13×12] d:[758,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3px 3px 3.5px
+                  - **·** _shape_ `div` m:[227,8091 6×6] t:[550,6881 6×6] d:[761,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+  - **CTA - RSVP** _stack_ `framer-1tu5jhy` m:[0,8419 390×466] t:[0,7263 1024×411] d:[0,8430 1440×411] — sticky top=50px; z=1; flex column gap=10px pad=0px 0px 55px — ⟲59
+    - **Stack** _stack_ `framer-1twb3tj` m:[0,8419 390×411] t:[0,7263 1024×411] d:[0,8430 1440×411] — sticky top=10px; z=1; flex column gap=10px pad=0
+      - **CTA - RSVP** _component_ `framer-lw249e-container` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — z=1
+        - **Variant 1** _stack_ `framer-m4q2y` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — flex column gap=10px pad=0
+          - **·** _frame_ `framer-a4swwf-container` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — sticky top=50px; z=1
+            - **Desktop** _stack_ `framer-Lszbe` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — flex column gap=10px pad=0
+              - **CTA - 1** _stack_ `framer-1qcl0cs` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — overflow=clip; flex column gap=36px pad=50px 0px 30px
+                - **join our journey** _text_ `framer-gkvj1z` m:[-44,8469 479×162] t:[273,7313 479×162] d:[481,8480 479×162] — flex column gap=0 pad=0; font=Aboreto 70px/81.018px w400 ls=normal rgb(251, 237, 226) — "Please / rsvp"
+                - **Click to open the map** _text_ `framer-1oxcjh8` m:[-44,8667 479×24] t:[273,7511 479×24] d:[481,8678 479×24] — flex column gap=0 pad=0; font=Yaldevi 20px/24px w400 ls=normal rgb(251, 237, 226) — "Click to message on WhatsApp"
+      - **·** _frame_ `framer-m50hjt-container` m:[0,8731 390×99] t:[0,7575 1024×99] d:[0,8742 1440×99] — z=1
+        - **Section 2** _stack_ `framer-cdl7V` m:[0,8731 390×99] t:[0,7575 1024×99] d:[0,8742 1440×99] — flex column gap=10px pad=0 — → https://wa.me/91XXXXXXXXXX
+          - **Ellipse 2** _shape_ `framer-1vsrqv2` m:[124,8710 141×141] t:[445,7557 135×135] d:[659,8730 123×123] — absolute; z=1; radius=100%; transform=matrix(0.76285, 0.664071, -0.664071, 0.7 — ⟲15
+          - **Ellipse 1** _shape_ `framer-stgyg9` m:[162,8748 66×66] t:[479,7592 66×66] d:[687,8759 66×66] — absolute; z=1; radius=100%; transform=matrix(1, 0, 0, 1, -33, 0)
+
+### m2. Section 3 [0,9585 390×3363]
+
+- **Section 3** _stack_ `framer-3ubbpu` m:[0,9585 390×3363] t:[0,8374 1024×2268] d:[0,9541 1440×2153] — z=3; flex column gap=10px pad=0px 0px 700px
+  - **·** _image-wrapper_ `div` m:[0,9585 390×3363] t:[0,8374 1024×2268] d:[0,9541 1440×2153] — absolute
+    - **·** _image_ `img` m:[0,9585 390×3363] t:[0,8374 1024×2268] d:[0,9541 1440×2153] — overflow=clip; fit=cover — `assets/images/2dFaPNHiZWIx3VvP26NqORM2vMY.png`
+  - **Breaker** _stack_ `framer-197ul8q` m:[0,9585 390×76] t:[0,8374 1024×263] d:[0,9541 1440×200] — z=3; flex column gap=10px pad=0
+    - **Vintage car** _frame_ `framer-13r9ko3` m:[-335,9136 1060×706] t:[-500,7516 2025×1349] d:[-175,8762 1790×1192] — absolute; z=5; transform=matrix(1, 0, 0, 1, -530, 0)
+      - **·** _image-wrapper_ `div` m:[-335,9136 1060×706] t:[-500,7516 2025×1349] d:[-175,8762 1790×1192] — absolute
+        - **·** _image_ `img` m:[-335,9136 1060×706] t:[-500,7516 2025×1349] d:[-175,8762 1790×1192] — overflow=clip; fit=contain — `assets/images/O07fRruEj5em3moPWz2blxIGqRI.png`
+  - **Things to know section** _stack_ `framer-1fqdxic` m:[0,9671 390×2027] t:[0,8647 1024×1055] d:[0,9751 1440×822] — z=2; flex column gap=10px pad=0px 0px 100px
+    - **Combined** _stack_ `framer-aw5r77` m:[0,9671 390×1927] t:[0,8647 1024×1055] d:[0,9751 1440×822] — z=2; flex column gap=97px pad=160px 30px 0px
+      - **Heading** _stack_ `framer-1sf3cc3` m:[30,9831 330×249] t:[0,8711 1024×273] d:[0,9815 1440×273] — flex column gap=57px pad=0px 30px
+        - **Things to know** _text_ `framer-1ef83l` m:[60,9831 270×120] t:[273,8711 479×168] d:[481,9815 479×168] — flex column gap=0 pad=0; font=Aboreto 50px/60px w400 ls=normal rgb(105, 107, 54) — "Things to know"
+        - **We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding.** _text_ `framer-1taqyw7` m:[60,10008 270×72] t:[100,8936 824×48] d:[300,10040 840×48] — flex column gap=0 pad=0; font=Yaldevi 15px/18px w400 ls=normal rgb(105, 107, 54) — "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few "
+      - **Information** _stack_ `framer-1w50e7f` m:[30,10177 330×1503] t:[262,9081 500×621] d:[0,10185 1440×388] — z=2; flex column gap=204px pad=80px 0px 200px
+        - **Hashtag** _component_ `framer-15gcxdt-container` m:[79,10257 233×141] t:[279,9081 233×141] d:[239,10209 233×141]
+          - **Phone** _stack_ `framer-VcSlJ` m:[79,10257 233×141] — flex column gap=10px pad=0
+            - **·** _stack_ `framer-1x8nr7w` m:[95,10257 200×141] — flex column gap=16px pad=0
+              - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _frame_ `framer-1jzdh0c` m:[136,10201 119×119]
+                - **·** _image-wrapper_ `div` m:[136,10201 119×119] — absolute
+                  - **·** _image_ `img` m:[136,10201 119×119] — overflow=clip; fit=contain — `assets/images/5y8vl5sZQRnq3EHTA5uUoYOFwI.png`
+              - **Hashtag** _text_ `framer-v0c8nb` m:[32,10336 327×48] — flex column gap=0 pad=0; font=Aboreto 40px/48px w400 ls=normal rgb(105, 107, 54) — "Hashtag"
+              - **#BadriKiDulhania** _text_ `framer-1ilsgfh` m:[95,10400 200×54] — flex column gap=0 pad=0; font=Yaldevi 15px/18px w400 ls=normal rgb(105, 107, 54) — "While posting photos on social media please use the hashtag - #abkan"
+        - **Weather** _component_ `framer-ivcq7a-container` m:[79,10602 233×141] t:[512,9081 233×141] d:[482,10209 233×141]
+          - **Phone** _stack_ `framer-VcSlJ` m:[79,10602 233×141] — flex column gap=10px pad=0
+            - **·** _stack_ `framer-1x8nr7w` m:[95,10602 200×141] — flex column gap=16px pad=0
+              - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _frame_ `framer-1jzdh0c` m:[136,10546 119×119]
+                - **·** _image-wrapper_ `div` m:[136,10546 119×119] — absolute
+                  - **·** _image_ `img` m:[136,10546 119×119] — overflow=clip; fit=contain — `assets/images/ySjcx5lvJ1tclhTZAudrTerk.png`
+              - **Hashtag** _text_ `framer-v0c8nb` m:[32,10681 327×48] — flex column gap=0 pad=0; font=Aboreto 40px/48px w400 ls=normal rgb(105, 107, 54) — "Weather"
+              - **#BadriKiDulhania** _text_ `framer-1ilsgfh` m:[95,10745 200×54] — flex column gap=0 pad=0; font=Yaldevi 15px/18px w400 ls=normal rgb(105, 107, 54) — "It will be mostly sunny with temperature reaching up to 28 degrees at the venue"
+        - **Staff** _component_ `framer-v8zmbb-container` m:[79,10947 233×141] t:[279,9338 233×141] d:[725,10209 233×141]
+          - **Phone** _stack_ `framer-VcSlJ` m:[79,10947 233×141] — flex column gap=10px pad=0
+            - **·** _stack_ `framer-1x8nr7w` m:[95,10947 200×141] — flex column gap=16px pad=0
+              - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _frame_ `framer-1jzdh0c` m:[136,10882 119×119]
+                - **·** _image-wrapper_ `div` m:[136,10882 119×119] — absolute
+                  - **·** _image_ `img` m:[136,10882 119×119] — overflow=clip; fit=contain — `assets/images/fYRKGxDRZ6jYoWaWFqoL0kvBV2M.png`
+              - **Hashtag** _text_ `framer-v0c8nb` m:[32,11017 327×48] — flex column gap=0 pad=0; font=Aboreto 40px/48px w400 ls=normal rgb(105, 107, 54) — "Staff"
+              - **#BadriKiDulhania** _text_ `framer-1ilsgfh` m:[95,11081 200×72] — flex column gap=0 pad=0; font=Yaldevi 15px/18px w400 ls=normal rgb(105, 107, 54) — "We recommend the nearby hotel called Bhola Bhawan near the venue for the staff members"
+        - **Parking** _component_ `framer-183ircz-container` m:[79,11292 233×188] t:[512,9314 233×188] d:[968,10185 233×188]
+          - **Phone** _stack_ `framer-VcSlJ` m:[79,11292 233×188] — flex column gap=10px pad=0
+            - **·** _stack_ `framer-1x8nr7w` m:[95,11292 200×188] — flex column gap=16px pad=0
+              - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _frame_ `framer-1jzdh0c` m:[136,11268 119×119]
+                - **·** _image-wrapper_ `div` m:[136,11268 119×119] — absolute
+                  - **·** _image_ `img` m:[136,11268 119×119] — overflow=clip; fit=contain — `assets/images/a6hem7eXgySxttf4hkfazX1KQg.png`
+              - **Hashtag** _text_ `framer-v0c8nb` m:[32,11403 327×48] — flex column gap=0 pad=0; font=Aboreto 40px/48px w400 ls=normal rgb(105, 107, 54) — "Parking"
+              - **#BadriKiDulhania** _text_ `framer-1ilsgfh` m:[95,11467 200×36] — flex column gap=0 pad=0; font=Yaldevi 15px/18px w400 ls=normal rgb(105, 107, 54) — "Valet parking for all our guests will be available at the venue"
+  - **CTA - Instagram** _stack_ `framer-1yhvjip` m:[0,11708 390×540] t:[0,9712 1024×411] d:[0,10583 1440×411] — sticky top=50px; z=1; flex row gap=10px pad=0px 0px 50px — ⟲61
+    - **Stack** _stack_ `framer-swqknb` m:[0,11708 390×490] t:[0,9712 1024×411] d:[0,10583 1440×411] — sticky top=10px; z=1; flex column gap=10px pad=0
+      - **CTA - Instagram** _component_ `framer-93rcmq-container` m:[0,11708 390×381] t:[0,9712 1024×302] d:[0,10583 1440×302] — z=1
+        - **Phone** _stack_ `framer-n6tZe` m:[0,11708 390×381] — flex column gap=10px pad=0
+          - **CTA - 1** _stack_ `framer-ajbebj` m:[-118,11727 627×343] t:[199,9712 627×302] d:[407,10583 627×302] — overflow=clip; flex column gap=36px pad=10px 0px 30px
+            - **join our journey** _text_ `framer-1lynk1q` m:[-118,11737 627×243] t:[199,9762 627×162] d:[407,10633 627×162] — flex column gap=0 pad=0; font=Aboreto 70px/81.018px w400 ls=normal rgb(105, 107, 54) — "Follow  /  / the  /  / action"
+            - **Click to open the map** _text_ `framer-1tv2weq` m:[-44,12016 479×24] t:[273,9960 479×24] d:[481,10831 479×24] — flex column gap=0 pad=0; font=Yaldevi 20px/24px w400 ls=normal rgb(105, 107, 54) — "Click to open our Instagram page"
+      - **·** _frame_ `framer-1531lox-container` m:[0,12099 390×99] t:[0,10024 1024×99] d:[0,10895 1440×99] — sticky top=10px; z=1
+        - **Section 3** _stack_ `framer-cdl7V` m:[0,12099 390×99] t:[0,10024 1024×99] d:[0,10895 1440×99] — flex column gap=10px pad=0 — → https://missingpieceinvites.com/
+          - **Ellipse 2** _shape_ `framer-1vsrqv2` m:[125,12079 139×139] t:[444,10006 135×135] d:[659,10883 123×123] — absolute; z=1; radius=100%; transform=matrix(0.824339, 0.583233, -0.583233, 0. — ⟲15
+          - **Ellipse 1** _shape_ `framer-stgyg9` m:[162,12116 66×66] t:[479,10041 66×66] d:[687,10912 66×66] — absolute; z=1; radius=100%; transform=matrix(1, 0, 0, 1, -33, 0)
+
+### m3. Footer [0,12948 390×1268]
+
+- **Footer** _stack_ `framer-13jbjw3` m:[0,12948 390×1268] t:[0,10642 1024×1856] d:[0,11694 1440×1229] — z=4; flex column gap=10px pad=0px 0px 700px
+  - **·** _image-wrapper_ `div` m:[0,12948 390×1268] t:[0,10642 1024×1856] d:[0,11694 1440×1229] — absolute
+    - **·** _image_ `img` m:[0,12948 390×1268] t:[0,10642 1024×1856] d:[0,11694 1440×1229] — overflow=clip; fit=cover — `assets/images/tkkXhQriBw9Rr0mZOj2I9jY7IA.png`
+  - **·** _stack_ `framer-1a1l2c9` m:[0,12948 390×10] t:[0,10642 1024×170] d:[0,11694 1440×200] — z=3; flex column gap=10px pad=0
+    - **Vintage car** _frame_ `framer-86e3z` m:[-199,12602 788×525] t:[-243,10087 1510×1006] d:[102,11134 1236×823] — absolute; z=5; transform=matrix(1, 0, 0, 1, -394, 0)
+      - **·** _image-wrapper_ `div` m:[-199,12602 788×525] t:[-243,10087 1510×1006] d:[102,11134 1236×823] — absolute
+        - **·** _image_ `img` m:[-199,12602 788×525] t:[-243,10087 1510×1006] d:[102,11134 1236×823] — overflow=clip; fit=contain — `assets/images/22xXcSSm9sQYXLb74vUWOaNwXY.png`
+  - **Content** _stack_ `framer-1larvhd` m:[0,12968 390×548] t:[0,10822 1024×523] d:[0,11904 1440×319] — z=2; flex column gap=67px pad=149px 40px 73px
+    - **·** _stack_ `framer-1ho33xk` m:[40,13117 310×326] t:[100,11020 824×205] d:[300,11923 840×205] — z=1; blend=multiply; flex column gap=39px pad=0
+      - **Heading and countdown** _stack_ `framer-lr8a3l` m:[40,13117 310×181] t:[100,11020 824×77] d:[300,11923 840×77] — flex column gap=41px pad=0
+        - **Title** _text_ `framer-1lo0w5` m:[40,13117 310×106] t:[100,11020 824×40] d:[300,11923 840×40] — flex column gap=0 pad=0; font="Cormorant Upright" 53px/53.053px w400 ls=normal rgb(231, 147, 0) — "The countdown begins"
+        - **·** _text_ `p` m:[118,13264 155×34] t:[435,11063 155×34] d:[643,11966 155×34] — font="Cormorant Upright" 34px/34px w500 ls=normal rgb(231, 147, 0) — "00:00:00:00"
+      - **Desktop** _stack_ `framer-Zfszz` m:[40,13337 310×50] t:[303,11136 418×34] d:[511,12039 418×34] — overflow=clip; flex row gap=10px pad=0
+        - **Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.** _text_ `framer-9dn961` m:[40,13337 310×50] t:[303,11136 418×34] d:[511,12039 418×34] — flex column gap=0 pad=0; font="Cormorant Upright" 14px/16.8px w400 ls=normal rgb(231, 147, 0) — "Our families are excited that you are able to join us in celebrating what we hope will be "
+      - **·** _stack_ `framer-1fu1fq5` m:[40,13426 310×17] t:[100,11209 824×17] d:[300,12112 840×17] — overflow=clip; flex row gap=44px pad=0
+        - **Copyright** _text_ `framer-17vmfme` m:[140,13426 110×17] t:[457,11209 110×17] d:[665,12112 110×17] — flex column gap=0 pad=0; font="Cormorant Upright" 14px/16.8px w400 ls=normal rgb(231, 147, 0) — "© Missing Piece 2025"
+
+## Desktop (1440px) — overlays / sticky layers
+
+- **Watermark** _stack_ `framer-facrej` m:[0,10 390×1] t:[0,50 1024×1] d:[0,130 1440×1] — sticky top=130px; z=10; flex row gap=0 pad=0
+  - **·** _frame_ `framer-1pwutxb-container` m:[24,507 343×77] t:[419,252 394×88] d:[991,449 327×73] — absolute; z=3; opacity=0.37
+    - **Variant 1** _stack_ `framer-yF5Cc` m:[24,507 343×77] t:[419,252 394×88] d:[991,449 327×73] — radius=38.81px; flex row gap=0 pad=0px 5px 0px 0px — ⟲0
+      - **Missing Piece Logo** _stack_ `framer-1ecq5nh` m:[-30,507 446×77] t:[358,252 510×88] d:[940,449 423×73] — blend=exclusion; flex row gap=10px pad=0
+        - **·** _image-wrapper_ `div` m:[-30,507 446×77] t:[358,252 510×88] d:[940,449 423×73] — absolute
+          - … 1 deeper children (see JSON)
+- **Watermark** _stack_ `framer-17sr7rc` m:[0,10 390×1] t:[0,200 1024×1] d:[0,130 1440×1] — sticky top=130px; z=10; flex row gap=0 pad=0
+  - **·** _frame_ `framer-m5kgdq-container` m:[24,357 343×77] t:[194,505 394×88] d:[167,448 327×73] — absolute; z=3; opacity=0.37
+    - **Variant 1** _stack_ `framer-yF5Cc` m:[24,357 343×77] t:[194,505 394×88] d:[167,448 327×73] — radius=38.81px; flex row gap=0 pad=0px 5px 0px 0px — ⟲0
+      - **Missing Piece Logo** _stack_ `framer-1ecq5nh` m:[-30,357 446×77] t:[133,505 510×88] d:[116,448 423×73] — blend=exclusion; flex row gap=10px pad=0
+        - **·** _image-wrapper_ `div` m:[-30,357 446×77] t:[133,505 510×88] d:[116,448 423×73] — absolute
+          - … 1 deeper children (see JSON)
+- **Watermark** _stack_ `framer-1ol0rqu` m:[0,10 390×1] t:[0,100 1024×1] d:[0,100 1440×1] — sticky top=100px; z=10; flex row gap=0 pad=0
+  - **·** _frame_ `framer-4mfgs5-container` m:[24,229 343×77] t:[184,191 394×88] d:[557,208 327×73] — absolute; z=3; opacity=0.37
+    - **Variant 1** _stack_ `framer-yF5Cc` m:[24,229 343×77] t:[184,191 394×88] d:[557,208 327×73] — radius=38.81px; flex row gap=0 pad=0px 5px 0px 0px — ⟲0
+      - **Missing Piece Logo** _stack_ `framer-1ecq5nh` m:[-30,229 446×77] t:[123,191 510×88] d:[506,208 423×73] — blend=exclusion; flex row gap=10px pad=0
+        - **·** _image-wrapper_ `div` m:[-30,229 446×77] t:[123,191 510×88] d:[506,208 423×73] — absolute
+          - … 1 deeper children (see JSON)
+- **Watermark** _stack_ `framer-jf58r0` m:[0,10 390×1] t:[0,160 1024×1] d:[0,150 1440×1] — sticky top=150px; z=10; flex row gap=0 pad=0
+  - **·** _frame_ `framer-k68k8a-container` m:[24,54 343×77] t:[469,569 394×88] d:[557,670 327×73] — absolute; z=3; opacity=0.37
+    - **Variant 1** _stack_ `framer-yF5Cc` m:[24,54 343×77] t:[469,569 394×88] d:[557,670 327×73] — radius=38.81px; flex row gap=0 pad=0px 5px 0px 0px — ⟲0
+      - **Missing Piece Logo** _stack_ `framer-1ecq5nh` m:[-30,54 446×77] t:[409,569 510×88] d:[506,670 423×73] — blend=exclusion; flex row gap=10px pad=0
+        - **·** _image-wrapper_ `div` m:[-30,54 446×77] t:[409,569 510×88] d:[506,670 423×73] — absolute
+          - … 1 deeper children (see JSON)
+- **Buy button stack** _stack_ `framer-16hiv7y` m:[0,620 390×1] t:[0,650 1024×1] d:[0,4 1440×1] — sticky top=0px; z=10; flex row gap=10px pad=0 — ⟲20
+  - **·** _frame_ `framer-u6ph2m-container` m:[72,636 246×48] t:[738,679 246×48] d:[1154,31 246×48] — absolute; z=3 — ⟲22
+    - **Variant 1** _stack_ `framer-JT1sO` m:[72,636 246×48] t:[738,679 246×48] d:[1154,31 246×48] — radius=38.81px; bg=rgba(255, 255, 255, 0.73); flex row gap=0 pad=0px 5px 0px 0px — → https://rzp.io/rzp/meenaaya
+      - **₹ 5999** _text_ `framer-z9wsth` m:[106,647 91×26] t:[772,690 91×26] d:[1188,42 91×26] — flex column gap=0 pad=0; font=Manrope 22px/26.4px w600 ls=-0.44px rgb(0, 0, 0) — "Buy Now"
+      - **·** _stack_ `framer-tabn6s` m:[219,640 94×40] t:[885,683 94×40] d:[1301,35 94×40] — radius=90px; bg=rgb(0, 0, 0); flex column gap=10px pad=0px 10px
+        - **₹ 5999** _text_ `framer-1uyt5ek` m:[229,649 74×22] t:[895,692 74×22] d:[1311,44 74×22] — flex column gap=0 pad=0; font=Manrope 18px/21.6px w600 ls=-0.36px rgb(255, 255, 255) — "INR 3999"
+- **Music** _stack_ `framer-mf6nqm` m:[195,620 1×1] t:[512,10 1×1] d:[720,10 1×1] — sticky top=10px; z=10; flex row gap=0 pad=0
+  - **Add your music file** _component_ `framer-1uf8w4p-container` m:[321,638 40×40] t:[853,34 1×32] d:[1240,110 1×29] — absolute; z=10; transform=matrix(0.999387, 0, 0, 0.999387, 0, 0) — ⟲26
+    - **·** _stack_ `div` m:[321,638 40×40] t:[853,34 31×32] d:[1240,110 28×29] — radius=8px; overflow=hidden; bg=rgb(207, 47, 42); flex row gap=0 pad=14px
+      - **·** _svg_ `framer-audio-icon` m:[333,650 16×16] t:[860,41 18×18] d:[1245,117 16×16] — overflow=hidden
+
+## Desktop — sections
+
+
+### d0. Section 1 [0,6 1440×6283]
+
+- **Section 1** _stack_ `framer-smbn1s` m:[0,7 390×6797] t:[0,6 1024×5098] d:[0,6 1440×6283] — flex column gap=10px pad=0
+  - **Content** _stack_ `framer-aogsz` m:[0,7 390×6647] t:[0,6 1024×5098] d:[0,6 1440×6283] — flex column gap=36px pad=0
+    - **·** _image-wrapper_ `div` t:[0,6 1024×5098] d:[0,6 1440×6283] — absolute
+      - **·** _image_ `img` t:[0,6 1024×5098] d:[0,6 1440×6283] — overflow=clip; fit=cover — `assets/images/cyIPT3IPm257uiP1lpxhaxTt8E.png`
+    - **Lanterns 1** _stack_ `framer-edu77q` m:[0,7 390×124] t:[0,6 1024×172] d:[0,6 1440×172] — blend=hard-light; flex row gap=10px pad=0
+      - **Lanter stack** _stack_ `framer-zf6cev` m:[0,-17 190×172] t:[0,6 482×172] d:[0,6 740×172] — flex row gap=0 pad=0px 0px 0px 150px
+        - **Lantern** _frame_ `framer-12wpmed` m:[38,-5 101×148] t:[45,49 60×87] d:[145,49 60×87] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲29 · appear:12wpmed
+          - **·** _image-wrapper_ `div` m:[38,-5 101×148] t:[45,49 60×87] d:[145,49 60×87] — absolute
+            - **·** _image_ `img` m:[38,-5 101×148] t:[45,49 60×87] d:[145,49 60×87] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-2bl6fw` m:[129,50 27×38] t:[93,35 79×114] d:[193,35 79×114] — transform=matrix(0.990268, -0.139173, 0.139173, 0. — ⟲30 · appear:2bl6fw
+          - **·** _image-wrapper_ `div` m:[129,50 27×38] t:[93,35 79×114] d:[193,35 79×114] — absolute
+            - **·** _image_ `img` m:[129,50 27×38] t:[93,35 79×114] d:[193,35 79×114] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1siadhm` m:[151,85 41×60] t:[303,4 42×61] d:[482,4 42×61] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲31 · appear:1siadhm
+          - **·** _image-wrapper_ `div` m:[151,85 41×60] t:[303,4 42×61] d:[482,4 42×61] — absolute
+            - **·** _image_ `img` m:[151,85 41×60] t:[303,4 42×61] d:[482,4 42×61] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+      - **Lanter stack** _stack_ `framer-1dd84uq` m:[200,-17 190×172] t:[492,6 532×172] d:[750,6 690×172] — flex row gap=0 pad=0px 0px 0px 100px
+        - **Lantern** _frame_ `framer-1r3tcz` m:[240,19 69×101] t:[588,56 50×73] d:[845,46 63×92] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲33 · appear:1r3tcz
+          - **·** _image-wrapper_ `div` m:[240,19 69×101] t:[588,56 50×73] d:[845,46 63×92] — absolute
+            - **·** _image_ `img` m:[240,19 69×101] t:[588,56 50×73] d:[845,46 63×92] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-c1i2v5` m:[207,38 43×62] t:[628,36 76×111] d:[897,36 76×111] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲34 · appear:c1i2v5
+          - **·** _image-wrapper_ `div` m:[207,38 43×62] t:[628,36 76×111] d:[897,36 76×111] — absolute
+            - **·** _image_ `img` m:[207,38 43×62] t:[628,36 76×111] d:[897,36 76×111] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1bwprq9` m:[324,1 45×66] t:[807,1 108×158] d:[1149,1 108×158] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲35 · appear:1bwprq9
+          - **·** _image-wrapper_ `div` m:[324,1 45×66] t:[807,1 108×158] d:[1149,1 108×158] — absolute
+            - **·** _image_ `img` m:[324,1 45×66] t:[807,1 108×158] d:[1149,1 108×158] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+    - **Names + Lanterns 2** _stack_ `framer-suy8ia` m:[0,131 390×216] t:[0,214 1024×200] d:[0,214 1440×200] — blend=hard-light; flex row gap=10px pad=0
+      - **Lantern stack** _stack_ `framer-bvspd` m:[0,131 120×216] t:[0,228 335×172] d:[0,228 473×172] — flex row gap=0 pad=0
+        - **Lantern** _frame_ `framer-kszaj6` m:[-7,199 86×125] t:[-7,252 85×123] d:[-10,222 126×184] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲37 · appear:kszaj6
+          - **·** _image-wrapper_ `div` m:[-7,199 86×125] t:[-7,252 85×123] d:[-10,222 126×184] — absolute
+            - **·** _image_ `img` m:[-7,199 86×125] t:[-7,252 85×123] d:[-10,222 126×184] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1bk4qhm` m:[67,223 52×75] t:[66,274 56×80] d:[99,257 79×114] — transform=matrix(0.990268, -0.139173, 0.139173, 0. — ⟲38 · appear:1bk4qhm
+          - **·** _image-wrapper_ `div` m:[67,223 52×75] t:[66,274 56×80] d:[99,257 79×114] — absolute
+            - **·** _image_ `img` m:[67,223 52×75] t:[66,274 56×80] d:[99,257 79×114] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **·** _stack_ `framer-i9rr3h` m:[118,236 3×50] t:[117,289 109×50] d:[171,289 151×50] — overflow=clip; flex column gap=10px pad=0
+        - **Lantern** _frame_ `framer-1s5q1ao` t:[247,224 67×94] d:[364,224 67×94] — transform=matrix(0.984808, 0.173648, -0.173648, 0. — ⟲39 · appear:1s5q1ao
+          - **·** _image-wrapper_ `div` t:[247,224 67×94] d:[364,224 67×94] — absolute
+            - **·** _image_ `img` t:[247,224 67×94] d:[364,224 67×94] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+      - **Desktop** _stack_ `framer-xrlcc` t:[345,214 335×200] d:[483,214 473×200] — flex column gap=10px pad=0 — ⟲17
+        - **·** _text_ `framer-t7d3wo` m:[116,166 148×60] t:[396,214 232×60] d:[575,214 290×60] — flex column gap=0 pad=0; font=Cormorant 100px/60px w400 ls=-1px rgb(255, 253, 235) — "VISHU" · appear:t7d3wo
+        - **·** _text_ `framer-1p5h4t7` m:[136,226 108×27] t:[421,284 182×60] d:[629,284 182×60] — flex column gap=0 pad=0; font=Cormorant 42px/60px w400 ls=17.64px rgb(255, 253, 235) — "WEDS" · appear:1p5h4t7
+        - **·** _text_ `framer-11b7scn` m:[110,253 160×60] t:[386,354 252×60] d:[563,354 314×60] — flex column gap=0 pad=0; font=Cormorant 100px/60px w400 ls=-1px rgb(255, 253, 235) — "KAVYA" · appear:11b7scn
+      - **Lantern stack** _stack_ `framer-10tzl9r` m:[260,153 130×172] t:[689,228 335×172] d:[967,228 473×172] — blend=hard-light; flex row gap=0 pad=0
+        - **Lantern** _frame_ `framer-biwwie` m:[267,270 38×57] t:[685,272 57×83] d:[962,268 63×92] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲40 · appear:biwwie
+          - **·** _image-wrapper_ `div` m:[267,270 38×57] t:[685,272 57×83] d:[962,268 63×92] — absolute
+            - **·** _image_ `img` m:[267,270 38×57] t:[685,272 57×83] d:[962,268 63×92] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-q69f1i` m:[294,232 72×98] t:[730,282 50×65] d:[1008,265 76×98] — transform=matrix(0.956305, 0.292372, -0.292372, 0. — ⟲41 · appear:q69f1i
+          - **·** _image-wrapper_ `div` m:[294,232 72×98] t:[730,282 50×65] d:[1008,265 76×98] — absolute
+            - **·** _image_ `img` m:[294,232 72×98] t:[730,282 50×65] d:[1008,265 76×98] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-163otf3` m:[347,151 36×52] t:[831,225 63×92] d:[1172,225 63×92] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲42 · appear:163otf3
+          - **·** _image-wrapper_ `div` m:[347,151 36×52] t:[831,225 63×92] d:[1172,225 63×92] — absolute
+            - **·** _image_ `img` m:[347,151 36×52] t:[831,225 63×92] d:[1172,225 63×92] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1o9oje1` m:[371,296 20×29] t:[946,252 85×123] d:[1324,222 126×184] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲43 · appear:1o9oje1
+          - **·** _image-wrapper_ `div` m:[371,296 20×29] t:[946,252 85×123] d:[1324,222 126×184] — absolute
+            - **·** _image_ `img` m:[371,296 20×29] t:[946,252 85×123] d:[1324,222 126×184] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+    - **Lanterns 3** _stack_ `framer-p2tz9u` t:[0,450 1024×172] d:[0,450 1440×218] — blend=hard-light; flex row gap=10px pad=0
+      - **Lantern stack** _stack_ `framer-gtb9yh` t:[0,450 507×172] d:[0,450 615×218] — flex row gap=0 pad=0
+        - **Lantern** _frame_ `framer-1o3jqlw` t:[-5,494 57×83] d:[-5,513 63×92] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲44 · appear:1o3jqlw
+          - **·** _image-wrapper_ `div` t:[-5,494 57×83] d:[-5,513 63×92] — absolute
+            - **·** _image_ `img` t:[-5,494 57×83] d:[-5,513 63×92] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-xpc46a` t:[40,504 50×65] d:[42,510 76×98] — transform=matrix(0.956305, 0.292372, -0.292372, 0. — ⟲45 · appear:xpc46a
+          - **·** _image-wrapper_ `div` t:[40,504 50×65] d:[42,510 76×98] — absolute
+            - **·** _image_ `img` t:[40,504 50×65] d:[42,510 76×98] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _shape_ `framer-19r367y` t:[76,474 85×123] d:[96,467 126×184] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲46 · appear:19r367y
+        - **Lantern** _frame_ `framer-1hjwut3` t:[147,474 85×123] d:[199,443 160×233] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲47 · appear:1hjwut3
+          - **·** _image-wrapper_ `div` t:[147,474 85×123] d:[199,443 160×233] — absolute
+            - **·** _image_ `img` t:[147,474 85×123] d:[199,443 160×233] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-iqseav` t:[449,447 63×92] d:[557,470 63×92] — transform=matrix(0.992546, -0.121869, 0.121869, 0. — ⟲48 · appear:iqseav
+          - **·** _image-wrapper_ `div` t:[449,447 63×92] d:[557,470 63×92] — absolute
+            - **·** _image_ `img` t:[449,447 63×92] d:[557,470 63×92] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+      - **Lantern stack** _stack_ `framer-xmftyv` t:[517,450 507×172] d:[625,473 815×172] — flex row gap=0 pad=0px 0px 0px 200px
+        - **Lantern** _frame_ `framer-9uv0ki` t:[510,474 85×123] d:[817,490 94×137] — transform=matrix(0.992546, 0.121869, -0.121869, 0. — ⟲49 · appear:9uv0ki
+          - **·** _image-wrapper_ `div` t:[510,474 85×123] d:[817,490 94×137] — absolute
+            - **·** _image_ `img` t:[510,474 85×123] d:[817,490 94×137] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **Lantern** _frame_ `framer-1c71jih` t:[583,496 56×80] d:[899,520 55×79] — transform=matrix(0.990268, -0.139173, 0.139173, 0. — ⟲50 · appear:1c71jih
+          - **·** _image-wrapper_ `div` t:[583,496 56×80] d:[899,520 55×79] — absolute
+            - **·** _image_ `img` t:[583,496 56×80] d:[899,520 55×79] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+        - **·** _stack_ `framer-nyp01` t:[634,450 390×172] d:[949,473 491×172] — flex row gap=10px pad=0
+          - **Lantern** _frame_ `framer-3dgf1s` t:[689,446 67×94] d:[1054,469 67×94] — transform=matrix(0.984808, 0.173648, -0.173648, 0. — ⟲51 · appear:3dgf1s
+            - **·** _image-wrapper_ `div` t:[689,446 67×94] d:[1054,469 67×94] — absolute
+              - **·** _image_ `img` t:[689,446 67×94] d:[1054,469 67×94] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+          - **Lantern** _shape_ `framer-k0jwu3` t:[752,446 67×94] d:[1117,469 67×94] — transform=matrix(0.984808, 0.173648, -0.173648, 0. — ⟲52 · appear:k0jwu3
+          - **Lantern** _frame_ `framer-tahx5l` t:[818,448 99×153] d:[1184,471 99×153] — transform=matrix(0.99863, 0.052336, -0.052336, 0.9 — ⟲53 · appear:tahx5l
+            - **·** _image-wrapper_ `div` t:[818,448 99×153] d:[1184,471 99×153] — absolute
+              - **·** _image_ `img` t:[818,448 99×153] d:[1184,471 99×153] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+          - **Lantern** _frame_ `framer-1gp0k7w` t:[916,446 52×71] d:[1282,469 52×71] — transform=matrix(0.97437, -0.224951, 0.224951, 0.9 — ⟲54 · appear:1gp0k7w
+            - **·** _image-wrapper_ `div` t:[916,446 52×71] d:[1282,469 52×71] — absolute
+              - **·** _image_ `img` t:[916,446 52×71] d:[1282,469 52×71] — overflow=clip; fit=cover — `assets/images/nc35y7b0Zuw1Gp5B9Uyd0lzjxKM.png`
+    - **Invite** _stack_ `framer-1smbvfa` m:[0,347 390×2347] t:[0,658 1024×2508] d:[0,704 1440×3133] — overflow=clip; flex column gap=10px pad=1605px 0px 100px
+      - **Variant 1** _stack_ `framer-8G8p9` m:[133,1641 124×23] t:[450,1588 124×23] d:[658,2309 124×23] — overflow=clip; flex column gap=10px pad=0
+        - **ॐ श्री गणेशाय नम** _text_ `framer-q8es40` m:[133,1641 124×23] t:[450,1588 124×23] d:[658,2309 124×23] — flex column gap=0 pad=0; font=Gotu 15px/22.5px w400 ls=normal rgb(243, 236, 186) — "ॐ श्री गणेशाय नम"
+      - **Ganesha ji** _frame_ `framer-11cf3vz` m:[128,1674 134×134] t:[429,1621 166×166] d:[637,2341 166×166]
+        - **·** _image-wrapper_ `div` m:[128,1674 134×134] t:[429,1621 166×166] d:[637,2341 166×166] — absolute
+          - **·** _image_ `img` m:[128,1674 134×134] t:[429,1621 166×166] d:[637,2341 166×166] — overflow=clip; fit=cover — `assets/images/tjsmDC8g305SmMs98B3ABqR5QE.png`
+      - **Desktop** _stack_ `framer-FqwEu` d:[0,2517 1440×256] — overflow=clip; flex column gap=10px pad=38px 0px
+        - **With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri** _text_ `framer-3xglzy` m:[40,1856 310×20] t:[180,1835 664×30] d:[0,2555 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 30px/30px w400 ls=-0.9px rgb(243, 236, 186) — "With the heavenly blessings of"
+        - **With the heavenly blessings of Smt. Sita Devi & Sm. Om Puri** _text_ `framer-19djrwi` m:[40,1886 310×20] t:[180,1875 664×30] d:[0,2595 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 30px/30px w400 ls=-0.9px rgb(243, 236, 186) — "Smt. Parvathi Ammal & Shri Krishnan Iyer"
+        - **and** _text_ `framer-1k1fru6` m:[179,1916 32×30] t:[488,1915 48×45] d:[696,2635 48×45] — flex column gap=0 pad=0; font="Cormorant Upright" 30px/45px w400 ls=-0.9px rgb(243, 236, 186) — "——"
+        - **Mrs. Lata & Mr. Kishore Kapoor** _text_ `framer-ximwwv` m:[30,1956 330×30] t:[265,1970 495×45] d:[473,2690 495×45] — flex column gap=0 pad=0; font="Cormorant Upright" 30px/45px w400 ls=-0.9px rgb(243, 236, 186) — "Smt. Kamakshi Ammal & Shri Srinivasan Iyer"
+      - **Middle text** _stack_ `framer-se9gog` m:[0,2034 390×163] t:[0,2063 1024×116] d:[0,2783 1440×116] — overflow=clip; flex column gap=0 pad=0
+        - **INVITE** _text_ `framer-1bk5mtr` m:[66,2057 258×116] t:[351,2063 323×116] d:[559,2783 323×116] — flex column gap=0 pad=0; font="Cormorant Infant" 100px/70px w400 ls=normal rgb(243, 236, 186) — "INVITE"
+      - **Desktop** _frame_ `framer-ij9jz` t:[289,2189 446×31] d:[497,2909 446×31] — overflow=clip
+        - **You to join us in the wedding celebrations of** _text_ `framer-1sgfkcc` m:[-27,2211 445×20] t:[290,2188 445×30] d:[498,2909 445×30] — absolute; transform=matrix(1, 0, 0, 1, -222.5, -15); flex column gap=0 pad=0; font="Cormorant Upright" 30px/30px w400 ls=-1.5px rgb(243, 236, 186) — "You to join us in the wedding celebrations of"
+      - **Desktop** _stack_ `framer-aXrkt` d:[0,2950 1440×568] — flex column gap=0 pad=0
+        - **Aaditya** _text_ `framer-11ag0sw` m:[119,2248 152×104] t:[349,2230 327×210] d:[557,2950 327×210] — flex column gap=0 pad=0; font="Cormorant Upright" 150px/285.15px w400 ls=normal rgb(243, 236, 186) — "Vishu"
+        - **&** _text_ `framer-rtadh1` m:[169,2352 53×77] t:[453,2440 117×172] d:[661,3160 117×172] — flex column gap=0 pad=0; font="Cormorant Upright" 156px/171.6px w400 ls=normal rgb(243, 236, 186) — "&"
+        - **Veera** _text_ `framer-13k4cyv` m:[114,2429 163×76] t:[338,2611 349×186] d:[546,3332 349×186] — flex column gap=0 pad=0; font=Cormorant 150px/90.15px w400 ls=normal rgb(243, 236, 186) — "Kavya"
+      - **Desktop** _stack_ `framer-nva0a` t:[0,2807 1024×209] d:[0,3528 1440×209] — overflow=clip; flex column gap=46px pad=32px 0px
+        - **·** _stack_ `framer-f11cs3` m:[0,2547 390×49] t:[0,2839 1024×69] d:[0,3560 1440×69] — flex column gap=9px pad=0
+          - **You to join us in the wedding celebrations of** _text_ `framer-fsyar` m:[0,2547 390×20] t:[0,2839 1024×30] d:[0,3560 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 30px/30px w400 ls=-1.5px rgb(243, 236, 186) — "Daughter of"
+          - **You to join us in the wedding celebrations of** _text_ `framer-10pnu1m` m:[0,2576 390×20] t:[0,2878 1024×30] d:[0,3599 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 30px/30px w400 ls=-1.5px rgb(243, 236, 186) — "Smt. Parvathi & Shri K. Ramaswamy"
+        - **You to join us in the wedding celebrations of** _text_ `framer-12rhqe6` m:[0,2642 390×20] t:[0,2954 1024×30] d:[0,3675 1440×30] — flex column gap=0 pad=0; font="Cormorant Upright" 30px/30px w400 ls=-1.5px rgb(243, 236, 186) — "On the following events"
+    - **Events** _stack_ `framer-j8hyz8` m:[0,2694 390×2832] t:[0,3202 1024×706] d:[0,3873 1440×1220] — flex row gap=10px pad=0
+      - **Card 1** _component_ `framer-b1933w-container` m:[-93,2694 577×472] t:[19,3202 322×348] d:[235,3873 480×400]
+        - **Event Card - Desktop ** _stack_ `framer-eqI5A` d:[235,3873 480×400] — flex column gap=10px pad=0 — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` d:[235,3886 480×374] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` d:[235,3886 480×374]
+              - **·** _stack_ `framer-1d4vdt3` d:[235,3886 480×377] — absolute; flex row gap=10px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` d:[328,3886 295×377] — radius=180px
+                  - **·** _image-wrapper_ `div` d:[328,3886 295×377] — absolute; radius=180px
+                    - **·** _image_ `img` d:[328,3886 295×377] — radius=180px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` d:[503,3856 155×165] — absolute
+                    - **·** _image-wrapper_ `div` d:[503,3856 155×165] — absolute
+                      - **·** _image_ `img` d:[503,3856 155×165] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` d:[299,4125 127×135] — absolute; transform=matrix(1, 0, 0, 1, 0, -67.5859)
+                - **·** _image-wrapper_ `div` d:[299,4125 127×135] — absolute
+                  - **·** _image_ `img` d:[299,4125 127×135] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` d:[235,3982 480×195] — absolute; z=1; flex column gap=46px pad=0
+              - **Event name** _text_ `framer-d9o4fp` d:[404,3982 142×45] — flex column gap=0 pad=0; font=Aboreto 30px/45px w400 ls=normal rgb(69, 160, 134) — "Mehendi"
+              - **·** _stack_ `framer-6bsqeg` d:[235,4073 480×104] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` d:[235,4073 480×90] — flex column gap=1px pad=23px 0px
+                  - **Date and day** _text_ `framer-inj5oz` d:[404,4096 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Friday, March 9th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` d:[404,4111 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` d:[404,4126 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` d:[235,4163 480×14] — flex column gap=10px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` d:[235,4163 480×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 2** _component_ `framer-10jdy65-container` m:[-93,3166 577×472] t:[351,3202 322×348] d:[725,3873 480×400]
+        - **Event Card - Desktop ** _stack_ `framer-eqI5A` d:[725,3873 480×400] — flex column gap=10px pad=0 — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` d:[725,3886 480×374] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` d:[725,3886 480×374]
+              - **·** _stack_ `framer-1d4vdt3` d:[725,3886 480×377] — absolute; flex row gap=10px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` d:[818,3886 295×377] — radius=180px
+                  - **·** _image-wrapper_ `div` d:[818,3886 295×377] — absolute; radius=180px
+                    - **·** _image_ `img` d:[818,3886 295×377] — radius=180px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` d:[993,3856 155×165] — absolute
+                    - **·** _image-wrapper_ `div` d:[993,3856 155×165] — absolute
+                      - **·** _image_ `img` d:[993,3856 155×165] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` d:[789,4125 127×135] — absolute; transform=matrix(1, 0, 0, 1, 0, -67.5859)
+                - **·** _image-wrapper_ `div` d:[789,4125 127×135] — absolute
+                  - **·** _image_ `img` d:[789,4125 127×135] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` d:[725,3982 480×195] — absolute; z=1; flex column gap=46px pad=0
+              - **Event name** _text_ `framer-d9o4fp` d:[919,3982 92×45] — flex column gap=0 pad=0; font=Aboreto 30px/45px w400 ls=normal rgb(69, 160, 134) — "Haldi"
+              - **·** _stack_ `framer-6bsqeg` d:[725,4073 480×104] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` d:[725,4073 480×90] — flex column gap=1px pad=23px 0px
+                  - **Date and day** _text_ `framer-inj5oz` d:[894,4096 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Friday, March 10th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` d:[894,4111 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` d:[894,4126 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` d:[725,4163 480×14] — flex column gap=10px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` d:[725,4163 480×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 3** _component_ `framer-tmc5at-container` m:[-93,3638 577×472] t:[683,3202 322×348] d:[235,4283 480×400]
+        - **Event Card - Desktop ** _stack_ `framer-eqI5A` d:[235,4283 480×400] — flex column gap=10px pad=0 — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` d:[235,4296 480×374] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` d:[235,4296 480×374]
+              - **·** _stack_ `framer-1d4vdt3` d:[235,4296 480×377] — absolute; flex row gap=10px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` d:[328,4296 295×377] — radius=180px
+                  - **·** _image-wrapper_ `div` d:[328,4296 295×377] — absolute; radius=180px
+                    - **·** _image_ `img` d:[328,4296 295×377] — radius=180px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` d:[503,4266 155×165] — absolute
+                    - **·** _image-wrapper_ `div` d:[503,4266 155×165] — absolute
+                      - **·** _image_ `img` d:[503,4266 155×165] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` d:[299,4535 127×135] — absolute; transform=matrix(1, 0, 0, 1, 0, -67.5859)
+                - **·** _image-wrapper_ `div` d:[299,4535 127×135] — absolute
+                  - **·** _image_ `img` d:[299,4535 127×135] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` d:[235,4392 480×195] — absolute; z=1; flex column gap=46px pad=0
+              - **Event name** _text_ `framer-d9o4fp` d:[407,4392 136×45] — flex column gap=0 pad=0; font=Aboreto 30px/45px w400 ls=normal rgb(69, 160, 134) — "Sangeet"
+              - **·** _stack_ `framer-6bsqeg` d:[235,4483 480×104] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` d:[235,4483 480×90] — flex column gap=1px pad=23px 0px
+                  - **Date and day** _text_ `framer-inj5oz` d:[404,4506 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Friday, March 10th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` d:[404,4521 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` d:[404,4536 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` d:[235,4573 480×14] — flex column gap=10px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` d:[235,4573 480×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 4** _component_ `framer-1oamzkx-container` m:[-93,4110 577×472] t:[19,3560 322×348] d:[725,4283 480×400]
+        - **Event Card - Desktop ** _stack_ `framer-eqI5A` d:[725,4283 480×400] — flex column gap=10px pad=0 — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` d:[725,4296 480×374] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` d:[725,4296 480×374]
+              - **·** _stack_ `framer-1d4vdt3` d:[725,4296 480×377] — absolute; flex row gap=10px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` d:[818,4296 295×377] — radius=180px
+                  - **·** _image-wrapper_ `div` d:[818,4296 295×377] — absolute; radius=180px
+                    - **·** _image_ `img` d:[818,4296 295×377] — radius=180px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` d:[993,4266 155×165] — absolute
+                    - **·** _image-wrapper_ `div` d:[993,4266 155×165] — absolute
+                      - **·** _image_ `img` d:[993,4266 155×165] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` d:[789,4535 127×135] — absolute; transform=matrix(1, 0, 0, 1, 0, -67.5859)
+                - **·** _image-wrapper_ `div` d:[789,4535 127×135] — absolute
+                  - **·** _image_ `img` d:[789,4535 127×135] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` d:[725,4392 480×195] — absolute; z=1; flex column gap=46px pad=0
+              - **Event name** _text_ `framer-d9o4fp` d:[859,4392 212×45] — flex column gap=0 pad=0; font=Aboreto 30px/45px w400 ls=normal rgb(69, 160, 134) — "Engagement"
+              - **·** _stack_ `framer-6bsqeg` d:[725,4483 480×104] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` d:[725,4483 480×90] — flex column gap=1px pad=23px 0px
+                  - **Date and day** _text_ `framer-inj5oz` d:[894,4506 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Friday, March 11th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` d:[894,4521 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` d:[894,4536 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` d:[725,4573 480×14] — flex column gap=10px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` d:[725,4573 480×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 5** _component_ `framer-fpqfdb-container` m:[-93,4582 577×472] t:[351,3560 322×348] d:[235,4693 480×400]
+        - **Event Card - Desktop ** _stack_ `framer-eqI5A` d:[235,4693 480×400] — flex column gap=10px pad=0 — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` d:[235,4706 480×374] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` d:[235,4706 480×374]
+              - **·** _stack_ `framer-1d4vdt3` d:[235,4706 480×377] — absolute; flex row gap=10px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` d:[328,4706 295×377] — radius=180px
+                  - **·** _image-wrapper_ `div` d:[328,4706 295×377] — absolute; radius=180px
+                    - **·** _image_ `img` d:[328,4706 295×377] — radius=180px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` d:[503,4676 155×165] — absolute
+                    - **·** _image-wrapper_ `div` d:[503,4676 155×165] — absolute
+                      - **·** _image_ `img` d:[503,4676 155×165] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` d:[299,4945 127×135] — absolute; transform=matrix(1, 0, 0, 1, 0, -67.5859)
+                - **·** _image-wrapper_ `div` d:[299,4945 127×135] — absolute
+                  - **·** _image_ `img` d:[299,4945 127×135] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` d:[235,4802 480×195] — absolute; z=1; flex column gap=46px pad=0
+              - **Event name** _text_ `framer-d9o4fp` d:[370,4802 209×45] — flex column gap=0 pad=0; font=Aboreto 30px/45px w400 ls=normal rgb(69, 160, 134) — "Muhurtham"
+              - **·** _stack_ `framer-6bsqeg` d:[235,4893 480×104] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` d:[235,4893 480×90] — flex column gap=1px pad=23px 0px
+                  - **Date and day** _text_ `framer-inj5oz` d:[404,4916 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Friday, March 12th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` d:[404,4931 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` d:[404,4946 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` d:[235,4983 480×14] — flex column gap=10px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` d:[235,4983 480×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w700 ls=normal rgb(230, 211, 255) — "See the route"
+      - **Card 6** _component_ `framer-h1jz8-container` m:[-93,5054 577×472] t:[683,3560 322×348] d:[725,4693 480×400]
+        - **Event Card - Desktop ** _stack_ `framer-eqI5A` d:[725,4693 480×400] — flex column gap=10px pad=0 — ⟲19 · appear:1m1xn83
+          - **All elements** _stack_ `framer-1ykmldp` d:[725,4706 480×374] — flex column gap=0 pad=0
+            - **Event card** _frame_ `framer-1v6so7i` d:[725,4706 480×374]
+              - **·** _stack_ `framer-1d4vdt3` d:[725,4706 480×377] — absolute; flex row gap=10px pad=0
+                - **Cane border** _frame_ `framer-1bxsn5c` d:[818,4706 295×377] — radius=180px
+                  - **·** _image-wrapper_ `div` d:[818,4706 295×377] — absolute; radius=180px
+                    - **·** _image_ `img` d:[818,4706 295×377] — radius=180px; overflow=clip; fit=cover — `assets/images/z8fNGgEf83GUW8GN7ddabomNq0.png`
+                  - **Flower** _frame_ `framer-1hwc4m2` d:[993,4676 155×165] — absolute
+                    - **·** _image-wrapper_ `div` d:[993,4676 155×165] — absolute
+                      - **·** _image_ `img` d:[993,4676 155×165] — overflow=clip; fit=cover — `assets/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png`
+              - **Flower 2** _frame_ `framer-j2vp8w` d:[789,4945 127×135] — absolute; transform=matrix(1, 0, 0, 1, 0, -67.5859)
+                - **·** _image-wrapper_ `div` d:[789,4945 127×135] — absolute
+                  - **·** _image_ `img` d:[789,4945 127×135] — overflow=clip; fit=cover — `assets/images/ndc7VHWOkcPiELsDteUplHBg.png`
+            - **·** _stack_ `framer-1jdcvq6` d:[725,4802 480×195] — absolute; z=1; flex column gap=46px pad=0
+              - **Event name** _text_ `framer-d9o4fp` d:[880,4802 171×45] — flex column gap=0 pad=0; font=Aboreto 30px/45px w400 ls=normal rgb(69, 160, 134) — "Reception"
+              - **·** _stack_ `framer-6bsqeg` d:[725,4893 480×104] — flex column gap=0 pad=0
+                - **·** _stack_ `framer-1ag4aq` d:[725,4893 480×90] — flex column gap=1px pad=23px 0px
+                  - **Date and day** _text_ `framer-inj5oz` d:[894,4916 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Friday, March 17th 2026"
+                  - **Venue** _text_ `framer-1lwecf7` d:[894,4931 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "Rambagh, Jaipur"
+                  - **Time** _text_ `framer-g4ggot` d:[894,4946 142×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w400 ls=normal rgb(69, 160, 134) — "6pm Onwards"
+                - **Location** _stack_ `framer-udt5ln` d:[725,4983 480×14] — flex column gap=10px pad=0
+                  - **Map link** _text_ `framer-1hdt68x` d:[725,4983 480×14] — flex column gap=0 pad=0; font=Cormorant 14px/14px w700 ls=normal rgb(230, 211, 255) — "See the route"
+    - **CTA - Location** _stack_ `framer-b539n1` m:[0,5526 390×828] t:[0,3944 1024×577] d:[0,5129 1440×577] — sticky top=10px; z=2; flex column gap=10px pad=99px 0px 100px — ⟲56
+      - **·** _stack_ `framer-1d20frh` m:[0,5526 390×528] t:[0,4043 1024×378] d:[0,5228 1440×378] — z=1; flex column gap=10px pad=0
+        - **CTA - Maps** _component_ `framer-5ugetn-container` m:[0,5525 390×420] t:[0,4043 1024×269] d:[0,5228 1440×269]
+          - **Desktop** _stack_ `framer-37b6A` t:[0,4043 1024×269] d:[0,5228 1440×269] — overflow=clip; flex column gap=36px pad=17px 0px 30px
+            - **join our journey** _text_ `framer-78j2p3` m:[17,5725 357×116] t:[273,4060 479×162] d:[481,5245 479×162] — flex column gap=0 pad=0; font=Aboreto 70px/81.018px w400 ls=normal rgb(220, 221, 166) — "See the route"
+            - **Click to open the map** _text_ `framer-131sa28` m:[-44,5877 479×24] t:[273,4258 479×24] d:[481,5443 479×24] — flex column gap=0 pad=0; font=Yaldevi 20px/24px w400 ls=normal rgb(218, 220, 163) — "Click to open the map"
+        - **Section 1** _stack_ `framer-cdl7V` m:[0,5955 390×99] t:[0,4322 1024×99] d:[0,5507 1440×99] — flex column gap=10px pad=0 — → https://missingpiecevites.com/
+          - **Ellipse 2** _shape_ `framer-1vsrqv2` m:[124,5934 141×141] t:[445,4304 135×135] d:[659,5495 122×122] — absolute; z=1; radius=100%; transform=matrix(-0.230685, 1.0024, -1.0024, -0.23 — ⟲15
+          - **Ellipse 1** _shape_ `framer-stgyg9` m:[162,5972 66×66] t:[479,4339 66×66] d:[687,5524 66×66] — absolute; z=1; radius=100%; transform=matrix(1, 0, 0, 1, -33, 0)
+    - **Spacer** _stack_ `framer-a1aztp` m:[0,6354 390×300] t:[0,4557 1024×547] d:[0,5742 1440×547] — z=2; flex column gap=10px pad=0
+
+### d1. Section 2 [0,6289 1440×3252]
+
+- **Section 2** _stack_ `framer-wdqv3w` m:[0,6804 390×2781] t:[0,5104 1024×3270] d:[0,6289 1440×3252] — z=2; flex column gap=10px pad=0px 0px 700px
+  - **·** _image-wrapper_ `div` m:[0,6804 390×2781] t:[0,5104 1024×3270] d:[0,6289 1440×3252] — absolute
+    - **·** _image_ `img` m:[0,6804 390×2781] t:[0,5104 1024×3270] d:[0,6289 1440×3252] — overflow=clip; fit=cover — `assets/images/CxMq9eNVYFWeipRkOH7L6BF7EV4.png`
+  - **Breaker** _stack_ `framer-emwbx8` m:[0,6804 390×12] t:[0,5104 1024×130] d:[0,6289 1440×26] — z=4; flex column gap=10px pad=0
+    - **Vintage car** _frame_ `framer-1cnx52s` m:[-79,6516 548×365] t:[-142,4612 1309×872] d:[226,5797 988×658] — absolute; z=2; transform=matrix(1, 0, 0, 1, -494, 0)
+      - **·** _image-wrapper_ `div` m:[-79,6516 548×365] t:[-142,4612 1309×872] d:[226,5797 988×658] — absolute
+        - **·** _image_ `img` m:[-79,6516 548×365] t:[-142,4612 1309×872] d:[226,5797 988×658] — overflow=clip; fit=cover — `assets/images/T1dORVl8kMLXNd7ShMJWzCpoHtM.png`
+  - **Meet the bride and groom** _stack_ `framer-h3v254` m:[0,6826 390×1583] t:[0,5244 1024×2009] d:[0,6325 1440×2095] — z=2; flex column gap=97px pad=300px 0px 200px
+    - **Content** _stack_ `framer-gn3bc7` m:[30,6951 330×578] t:[0,5458 1024×463] d:[0,6625 1440×463] — overflow=clip; flex column gap=57px pad=0px 300px
+      - **Heading** _stack_ `framer-1vz893v` m:[60,6951 270×143] t:[100,5458 824×214] d:[300,6625 840×214] — overflow=clip; flex column gap=10px pad=0
+        - **meet the** _text_ `framer-68fu2t` m:[60,6951 270×25] t:[273,5458 479×36] d:[481,6625 479×36] — flex column gap=0 pad=0; font=Aboreto 30px/36px w400 ls=normal rgb(251, 237, 226) — "meet the"
+        - **bride and groom** _text_ `framer-szz3ew` m:[60,6986 270×108] t:[273,5504 479×168] d:[481,6671 479×168] — flex column gap=0 pad=0; font=Aboreto 70px/84px w400 ls=normal rgb(251, 237, 226) — "bride and groom"
+      - **Variant 1** _stack_ `framer-aHoRy` m:[60,7139 270×390] t:[100,5729 824×192] d:[300,6896 840×192] — overflow=clip; flex row gap=10px pad=0
+        - **We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding.** _text_ `framer-ijl5j3` m:[60,7139 270×390] t:[100,5760 824×130] d:[300,6927 840×130] — flex column gap=0 pad=0; font=Yaldevi 20px/26px w400 ls=normal rgb(251, 237, 226) — "We are both so delighted that you are able to join us in celebrating what we hope will be "
+    - **Desktop** _stack_ `framer-PPAEO` t:[0,6018 1024×1035] d:[0,7185 1440×1035] — flex row gap=27.31px pad=0
+      - **·** _stack_ `framer-1b8vhu9` m:[30,7625 330×584] t:[0,6018 1024×1035] d:[0,7185 1440×1035] — flex row gap=27.31px pad=0
+        - **The frame** _frame_ `framer-4rlk9i` m:[0,7625 390×584] t:[167,6018 691×1035] d:[375,7185 691×1035] — z=1
+          - **·** _image-wrapper_ `div` m:[0,7625 390×584] t:[167,6018 691×1035] d:[375,7185 691×1035] — absolute
+            - **·** _image_ `img` m:[0,7625 390×584] t:[167,6018 691×1035] d:[375,7185 691×1035] — overflow=clip; fit=cover — `assets/images/54JwjUrKR8txnFhN4dFmme3FzoQ.png`
+        - **·** _frame_ `framer-1ozbtfd-container` m:[99,7841 197×299] t:[345,6400 350×530] d:[557,7567 350×530] — absolute; z=0
+          - **·** _stack_ `section` m:[99,7841 197×299] t:[345,6400 350×530] d:[557,7567 350×530] — flex row gap=0 pad=0
+            - **·** _frame_ `div` m:[99,7841 197×299] t:[345,6400 350×530] d:[557,7567 350×530] — absolute; radius=39px; overflow=hidden
+              - **·** _stack_ `ul` m:[-1280,7841 197×299] t:[-2105,6400 350×530] d:[-1543,7567 350×530] — transform=matrix(1, 0, 0, 1, -2100, 0); flex row gap=0 pad=0
+                - **Wedding shoot 2** _frame_ `framer-sif4cl` d:[-1193,7567 350×530]
+                  - **·** _image-wrapper_ `div` d:[-1193,7567 350×530] — absolute
+                    - **·** _image_ `img` d:[-1193,7567 350×530] — overflow=clip; fit=cover — `assets/images/gXWpfu1hEOSPMvZeJtINB07pfJU.png`
+                - **Wedding shoot 3** _frame_ `framer-1w6qfi3` d:[-843,7567 350×530]
+                  - **·** _image-wrapper_ `div` d:[-843,7567 350×530] — absolute
+                    - **·** _image_ `img` d:[-843,7567 350×530] — overflow=clip; fit=cover — `assets/images/VgBpHrwsihOjP7HT4E3SSrxEs0.png`
+                - **Wedding shoot 4** _frame_ `framer-1qvpcia` d:[-493,7567 350×530]
+                  - **·** _image-wrapper_ `div` d:[-493,7567 350×530] — absolute
+                    - **·** _image_ `img` d:[-493,7567 350×530] — overflow=clip; fit=cover — `assets/images/4moRDGJdHuGozf1nEo8Y2t4pdw.png`
+                - **Wedding shoot 5** _frame_ `framer-pft7l8` t:[-705,6400 350×530] d:[-143,7567 350×530]
+                  - **·** _image-wrapper_ `div` t:[-705,6400 350×530] d:[-143,7567 350×530] — absolute
+                    - **·** _image_ `img` t:[-705,6400 350×530] d:[-143,7567 350×530] — overflow=clip; fit=cover — `assets/images/4moRDGJdHuGozf1nEo8Y2t4pdw.png`
+                - **Wedding shoot 6** _frame_ `framer-l15e94` d:[207,7567 350×530]
+                  - **·** _image-wrapper_ `div` d:[207,7567 350×530] — absolute
+                    - **·** _image_ `img` d:[207,7567 350×530] — overflow=clip; fit=cover — `assets/images/gXWpfu1hEOSPMvZeJtINB07pfJU.png`
+                - **Wedding shoot 1** _frame_ `framer-679jd` m:[-98,7841 197×299] t:[-5,6400 350×530] d:[557,7567 350×530]
+                  - **·** _image-wrapper_ `div` m:[-98,7841 197×299] t:[-5,6400 350×530] d:[557,7567 350×530] — absolute
+                    - **·** _image_ `img` m:[-98,7841 197×299] t:[-5,6400 350×530] d:[557,7567 350×530] — overflow=clip; fit=cover — `assets/images/HbWyQm5QqRuXQY7LxMf5kx10akU.png`
+                - **Wedding shoot 2** _frame_ `framer-sif4cl` d:[907,7567 350×530]
+                  - **·** _image-wrapper_ `div` d:[907,7567 350×530] — absolute
+                    - **·** _image_ `img` d:[907,7567 350×530] — overflow=clip; fit=cover — `assets/images/gXWpfu1hEOSPMvZeJtINB07pfJU.png`
+                - **Wedding shoot 3** _frame_ `framer-1w6qfi3` d:[1257,7567 350×530]
+                  - **·** _image-wrapper_ `div` d:[1257,7567 350×530] — absolute
+                    - **·** _image_ `img` d:[1257,7567 350×530] — overflow=clip; fit=cover — `assets/images/VgBpHrwsihOjP7HT4E3SSrxEs0.png`
+                - **Wedding shoot 4** _frame_ `framer-1qvpcia` d:[1607,7567 350×530]
+                  - **·** _image-wrapper_ `div` d:[1607,7567 350×530] — absolute
+                    - **·** _image_ `img` d:[1607,7567 350×530] — overflow=clip; fit=cover — `assets/images/4moRDGJdHuGozf1nEo8Y2t4pdw.png`
+                - **Wedding shoot 5** _frame_ `framer-pft7l8` t:[1395,6400 350×530] d:[1957,7567 350×530]
+                  - **·** _image-wrapper_ `div` t:[1395,6400 350×530] d:[1957,7567 350×530] — absolute
+                    - **·** _image_ `img` t:[1395,6400 350×530] d:[1957,7567 350×530] — overflow=clip; fit=cover — `assets/images/4moRDGJdHuGozf1nEo8Y2t4pdw.png`
+                - **Wedding shoot 6** _frame_ `framer-l15e94` d:[2307,7567 350×530]
+                  - **·** _image-wrapper_ `div` d:[2307,7567 350×530] — absolute
+                    - **·** _image_ `img` d:[2307,7567 350×530] — overflow=clip; fit=cover — `assets/images/gXWpfu1hEOSPMvZeJtINB07pfJU.png`
+            - **·** _stack_ `framer--slideshow-controls` m:[99,7841 197×299] t:[345,6400 350×530] d:[557,7567 350×530] — absolute; flex row gap=0 pad=0
+              - **·** _stack_ `div` m:[119,7861 157×259] t:[365,6420 310×490] d:[577,7587 310×490] — absolute; flex row gap=0 pad=0
+              - **·** _stack_ `div` m:[159,8088 77×12] t:[482,6878 77×12] d:[693,8045 77×12] — absolute; radius=165px; overflow=hidden; bg=rgba(0, 0, 0, 0.2); transform=matrix(1, 0, 0, 1, -38.5, 0); flex row gap=0 pad=0
+                - **·** _stack_ `button` m:[159,8088 13×12] t:[482,6878 13×12] d:[693,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px 3px 3px
+                  - **·** _shape_ `div` m:[162,8091 6×6] t:[485,6881 6×6] d:[696,8048 6×6] — radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[172,8088 13×12] t:[494,6878 13×12] d:[706,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px
+                  - **·** _shape_ `div` m:[175,8091 6×6] t:[498,6881 6×6] d:[709,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[185,8088 13×12] t:[507,6878 13×12] d:[719,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px
+                  - **·** _shape_ `div` m:[188,8091 6×6] t:[511,6881 6×6] d:[722,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[198,8088 13×12] t:[520,6878 13×12] d:[732,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px
+                  - **·** _shape_ `div` m:[201,8091 6×6] t:[524,6881 6×6] d:[735,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[211,8088 13×12] t:[533,6878 13×12] d:[745,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3.5px
+                  - **·** _shape_ `div` m:[214,8091 6×6] t:[537,6881 6×6] d:[748,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+                - **·** _stack_ `button` m:[224,8088 13×12] t:[546,6878 13×12] d:[758,8045 13×12] — overflow=hidden; flex row gap=0 pad=3px 3px 3px 3.5px
+                  - **·** _shape_ `div` m:[227,8091 6×6] t:[550,6881 6×6] d:[761,8048 6×6] — opacity=0.5; radius=50%; bg=rgb(255, 255, 255)
+  - **CTA - RSVP** _stack_ `framer-1tu5jhy` m:[0,8419 390×466] t:[0,7263 1024×411] d:[0,8430 1440×411] — sticky top=10px; z=1; flex column gap=10px pad=0 — ⟲59
+    - **Stack** _stack_ `framer-1twb3tj` m:[0,8419 390×411] t:[0,7263 1024×411] d:[0,8430 1440×411] — sticky top=10px; z=1; flex column gap=10px pad=0
+      - **CTA - RSVP** _component_ `framer-lw249e-container` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — z=1
+        - **Variant 1** _stack_ `framer-m4q2y` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — flex column gap=10px pad=0
+          - **·** _frame_ `framer-a4swwf-container` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — sticky top=50px; z=1
+            - **Desktop** _stack_ `framer-Lszbe` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — flex column gap=10px pad=0
+              - **CTA - 1** _stack_ `framer-1qcl0cs` m:[0,8419 390×302] t:[0,7263 1024×302] d:[0,8430 1440×302] — overflow=clip; flex column gap=36px pad=50px 0px 30px
+                - **join our journey** _text_ `framer-gkvj1z` m:[-44,8469 479×162] t:[273,7313 479×162] d:[481,8480 479×162] — flex column gap=0 pad=0; font=Aboreto 70px/81.018px w400 ls=normal rgb(251, 237, 226) — "Please / rsvp"
+                - **Click to open the map** _text_ `framer-1oxcjh8` m:[-44,8667 479×24] t:[273,7511 479×24] d:[481,8678 479×24] — flex column gap=0 pad=0; font=Yaldevi 20px/24px w400 ls=normal rgb(251, 237, 226) — "Click to message on WhatsApp"
+      - **·** _frame_ `framer-m50hjt-container` m:[0,8731 390×99] t:[0,7575 1024×99] d:[0,8742 1440×99] — z=1
+        - **Section 2** _stack_ `framer-cdl7V` m:[0,8731 390×99] t:[0,7575 1024×99] d:[0,8742 1440×99] — flex column gap=10px pad=0 — → https://wa.me/91XXXXXXXXXX
+          - **Ellipse 2** _shape_ `framer-1vsrqv2` m:[124,8710 141×141] t:[445,7557 135×135] d:[659,8730 123×123] — absolute; z=1; radius=100%; transform=matrix(-0.237002, 1.00103, -1.00103, -0. — ⟲15
+          - **Ellipse 1** _shape_ `framer-stgyg9` m:[162,8748 66×66] t:[479,7592 66×66] d:[687,8759 66×66] — absolute; z=1; radius=100%; transform=matrix(1, 0, 0, 1, -33, 0)
+
+### d2. Section 3 [0,9541 1440×2153]
+
+- **Section 3** _stack_ `framer-3ubbpu` m:[0,9585 390×3363] t:[0,8374 1024×2268] d:[0,9541 1440×2153] — z=3; flex column gap=10px pad=0px 0px 700px
+  - **·** _image-wrapper_ `div` m:[0,9585 390×3363] t:[0,8374 1024×2268] d:[0,9541 1440×2153] — absolute
+    - **·** _image_ `img` m:[0,9585 390×3363] t:[0,8374 1024×2268] d:[0,9541 1440×2153] — overflow=clip; fit=cover — `assets/images/munXckNtNDlAiOMLLgrVsV1o.png`
+  - **Breaker** _stack_ `framer-197ul8q` m:[0,9585 390×76] t:[0,8374 1024×263] d:[0,9541 1440×200] — z=4; flex column gap=10px pad=160px 0px 40px
+    - **Vintage car** _frame_ `framer-13r9ko3` m:[-335,9136 1060×706] t:[-500,7516 2025×1349] d:[-175,8762 1790×1192] — absolute; z=2; transform=matrix(1, 0, 0, 1, -895, 0)
+      - **·** _image-wrapper_ `div` m:[-335,9136 1060×706] t:[-500,7516 2025×1349] d:[-175,8762 1790×1192] — absolute
+        - **·** _image_ `img` m:[-335,9136 1060×706] t:[-500,7516 2025×1349] d:[-175,8762 1790×1192] — overflow=clip; fit=contain — `assets/images/O07fRruEj5em3moPWz2blxIGqRI.png`
+  - **Things to know section** _stack_ `framer-1fqdxic` m:[0,9671 390×2027] t:[0,8647 1024×1055] d:[0,9751 1440×822] — z=2; flex column gap=10px pad=0
+    - **Combined** _stack_ `framer-aw5r77` m:[0,9671 390×1927] t:[0,8647 1024×1055] d:[0,9751 1440×822] — z=2; overflow=clip; flex column gap=97px pad=64px 0px 0px
+      - **Heading** _stack_ `framer-1sf3cc3` m:[30,9831 330×249] t:[0,8711 1024×273] d:[0,9815 1440×273] — flex column gap=57px pad=0px 300px
+        - **Things to know** _text_ `framer-1ef83l` m:[60,9831 270×120] t:[273,8711 479×168] d:[481,9815 479×168] — flex column gap=0 pad=0; font=Aboreto 70px/84px w400 ls=normal rgb(105, 107, 54) — "Things to know"
+        - **We are both so delighted that you are able to join us in celebrating what we hope will be one of the happiest days of our lives. The affection shown to us by so many people since our roka has been incredibly moving, and has touched us both deeply. We would like to take this opportunity to thank everyone most sincerely for their kindness. We are looking forward to see you at the wedding.** _text_ `framer-1taqyw7` m:[60,10008 270×72] t:[100,8936 824×48] d:[300,10040 840×48] — flex column gap=0 pad=0; font=Yaldevi 20px/24px w400 ls=normal rgb(105, 107, 54) — "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few "
+      - **Information** _stack_ `framer-1w50e7f` m:[30,10177 330×1503] t:[262,9081 500×621] d:[0,10185 1440×388] — flex row gap=10px pad=0px 0px 200px
+        - **Hashtag** _component_ `framer-15gcxdt-container` m:[79,10257 233×141] t:[279,9081 233×141] d:[239,10209 233×141]
+          - **Desktop** _stack_ `framer-VcSlJ` t:[279,9081 233×141] d:[239,10209 233×141] — flex column gap=10px pad=0
+            - **·** _stack_ `framer-1x8nr7w` t:[296,9081 200×141] d:[256,10209 200×141] — flex column gap=8px pad=0
+              - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _frame_ `framer-1jzdh0c` t:[360,9075 71×71] d:[320,10202 71×71]
+                - **·** _image-wrapper_ `div` t:[360,9075 71×71] d:[320,10202 71×71] — absolute
+                  - **·** _image_ `img` t:[360,9075 71×71] d:[320,10202 71×71] — overflow=clip; fit=contain — `assets/images/5y8vl5sZQRnq3EHTA5uUoYOFwI.png`
+              - **Hashtag** _text_ `framer-v0c8nb` t:[279,9154 234×38] d:[239,10281 234×38] — flex column gap=0 pad=0; font=Aboreto 32px/38.4px w400 ls=normal rgb(105, 107, 54) — "Hashtag"
+              - **#BadriKiDulhania** _text_ `framer-1ilsgfh` t:[296,9200 200×29] d:[256,10327 200×29] — flex column gap=0 pad=0; font=Yaldevi 12px/14.4px w400 ls=normal rgb(105, 107, 54) — "While posting photos on social media please use the hashtag - #abkan"
+        - **Weather** _component_ `framer-ivcq7a-container` m:[79,10602 233×141] t:[512,9081 233×141] d:[482,10209 233×141]
+          - **Desktop** _stack_ `framer-VcSlJ` t:[512,9081 233×141] d:[482,10209 233×141] — flex column gap=10px pad=0
+            - **·** _stack_ `framer-1x8nr7w` t:[529,9081 200×141] d:[499,10209 200×141] — flex column gap=8px pad=0
+              - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _frame_ `framer-1jzdh0c` t:[593,9067 71×71] d:[563,10195 71×71]
+                - **·** _image-wrapper_ `div` t:[593,9067 71×71] d:[563,10195 71×71] — absolute
+                  - **·** _image_ `img` t:[593,9067 71×71] d:[563,10195 71×71] — overflow=clip; fit=contain — `assets/images/ySjcx5lvJ1tclhTZAudrTerk.png`
+              - **Hashtag** _text_ `framer-v0c8nb` t:[512,9146 234×38] d:[482,10274 234×38] — flex column gap=0 pad=0; font=Aboreto 32px/38.4px w400 ls=normal rgb(105, 107, 54) — "Weather"
+              - **#BadriKiDulhania** _text_ `framer-1ilsgfh` t:[529,9193 200×43] d:[499,10320 200×43] — flex column gap=0 pad=0; font=Yaldevi 12px/14.4px w400 ls=normal rgb(105, 107, 54) — "It will be mostly sunny with temperature reaching up to 28 degrees at the venue"
+        - **Staff** _component_ `framer-v8zmbb-container` m:[79,10947 233×141] t:[279,9338 233×141] d:[725,10209 233×141]
+          - **Desktop** _stack_ `framer-VcSlJ` t:[279,9338 233×141] d:[725,10209 233×141] — flex column gap=10px pad=0
+            - **·** _stack_ `framer-1x8nr7w` t:[296,9338 200×141] d:[742,10209 200×141] — flex column gap=8px pad=0
+              - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _frame_ `framer-1jzdh0c` t:[360,9324 71×71] d:[806,10195 71×71]
+                - **·** _image-wrapper_ `div` t:[360,9324 71×71] d:[806,10195 71×71] — absolute
+                  - **·** _image_ `img` t:[360,9324 71×71] d:[806,10195 71×71] — overflow=clip; fit=contain — `assets/images/fYRKGxDRZ6jYoWaWFqoL0kvBV2M.png`
+              - **Hashtag** _text_ `framer-v0c8nb` t:[279,9403 234×38] d:[725,10274 234×38] — flex column gap=0 pad=0; font=Aboreto 32px/38.4px w400 ls=normal rgb(105, 107, 54) — "Staff"
+              - **#BadriKiDulhania** _text_ `framer-1ilsgfh` t:[296,9449 200×43] d:[742,10320 200×43] — flex column gap=0 pad=0; font=Yaldevi 12px/14.4px w400 ls=normal rgb(105, 107, 54) — "We recommend the nearby hotel called Bhola Bhawan near the venue for the staff members"
+        - **Parking** _component_ `framer-183ircz-container` m:[79,11292 233×188] t:[512,9314 233×188] d:[968,10185 233×188]
+          - **Desktop** _stack_ `framer-VcSlJ` t:[512,9314 233×188] d:[968,10185 233×188] — flex column gap=10px pad=0
+            - **·** _stack_ `framer-1x8nr7w` t:[529,9314 200×188] d:[985,10185 200×188] — flex column gap=8px pad=0
+              - **ChatGPT Image Aug 20, 2025 at 02_43_47 PM 1** _frame_ `framer-1jzdh0c` t:[593,9331 71×71] d:[1049,10202 71×71]
+                - **·** _image-wrapper_ `div` t:[593,9331 71×71] d:[1049,10202 71×71] — absolute
+                  - **·** _image_ `img` t:[593,9331 71×71] d:[1049,10202 71×71] — overflow=clip; fit=contain — `assets/images/a6hem7eXgySxttf4hkfazX1KQg.png`
+              - **Hashtag** _text_ `framer-v0c8nb` t:[512,9410 234×38] d:[968,10281 234×38] — flex column gap=0 pad=0; font=Aboreto 32px/38.4px w400 ls=normal rgb(105, 107, 54) — "Parking"
+              - **#BadriKiDulhania** _text_ `framer-1ilsgfh` t:[529,9456 200×29] d:[985,10327 200×29] — flex column gap=0 pad=0; font=Yaldevi 12px/14.4px w400 ls=normal rgb(105, 107, 54) — "Valet parking for all our guests will be available at the venue"
+  - **CTA - Instagram** _stack_ `framer-1yhvjip` m:[0,11708 390×540] t:[0,9712 1024×411] d:[0,10583 1440×411] — sticky top=10px; z=1; flex row gap=10px pad=0 — ⟲61
+    - **Stack** _stack_ `framer-swqknb` m:[0,11708 390×490] t:[0,9712 1024×411] d:[0,10583 1440×411] — z=1; flex column gap=10px pad=0
+      - **CTA - Instagram** _component_ `framer-93rcmq-container` m:[0,11708 390×381] t:[0,9712 1024×302] d:[0,10583 1440×302] — z=1
+        - **Desktop** _stack_ `framer-n6tZe` t:[0,9712 1024×302] d:[0,10583 1440×302] — flex column gap=10px pad=0px 100px
+          - **CTA - 1** _stack_ `framer-ajbebj` m:[-118,11727 627×343] t:[199,9712 627×302] d:[407,10583 627×302] — overflow=clip; flex column gap=36px pad=50px 0px 30px
+            - **join our journey** _text_ `framer-1lynk1q` m:[-118,11737 627×243] t:[199,9762 627×162] d:[407,10633 627×162] — flex column gap=0 pad=0; font=Aboreto 70px/81.018px w400 ls=normal rgb(105, 107, 54) — "Follow  /  / the action"
+            - **Click to open the map** _text_ `framer-1tv2weq` m:[-44,12016 479×24] t:[273,9960 479×24] d:[481,10831 479×24] — flex column gap=0 pad=0; font=Yaldevi 20px/24px w400 ls=normal rgb(105, 107, 54) — "Click to open our Instagram page"
+      - **·** _frame_ `framer-1531lox-container` m:[0,12099 390×99] t:[0,10024 1024×99] d:[0,10895 1440×99] — z=1
+        - **Section 3** _stack_ `framer-cdl7V` m:[0,12099 390×99] t:[0,10024 1024×99] d:[0,10895 1440×99] — flex column gap=10px pad=0 — → https://missingpieceinvites.com/
+          - **Ellipse 2** _shape_ `framer-1vsrqv2` m:[125,12079 139×139] t:[444,10006 135×135] d:[659,10883 123×123] — absolute; z=1; radius=100%; transform=matrix(-0.237002, 1.00103, -1.00103, -0. — ⟲15
+          - **Ellipse 1** _shape_ `framer-stgyg9` m:[162,12116 66×66] t:[479,10041 66×66] d:[687,10912 66×66] — absolute; z=1; radius=100%; transform=matrix(1, 0, 0, 1, -33, 0)
+
+### d3. Footer [0,11694 1440×1229]
+
+- **Footer** _stack_ `framer-13jbjw3` m:[0,12948 390×1268] t:[0,10642 1024×1856] d:[0,11694 1440×1229] — z=3; flex column gap=10px pad=0px 0px 700px
+  - **·** _image-wrapper_ `div` m:[0,12948 390×1268] t:[0,10642 1024×1856] d:[0,11694 1440×1229] — absolute
+    - **·** _image_ `img` m:[0,12948 390×1268] t:[0,10642 1024×1856] d:[0,11694 1440×1229] — overflow=clip; fit=cover — `assets/images/7Rkp2TXFX8Lomrn68coHcBaIdpY.png`
+  - **·** _stack_ `framer-1a1l2c9` m:[0,12948 390×10] t:[0,10642 1024×170] d:[0,11694 1440×200] — z=4; flex column gap=10px pad=160px 0px 40px
+    - **Vintage car** _frame_ `framer-86e3z` m:[-199,12602 788×525] t:[-243,10087 1510×1006] d:[102,11134 1236×823] — absolute; z=2; transform=matrix(1, 0, 0, 1, -618, 0)
+      - **·** _image-wrapper_ `div` m:[-199,12602 788×525] t:[-243,10087 1510×1006] d:[102,11134 1236×823] — absolute
+        - **·** _image_ `img` m:[-199,12602 788×525] t:[-243,10087 1510×1006] d:[102,11134 1236×823] — overflow=clip; fit=contain — `assets/images/22xXcSSm9sQYXLb74vUWOaNwXY.png`
+  - **Content** _stack_ `framer-1larvhd` m:[0,12968 390×548] t:[0,10822 1024×523] d:[0,11904 1440×319] — z=2; flex column gap=67px pad=19px 300px 95px
+    - **·** _stack_ `framer-1ho33xk` m:[40,13117 310×326] t:[100,11020 824×205] d:[300,11923 840×205] — z=1; blend=multiply; flex column gap=39px pad=0
+      - **Heading and countdown** _stack_ `framer-lr8a3l` m:[40,13117 310×181] t:[100,11020 824×77] d:[300,11923 840×77] — flex column gap=3px pad=0
+        - **Title** _text_ `framer-1lo0w5` m:[40,13117 310×106] t:[100,11020 824×40] d:[300,11923 840×40] — flex column gap=0 pad=0; font="Cormorant Upright" 40px/40.04px w400 ls=normal rgb(231, 147, 0) — "The countdown begins"
+        - **·** _text_ `p` m:[118,13264 155×34] t:[435,11063 155×34] d:[643,11966 155×34] — font="Cormorant Upright" 34px/34px w500 ls=normal rgb(231, 147, 0) — "00:00:00:00"
+      - **Desktop** _stack_ `framer-Zfszz` m:[40,13337 310×50] t:[303,11136 418×34] d:[511,12039 418×34] — overflow=clip; flex row gap=10px pad=0
+        - **Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.** _text_ `framer-9dn961` m:[40,13337 310×50] t:[303,11136 418×34] d:[511,12039 418×34] — flex column gap=0 pad=0; font="Cormorant Upright" 14px/16.8px w400 ls=normal rgb(231, 147, 0) — "Our families are excited that you are able to join us in celebrating what we hope will be "
+      - **·** _stack_ `framer-1fu1fq5` m:[40,13426 310×17] t:[100,11209 824×17] d:[300,12112 840×17] — overflow=clip; flex row gap=44px pad=0
+        - **Copyright** _text_ `framer-17vmfme` m:[140,13426 110×17] t:[457,11209 110×17] d:[665,12112 110×17] — flex column gap=0 pad=0; font="Cormorant Upright" 14px/16.8px w400 ls=normal rgb(231, 147, 0) — "© Missing Piece 2025"

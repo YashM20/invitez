@@ -1,0 +1,40 @@
+# Dependencies & build
+node_modules/
+dist/
+.vite/
+
+# Generated optimized template assets & verification output
+public/t/
+verify-reports/
+
+# Research binaries, captures, raw HTML, and recovered source bundles
+research/**/assets/
+research/**/assets-extra/
+research/**/screenshots/
+research/**/raw/
+research/**/*.mjs
+research/**/*.mjs.map
+research/**/framer-source/src/
+research/**/site/_shared/
+research/**/site/_tech/js/
+research/**/node_modules/
+research/**/*.png
+research/**/*.jpg
+research/**/*.jpeg
+research/**/*.webp
+research/**/*.avif
+research/**/*.gif
+research/**/*.mp3
+research/**/*.mp4
+research/**/*.webm
+research/**/*.woff
+research/**/*.woff2
+research/**/*.ttf
+research/**/*.otf
+research/**/*.tgz
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.log
+.commit-msg.txt

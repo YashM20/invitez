@@ -1,0 +1,11748 @@
+{
+ "template": "city",
+ "framer_semantics": {
+  "appear_on_load": "Framer 'Appear' effect (optimized): element starts at `initial` (rendered into SSR inline style) and animates to `animate` immediately on load. Springs use Framer's duration/bounce form: {type:'spring', duration, bounce} -> in Motion: transition={{type:'spring', duration, bounce}} (visualDuration semantics as Framer).",
+  "in_view": "__framer__styleAppearEffectEnabled: animates from __framer__enter to the layer's resting style when it enters the viewport (threshold = fraction visible), back to __framer__exit when it leaves (unless animateOnce). Motion: whileInView / useInView.",
+  "parallax": "__framer__parallaxTransformEnabled + __framer__speed S: layer translates by scrollDelta*(1 - S/100) (S=100 -> normal scroll, S<100 -> lags/moves slower, observed dTy/dScroll = 1 - S/100). Motion: useScroll + useTransform(scrollY, v => v*(1-S/100)).",
+  "scroll_transform": "__framer__styleTransformEffectEnabled: interpolates between transformTargets as the layer scrolls through the viewport (or relative to a `ref` target). Motion: useScroll({target, offset}) + useTransform.",
+  "loop": "__framer__loopEffectEnabled: infinite animation to __framer__loop with __framer__loopTransition, repeatType mirror/loop.",
+  "presence": "__framer__presenceInitial/Animate: mount animation inside components (variant switch / first render).",
+  "transformTemplate": "custom transform prefix, e.g. translateX(-50%) for centred absolutely-positioned layers."
+ },
+ "appear_on_load": [
+  {
+   "name": "Tomb",
+   "class": "wva5fq",
+   "type": "Image1",
+   "hidden_on": [
+    "Desktop",
+    "Tablet"
+   ],
+   "initial": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0,
+     "delay": 0,
+     "duration": 5.6,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {y:400} -> {identity} [type=spring duration=5.6 bounce=0 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{y:400} -> {identity} [type=spring duration=5.6 bounce=0 delay=0]",
+    "Tablet": "{y:400} -> {identity} [type=spring duration=5.6 bounce=0 delay=0]",
+    "Phone": "{y:400} -> {identity} [type=spring duration=5.6 bounce=0 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1ak0zde",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 300
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:300} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:300} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:300} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:300} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1hbfj74",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 500
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -8,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-20, y:500} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-20, y:500} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-20, y:500} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-20, y:500} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "xuqq1b",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 30,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 300
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:30, y:300} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:30, y:300} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:30, y:300} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:30, y:300} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1yyi2x3",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 300
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -3,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-20, y:300} -> {rotate:-3} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-20, y:300} -> {rotate:-3} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-20, y:300} -> {rotate:-3} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-20, y:300} -> {rotate:-3} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "o9z8tt",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 600
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:10, y:600} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:10, y:600} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:10, y:600} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:10, y:600} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "50erps",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "kyhxib",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 30,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 300
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:30, y:300} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:30, y:300} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:30, y:300} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:30, y:300} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1pc6wy9",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 30,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 900
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1tbuayd",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -18,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -8,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "f6wktl",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "199qulj",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 200
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1e4tenx",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 12,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 300
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "7d35t5",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "x378ko",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1m18c8t",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 200
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "20prp2",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 12,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 300
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:12, y:300} -> {rotate:-4} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "17u3nc6",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1whqstz",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1g5acad",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 500
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-10, y:500} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-10, y:500} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-10, y:500} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-10, y:500} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "14j3nhh",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 30,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 900
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "lwm8ju",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -18,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -8,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1opgdr0",
+   "type": "Image1",
+   "hidden_on": [
+    "Phone"
+   ],
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1p469tn",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "163pcbd",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 3,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "qp1jrc",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -13,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1vgospw",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "feb0eg",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 200
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "114bgo8",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 12,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 300
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "19ygfpp",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "vrw1na",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "16sgcy9",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 30,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 900
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1wg7n3d",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": -18,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -8,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "q7rpcg",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:-10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:-10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:11} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "hth86r",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "z8ojs5",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 3,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:3} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "ghgrgo",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -13,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1mr8vfd",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 200
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "10zq97a",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1m2uah7",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "154j5h",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 12,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 300
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "849tzw",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "jderb3",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": 30,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 900
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1fnwk9s",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": -18,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -8,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "2n9txg",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1swi1w6",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "f5e28u",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:-10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:-10} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1hqi0so",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -13,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "7txx8",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 200
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-20, y:200} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1o8sb77",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "f0f2o3",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 20,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:200} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1kaqcp6",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1t6k7te",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 12,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 300
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:12, y:300} -> {rotate:17} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "165s7h3",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": 30,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 900
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 7,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:30, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "so8iwg",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": -18,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 400
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -8,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "cv0b5v",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": -16,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:-16} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:-16} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:-16} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:-16} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "y8e1b6",
+   "type": "motion.div",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 10,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:10} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1hv316e",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 21,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:21} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:21} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:21} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:11} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "14dehe1",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": -17,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 100
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 6,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{rotate:-17, y:100} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Tablet": "{rotate:-17, y:100} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]",
+    "Phone": "{rotate:-17, y:100} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]"
+   }
+  }
+ ],
+ "in_view": [
+  {
+   "name": "Buy button stack",
+   "class": "ise8hm",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Floating button",
+   "class": "qjndc-container",
+   "type": "Floating button",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "1js350o",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "1x5ulp2",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "4jy5nc",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "1wsqbdk",
+   "type": "motion.div",
+   "hidden_on": [
+    "Desktop",
+    "Tablet"
+   ],
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "eaa7zg",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "1h1kx49",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "5jxo2n",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "1lyzvr1",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "1h6htic",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "zrp01p",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Watermark",
+   "class": "4ygosz",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  }
+ ],
+ "parallax": [
+  {
+   "name": "Sky",
+   "class": "111cpxi",
+   "type": "Image1",
+   "hidden_on": [
+    "Desktop",
+    "Tablet"
+   ],
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "1ak0zde",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.3,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "1hbfj74",
+   "type": "Image1",
+   "speed": 30,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.7,
+   "observed_dTy_per_px_desktop": 0.7
+  },
+  {
+   "name": "Lantern",
+   "class": "xuqq1b",
+   "type": "Image1",
+   "speed": 30,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.7,
+   "observed_dTy_per_px_desktop": 0.7
+  },
+  {
+   "name": "Lantern",
+   "class": "1yyi2x3",
+   "type": "Image1",
+   "speed": 30,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.7
+  },
+  {
+   "name": "Lantern",
+   "class": "o9z8tt",
+   "type": "Image1",
+   "speed": 50,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.5
+  },
+  {
+   "name": "Lantern",
+   "class": "50erps",
+   "type": "Image1",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "kyhxib",
+   "type": "Image1",
+   "speed": 60,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.4,
+   "observed_dTy_per_px_desktop": 0.4
+  },
+  {
+   "name": "Lantern",
+   "class": "1pc6wy9",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "1tbuayd",
+   "type": "Image1",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "f6wktl",
+   "type": "Image1",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "199qulj",
+   "type": "Image1",
+   "speed": 60,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.4,
+   "observed_dTy_per_px_desktop": 0.4
+  },
+  {
+   "name": "Lantern",
+   "class": "1e4tenx",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.3,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "7d35t5",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.3,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "x378ko",
+   "type": "Image1",
+   "speed": 50,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.5
+  },
+  {
+   "name": "Lantern",
+   "class": "1m18c8t",
+   "type": "Image1",
+   "speed": 60,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.4,
+   "observed_dTy_per_px_desktop": 0.4
+  },
+  {
+   "name": "Lantern",
+   "class": "20prp2",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.3,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "17u3nc6",
+   "type": "motion.div",
+   "speed": 50,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.5
+  },
+  {
+   "name": "Lantern",
+   "class": "1whqstz",
+   "type": "Image1",
+   "speed": 50,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.5
+  },
+  {
+   "name": "Lantern",
+   "class": "1g5acad",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.3,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "14j3nhh",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "lwm8ju",
+   "type": "Image1",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.48,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "1opgdr0",
+   "type": "Image1",
+   "hidden_on": [
+    "Phone"
+   ],
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "1p469tn",
+   "type": "motion.div",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "163pcbd",
+   "type": "Image1",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "qp1jrc",
+   "type": "Image1",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "1vgospw",
+   "type": "Image1",
+   "speed": 55,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.45,
+   "observed_dTy_per_px_desktop": 0.45
+  },
+  {
+   "name": "Lantern",
+   "class": "feb0eg",
+   "type": "Image1",
+   "speed": 60,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.4,
+   "observed_dTy_per_px_desktop": 0.4
+  },
+  {
+   "name": "Lantern",
+   "class": "114bgo8",
+   "type": "Image1",
+   "speed": 47,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.53,
+   "observed_dTy_per_px_desktop": 0.53
+  },
+  {
+   "name": "Lantern",
+   "class": "19ygfpp",
+   "type": "motion.div",
+   "speed": 50,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.5
+  },
+  {
+   "name": "Lantern",
+   "class": "vrw1na",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "16sgcy9",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.45,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "1wg7n3d",
+   "type": "motion.div",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "q7rpcg",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.4,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "hth86r",
+   "type": "motion.div",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "z8ojs5",
+   "type": "Image1",
+   "speed": 50,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.5
+  },
+  {
+   "name": "Lantern",
+   "class": "ghgrgo",
+   "type": "Image1",
+   "speed": 45,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.55,
+   "observed_dTy_per_px_desktop": 0.55
+  },
+  {
+   "name": "Lantern",
+   "class": "1mr8vfd",
+   "type": "Image1",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.35,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "10zq97a",
+   "type": "motion.div",
+   "speed": 50,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.5
+  },
+  {
+   "name": "Lantern",
+   "class": "1m2uah7",
+   "type": "Image1",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "154j5h",
+   "type": "Image1",
+   "speed": 55,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.45,
+   "observed_dTy_per_px_desktop": 0.45
+  },
+  {
+   "name": "Lantern",
+   "class": "849tzw",
+   "type": "Image1",
+   "speed": 58,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.42,
+   "observed_dTy_per_px_desktop": 0.42
+  },
+  {
+   "name": "Lantern",
+   "class": "jderb3",
+   "type": "motion.div",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "1fnwk9s",
+   "type": "motion.div",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "2n9txg",
+   "type": "Image1",
+   "speed": 55,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.45,
+   "observed_dTy_per_px_desktop": 0.45
+  },
+  {
+   "name": "Lantern",
+   "class": "1swi1w6",
+   "type": "motion.div",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "f5e28u",
+   "type": "Image1",
+   "speed": 65,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.35,
+   "observed_dTy_per_px_desktop": 0.35
+  },
+  {
+   "name": "Lantern",
+   "class": "1hqi0so",
+   "type": "Image1",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "7txx8",
+   "type": "Image1",
+   "speed": 65,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.3,
+   "observed_dTy_per_px_desktop": 0.35
+  },
+  {
+   "name": "Lantern",
+   "class": "1o8sb77",
+   "type": "motion.div",
+   "speed": 50,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.5
+  },
+  {
+   "name": "Lantern",
+   "class": "f0f2o3",
+   "type": "Image1",
+   "speed": 60,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.3,
+   "observed_dTy_per_px_desktop": 0.4
+  },
+  {
+   "name": "Lantern",
+   "class": "1kaqcp6",
+   "type": "Image1",
+   "speed": 44,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.42,
+   "observed_dTy_per_px_desktop": 0.56
+  },
+  {
+   "name": "Lantern",
+   "class": "1t6k7te",
+   "type": "Image1",
+   "speed": 48,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.4,
+   "observed_dTy_per_px_desktop": 0.52
+  },
+  {
+   "name": "Lantern",
+   "class": "165s7h3",
+   "type": "motion.div",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.5,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Lantern",
+   "class": "so8iwg",
+   "type": "motion.div",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "cv0b5v",
+   "type": "Image1",
+   "speed": 57,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.43,
+   "observed_dTy_per_px_desktop": 0.43
+  },
+  {
+   "name": "Lantern",
+   "class": "y8e1b6",
+   "type": "motion.div",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.6,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "1hv316e",
+   "type": "Image1",
+   "speed": 40,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.3,
+   "observed_dTy_per_px_desktop": 0.6
+  },
+  {
+   "name": "Lantern",
+   "class": "14dehe1",
+   "type": "Image1",
+   "speed": 65,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_mobile": 0.35,
+   "observed_dTy_per_px_desktop": 0.35
+  }
+ ],
+ "scroll_transforms": [
+  {
+   "name": "CTA - Location",
+   "class": "1j9tghe",
+   "type": "motion.div",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "ref": {
+      "$ref": "ref15",
+      "$expr": "React.useRef(null)"
+     },
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 80
+     }
+    }
+   ],
+   "trigger": "onScrollTarget",
+   "viewportThreshold": 1,
+   "summary": [
+    "scroll-transform (trigger=onScrollTarget, viewportThreshold=1): @start {identity} -> @ref {y:80}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     6752,
+     0.0
+    ],
+    [
+     7174,
+     258.7
+    ],
+    [
+     7596,
+     615.5
+    ],
+    [
+     8018,
+     700.0
+    ],
+    [
+     8440,
+     700.0
+    ],
+    [
+     8862,
+     700.0
+    ],
+    [
+     9284,
+     700.0
+    ],
+    [
+     9706,
+     700.0
+    ],
+    [
+     10128,
+     700.0
+    ],
+    [
+     10550,
+     700.0
+    ],
+    [
+     10972,
+     700.0
+    ],
+    [
+     11394,
+     700.0
+    ],
+    [
+     11816,
+     700.0
+    ],
+    [
+     12238,
+     700.0
+    ],
+    [
+     12660,
+     700.0
+    ],
+    [
+     13082,
+     700.0
+    ],
+    [
+     13504,
+     700.0
+    ],
+    [
+     13926,
+     700.0
+    ],
+    [
+     14348,
+     700.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     4500,
+     0.0
+    ],
+    [
+     4950,
+     52.7
+    ],
+    [
+     5400,
+     80.0
+    ],
+    [
+     5850,
+     80.0
+    ],
+    [
+     6300,
+     80.0
+    ],
+    [
+     6750,
+     80.0
+    ],
+    [
+     7200,
+     80.0
+    ],
+    [
+     7650,
+     80.0
+    ],
+    [
+     8100,
+     80.0
+    ],
+    [
+     8550,
+     80.0
+    ],
+    [
+     9000,
+     80.0
+    ],
+    [
+     9450,
+     80.0
+    ],
+    [
+     9900,
+     80.0
+    ],
+    [
+     10350,
+     80.0
+    ],
+    [
+     10800,
+     80.0
+    ],
+    [
+     11250,
+     80.0
+    ],
+    [
+     11700,
+     80.0
+    ],
+    [
+     12150,
+     80.0
+    ]
+   ]
+  },
+  {
+   "name": "CTA - RSVP",
+   "class": "rsjser",
+   "type": "motion.div",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "ref": {
+      "$ref": "ref18",
+      "$expr": "React.useRef(null)"
+     },
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 600
+     }
+    }
+   ],
+   "trigger": "onScrollTarget",
+   "viewportThreshold": 0,
+   "summary": [
+    "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:600}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     9284,
+     0.0
+    ],
+    [
+     9706,
+     494.3
+    ],
+    [
+     10128,
+     850.0
+    ],
+    [
+     10550,
+     850.0
+    ],
+    [
+     10972,
+     850.0
+    ],
+    [
+     11394,
+     850.0
+    ],
+    [
+     11816,
+     850.0
+    ],
+    [
+     12238,
+     850.0
+    ],
+    [
+     12660,
+     850.0
+    ],
+    [
+     13082,
+     850.0
+    ],
+    [
+     13504,
+     850.0
+    ],
+    [
+     13926,
+     850.0
+    ],
+    [
+     14348,
+     850.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     8550,
+     0.0
+    ],
+    [
+     9000,
+     334.3
+    ],
+    [
+     9450,
+     600.0
+    ],
+    [
+     9900,
+     600.0
+    ],
+    [
+     10350,
+     600.0
+    ],
+    [
+     10800,
+     600.0
+    ],
+    [
+     11250,
+     600.0
+    ],
+    [
+     11700,
+     600.0
+    ],
+    [
+     12150,
+     600.0
+    ]
+   ]
+  },
+  {
+   "name": "CTA - Instagram",
+   "class": "1da0w34",
+   "type": "motion.div",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "ref": {
+      "$ref": "ref20",
+      "$expr": "React.useRef(null)"
+     },
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 700
+     }
+    }
+   ],
+   "trigger": "onScrollTarget",
+   "viewportThreshold": 0,
+   "summary": [
+    "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     12660,
+     0.0
+    ],
+    [
+     13082,
+     729.3
+    ],
+    [
+     13504,
+     1100.0
+    ],
+    [
+     13926,
+     1100.0
+    ],
+    [
+     14348,
+     1100.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     10800,
+     0.0
+    ],
+    [
+     11250,
+     555.2
+    ],
+    [
+     11700,
+     700.0
+    ],
+    [
+     12150,
+     700.0
+    ]
+   ]
+  }
+ ],
+ "loops": [
+  {
+   "name": "Add your music file",
+   "class": "mt57a8-container",
+   "type": "Audio",
+   "to": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1.1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "transition": {
+    "bounce": 0.15,
+    "delay": 0,
+    "duration": 1,
+    "type": "spring"
+   },
+   "repeatType": "mirror",
+   "repeatDelay": 0,
+   "pauseOffscreen": false
+  }
+ ],
+ "presence": [],
+ "transform_templates": [
+  {
+   "name": "Vintage car",
+   "class": "1okdoe3",
+   "type": "Image1",
+   "template": {
+    "$ref": "transformTemplate1",
+    "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+   }
+  },
+  {
+   "name": "Vintage car",
+   "class": "xecmds",
+   "type": "Image1",
+   "template": {
+    "$ref": "transformTemplate1",
+    "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+   }
+  },
+  {
+   "name": "Vintage car",
+   "class": "1h9vu7t",
+   "type": "Image1",
+   "template": {
+    "$ref": "transformTemplate1",
+    "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+   }
+  }
+ ],
+ "sticky": [
+  {
+   "class": "pqdohn",
+   "name": "Music",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 620
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 10
+    }
+   ]
+  },
+  {
+   "class": "ise8hm",
+   "name": "Buy button stack",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "0px",
+   "bottom": "10px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 620
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 1
+    }
+   ]
+  },
+  {
+   "class": "1js350o",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "1x5ulp2",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "4jy5nc",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "eaa7zg",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "1h1kx49",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "5jxo2n",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "1wsqbdk",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ]
+  },
+  {
+   "class": "1lyzvr1",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "100px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 100
+    }
+   ]
+  },
+  {
+   "class": "1h6htic",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "100px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 10
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 100
+    }
+   ]
+  },
+  {
+   "class": "zrp01p",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "100px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 11
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 100
+    }
+   ]
+  },
+  {
+   "class": "4ygosz",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "150px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14348,
+     "viewport_top": 12
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 12150,
+     "viewport_top": 150
+    }
+   ]
+  },
+  {
+   "class": "1j9tghe",
+   "name": "CTA - Location",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "2",
+   "height": "min-content",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 2954,
+     "scrollY_to": 6752,
+     "viewport_top": 10
+    }
+   ]
+  },
+  {
+   "class": "1hf1odt",
+   "name": null,
+   "breakpoint": "Phone",
+   "position": "sticky",
+   "top": "50px",
+   "bottom": null,
+   "z-index": "2",
+   "height": "528px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 2954,
+     "scrollY_to": 6752,
+     "viewport_top": 10
+    }
+   ]
+  },
+  {
+   "class": "rsjser",
+   "name": "CTA - RSVP",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "1",
+   "height": "min-content"
+  },
+  {
+   "class": "12faent",
+   "name": "Stack",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "1",
+   "height": "min-content"
+  },
+  {
+   "class": "b3ixcs-container",
+   "name": "Button",
+   "breakpoint": "Phone",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": null,
+   "height": null
+  },
+  {
+   "class": "1da0w34",
+   "name": "CTA - Instagram",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "1",
+   "height": "min-content"
+  },
+  {
+   "class": "k4528q",
+   "name": "Stack",
+   "breakpoint": "Phone",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": null,
+   "height": null
+  }
+ ],
+ "breakpoint_fx_overrides": [
+  {
+   "name": "Floating button",
+   "class": "qjndc-container",
+   "type": "Floating button",
+   "by_breakpoint": {
+    "Phone": [
+     "in-view: enter {opacity:0} -> visible [type=spring duration=2 bounce=0.2 delay=2]; exit {opacity:0}; once=False threshold=0",
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "xuqq1b",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:30, y:300} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=30% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1pc6wy9",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=50% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "199qulj",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=60% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1e4tenx",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=70% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1m18c8t",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=60% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "20prp2",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:12, y:300} -> {rotate:-4} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=70% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "14j3nhh",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=50% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "lwm8ju",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-18, y:400} -> {rotate:-8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=52% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "feb0eg",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=60% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "114bgo8",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=47% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "vrw1na",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=50% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "16sgcy9",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=55% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "q7rpcg",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:11} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=60% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1mr8vfd",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=65% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1m2uah7",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:20, y:400} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=50% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "154j5h",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=55% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "jderb3",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=50% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "f5e28u",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Tablet": [
+     "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:8} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=65% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "7txx8",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-20, y:200} -> {rotate:6} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=70% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "f0f2o3",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:20, y:200} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=70% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1kaqcp6",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-10, y:400} -> {rotate:-7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=58% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1t6k7te",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:12, y:300} -> {rotate:-13} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=60% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "165s7h3",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:20, y:900} -> {rotate:7} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=50% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "Lantern",
+   "class": "1hv316e",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Phone": [
+     "appear(on load, optimized): {rotate:-17, y:100} -> {rotate:11} [type=spring duration=5.2 bounce=0.2 delay=0]",
+     "parallax: speed=70% offset=0 adjustPosition=False"
+    ]
+   }
+  },
+  {
+   "name": "CTA - Location",
+   "class": "1j9tghe",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}"
+    ]
+   }
+  },
+  {
+   "name": "Spacer",
+   "class": "q17vbr",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}"
+    ]
+   }
+  },
+  {
+   "name": "Vintage car",
+   "class": "1okdoe3",
+   "type": "Image1",
+   "by_breakpoint": {
+    "Tablet": [
+     "transformTemplate: None"
+    ]
+   }
+  },
+  {
+   "name": "CTA - RSVP",
+   "class": "rsjser",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:850}"
+    ]
+   }
+  },
+  {
+   "name": "CTA - Instagram",
+   "class": "1da0w34",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:1100}"
+    ]
+   }
+  }
+ ],
+ "component_internal_fx": {
+  "Event Card": [
+   {
+    "layer": "Event Card - Desktop ",
+    "class": "1m1xn83",
+    "fx": [
+     "presence: {opacity:0.001} -> {identity} [type=spring duration=0.4 bounce=0.2 delay=0]"
+    ]
+   },
+   {
+    "layer": "Flower 2",
+    "class": "j2vp8w",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateY(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "Button": [
+   {
+    "layer": "Ellipse 2",
+    "class": "1vsrqv2",
+    "fx": [
+     "loop: to {rotate:360, scale:1.1} [type=tween duration=1 delay=0 ease=[0, 0, 1, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=False"
+    ]
+   },
+   {
+    "layer": "Ellipse 1",
+    "class": "stgyg9",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "Watermark": [
+   {
+    "layer": "Variant 1",
+    "class": "15br9zz",
+    "fx": [
+     "in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0"
+    ]
+   }
+  ],
+  "Couple's names": [
+   {
+    "layer": "Desktop",
+    "class": "1ye14in",
+    "fx": [
+     "parallax: speed=70% offset=0 adjustPosition=False"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "1o4ssdi",
+    "fx": [
+     "appear(on load, optimized): {rotate:12, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "1hhl4i8",
+    "fx": [
+     "appear(on load, optimized): {rotate:15, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "1gkd8xc",
+    "fx": [
+     "appear(on load, optimized): {rotate:-10, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    ]
+   }
+  ]
+ },
+ "hover_and_press": {},
+ "code_components": {
+  "withoutFramerUI1": {
+   "source": "../../framer-source/src/ow0mvcsi3h2xLzQbl8Pa6NDkGCvEQbxwHLLko4Oc7YM/framerusercontent.com/modules/0Q4jpKmUMX7yUfqh6Se8/bwW6LfUD28LjIvlMJKbC/Combined.js",
+   "module": "https://framerusercontent.com/modules/0Q4jpKmUMX7yUfqh6Se8/bwW6LfUD28LjIvlMJKbC/Combined.js",
+   "summary": "`withoutFramerUI` code override (HOC): injects a <style> hiding `#__framer-badge-container` and the Framer editor bar. Not needed in a rebuild.",
+   "controls": {}
+  },
+  "withoutFramerUI": {
+   "source": "../../framer-source/src/Combined/framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js",
+   "module": "https://framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js",
+   "summary": "`withoutFramerUI` code override (HOC): injects a <style> hiding `#__framer-badge-container` and the Framer editor bar. Not needed in a rebuild.",
+   "controls": {}
+  },
+  "Slideshow": {
+   "source": "../../framer-source/src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+   "module": "https://framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+   "summary": "Framer's stock Slideshow (v2) code component: infinite looping carousel of slot children with autoplay every `intervalControl` seconds, spring transition (`transitionControl`), optional drag, arrows (arrowOptions), progress dots (progressOptions), fade/clipping (fadeOptions), 3D effects (effectsOptions: scale/rotate/opacity/perspective for non-active slides), pauses when off-screen unless playOffscreen. Rebuild: Embla/Swiper/Keen with loop+autoplay, or a small custom Motion carousel.",
+   "controls": {
+    "slots": {
+     "type": {
+      "$expr": "ControlType.Array"
+     },
+     "title": "Content"
+    },
+    "direction": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "Direction",
+     "options": [
+      "left",
+      "right",
+      "top",
+      "bottom"
+     ],
+     "optionTitles": [
+      "Left",
+      "Right",
+      "Top",
+      "Bottom"
+     ],
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.direction"
+     }
+    },
+    "autoPlayControl": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Auto Play",
+     "defaultValue": true
+    },
+    "intervalControl": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Interval",
+     "defaultValue": 1.5,
+     "min": 0.5,
+     "max": 10
+    },
+    "dragControl": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Draggable",
+     "defaultValue": false
+    },
+    "startFrom": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Current",
+     "min": 0,
+     "max": 10,
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.startFrom"
+     }
+    },
+    "effectsOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Effects"
+    },
+    "alignment": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "Align",
+     "options": [
+      "flex-start",
+      "center",
+      "flex-end"
+     ],
+     "defaultValue": "center"
+    },
+    "itemAmount": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Items",
+     "min": 1,
+     "max": 10,
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.itemAmount"
+     }
+    },
+    "gap": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Gap",
+     "min": 0
+    },
+    "padding": {
+     "title": "Padding",
+     "type": {
+      "$expr": "ControlType.FusedNumber"
+     },
+     "defaultValue": 0,
+     "min": 0
+    },
+    "borderRadius": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Radius",
+     "min": 0,
+     "max": 500,
+     "defaultValue": 0
+    },
+    "transitionControl": {
+     "type": {
+      "$expr": "ControlType.Transition"
+     },
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.transitionControl"
+     },
+     "title": "Transition"
+    },
+    "fadeOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Clipping"
+    },
+    "arrowOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Arrows"
+    },
+    "progressOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Dots"
+    }
+   }
+  },
+  "Audio": {
+   "source": "../../framer-source/src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+   "module": "https://framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+   "summary": "Framer's stock Audio player (default-utils). Renders a <div> (background colour, padding, radius) containing `<audio class='framer-audio' preload='metadata' loop>` and a 16px play/pause SVG icon (no track/time in these templates: showTrack=false, showTime=false). Starts paused (`playing:false`; autoplay is blocked anyway); clicking the icon toggles `audio.play()`/`pause()`; `pauseOnExit:true` pauses it when the player scrolls out of view (the player sits in a sticky 'Music' frame so it stays in view); `onPlayGlobalPauseOption` 'continue'. Rebuild: a fixed round button toggling a looping <audio>.",
+   "controls": {
+    "srcType": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "Source",
+     "options": [
+      "URL",
+      "Upload"
+     ]
+    },
+    "srcUrl": {
+     "type": {
+      "$expr": "ControlType.String"
+     },
+     "title": " "
+    },
+    "srcFile": {
+     "type": {
+      "$expr": "ControlType.File"
+     },
+     "title": " "
+    },
+    "playing": {
+     "title": "Playing",
+     "type": {
+      "$expr": "ControlType.Boolean"
+     }
+    },
+    "loop": {
+     "title": "Loop",
+     "type": {
+      "$expr": "ControlType.Boolean"
+     }
+    },
+    "progress": {
+     "title": "Progress",
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "max": 100,
+     "min": 0
+    },
+    "volume": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "max": 100,
+     "min": 0
+    },
+    "progressColor": {
+     "title": "Progress",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": {
+      "$expr": "Audio.defaultProps.progressColor"
+     }
+    },
+    "trackColor": {
+     "title": "Track",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": {
+      "$expr": "Audio.defaultProps.trackColor"
+     }
+    },
+    "background": {
+     "title": "Player",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": {
+      "$expr": "Audio.defaultProps.background"
+     }
+    },
+    "font": {
+     "title": "Font"
+    },
+    "gap": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "min": 0,
+     "max": 100
+    },
+    "showPlayPause": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Play/Pause"
+    },
+    "showTrack": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Track"
+    },
+    "showTime": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Time"
+    },
+    "pauseOnExit": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "On Leave"
+    },
+    "onPlayGlobalPauseOption": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "On Play",
+     "options": [
+      "continue",
+      "pause"
+     ],
+     "optionTitles": [
+      "Continue All",
+      "Pause All"
+     ]
+    },
+    "onPlay": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    },
+    "onPause": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    },
+    "onEnd": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    },
+    "onTimeUpdate": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    }
+   }
+  },
+  "withoutFramerBadge": {
+   "source": "../../framer-source/src/Badge/framerusercontent.com/modules/VYwjUw0JbT5Xc6oJafh8/AoLWWVDKeyme3FruyPQ5/Badge.js",
+   "module": "https://framerusercontent.com/modules/VYwjUw0JbT5Xc6oJafh8/AoLWWVDKeyme3FruyPQ5/Badge.js",
+   "summary": "`withoutFramerBadge` code override: injects CSS hiding the 'Made in Framer' badge. Not needed in a rebuild.",
+   "controls": {}
+  },
+  "Countdown": {
+   "source": "../../framer-source/src/SlideShow/framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+   "module": "https://framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+   "summary": "Benjamin den Boer's Countdown. `difference = new Date(date).setUTCHours(pickTime) - now`; re-renders every second (setTimeout aligned to the next whole second); renders `<p>` with days/hours/minutes(/seconds) and either ':' separators (labelType=true) or custom labels D/H/M/S (labelType=false) coloured with labelColor; tabular-nums; when the date has passed it renders the literal string `00:00:00:00`. Hidden (visibility) until first client render.",
+   "controls": {
+    "date": {
+     "type": {
+      "$expr": "ControlType.Date"
+     },
+     "title": "Date",
+     "defaultValue": {
+      "$expr": "defaultDate.toISOString()"
+     }
+    },
+    "pickTime": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "min": 0,
+     "max": 24,
+     "defaultValue": 0,
+     "title": "UTC"
+    },
+    "displayProps": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Style"
+    },
+    "font": {
+     "type": {
+      "$expr": "ControlType.Font"
+     }
+    },
+    "color": {
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": "#999"
+    },
+    "labelColor": {
+     "title": "Label",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": "rgba(153,153,153,0.5)"
+    },
+    "onComplete": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    }
+   }
+  },
+  "Smooth Scroll": {
+   "source": "../../framer-source/src/SmoothScroll_Prod/framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js",
+   "module": "https://framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js",
+   "summary": "Framer-University 'Smooth Scroll' code component. Instantiates Lenis 1.1.9 (`new Lenis({duration: intensity/10})`, so intensity 10 -> duration 1.0s), drives it with a requestAnimationFrame loop, scrolls to top on mount, stops Lenis when any element has `data-frameruni-stop-scroll` or <html> has overflow:hidden (MutationObserver), adds `data-lenis-prevent` to every element with overflow:auto, and hijacks same-page #anchor links to `lenis.scrollTo(hash, {offset: -scrollMarginTop})`. Injects CSS: `html.lenis{height:auto}`, `.lenis.lenis-smooth{scroll-behavior:auto!important}`, `.lenis.lenis-stopped{overflow:hidden}`. Rebuild: `new Lenis({ duration: 1 })` + rAF loop (or lenis/react).",
+   "controls": {
+    "intensity": {
+     "title": "Intensity",
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 10,
+     "min": 0
+    }
+   }
+  }
+ },
+ "observed": {
+  "mobile": {
+   "html_class_after_load": "lenis",
+   "appear_translateY_opacity_timeline": {
+    "wva5fq": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      1.5,
+      1
+     ]
+    ],
+    "1ak0zde": [
+     [
+      0,
+      300.0,
+      1
+     ],
+     [
+      0.3,
+      300.0,
+      1
+     ],
+     [
+      0.6,
+      300.0,
+      1
+     ],
+     [
+      1.0,
+      300.0,
+      1
+     ],
+     [
+      1.5,
+      300.0,
+      1
+     ],
+     [
+      2.0,
+      300.0,
+      1
+     ],
+     [
+      3.0,
+      300.0,
+      1
+     ],
+     [
+      4.0,
+      300.0,
+      1
+     ],
+     [
+      5.5,
+      300.0,
+      1
+     ],
+     [
+      7.0,
+      -0.5,
+      1
+     ]
+    ],
+    "1hbfj74": [
+     [
+      0,
+      500.0,
+      1
+     ],
+     [
+      0.3,
+      500.0,
+      1
+     ],
+     [
+      0.6,
+      500.0,
+      1
+     ],
+     [
+      1.0,
+      500.0,
+      1
+     ],
+     [
+      1.5,
+      500.0,
+      1
+     ],
+     [
+      2.0,
+      500.0,
+      1
+     ],
+     [
+      3.0,
+      500.0,
+      1
+     ],
+     [
+      4.0,
+      500.0,
+      1
+     ],
+     [
+      5.5,
+      500.0,
+      1
+     ],
+     [
+      7.0,
+      -0.9,
+      1
+     ]
+    ],
+    "xuqq1b": [
+     [
+      0,
+      300.0,
+      1
+     ],
+     [
+      0.3,
+      300.0,
+      1
+     ],
+     [
+      0.6,
+      300.0,
+      1
+     ],
+     [
+      1.0,
+      300.0,
+      1
+     ],
+     [
+      1.5,
+      300.0,
+      1
+     ],
+     [
+      2.0,
+      300.0,
+      1
+     ],
+     [
+      3.0,
+      300.0,
+      1
+     ],
+     [
+      4.0,
+      300.0,
+      1
+     ],
+     [
+      5.5,
+      300.0,
+      1
+     ],
+     [
+      7.0,
+      -0.5,
+      1
+     ]
+    ],
+    "1yyi2x3": [
+     [
+      0,
+      300.0,
+      1
+     ],
+     [
+      0.3,
+      300.0,
+      1
+     ],
+     [
+      0.6,
+      300.0,
+      1
+     ],
+     [
+      1.0,
+      300.0,
+      1
+     ],
+     [
+      1.5,
+      300.0,
+      1
+     ],
+     [
+      2.0,
+      300.0,
+      1
+     ],
+     [
+      3.0,
+      300.0,
+      1
+     ],
+     [
+      4.0,
+      300.0,
+      1
+     ],
+     [
+      5.5,
+      300.0,
+      1
+     ],
+     [
+      7.0,
+      -0.5,
+      1
+     ]
+    ],
+    "o9z8tt": [
+     [
+      0,
+      600.0,
+      1
+     ],
+     [
+      0.3,
+      600.0,
+      1
+     ],
+     [
+      0.6,
+      600.0,
+      1
+     ],
+     [
+      1.0,
+      600.0,
+      1
+     ],
+     [
+      1.5,
+      600.0,
+      1
+     ],
+     [
+      2.0,
+      600.0,
+      1
+     ],
+     [
+      3.0,
+      600.0,
+      1
+     ],
+     [
+      4.0,
+      600.0,
+      1
+     ],
+     [
+      5.5,
+      600.0,
+      1
+     ],
+     [
+      7.0,
+      -1.0,
+      1
+     ]
+    ],
+    "50erps": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "kyhxib": [
+     [
+      0,
+      300.0,
+      1
+     ],
+     [
+      0.3,
+      300.0,
+      1
+     ],
+     [
+      0.6,
+      300.0,
+      1
+     ],
+     [
+      1.0,
+      300.0,
+      1
+     ],
+     [
+      1.5,
+      300.0,
+      1
+     ],
+     [
+      2.0,
+      300.0,
+      1
+     ],
+     [
+      3.0,
+      300.0,
+      1
+     ],
+     [
+      4.0,
+      300.0,
+      1
+     ],
+     [
+      5.5,
+      300.0,
+      1
+     ],
+     [
+      7.0,
+      -0.5,
+      1
+     ]
+    ],
+    "1pc6wy9": [
+     [
+      0,
+      900.0,
+      1
+     ],
+     [
+      0.3,
+      900.0,
+      1
+     ],
+     [
+      0.6,
+      900.0,
+      1
+     ],
+     [
+      1.0,
+      900.0,
+      1
+     ],
+     [
+      1.5,
+      900.0,
+      1
+     ],
+     [
+      2.0,
+      900.0,
+      1
+     ],
+     [
+      3.0,
+      900.0,
+      1
+     ],
+     [
+      4.0,
+      900.0,
+      1
+     ],
+     [
+      5.5,
+      900.0,
+      1
+     ],
+     [
+      7.0,
+      -1.5,
+      1
+     ]
+    ],
+    "1tbuayd": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "f6wktl": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "1o4ssdi": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "1hhl4i8": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "1gkd8xc": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "199qulj": [
+     [
+      0,
+      200.0,
+      1
+     ],
+     [
+      0.3,
+      200.0,
+      1
+     ],
+     [
+      0.6,
+      200.0,
+      1
+     ],
+     [
+      1.0,
+      200.0,
+      1
+     ],
+     [
+      1.5,
+      200.0,
+      1
+     ],
+     [
+      2.0,
+      200.0,
+      1
+     ],
+     [
+      3.0,
+      200.0,
+      1
+     ],
+     [
+      4.0,
+      200.0,
+      1
+     ],
+     [
+      5.5,
+      200.0,
+      1
+     ],
+     [
+      7.0,
+      -0.3,
+      1
+     ]
+    ],
+    "1e4tenx": [
+     [
+      0,
+      300.0,
+      1
+     ],
+     [
+      0.3,
+      300.0,
+      1
+     ],
+     [
+      0.6,
+      300.0,
+      1
+     ],
+     [
+      1.0,
+      300.0,
+      1
+     ],
+     [
+      1.5,
+      300.0,
+      1
+     ],
+     [
+      2.0,
+      300.0,
+      1
+     ],
+     [
+      3.0,
+      300.0,
+      1
+     ],
+     [
+      4.0,
+      300.0,
+      1
+     ],
+     [
+      5.5,
+      300.0,
+      1
+     ],
+     [
+      7.0,
+      -0.5,
+      1
+     ]
+    ],
+    "7d35t5": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "x378ko": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "1m18c8t": [
+     [
+      0,
+      200.0,
+      1
+     ],
+     [
+      0.3,
+      200.0,
+      1
+     ],
+     [
+      0.6,
+      200.0,
+      1
+     ],
+     [
+      1.0,
+      200.0,
+      1
+     ],
+     [
+      1.5,
+      200.0,
+      1
+     ],
+     [
+      2.0,
+      200.0,
+      1
+     ],
+     [
+      3.0,
+      200.0,
+      1
+     ],
+     [
+      4.0,
+      200.0,
+      1
+     ],
+     [
+      5.5,
+      200.0,
+      1
+     ],
+     [
+      7.0,
+      -0.3,
+      1
+     ]
+    ],
+    "20prp2": [
+     [
+      0,
+      300.0,
+      1
+     ],
+     [
+      0.3,
+      300.0,
+      1
+     ],
+     [
+      0.6,
+      300.0,
+      1
+     ],
+     [
+      1.0,
+      300.0,
+      1
+     ],
+     [
+      1.5,
+      300.0,
+      1
+     ],
+     [
+      2.0,
+      300.0,
+      1
+     ],
+     [
+      3.0,
+      300.0,
+      1
+     ],
+     [
+      4.0,
+      300.0,
+      1
+     ],
+     [
+      5.5,
+      300.0,
+      1
+     ],
+     [
+      7.0,
+      -0.5,
+      1
+     ]
+    ],
+    "17u3nc6": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "1whqstz": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "1g5acad": [
+     [
+      0,
+      500.0,
+      1
+     ],
+     [
+      0.3,
+      500.0,
+      1
+     ],
+     [
+      0.6,
+      500.0,
+      1
+     ],
+     [
+      1.0,
+      500.0,
+      1
+     ],
+     [
+      1.5,
+      500.0,
+      1
+     ],
+     [
+      2.0,
+      500.0,
+      1
+     ],
+     [
+      3.0,
+      500.0,
+      1
+     ],
+     [
+      4.0,
+      500.0,
+      1
+     ],
+     [
+      5.5,
+      500.0,
+      1
+     ],
+     [
+      7.0,
+      -0.9,
+      1
+     ]
+    ],
+    "14j3nhh": [
+     [
+      0,
+      900.0,
+      1
+     ],
+     [
+      0.3,
+      900.0,
+      1
+     ],
+     [
+      0.6,
+      900.0,
+      1
+     ],
+     [
+      1.0,
+      900.0,
+      1
+     ],
+     [
+      1.5,
+      900.0,
+      1
+     ],
+     [
+      2.0,
+      900.0,
+      1
+     ],
+     [
+      3.0,
+      900.0,
+      1
+     ],
+     [
+      4.0,
+      900.0,
+      1
+     ],
+     [
+      5.5,
+      900.0,
+      1
+     ],
+     [
+      7.0,
+      -1.5,
+      1
+     ]
+    ],
+    "lwm8ju": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "1p469tn": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "163pcbd": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "qp1jrc": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "1vgospw": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "feb0eg": [
+     [
+      0,
+      200.0,
+      1
+     ],
+     [
+      0.3,
+      200.0,
+      1
+     ],
+     [
+      0.6,
+      200.0,
+      1
+     ],
+     [
+      1.0,
+      200.0,
+      1
+     ],
+     [
+      1.5,
+      200.0,
+      1
+     ],
+     [
+      2.0,
+      200.0,
+      1
+     ],
+     [
+      3.0,
+      200.0,
+      1
+     ],
+     [
+      4.0,
+      200.0,
+      1
+     ],
+     [
+      5.5,
+      200.0,
+      1
+     ],
+     [
+      7.0,
+      -0.3,
+      1
+     ]
+    ],
+    "114bgo8": [
+     [
+      0,
+      300.0,
+      1
+     ],
+     [
+      0.3,
+      300.0,
+      1
+     ],
+     [
+      0.6,
+      300.0,
+      1
+     ],
+     [
+      1.0,
+      300.0,
+      1
+     ],
+     [
+      1.5,
+      300.0,
+      1
+     ],
+     [
+      2.0,
+      300.0,
+      1
+     ],
+     [
+      3.0,
+      300.0,
+      1
+     ],
+     [
+      4.0,
+      300.0,
+      1
+     ],
+     [
+      5.5,
+      300.0,
+      1
+     ],
+     [
+      7.0,
+      -0.5,
+      1
+     ]
+    ],
+    "19ygfpp": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "vrw1na": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "16sgcy9": [
+     [
+      0,
+      900.0,
+      1
+     ],
+     [
+      0.3,
+      900.0,
+      1
+     ],
+     [
+      0.6,
+      900.0,
+      1
+     ],
+     [
+      1.0,
+      900.0,
+      1
+     ],
+     [
+      1.5,
+      900.0,
+      1
+     ],
+     [
+      2.0,
+      900.0,
+      1
+     ],
+     [
+      3.0,
+      900.0,
+      1
+     ],
+     [
+      4.0,
+      900.0,
+      1
+     ],
+     [
+      5.5,
+      900.0,
+      1
+     ],
+     [
+      7.0,
+      -1.5,
+      1
+     ]
+    ],
+    "1wg7n3d": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "q7rpcg": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "hth86r": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "z8ojs5": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "ghgrgo": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "1mr8vfd": [
+     [
+      0,
+      200.0,
+      1
+     ],
+     [
+      0.3,
+      200.0,
+      1
+     ],
+     [
+      0.6,
+      200.0,
+      1
+     ],
+     [
+      1.0,
+      200.0,
+      1
+     ],
+     [
+      1.5,
+      200.0,
+      1
+     ],
+     [
+      2.0,
+      200.0,
+      1
+     ],
+     [
+      3.0,
+      200.0,
+      1
+     ],
+     [
+      4.0,
+      200.0,
+      1
+     ],
+     [
+      5.5,
+      200.0,
+      1
+     ],
+     [
+      7.0,
+      -0.3,
+      1
+     ]
+    ],
+    "10zq97a": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "1m2uah7": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "154j5h": [
+     [
+      0,
+      300.0,
+      1
+     ],
+     [
+      0.3,
+      300.0,
+      1
+     ],
+     [
+      0.6,
+      300.0,
+      1
+     ],
+     [
+      1.0,
+      300.0,
+      1
+     ],
+     [
+      1.5,
+      300.0,
+      1
+     ],
+     [
+      2.0,
+      300.0,
+      1
+     ],
+     [
+      3.0,
+      300.0,
+      1
+     ],
+     [
+      4.0,
+      300.0,
+      1
+     ],
+     [
+      5.5,
+      300.0,
+      1
+     ],
+     [
+      7.0,
+      -0.5,
+      1
+     ]
+    ],
+    "849tzw": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "jderb3": [
+     [
+      0,
+      900.0,
+      1
+     ],
+     [
+      0.3,
+      900.0,
+      1
+     ],
+     [
+      0.6,
+      900.0,
+      1
+     ],
+     [
+      1.0,
+      900.0,
+      1
+     ],
+     [
+      1.5,
+      900.0,
+      1
+     ],
+     [
+      2.0,
+      900.0,
+      1
+     ],
+     [
+      3.0,
+      900.0,
+      1
+     ],
+     [
+      4.0,
+      900.0,
+      1
+     ],
+     [
+      5.5,
+      900.0,
+      1
+     ],
+     [
+      7.0,
+      -1.5,
+      1
+     ]
+    ],
+    "1fnwk9s": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "2n9txg": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "1swi1w6": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "f5e28u": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "1hqi0so": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "7txx8": [
+     [
+      0,
+      200.0,
+      1
+     ],
+     [
+      0.3,
+      200.0,
+      1
+     ],
+     [
+      0.6,
+      200.0,
+      1
+     ],
+     [
+      1.0,
+      200.0,
+      1
+     ],
+     [
+      1.5,
+      200.0,
+      1
+     ],
+     [
+      2.0,
+      200.0,
+      1
+     ],
+     [
+      3.0,
+      200.0,
+      1
+     ],
+     [
+      4.0,
+      200.0,
+      1
+     ],
+     [
+      5.5,
+      200.0,
+      1
+     ],
+     [
+      7.0,
+      -0.3,
+      1
+     ]
+    ],
+    "1o8sb77": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "f0f2o3": [
+     [
+      0,
+      200.0,
+      1
+     ],
+     [
+      0.3,
+      200.0,
+      1
+     ],
+     [
+      0.6,
+      200.0,
+      1
+     ],
+     [
+      1.0,
+      200.0,
+      1
+     ],
+     [
+      1.5,
+      200.0,
+      1
+     ],
+     [
+      2.0,
+      200.0,
+      1
+     ],
+     [
+      3.0,
+      200.0,
+      1
+     ],
+     [
+      4.0,
+      200.0,
+      1
+     ],
+     [
+      5.5,
+      200.0,
+      1
+     ],
+     [
+      7.0,
+      -0.3,
+      1
+     ]
+    ],
+    "1kaqcp6": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "1t6k7te": [
+     [
+      0,
+      300.0,
+      1
+     ],
+     [
+      0.3,
+      300.0,
+      1
+     ],
+     [
+      0.6,
+      300.0,
+      1
+     ],
+     [
+      1.0,
+      300.0,
+      1
+     ],
+     [
+      1.5,
+      300.0,
+      1
+     ],
+     [
+      2.0,
+      300.0,
+      1
+     ],
+     [
+      3.0,
+      300.0,
+      1
+     ],
+     [
+      4.0,
+      300.0,
+      1
+     ],
+     [
+      5.5,
+      300.0,
+      1
+     ],
+     [
+      7.0,
+      -0.5,
+      1
+     ]
+    ],
+    "165s7h3": [
+     [
+      0,
+      900.0,
+      1
+     ],
+     [
+      0.3,
+      900.0,
+      1
+     ],
+     [
+      0.6,
+      900.0,
+      1
+     ],
+     [
+      1.0,
+      900.0,
+      1
+     ],
+     [
+      1.5,
+      900.0,
+      1
+     ],
+     [
+      2.0,
+      900.0,
+      1
+     ],
+     [
+      3.0,
+      900.0,
+      1
+     ],
+     [
+      4.0,
+      900.0,
+      1
+     ],
+     [
+      5.5,
+      900.0,
+      1
+     ],
+     [
+      7.0,
+      -1.5,
+      1
+     ]
+    ],
+    "so8iwg": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      -0.7,
+      1
+     ]
+    ],
+    "cv0b5v": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "y8e1b6": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "1hv316e": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "14dehe1": [
+     [
+      0,
+      100.0,
+      1
+     ],
+     [
+      0.3,
+      100.0,
+      1
+     ],
+     [
+      0.6,
+      100.0,
+      1
+     ],
+     [
+      1.0,
+      100.0,
+      1
+     ],
+     [
+      1.5,
+      100.0,
+      1
+     ],
+     [
+      2.0,
+      100.0,
+      1
+     ],
+     [
+      3.0,
+      100.0,
+      1
+     ],
+     [
+      4.0,
+      100.0,
+      1
+     ],
+     [
+      5.5,
+      100.0,
+      1
+     ],
+     [
+      7.0,
+      -0.2,
+      1
+     ]
+    ],
+    "1m1xn83": [
+     [
+      0,
+      0.0,
+      0.001
+     ],
+     [
+      0.3,
+      0.0,
+      0.001
+     ],
+     [
+      0.6,
+      0.0,
+      0.001
+     ],
+     [
+      1.0,
+      0.0,
+      0.001
+     ],
+     [
+      1.5,
+      0.0,
+      0.001
+     ],
+     [
+      2.0,
+      0.0,
+      0.001
+     ],
+     [
+      3.0,
+      0.0,
+      0.001
+     ],
+     [
+      4.0,
+      0.0,
+      0.001
+     ],
+     [
+      5.5,
+      0.0,
+      0.001
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ]
+   }
+  },
+  "desktop": {
+   "html_class_after_load": "lenis",
+   "appear_translateY_opacity_timeline": {
+    "1ak0zde": [
+     [
+      0,
+      73.7,
+      1
+     ],
+     [
+      0.3,
+      54.8,
+      1
+     ],
+     [
+      0.6,
+      40.9,
+      1
+     ],
+     [
+      1.0,
+      24.7,
+      1
+     ],
+     [
+      1.5,
+      21.4,
+      1
+     ],
+     [
+      2.0,
+      17.4,
+      1
+     ],
+     [
+      3.0,
+      8.1,
+      1
+     ],
+     [
+      4.0,
+      -3.7,
+      1
+     ],
+     [
+      5.5,
+      -1.3,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1hbfj74": [
+     [
+      0,
+      122.8,
+      1
+     ],
+     [
+      0.3,
+      91.4,
+      1
+     ],
+     [
+      0.6,
+      68.2,
+      1
+     ],
+     [
+      1.0,
+      41.1,
+      1
+     ],
+     [
+      1.5,
+      35.6,
+      1
+     ],
+     [
+      2.0,
+      29.0,
+      1
+     ],
+     [
+      3.0,
+      13.5,
+      1
+     ],
+     [
+      4.0,
+      -6.1,
+      1
+     ],
+     [
+      5.5,
+      -2.2,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "xuqq1b": [
+     [
+      0,
+      73.7,
+      1
+     ],
+     [
+      0.3,
+      54.8,
+      1
+     ],
+     [
+      0.6,
+      40.9,
+      1
+     ],
+     [
+      1.0,
+      24.7,
+      1
+     ],
+     [
+      1.5,
+      21.4,
+      1
+     ],
+     [
+      2.0,
+      17.4,
+      1
+     ],
+     [
+      3.0,
+      8.1,
+      1
+     ],
+     [
+      4.0,
+      -3.7,
+      1
+     ],
+     [
+      5.5,
+      -1.3,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "o9z8tt": [
+     [
+      0,
+      147.3,
+      1
+     ],
+     [
+      0.3,
+      109.6,
+      1
+     ],
+     [
+      0.6,
+      81.9,
+      1
+     ],
+     [
+      1.0,
+      49.3,
+      1
+     ],
+     [
+      1.5,
+      42.7,
+      1
+     ],
+     [
+      2.0,
+      34.8,
+      1
+     ],
+     [
+      3.0,
+      16.1,
+      1
+     ],
+     [
+      4.0,
+      -7.3,
+      1
+     ],
+     [
+      5.5,
+      -2.6,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "50erps": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "kyhxib": [
+     [
+      0,
+      73.7,
+      1
+     ],
+     [
+      0.3,
+      54.8,
+      1
+     ],
+     [
+      0.6,
+      40.9,
+      1
+     ],
+     [
+      1.0,
+      24.7,
+      1
+     ],
+     [
+      1.5,
+      21.4,
+      1
+     ],
+     [
+      2.0,
+      17.4,
+      1
+     ],
+     [
+      3.0,
+      8.1,
+      1
+     ],
+     [
+      4.0,
+      -3.7,
+      1
+     ],
+     [
+      5.5,
+      -1.3,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1pc6wy9": [
+     [
+      0,
+      221.0,
+      1
+     ],
+     [
+      0.3,
+      164.5,
+      1
+     ],
+     [
+      0.6,
+      122.8,
+      1
+     ],
+     [
+      1.0,
+      74.0,
+      1
+     ],
+     [
+      1.5,
+      64.1,
+      1
+     ],
+     [
+      2.0,
+      52.1,
+      1
+     ],
+     [
+      3.0,
+      24.2,
+      1
+     ],
+     [
+      4.0,
+      -11.0,
+      1
+     ],
+     [
+      5.5,
+      -4.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1tbuayd": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "f6wktl": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1o4ssdi": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1hhl4i8": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1gkd8xc": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "199qulj": [
+     [
+      0,
+      49.1,
+      1
+     ],
+     [
+      0.3,
+      36.5,
+      1
+     ],
+     [
+      0.6,
+      27.3,
+      1
+     ],
+     [
+      1.0,
+      16.4,
+      1
+     ],
+     [
+      1.5,
+      14.2,
+      1
+     ],
+     [
+      2.0,
+      11.6,
+      1
+     ],
+     [
+      3.0,
+      5.4,
+      1
+     ],
+     [
+      4.0,
+      -2.4,
+      1
+     ],
+     [
+      5.5,
+      -0.9,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1e4tenx": [
+     [
+      0,
+      73.7,
+      1
+     ],
+     [
+      0.3,
+      54.8,
+      1
+     ],
+     [
+      0.6,
+      40.9,
+      1
+     ],
+     [
+      1.0,
+      24.7,
+      1
+     ],
+     [
+      1.5,
+      21.4,
+      1
+     ],
+     [
+      2.0,
+      17.4,
+      1
+     ],
+     [
+      3.0,
+      8.1,
+      1
+     ],
+     [
+      4.0,
+      -3.7,
+      1
+     ],
+     [
+      5.5,
+      -1.3,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "7d35t5": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "x378ko": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1m18c8t": [
+     [
+      0,
+      49.1,
+      1
+     ],
+     [
+      0.3,
+      36.5,
+      1
+     ],
+     [
+      0.6,
+      27.3,
+      1
+     ],
+     [
+      1.0,
+      16.4,
+      1
+     ],
+     [
+      1.5,
+      14.2,
+      1
+     ],
+     [
+      2.0,
+      11.6,
+      1
+     ],
+     [
+      3.0,
+      5.4,
+      1
+     ],
+     [
+      4.0,
+      -2.4,
+      1
+     ],
+     [
+      5.5,
+      -0.9,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "20prp2": [
+     [
+      0,
+      73.7,
+      1
+     ],
+     [
+      0.3,
+      54.8,
+      1
+     ],
+     [
+      0.6,
+      40.9,
+      1
+     ],
+     [
+      1.0,
+      24.7,
+      1
+     ],
+     [
+      1.5,
+      21.4,
+      1
+     ],
+     [
+      2.0,
+      17.4,
+      1
+     ],
+     [
+      3.0,
+      8.1,
+      1
+     ],
+     [
+      4.0,
+      -3.7,
+      1
+     ],
+     [
+      5.5,
+      -1.3,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "17u3nc6": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1whqstz": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1g5acad": [
+     [
+      0,
+      122.8,
+      1
+     ],
+     [
+      0.3,
+      91.4,
+      1
+     ],
+     [
+      0.6,
+      68.2,
+      1
+     ],
+     [
+      1.0,
+      41.1,
+      1
+     ],
+     [
+      1.5,
+      35.6,
+      1
+     ],
+     [
+      2.0,
+      29.0,
+      1
+     ],
+     [
+      3.0,
+      13.5,
+      1
+     ],
+     [
+      4.0,
+      -6.1,
+      1
+     ],
+     [
+      5.5,
+      -2.2,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "14j3nhh": [
+     [
+      0,
+      221.0,
+      1
+     ],
+     [
+      0.3,
+      164.5,
+      1
+     ],
+     [
+      0.6,
+      122.8,
+      1
+     ],
+     [
+      1.0,
+      74.0,
+      1
+     ],
+     [
+      1.5,
+      64.1,
+      1
+     ],
+     [
+      2.0,
+      52.1,
+      1
+     ],
+     [
+      3.0,
+      24.2,
+      1
+     ],
+     [
+      4.0,
+      -11.0,
+      1
+     ],
+     [
+      5.5,
+      -4.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "lwm8ju": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1opgdr0": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1p469tn": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "163pcbd": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "qp1jrc": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1vgospw": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "feb0eg": [
+     [
+      0,
+      49.1,
+      1
+     ],
+     [
+      0.3,
+      36.5,
+      1
+     ],
+     [
+      0.6,
+      27.3,
+      1
+     ],
+     [
+      1.0,
+      16.4,
+      1
+     ],
+     [
+      1.5,
+      14.2,
+      1
+     ],
+     [
+      2.0,
+      11.6,
+      1
+     ],
+     [
+      3.0,
+      5.4,
+      1
+     ],
+     [
+      4.0,
+      -2.4,
+      1
+     ],
+     [
+      5.5,
+      -0.9,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "114bgo8": [
+     [
+      0,
+      73.7,
+      1
+     ],
+     [
+      0.3,
+      54.8,
+      1
+     ],
+     [
+      0.6,
+      40.9,
+      1
+     ],
+     [
+      1.0,
+      24.7,
+      1
+     ],
+     [
+      1.5,
+      21.4,
+      1
+     ],
+     [
+      2.0,
+      17.4,
+      1
+     ],
+     [
+      3.0,
+      8.1,
+      1
+     ],
+     [
+      4.0,
+      -3.7,
+      1
+     ],
+     [
+      5.5,
+      -1.3,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "19ygfpp": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "vrw1na": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "16sgcy9": [
+     [
+      0,
+      221.0,
+      1
+     ],
+     [
+      0.3,
+      164.5,
+      1
+     ],
+     [
+      0.6,
+      122.8,
+      1
+     ],
+     [
+      1.0,
+      74.0,
+      1
+     ],
+     [
+      1.5,
+      64.1,
+      1
+     ],
+     [
+      2.0,
+      52.1,
+      1
+     ],
+     [
+      3.0,
+      24.2,
+      1
+     ],
+     [
+      4.0,
+      -11.0,
+      1
+     ],
+     [
+      5.5,
+      -4.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1wg7n3d": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "q7rpcg": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "hth86r": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "z8ojs5": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "ghgrgo": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1mr8vfd": [
+     [
+      0,
+      49.1,
+      1
+     ],
+     [
+      0.3,
+      36.5,
+      1
+     ],
+     [
+      0.6,
+      27.3,
+      1
+     ],
+     [
+      1.0,
+      16.4,
+      1
+     ],
+     [
+      1.5,
+      14.2,
+      1
+     ],
+     [
+      2.0,
+      11.6,
+      1
+     ],
+     [
+      3.0,
+      5.4,
+      1
+     ],
+     [
+      4.0,
+      -2.4,
+      1
+     ],
+     [
+      5.5,
+      -0.9,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "10zq97a": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1m2uah7": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "154j5h": [
+     [
+      0,
+      73.7,
+      1
+     ],
+     [
+      0.3,
+      54.8,
+      1
+     ],
+     [
+      0.6,
+      40.9,
+      1
+     ],
+     [
+      1.0,
+      24.7,
+      1
+     ],
+     [
+      1.5,
+      21.4,
+      1
+     ],
+     [
+      2.0,
+      17.4,
+      1
+     ],
+     [
+      3.0,
+      8.1,
+      1
+     ],
+     [
+      4.0,
+      -3.7,
+      1
+     ],
+     [
+      5.5,
+      -1.3,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "849tzw": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "jderb3": [
+     [
+      0,
+      221.0,
+      1
+     ],
+     [
+      0.3,
+      164.5,
+      1
+     ],
+     [
+      0.6,
+      122.8,
+      1
+     ],
+     [
+      1.0,
+      74.0,
+      1
+     ],
+     [
+      1.5,
+      64.1,
+      1
+     ],
+     [
+      2.0,
+      52.1,
+      1
+     ],
+     [
+      3.0,
+      24.2,
+      1
+     ],
+     [
+      4.0,
+      -11.0,
+      1
+     ],
+     [
+      5.5,
+      -4.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1fnwk9s": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "2n9txg": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1swi1w6": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "f5e28u": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1hqi0so": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "7txx8": [
+     [
+      0,
+      49.1,
+      1
+     ],
+     [
+      0.3,
+      36.5,
+      1
+     ],
+     [
+      0.6,
+      27.3,
+      1
+     ],
+     [
+      1.0,
+      16.4,
+      1
+     ],
+     [
+      1.5,
+      14.2,
+      1
+     ],
+     [
+      2.0,
+      11.6,
+      1
+     ],
+     [
+      3.0,
+      5.4,
+      1
+     ],
+     [
+      4.0,
+      -2.4,
+      1
+     ],
+     [
+      5.5,
+      -0.9,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1o8sb77": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "f0f2o3": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1kaqcp6": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1t6k7te": [
+     [
+      0,
+      73.7,
+      1
+     ],
+     [
+      0.3,
+      54.8,
+      1
+     ],
+     [
+      0.6,
+      40.9,
+      1
+     ],
+     [
+      1.0,
+      24.7,
+      1
+     ],
+     [
+      1.5,
+      21.4,
+      1
+     ],
+     [
+      2.0,
+      17.4,
+      1
+     ],
+     [
+      3.0,
+      8.1,
+      1
+     ],
+     [
+      4.0,
+      -3.7,
+      1
+     ],
+     [
+      5.5,
+      -1.3,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "165s7h3": [
+     [
+      0,
+      221.0,
+      1
+     ],
+     [
+      0.3,
+      164.5,
+      1
+     ],
+     [
+      0.6,
+      122.8,
+      1
+     ],
+     [
+      1.0,
+      74.0,
+      1
+     ],
+     [
+      1.5,
+      64.1,
+      1
+     ],
+     [
+      2.0,
+      52.1,
+      1
+     ],
+     [
+      3.0,
+      24.2,
+      1
+     ],
+     [
+      4.0,
+      -11.0,
+      1
+     ],
+     [
+      5.5,
+      -4.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "so8iwg": [
+     [
+      0,
+      98.2,
+      1
+     ],
+     [
+      0.3,
+      73.1,
+      1
+     ],
+     [
+      0.6,
+      54.6,
+      1
+     ],
+     [
+      1.0,
+      32.9,
+      1
+     ],
+     [
+      1.5,
+      28.5,
+      1
+     ],
+     [
+      2.0,
+      23.2,
+      1
+     ],
+     [
+      3.0,
+      10.8,
+      1
+     ],
+     [
+      4.0,
+      -4.9,
+      1
+     ],
+     [
+      5.5,
+      -1.8,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "cv0b5v": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "y8e1b6": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1hv316e": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "14dehe1": [
+     [
+      0,
+      24.6,
+      1
+     ],
+     [
+      0.3,
+      18.3,
+      1
+     ],
+     [
+      0.6,
+      13.6,
+      1
+     ],
+     [
+      1.0,
+      8.2,
+      1
+     ],
+     [
+      1.5,
+      7.1,
+      1
+     ],
+     [
+      2.0,
+      5.8,
+      1
+     ],
+     [
+      3.0,
+      2.7,
+      1
+     ],
+     [
+      4.0,
+      -1.2,
+      1
+     ],
+     [
+      5.5,
+      -0.4,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1m1xn83": [
+     [
+      0,
+      0.0,
+      1
+     ],
+     [
+      0.3,
+      0.0,
+      1
+     ],
+     [
+      0.6,
+      0.0,
+      1
+     ],
+     [
+      1.0,
+      0.0,
+      1
+     ],
+     [
+      1.5,
+      0.0,
+      1
+     ],
+     [
+      2.0,
+      0.0,
+      1
+     ],
+     [
+      3.0,
+      0.0,
+      1
+     ],
+     [
+      4.0,
+      0.0,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ]
+   },
+   "music_test": {
+    "before": [
+     {
+      "src": "https://framerusercontent.com/assets/q8x7MYVF61gOLfkcxdG7dlXjxw.mp3",
+      "paused": true,
+      "loop": true,
+      "autoplay": false,
+      "preload": "metadata",
+      "cls": "framer-audio"
+     }
+    ],
+    "toggle_box": {
+     "x": 1255.5877685546875,
+     "y": 116.3722915649414,
+     "width": 16.2554931640625,
+     "height": 16.25542449951172
+    },
+    "after_click": [
+     {
+      "paused": false,
+      "currentTime": 0.425362
+     }
+    ],
+    "error": "ElementHandle.click: Element is not attached to the DOM\nCall log:\n  - attempting click action\n    - scrolling into view if needed\n"
+   }
+  }
+ },
+ "code_component_instances": [
+  {
+   "name": "Smooth Scroll",
+   "component": "Smooth Scroll",
+   "class": "1ym97lb-container",
+   "props": {
+    "Intensity (intensity)": 10
+   }
+  },
+  {
+   "name": "Add your music file",
+   "component": "Audio",
+   "class": "mt57a8-container",
+   "props": {
+    "Player (background)": "rgb(248, 104, 0)",
+    "borderRadius": 8,
+    "bottomLeftRadius": 8,
+    "bottomRightRadius": 8,
+    "Font (font)": {},
+    "gap": 15,
+    "isMixedBorderRadius": false,
+    "Loop (loop)": true,
+    "padding": 14,
+    "paddingBottom": 14,
+    "paddingLeft": 14,
+    "paddingPerSide": false,
+    "paddingRight": 14,
+    "paddingTop": 14,
+    "On Leave (pauseOnExit)": true,
+    "Playing (playing)": false,
+    "Progress (progress)": 0,
+    "Progress (progressColor)": "rgb(255, 255, 255)",
+    "Play/Pause (showPlayPause)": true,
+    "Time (showTime)": false,
+    "Track (showTrack)": false,
+    "srcFile": "https://framerusercontent.com/assets/q8x7MYVF61gOLfkcxdG7dlXjxw.mp3",
+    "Source (srcType)": "Upload",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "topLeftRadius": 8,
+    "topRightRadius": 8,
+    "Track (trackColor)": "rgb(255, 255, 255)",
+    "volume": 100
+   }
+  },
+  {
+   "name": "Countdown",
+   "component": "Countdown",
+   "class": "1exouvu-container",
+   "props": {
+    "color": "rgb(231, 147, 0)",
+    "Date (date)": "2026-03-10T00:00:00.000Z",
+    "Style (displayProps)": {
+     "dayLabel": "D",
+     "digitCount": false,
+     "hourLabel": "H",
+     "labelSpace": true,
+     "labelType": false,
+     "minuteLabel": "M",
+     "numberSpace": false,
+     "secondLabel": "S",
+     "showHours": true,
+     "showMinutes": true,
+     "showSeconds": false,
+     "tabularFont": true
+    },
+    "font": {
+     "fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif",
+     "fontSize": "34px",
+     "fontStyle": "normal",
+     "fontWeight": 500,
+     "letterSpacing": "0em",
+     "lineHeight": "1em"
+    },
+    "Label (labelColor)": "rgb(231, 147, 0)",
+    "UTC (pickTime)": 0
+   }
+  },
+  {
+   "inside_component": "Mirror",
+   "name": "Slideshow",
+   "component": "Slideshow",
+   "props": {
+    "Align (alignment)": "center",
+    "Arrows (arrowOptions)": {
+     "arrowFill": "rgba(0, 0, 0, 0.2)",
+     "arrowGap": 10,
+     "arrowPadding": 20,
+     "arrowPaddingBottom": 0,
+     "arrowPaddingLeft": 0,
+     "arrowPaddingRight": 0,
+     "arrowPaddingTop": 0,
+     "arrowPosition": "auto",
+     "arrowRadius": 40,
+     "arrowShouldFadeIn": false,
+     "arrowShouldSpace": true,
+     "arrowSize": 40,
+     "showMouseControls": false
+    },
+    "Auto Play (autoPlayControl)": true,
+    "Radius (borderRadius)": 39,
+    "Direction (direction)": "left",
+    "Draggable (dragControl)": false,
+    "Effects (effectsOptions)": {
+     "effectsHover": true,
+     "effectsOpacity": 1,
+     "effectsPerspective": 1200,
+     "effectsRotate": 0,
+     "effectsScale": 1,
+     "playOffscreen": false
+    },
+    "Clipping (fadeOptions)": {
+     "fadeAlpha": 0,
+     "fadeContent": false,
+     "fadeInset": 0,
+     "fadeWidth": 25,
+     "overflow": false
+    },
+    "Gap (gap)": 0,
+    "Interval (intervalControl)": 2,
+    "Items (itemAmount)": 1,
+    "Padding (padding)": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "paddingPerSide": false,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "Dots (progressOptions)": {
+     "dotsActiveOpacity": 1,
+     "dotsBackground": "rgba(0, 0, 0, 0.2)",
+     "dotsBlur": 0,
+     "dotsFill": "rgb(255, 255, 255)",
+     "dotsGap": 7,
+     "dotsInset": 40,
+     "dotSize": 6,
+     "dotsOpacity": 0.5,
+     "dotsPadding": 3,
+     "dotsRadius": 165,
+     "showProgressDots": true
+    },
+    "Content (slots)": [
+     {
+      "$expr": "_jsx(Image,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1349,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpeg?scale-down-to=1024&width=1080&height=1349\",srcSet:\"https://framerusercontent.com/images/fKFg2vQEm"
+     },
+     {
+      "$expr": "_jsx(Image,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1349,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpeg?scale-down-to=1024&width=1080&height=1349\",srcSet:\"https://framerusercontent.com/images/vXYo7Ef7EI"
+     },
+     {
+      "$expr": "_jsx(Image,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1232,pixelWidth:1064,sizes:\"268px\",src:\"https://framerusercontent.com/images/qHgHJGkX2jaNNoyQgK7oKCf8Kw.jpeg?scale-down-to=1024&width=1064&height=1232\",srcSet:\"https://framerusercontent.com/images/qHgHJGkX2j"
+     },
+     {
+      "$expr": "_jsx(Image,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1349,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.jpeg?scale-down-to=1024&width=1080&height=1349\",srcSet:\"https://framerusercontent.com/images/tIzCBFSDp"
+     },
+     {
+      "$expr": "_jsx(Image,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1347,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.jpeg?scale-down-to=1024&width=1080&height=1347\",srcSet:\"https://framerusercontent.com/images/cY7IQeXj6h"
+     },
+     {
+      "$expr": "_jsx(Image,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:810,intrinsicWidth:540,pixelHeight:1347,pixelWidth:1080,sizes:\"268px\",src:\"https://framerusercontent.com/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.jpeg?scale-down-to=1024&width=1080&height=1347\",srcSet:\"https://framerusercontent.com/images/xXnKBz7zAA"
+     }
+    ],
+    "Current (startFrom)": 0,
+    "Transition (transitionControl)": {
+     "damping": 40,
+     "delay": 0,
+     "mass": 1,
+     "stiffness": 200,
+     "type": "spring"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2505 @@
+{
+  "slug": "city-3",
+  "route_path": "/demos/city-3",
+  "route_id": "Z3nUQBeos",
+  "chunk": "Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q.D_h67krp.mjs",
+  "entry_file": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+  "summary": {
+    "total_files": 56,
+    "files_to_port": 54,
+    "demo_only_files": 2,
+    "unresolved_imports": 2,
+    "by_role": {
+      "page": 1,
+      "canvas_component": 20,
+      "code_component": 6,
+      "css": 2,
+      "metadata": 2,
+      "util": 18,
+      "vendor": 7
+    },
+    "framer_api_count": 36
+  },
+  "framer_apis": [
+    "Color",
+    "ComponentViewportProvider",
+    "Container",
+    "ControlType",
+    "GeneratedComponentContext",
+    "Image",
+    "Link",
+    "MotionValue",
+    "PropertyOverrides",
+    "RenderTarget",
+    "RichText",
+    "SmartComponentScopedContainer",
+    "addFonts",
+    "addPropertyControls",
+    "animate",
+    "cx",
+    "fontStore",
+    "forwardLoader",
+    "getFonts",
+    "getFontsFromSharedStyle",
+    "getLoadingLazyAtYPosition",
+    "motionValue",
+    "useComponentViewport",
+    "useCustomCursors",
+    "useHydratedBreakpointVariants",
+    "useIsInCurrentNavigationTarget",
+    "useIsOnFramerCanvas",
+    "useIsStaticRenderer",
+    "useLocaleInfo",
+    "useMetadata",
+    "useRouteElementId",
+    "useVariantState",
+    "withCSS",
+    "withCodeBoundaryForOverrides",
+    "withFX",
+    "withOptimizedAppearEffect"
+  ],
+  "external_packages": {
+    "@motionone/types": [
+      "MotionValue"
+    ],
+    "framer": [
+      "Color",
+      "ComponentViewportProvider",
+      "Container",
+      "ControlType",
+      "GeneratedComponentContext",
+      "Image",
+      "Link",
+      "MotionValue",
+      "PropertyOverrides",
+      "RenderTarget",
+      "RichText",
+      "SmartComponentScopedContainer",
+      "addFonts",
+      "addPropertyControls",
+      "animate",
+      "cx",
+      "fontStore",
+      "forwardLoader",
+      "getFonts",
+      "getFontsFromSharedStyle",
+      "getLoadingLazyAtYPosition",
+      "motionValue",
+      "useComponentViewport",
+      "useCustomCursors",
+      "useHydratedBreakpointVariants",
+      "useIsInCurrentNavigationTarget",
+      "useIsOnFramerCanvas",
+      "useIsStaticRenderer",
+      "useLocaleInfo",
+      "useMetadata",
+      "useRouteElementId",
+      "useVariantState",
+      "withCSS",
+      "withCodeBoundaryForOverrides",
+      "withFX",
+      "withOptimizedAppearEffect"
+    ],
+    "framer-motion": [
+      "LayoutGroup",
+      "MotionConfigContext",
+      "MotionValue",
+      "animate",
+      "frame",
+      "mix",
+      "motion",
+      "transform",
+      "useInView",
+      "useMotionValue",
+      "useMotionValueEvent",
+      "useTransform",
+      "wrap"
+    ],
+    "react": [
+      "*",
+      "Children",
+      "cloneElement",
+      "forwardRef",
+      "memo",
+      "startTransition",
+      "useCallback",
+      "useEffect",
+      "useLayoutEffect",
+      "useMemo",
+      "useRef",
+      "useState"
+    ],
+    "react/jsx-runtime": [
+      "Fragment",
+      "jsx",
+      "jsxs"
+    ]
+  },
+  "demo_only_strip_list": [
+    {
+      "file": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "role": "page",
+      "reasons": [],
+      "demo_only_nodes": [
+        {
+          "data_framer_name": "Buy button stack",
+          "className": "framer-1iohd28",
+          "nodeId": null
+        },
+        {
+          "data_framer_name": "Watermark",
+          "className": "framer-g3m3gs",
+          "nodeId": null
+        },
+        {
+          "data_framer_name": "Watermark",
+          "className": "framer-1n0n3bs hidden-h384p3 hidden-1epvglb",
+          "nodeId": "lMaY4gZir"
+        },
+        {
+          "data_framer_name": "Watermark",
+          "className": "framer-1charvo",
+          "nodeId": null
+        },
+        {
+          "data_framer_name": "Watermark",
+          "className": "framer-1gvvbdf",
+          "nodeId": null
+        },
+        {
+          "data_framer_name": "Watermark",
+          "className": "framer-o4qeyj",
+          "nodeId": null
+        },
+        {
+          "data_framer_name": "Watermark",
+          "className": "framer-csvwsf",
+          "nodeId": null
+        },
+        {
+          "component": "Watermark",
+          "nodeId": "rxjmNxsnb",
+          "props_snippet": "height:\"100%\",id:\"rxjmNxsnb\",layoutId:\"rxjmNxsnb\",style:{height:\"100%\",width:\"100%\""
+        },
+        {
+          "component": "Watermark",
+          "nodeId": "lMaY4gZir",
+          "props_snippet": "height:\"100%\",id:\"lMaY4gZir\",layoutId:\"lMaY4gZir\",style:{height:\"100%\",width:\"100%\""
+        },
+        {
+          "component": "Watermark",
+          "nodeId": "AbgH_ZtIw",
+          "props_snippet": "height:\"100%\",id:\"AbgH_ZtIw\",layoutId:\"AbgH_ZtIw\",style:{height:\"100%\",width:\"100%\""
+        },
+        {
+          "component": "Watermark",
+          "nodeId": "U1FM5v4mZ",
+          "props_snippet": "height:\"100%\",id:\"U1FM5v4mZ\",layoutId:\"U1FM5v4mZ\",style:{height:\"100%\",width:\"100%\""
+        },
+        {
+          "component": "Watermark",
+          "nodeId": "ryCMyVQbS",
+          "props_snippet": "height:\"100%\",id:\"ryCMyVQbS\",layoutId:\"ryCMyVQbS\",style:{height:\"100%\",width:\"100%\""
+        },
+        {
+          "component": "Watermark",
+          "nodeId": "fY15l3xEC",
+          "props_snippet": "height:\"100%\",id:\"fY15l3xEC\",layoutId:\"fY15l3xEC\",style:{height:\"100%\",width:\"100%\""
+        },
+        {
+          "component": "FloatingButton",
+          "nodeId": "txGHk9nyK",
+          "props_snippet": "height:\"100%\",id:\"txGHk9nyK\",layoutId:\"txGHk9nyK\",oYsZVBOnc:\"https://rzp.io/rzp/city3\",style:{height:\"100%\""
+        }
+      ],
+      "demo_only_links": [
+        "https://missingpieceinvites.com",
+        "https://rzp.io/rzp/city3",
+        "https://www.missingpieceinvites.com",
+        "missingpieceinvites.com"
+      ]
+    },
+    {
+      "file": "src/KHQgVYK_f/framerusercontent.com/modules/9385S7VAUetG1ggUmXL4/hGAkpfybG30whn3MqLVP/KHQgVYK_f.js",
+      "role": "canvas_component",
+      "reasons": [
+        "Watermark component (Missingpiece® overlay)"
+      ],
+      "demo_only_nodes": [],
+      "demo_only_links": []
+    },
+    {
+      "file": "src/LpQMHSxlP/framerusercontent.com/modules/EKd50zxPNo2T6wjYZo90/9v2Dq260MavxErwySvDN/LpQMHSxlP.js",
+      "role": "canvas_component",
+      "reasons": [
+        "Buy-now floating pill button (demo CTA)"
+      ],
+      "demo_only_nodes": [
+        {
+          "data_framer_name": "Buy button - 1999",
+          "className": "framer-1bblg9p",
+          "nodeId": null
+        }
+      ],
+      "demo_only_links": []
+    }
+  ],
+  "unresolved_imports": [
+    {
+      "from": "src/SlideShow/framerusercontent.com/modules/AHY1z1xp5QsxaZBkEL9H/7Qvf2RhlgA8L1UHMchaV/Slider.js",
+      "specifier": "https://framer.com/m/framer/lodash.js@0.3.0",
+      "reason": "framer.com/m/framer/lodash.js@0.3.0 not found"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "specifier": "https://framerusercontent.com/modules/8CkHAZatUz1UR8jNTcfD/HwbnIAZlUmQ2oTpcLkaH/detectAutoSizingAxis.js",
+      "reason": "Module not found in framer-source/src"
+    }
+  ],
+  "files": [
+    {
+      "file": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "filename": "Z3nUQBeos.js",
+      "stem": "Z3nUQBeos",
+      "display_name": "Z3nUQBeos",
+      "imported_as": [],
+      "role": "page",
+      "bytes": 103522,
+      "sha256": "cc12aabf8967d58017742773ef33b9bed90540dbf235fe3a97d3e1984765abeb",
+      "module_id": "yvlGdmXuhr9Myuiy5rPG",
+      "version": "gQ027VaWBmjjLOygNDmJ",
+      "framer_apis": [
+        "ComponentViewportProvider",
+        "Container",
+        "GeneratedComponentContext",
+        "Image",
+        "Link",
+        "PropertyOverrides",
+        "RichText",
+        "addFonts",
+        "cx",
+        "forwardLoader",
+        "getFonts",
+        "getFontsFromSharedStyle",
+        "useComponentViewport",
+        "useCustomCursors",
+        "useHydratedBreakpointVariants",
+        "useIsOnFramerCanvas",
+        "useLocaleInfo",
+        "useMetadata",
+        "useRouteElementId",
+        "withCSS",
+        "withCodeBoundaryForOverrides",
+        "withFX",
+        "withOptimizedAppearEffect"
+      ],
+      "imports_resolved": [
+        "src/KHQgVYK_f/framerusercontent.com/modules/9385S7VAUetG1ggUmXL4/hGAkpfybG30whn3MqLVP/KHQgVYK_f.js",
+        "src/LpQMHSxlP/framerusercontent.com/modules/EKd50zxPNo2T6wjYZo90/9v2Dq260MavxErwySvDN/LpQMHSxlP.js",
+        "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/6iHEGLPSuycIgSgIPJLn/jQGnuT2C7VO6OOC0dStx/Combined.js",
+        "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/WuvYGU6kMS40DAhQxQ6K/jWSDFK51SHxRl1amPe0i/xzrcXWIRo.js",
+        "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/msn45T8vUDr2dLBY5IQ2/UWKGMJg6HqNaNrfbiaR0/bhMr0UrCJ.js",
+        "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/vSqktDH7C4E4ziYr6XzQ/kHCqfT6cL7ELbVo5xHWO/Y5Bz9B2FY.js",
+        "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/x0Lo3VJhcWPZD203KDKM/yR2VWmqlhycM2Hdf00H5/g7ZbE6h0_.js",
+        "src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+        "src/SlideShow/framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+        "src/Z3nUQBeos/framerusercontent.com/modules/N2YdjuPPt6PYo369Ta6C/AF5BbG6RG7Q9mVidVWoA/Z3nUQBeos.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/1tvZJtfLx4QCIQ3dp9L1/3Hl8JNhNXp9SZuYSj2fc/ClhOBRucY.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/48PRepyL4Jprj6ANRnKQ/M5K40ZzirXKXElGezj3u/ftiPQbUw_.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/4vS622qw5omtNDQ2SByX/1nU7netFgTqXqkqPmTjg/J_V2gm_ky.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/9jZUNfRel81YslBbL7Nb/iXO0D5BllpMzDvjzpAb0/e3redO9RH.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/BKHQUjpaSRIlxlp07fYY/hrIhMRlq0fY9nnQvgeIy/j34G6PvoD.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/EED4UkmPHrwb71dxaC94/Pv9Yp0dR0QIlTaDiRBwc/kAiZHRdIn.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/EkNLUrjAQiVAGL3a269O/utpcz6HhlgIGQ0o1twwf/twZVr7RBe.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/F5rEbgiFbC3tRsk2IVq6/QoNWYMpPUOBFEuH35MRF/br2HAvaT7.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/JTZ1dhByvcur1IodC88z/EqRkzVpGv1kDSvcXTBBF/DoVf9TWIP.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/MnfhkIzEcWbqzF6xebdT/KXrP59bbglegHutOqJNb/ParticlesBackground_1.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/OK6Lsj6mhXvuLcpgZprt/kCgjk03lS508a5cpBNME/UdyaGDSE3.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/hueziw6JhFdN0nh6aI2E/t7K7cYgou1BonZWCAz4K/LalpB96kJ.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/m1M5IJRyq1XdlZJEgv2w/70GlHrS9iHnvHEjakMdI/ne2YdLMMv.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/reMhLpbxNWMowoNSYLlA/F3VMhlkFEpAGkuD6kF2Q/kDFG8xPG9.js",
+        "src/gqfz2vchd/framerusercontent.com/modules/uAQSYTDU3L75u2VVDFdJ/pxLe8uTZ6eZza2zAi7xW/gqfz2vchd.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [
+          {
+            "data_framer_name": "Buy button stack",
+            "className": "framer-1iohd28",
+            "nodeId": null
+          },
+          {
+            "data_framer_name": "Watermark",
+            "className": "framer-g3m3gs",
+            "nodeId": null
+          },
+          {
+            "data_framer_name": "Watermark",
+            "className": "framer-1n0n3bs hidden-h384p3 hidden-1epvglb",
+            "nodeId": "lMaY4gZir"
+          },
+          {
+            "data_framer_name": "Watermark",
+            "className": "framer-1charvo",
+            "nodeId": null
+          },
+          {
+            "data_framer_name": "Watermark",
+            "className": "framer-1gvvbdf",
+            "nodeId": null
+          },
+          {
+            "data_framer_name": "Watermark",
+            "className": "framer-o4qeyj",
+            "nodeId": null
+          },
+          {
+            "data_framer_name": "Watermark",
+            "className": "framer-csvwsf",
+            "nodeId": null
+          },
+          {
+            "component": "Watermark",
+            "nodeId": "rxjmNxsnb",
+            "props_snippet": "height:\"100%\",id:\"rxjmNxsnb\",layoutId:\"rxjmNxsnb\",style:{height:\"100%\",width:\"100%\""
+          },
+          {
+            "component": "Watermark",
+            "nodeId": "lMaY4gZir",
+            "props_snippet": "height:\"100%\",id:\"lMaY4gZir\",layoutId:\"lMaY4gZir\",style:{height:\"100%\",width:\"100%\""
+          },
+          {
+            "component": "Watermark",
+            "nodeId": "AbgH_ZtIw",
+            "props_snippet": "height:\"100%\",id:\"AbgH_ZtIw\",layoutId:\"AbgH_ZtIw\",style:{height:\"100%\",width:\"100%\""
+          },
+          {
+            "component": "Watermark",
+            "nodeId": "U1FM5v4mZ",
+            "props_snippet": "height:\"100%\",id:\"U1FM5v4mZ\",layoutId:\"U1FM5v4mZ\",style:{height:\"100%\",width:\"100%\""
+          },
+          {
+            "component": "Watermark",
+            "nodeId": "ryCMyVQbS",
+            "props_snippet": "height:\"100%\",id:\"ryCMyVQbS\",layoutId:\"ryCMyVQbS\",style:{height:\"100%\",width:\"100%\""
+          },
+          {
+            "component": "Watermark",
+            "nodeId": "fY15l3xEC",
+            "props_snippet": "height:\"100%\",id:\"fY15l3xEC\",layoutId:\"fY15l3xEC\",style:{height:\"100%\",width:\"100%\""
+          },
+          {
+            "component": "FloatingButton",
+            "nodeId": "txGHk9nyK",
+            "props_snippet": "height:\"100%\",id:\"txGHk9nyK\",layoutId:\"txGHk9nyK\",oYsZVBOnc:\"https://rzp.io/rzp/city3\",style:{height:\"100%\""
+          }
+        ],
+        "demo_only_links": [
+          "https://missingpieceinvites.com",
+          "https://rzp.io/rzp/city3",
+          "https://www.missingpieceinvites.com",
+          "missingpieceinvites.com"
+        ],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/1tvZJtfLx4QCIQ3dp9L1/3Hl8JNhNXp9SZuYSj2fc/ClhOBRucY.js",
+      "filename": "ClhOBRucY.js",
+      "stem": "ClhOBRucY",
+      "display_name": "Thing to know - Info 2",
+      "imported_as": [
+        "ThingToKnowInfo2"
+      ],
+      "role": "canvas_component",
+      "bytes": 12166,
+      "sha256": "cb87ea4cb203b05d1edc94ed2c34f7970e31edb07282b798a36141cd82049fc3",
+      "module_id": "1tvZJtfLx4QCIQ3dp9L1",
+      "version": "3Hl8JNhNXp9SZuYSj2fc",
+      "framer_apis": [
+        "ControlType",
+        "Image",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "getLoadingLazyAtYPosition",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/JTZ1dhByvcur1IodC88z/EqRkzVpGv1kDSvcXTBBF/DoVf9TWIP.js",
+      "filename": "DoVf9TWIP.js",
+      "stem": "DoVf9TWIP",
+      "display_name": "CTA - 4",
+      "imported_as": [
+        "CTA4"
+      ],
+      "role": "canvas_component",
+      "bytes": 7132,
+      "sha256": "43eb4ad0358b546466f651742963b7cbf2c5d3c6f424ff94c50da0bfacb4cd6a",
+      "module_id": "JTZ1dhByvcur1IodC88z",
+      "version": "EqRkzVpGv1kDSvcXTBBF",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/Fx74wAGLE/framerusercontent.com/modules/bGC8reWHKacWXhSAz3H4/6wQmHiojION5gAv66KLE/Fx74wAGLE.js",
+      "filename": "Fx74wAGLE.js",
+      "stem": "Fx74wAGLE",
+      "display_name": "CTA - 5",
+      "imported_as": [
+        "CTA5"
+      ],
+      "role": "canvas_component",
+      "bytes": 8025,
+      "sha256": "f683e17fe7bf50d251fcc293f3b45fd1dd3e378058ff72af816a89e6186f878c",
+      "module_id": "bGC8reWHKacWXhSAz3H4",
+      "version": "6wQmHiojION5gAv66KLE",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/4vS622qw5omtNDQ2SByX/1nU7netFgTqXqkqPmTjg/J_V2gm_ky.js",
+      "filename": "J_V2gm_ky.js",
+      "stem": "J_V2gm_ky",
+      "display_name": "Mantra 3",
+      "imported_as": [
+        "Mantra3"
+      ],
+      "role": "canvas_component",
+      "bytes": 6186,
+      "sha256": "690c347e59b717c96f1d7619cdff2201c7c01e808b0514ab16a49bd4b14b5750",
+      "module_id": "4vS622qw5omtNDQ2SByX",
+      "version": "1nU7netFgTqXqkqPmTjg",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/KHQgVYK_f/framerusercontent.com/modules/9385S7VAUetG1ggUmXL4/hGAkpfybG30whn3MqLVP/KHQgVYK_f.js",
+      "filename": "KHQgVYK_f.js",
+      "stem": "KHQgVYK_f",
+      "display_name": "Watermark",
+      "imported_as": [
+        "Watermark"
+      ],
+      "role": "canvas_component",
+      "bytes": 6515,
+      "sha256": "395d5239da6f245bb259364cbdb0ddac32b5031efeb51b98d3695a9cef56a5ea",
+      "module_id": "9385S7VAUetG1ggUmXL4",
+      "version": "hGAkpfybG30whn3MqLVP",
+      "framer_apis": [
+        "Image",
+        "addFonts",
+        "cx",
+        "getLoadingLazyAtYPosition",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS",
+        "withFX"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": true,
+        "reasons": [
+          "Watermark component (Missingpiece® overlay)"
+        ],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/hueziw6JhFdN0nh6aI2E/t7K7cYgou1BonZWCAz4K/LalpB96kJ.js",
+      "filename": "LalpB96kJ.js",
+      "stem": "LalpB96kJ",
+      "display_name": "Button 2",
+      "imported_as": [
+        "Button2"
+      ],
+      "role": "canvas_component",
+      "bytes": 7738,
+      "sha256": "0612a8e26b085d19b67c783a7bcafee323bbf8c786c94eef77442aa80440f4c0",
+      "module_id": "hueziw6JhFdN0nh6aI2E",
+      "version": "t7K7cYgou1BonZWCAz4K",
+      "framer_apis": [
+        "ControlType",
+        "Link",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS",
+        "withFX"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/LpQMHSxlP/framerusercontent.com/modules/EKd50zxPNo2T6wjYZo90/9v2Dq260MavxErwySvDN/LpQMHSxlP.js",
+      "filename": "LpQMHSxlP.js",
+      "stem": "LpQMHSxlP",
+      "display_name": "Floating button",
+      "imported_as": [
+        "FloatingButton"
+      ],
+      "role": "canvas_component",
+      "bytes": 9162,
+      "sha256": "e959e1b9aa3775df9fb6027e0be46b6d9bd9c2d39d651786eaebf80f63a3250f",
+      "module_id": "EKd50zxPNo2T6wjYZo90",
+      "version": "9v2Dq260MavxErwySvDN",
+      "framer_apis": [
+        "ControlType",
+        "Link",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": true,
+        "reasons": [
+          "Buy-now floating pill button (demo CTA)"
+        ],
+        "demo_only_nodes": [
+          {
+            "data_framer_name": "Buy button - 1999",
+            "className": "framer-1bblg9p",
+            "nodeId": null
+          }
+        ],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/OK6Lsj6mhXvuLcpgZprt/kCgjk03lS508a5cpBNME/UdyaGDSE3.js",
+      "filename": "UdyaGDSE3.js",
+      "stem": "UdyaGDSE3",
+      "display_name": "Family names",
+      "imported_as": [
+        "FamilyNames"
+      ],
+      "role": "canvas_component",
+      "bytes": 11564,
+      "sha256": "28a8dd86ff3a074930d793e36389eb7ae962bf3516dcc314ae9681f5912c6f9c",
+      "module_id": "OK6Lsj6mhXvuLcpgZprt",
+      "version": "kCgjk03lS508a5cpBNME",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/vSqktDH7C4E4ziYr6XzQ/kHCqfT6cL7ELbVo5xHWO/Y5Bz9B2FY.js",
+      "filename": "Y5Bz9B2FY.js",
+      "stem": "Y5Bz9B2FY",
+      "display_name": "Couple names",
+      "imported_as": [
+        "CoupleNames"
+      ],
+      "role": "canvas_component",
+      "bytes": 11085,
+      "sha256": "776a4bab02083364ca6f0020eedbd30f18eb7fb3da11017e432de1d7d4d696ce",
+      "module_id": "vSqktDH7C4E4ziYr6XzQ",
+      "version": "kHCqfT6cL7ELbVo5xHWO",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS",
+        "withFX",
+        "withOptimizedAppearEffect"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/msn45T8vUDr2dLBY5IQ2/UWKGMJg6HqNaNrfbiaR0/bhMr0UrCJ.js",
+      "filename": "bhMr0UrCJ.js",
+      "stem": "bhMr0UrCJ",
+      "display_name": "Event Card 4",
+      "imported_as": [
+        "EventCard4"
+      ],
+      "role": "canvas_component",
+      "bytes": 18961,
+      "sha256": "a400ad3e7d229a19be4674e82c29a4c30a699b4be2d90244ed6333eab06e914c",
+      "module_id": "msn45T8vUDr2dLBY5IQ2",
+      "version": "UWKGMJg6HqNaNrfbiaR0",
+      "framer_apis": [
+        "ControlType",
+        "Image",
+        "Link",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "getFontsFromSharedStyle",
+        "getLoadingLazyAtYPosition",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [
+        "src/rwZOO6yQ4/framerusercontent.com/modules/AKQSauPkl7syVkxXdasT/riOajvzODwuJcM9WKn1c/rwZOO6yQ4.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/F5rEbgiFbC3tRsk2IVq6/QoNWYMpPUOBFEuH35MRF/br2HAvaT7.js",
+      "filename": "br2HAvaT7.js",
+      "stem": "br2HAvaT7",
+      "display_name": "CTA - Instagram 2",
+      "imported_as": [
+        "CTAInstagram2"
+      ],
+      "role": "canvas_component",
+      "bytes": 5297,
+      "sha256": "b60982f121573f585c45009f68799051e23787688752b63f528ad37eb88c00c3",
+      "module_id": "F5rEbgiFbC3tRsk2IVq6",
+      "version": "QoNWYMpPUOBFEuH35MRF",
+      "framer_apis": [
+        "ComponentViewportProvider",
+        "SmartComponentScopedContainer",
+        "addFonts",
+        "cx",
+        "forwardLoader",
+        "getFonts",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [
+        "src/Fx74wAGLE/framerusercontent.com/modules/bGC8reWHKacWXhSAz3H4/6wQmHiojION5gAv66KLE/Fx74wAGLE.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/9jZUNfRel81YslBbL7Nb/iXO0D5BllpMzDvjzpAb0/e3redO9RH.js",
+      "filename": "e3redO9RH.js",
+      "stem": "e3redO9RH",
+      "display_name": "Join us 2",
+      "imported_as": [
+        "JoinUs2"
+      ],
+      "role": "canvas_component",
+      "bytes": 6866,
+      "sha256": "bad0def57288f4e83358ec64aee7e0f8ca93ed04e3c3ca7a8c37c0ab56f8a1dc",
+      "module_id": "9jZUNfRel81YslBbL7Nb",
+      "version": "iXO0D5BllpMzDvjzpAb0",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/48PRepyL4Jprj6ANRnKQ/M5K40ZzirXKXElGezj3u/ftiPQbUw_.js",
+      "filename": "ftiPQbUw_.js",
+      "stem": "ftiPQbUw_",
+      "display_name": "Button 3",
+      "imported_as": [
+        "Button3"
+      ],
+      "role": "canvas_component",
+      "bytes": 7752,
+      "sha256": "cab21d41e4df14b278e51a562e38f6a7cd54db39ef9e3fe34009f645092cf6b4",
+      "module_id": "48PRepyL4Jprj6ANRnKQ",
+      "version": "M5K40ZzirXKXElGezj3u",
+      "framer_apis": [
+        "ControlType",
+        "Link",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS",
+        "withFX"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/uAQSYTDU3L75u2VVDFdJ/pxLe8uTZ6eZza2zAi7xW/gqfz2vchd.js",
+      "filename": "gqfz2vchd.js",
+      "stem": "gqfz2vchd",
+      "display_name": "Button 4",
+      "imported_as": [
+        "Button4"
+      ],
+      "role": "canvas_component",
+      "bytes": 7752,
+      "sha256": "05810a5e995930acb0a2f2910fb64c3f462fdb2f00fcf784330d4d7fefabf0dc",
+      "module_id": "uAQSYTDU3L75u2VVDFdJ",
+      "version": "pxLe8uTZ6eZza2zAi7xW",
+      "framer_apis": [
+        "ControlType",
+        "Link",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS",
+        "withFX"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/BKHQUjpaSRIlxlp07fYY/hrIhMRlq0fY9nnQvgeIy/j34G6PvoD.js",
+      "filename": "j34G6PvoD.js",
+      "stem": "j34G6PvoD",
+      "display_name": "CTA - 6",
+      "imported_as": [
+        "CTA6"
+      ],
+      "role": "canvas_component",
+      "bytes": 9078,
+      "sha256": "af79e7cf2db0de43bcb66f3df65c428f576bb95899e7e0116f8e9e33af833b5f",
+      "module_id": "BKHQUjpaSRIlxlp07fYY",
+      "version": "hrIhMRlq0fY9nnQvgeIy",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/EED4UkmPHrwb71dxaC94/Pv9Yp0dR0QIlTaDiRBwc/kAiZHRdIn.js",
+      "filename": "kAiZHRdIn.js",
+      "stem": "kAiZHRdIn",
+      "display_name": "Couple",
+      "imported_as": [
+        "CoupleSMessage2"
+      ],
+      "role": "canvas_component",
+      "bytes": 8509,
+      "sha256": "c9c628f35e99b9231144e9503047d8696bcd15cfa28bb473bf0fd7f3ea033e74",
+      "module_id": "EED4UkmPHrwb71dxaC94",
+      "version": "Pv9Yp0dR0QIlTaDiRBwc",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/reMhLpbxNWMowoNSYLlA/F3VMhlkFEpAGkuD6kF2Q/kDFG8xPG9.js",
+      "filename": "kDFG8xPG9.js",
+      "stem": "kDFG8xPG9",
+      "display_name": "Couple",
+      "imported_as": [
+        "CoupleSNames2"
+      ],
+      "role": "canvas_component",
+      "bytes": 9683,
+      "sha256": "d578fda10c725c46a6195174acb3a35e7a1a849f538811d169ff94321399e03f",
+      "module_id": "reMhLpbxNWMowoNSYLlA",
+      "version": "F3VMhlkFEpAGkuD6kF2Q",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/m1M5IJRyq1XdlZJEgv2w/70GlHrS9iHnvHEjakMdI/ne2YdLMMv.js",
+      "filename": "ne2YdLMMv.js",
+      "stem": "ne2YdLMMv",
+      "display_name": "Parent",
+      "imported_as": [
+        "ParentSNames"
+      ],
+      "role": "canvas_component",
+      "bytes": 10174,
+      "sha256": "d48db0a74672a33917adf32d6dfb60c0256fb7661d6363863d52a47e3b7d704f",
+      "module_id": "m1M5IJRyq1XdlZJEgv2w",
+      "version": "70GlHrS9iHnvHEjakMdI",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": [
+          "missingpieceinvites.com"
+        ]
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/EkNLUrjAQiVAGL3a269O/utpcz6HhlgIGQ0o1twwf/twZVr7RBe.js",
+      "filename": "twZVr7RBe.js",
+      "stem": "twZVr7RBe",
+      "display_name": "Family message 2",
+      "imported_as": [
+        "FamilyMessage2"
+      ],
+      "role": "canvas_component",
+      "bytes": 7474,
+      "sha256": "bc82b6ba93e6fb6efa8f7ef6990b6b438377787f9c03c49398f4c70429a07738",
+      "module_id": "EkNLUrjAQiVAGL3a269O",
+      "version": "utpcz6HhlgIGQ0o1twwf",
+      "framer_apis": [
+        "ControlType",
+        "RichText",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/WuvYGU6kMS40DAhQxQ6K/jWSDFK51SHxRl1amPe0i/xzrcXWIRo.js",
+      "filename": "xzrcXWIRo.js",
+      "stem": "xzrcXWIRo",
+      "display_name": "Mirror 2",
+      "imported_as": [
+        "Mirror2"
+      ],
+      "role": "canvas_component",
+      "bytes": 13380,
+      "sha256": "271bc84ffd0b9b031f7f1fff484023b6bc0b3c6845e3b44c3a6f4855283d597c",
+      "module_id": "WuvYGU6kMS40DAhQxQ6K",
+      "version": "jWSDFK51SHxRl1amPe0i",
+      "framer_apis": [
+        "ComponentViewportProvider",
+        "ControlType",
+        "Image",
+        "SmartComponentScopedContainer",
+        "addFonts",
+        "addPropertyControls",
+        "cx",
+        "getFonts",
+        "getLoadingLazyAtYPosition",
+        "useComponentViewport",
+        "useLocaleInfo",
+        "useVariantState",
+        "withCSS"
+      ],
+      "imports_resolved": [
+        "src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+      "filename": "Audio.js",
+      "stem": "Audio",
+      "display_name": "Audio",
+      "imported_as": [],
+      "role": "code_component",
+      "bytes": 12424,
+      "sha256": "cec73e666367ca50ad2c344cb04ddee2526e24ca1aa2cb64f02e4117e4074a84",
+      "module_id": "NRKVbMFYrBaqL0rx532t",
+      "version": "o1XmI0MqgEIlgDIKXNDR",
+      "framer_apis": [
+        "ControlType",
+        "RenderTarget",
+        "addPropertyControls",
+        "withCSS"
+      ],
+      "imports_resolved": [
+        "src/SlideShow/framer.com/m/framer/default-utils.js@^0.45.0.js",
+        "src/SlideShow/framerusercontent.com/modules/AHY1z1xp5QsxaZBkEL9H/7Qvf2RhlgA8L1UHMchaV/Slider.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/6iHEGLPSuycIgSgIPJLn/jQGnuT2C7VO6OOC0dStx/Combined.js",
+      "filename": "Combined.js",
+      "stem": "Combined",
+      "display_name": "withoutFramerUI",
+      "imported_as": [],
+      "role": "code_component",
+      "bytes": 819,
+      "sha256": "49356f84035cc037b0850b3ad0803e9778368fd3ebc66f2fa5c826c70f429a74",
+      "module_id": "6iHEGLPSuycIgSgIPJLn",
+      "version": "jQGnuT2C7VO6OOC0dStx",
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/SlideShow/framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+      "filename": "Countdown.js",
+      "stem": "Countdown",
+      "display_name": "Countdown",
+      "imported_as": [
+        "Countdown"
+      ],
+      "role": "code_component",
+      "bytes": 7032,
+      "sha256": "54cc107d10ebac64c2afabead1acaa3d45f280d37f80e33adee2af35de613bf9",
+      "module_id": "YA3iK3Afo27kYzYjpTSi",
+      "version": "LbfyNKjmoEsUNmmvdFOc",
+      "framer_apis": [
+        "ControlType",
+        "RenderTarget",
+        "addPropertyControls"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/gqfz2vchd/framerusercontent.com/modules/MnfhkIzEcWbqzF6xebdT/KXrP59bbglegHutOqJNb/ParticlesBackground_1.js",
+      "filename": "ParticlesBackground_1.js",
+      "stem": "ParticlesBackground_1",
+      "display_name": "ParticlesBackground",
+      "imported_as": [
+        "ParticlesBackground"
+      ],
+      "role": "code_component",
+      "bytes": 10231,
+      "sha256": "ea2a62f257e3c8ca03b9f135b6db7c255b2ab36f300ae6d0ce774b1c8f54f4ba",
+      "module_id": "MnfhkIzEcWbqzF6xebdT",
+      "version": "KXrP59bbglegHutOqJNb",
+      "framer_apis": [
+        "ControlType",
+        "addPropertyControls",
+        "useIsStaticRenderer"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+      "filename": "SlideShow.js",
+      "stem": "SlideShow",
+      "display_name": "Slideshow",
+      "imported_as": [
+        "Slideshow"
+      ],
+      "role": "code_component",
+      "bytes": 31609,
+      "sha256": "0f2d447f7c25518cfdab0082c52ad4a261d6fb816a452e6168e10d183db1422c",
+      "module_id": "zvkTOpMSuRzRhLzZZIwG",
+      "version": "vzgdvq3ezmf3RWurtT17",
+      "framer_apis": [
+        "ControlType",
+        "RenderTarget",
+        "addPropertyControls"
+      ],
+      "imports_resolved": [
+        "src/SlideShow/framerusercontent.com/modules/V9ryrjN5Am9WM1dJeyyJ/GzHgU466IQmt8g4qOKj8/UsePageVisibility.js",
+        "src/index/ga.jspm.io/npm_@motionone/dom@10.12.0/dist/index.es.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/SlideShow/framerusercontent.com/modules/AHY1z1xp5QsxaZBkEL9H/7Qvf2RhlgA8L1UHMchaV/Slider.js",
+      "filename": "Slider.js",
+      "stem": "Slider",
+      "display_name": "Slider",
+      "imported_as": [],
+      "role": "code_component",
+      "bytes": 7981,
+      "sha256": "1cdce824f8fd3f223b5829c8dd0cb3cc5f17de7bcfecbb60a39ad1ea59bac474",
+      "module_id": "AHY1z1xp5QsxaZBkEL9H",
+      "version": "7Qvf2RhlgA8L1UHMchaV",
+      "framer_apis": [
+        "ControlType",
+        "RenderTarget",
+        "addPropertyControls",
+        "withCSS"
+      ],
+      "imports_resolved": [
+        "src/SlideShow/framer.com/m/framer/default-utils.js@^0.45.0.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/x0Lo3VJhcWPZD203KDKM/yR2VWmqlhycM2Hdf00H5/g7ZbE6h0_.js",
+      "filename": "g7ZbE6h0_.js",
+      "stem": "g7ZbE6h0_",
+      "display_name": "g7ZbE6h0_",
+      "imported_as": [
+        "*as sharedStyle"
+      ],
+      "role": "css",
+      "bytes": 676,
+      "sha256": "9e28da6c775efd9f6f2828b819ef244cb332a8f18fd63a373875315a90620a35",
+      "module_id": "x0Lo3VJhcWPZD203KDKM",
+      "version": "yR2VWmqlhycM2Hdf00H5",
+      "framer_apis": [
+        "fontStore"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/rwZOO6yQ4/framerusercontent.com/modules/AKQSauPkl7syVkxXdasT/riOajvzODwuJcM9WKn1c/rwZOO6yQ4.js",
+      "filename": "rwZOO6yQ4.js",
+      "stem": "rwZOO6yQ4",
+      "display_name": "rwZOO6yQ4",
+      "imported_as": [
+        "*as sharedStyle"
+      ],
+      "role": "css",
+      "bytes": 720,
+      "sha256": "22473ec18078a1c250f2e24336687b7daa07273fdc430cb0ffc91d945d3fdc4b",
+      "module_id": "AKQSauPkl7syVkxXdasT",
+      "version": "riOajvzODwuJcM9WKn1c",
+      "framer_apis": [
+        "fontStore"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/Z3nUQBeos/framerusercontent.com/modules/N2YdjuPPt6PYo369Ta6C/AF5BbG6RG7Q9mVidVWoA/Z3nUQBeos.js",
+      "filename": "Z3nUQBeos.js",
+      "stem": "Z3nUQBeos",
+      "display_name": "metadata",
+      "imported_as": [
+        "metadataProvider"
+      ],
+      "role": "metadata",
+      "bytes": 1119,
+      "sha256": "474ac0734ef9310f52a7c28381e1bf579f85334e057af0041751a8a23f06457b",
+      "module_id": "N2YdjuPPt6PYo369Ta6C",
+      "version": "AF5BbG6RG7Q9mVidVWoA",
+      "framer_apis": [],
+      "imports_resolved": [
+        "src/siteMetadata/framerusercontent.com/modules/zxW7uTDQCU5UYUcSUmbQ/x5B3OJr9aDhNs52xL2D8/siteMetadata.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/siteMetadata/framerusercontent.com/modules/zxW7uTDQCU5UYUcSUmbQ/x5B3OJr9aDhNs52xL2D8/siteMetadata.js",
+      "filename": "siteMetadata.js",
+      "stem": "siteMetadata",
+      "display_name": "metadata",
+      "imported_as": [
+        "siteMetadata"
+      ],
+      "role": "metadata",
+      "bytes": 769,
+      "sha256": "2a622453b5786a5fd80bf6496a2fa7124ecaabc2cde378ca5899bd20f87fe031",
+      "module_id": "zxW7uTDQCU5UYUcSUmbQ",
+      "version": "x5B3OJr9aDhNs52xL2D8",
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [
+          "Demo SEO/OG metadata (replace with personal invite metadata)"
+        ],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/SlideShow/framerusercontent.com/modules/V9ryrjN5Am9WM1dJeyyJ/GzHgU466IQmt8g4qOKj8/UsePageVisibility.js",
+      "filename": "UsePageVisibility.js",
+      "stem": "UsePageVisibility",
+      "display_name": "usePageVisibility",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 755,
+      "sha256": "5f17d2ffad0140a7af98fc00145742ee8f1b33d9026b61f99ad93d00accbc8ea",
+      "module_id": "V9ryrjN5Am9WM1dJeyyJ",
+      "version": "GzHgU466IQmt8g4qOKj8",
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/D2Lz5CmnNVPZFFiZXalt/QaCzPbriZBfXWZIIycFI/colorFromToken.js",
+      "filename": "colorFromToken.js",
+      "stem": "colorFromToken",
+      "display_name": "colorFromToken",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 552,
+      "sha256": "72089f2bb67b35b531c5946a5a523a0831ca5e356e50a7c7ccd752b1f6d3f453",
+      "module_id": "D2Lz5CmnNVPZFFiZXalt",
+      "version": "QaCzPbriZBfXWZIIycFI",
+      "framer_apis": [
+        "Color"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/VTUDdizacRHpwbkOamr7/AykinQJbgwl92LvMGZwu/constants.js",
+      "filename": "constants.js",
+      "stem": "constants",
+      "display_name": "constants",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 7949,
+      "sha256": "52a37ab9e3e371ae29cc946ceb431b202fe9f705903cc34060b5159cb960920d",
+      "module_id": "VTUDdizacRHpwbkOamr7",
+      "version": "AykinQJbgwl92LvMGZwu",
+      "framer_apis": [
+        "ControlType"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/SlideShow/framer.com/m/framer/default-utils.js@^0.45.0.js",
+      "filename": "default-utils.js@^0.45.0.js",
+      "stem": "default-utils.js@^0.45.0",
+      "display_name": "default-utils.js@^0.45.0",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 211,
+      "sha256": "abd4c1bf72ce3332aff16ce9745c756b0835dddc2d3eb36ea23ab3a30576a97a",
+      "module_id": null,
+      "version": null,
+      "framer_apis": [],
+      "imports_resolved": [
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "filename": "index.js",
+      "stem": "index",
+      "display_name": "index",
+      "imported_as": [
+        "*"
+      ],
+      "role": "util",
+      "bytes": 5388,
+      "sha256": "575c3568d942a2eda3f390be7f752adc9bb7f1ce0b6ec9b9bc879158fa4d2f36",
+      "module_id": "G4IfyjvwmaeSBpdb4TWu",
+      "version": "OIjZRBmWDcIE2B6qgG1j",
+      "framer_apis": [],
+      "imports_resolved": [
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/4zHZnO5JojN1PrIbu2jm/revv9QCWpkh8lPzi2jje/time.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/5SM58HxZHxjjv7aLMOgQ/WXz9i6mVki0bBCrKdqB3/propUtils.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/D2Lz5CmnNVPZFFiZXalt/QaCzPbriZBfXWZIIycFI/colorFromToken.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/D4TWeLfcxT6Tysr2BlYg/iZjmqdxVx1EOiM3k1FaW/useOnNavigationTargetChange.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/ETACN5BJyFTSo0VVDJfu/NHRqowOiXkF9UwOzczF7/variantUtils.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/ExNgrA7EJTKUPpH6vIlN/eiOrSJ2Ab5M9jPCvVwUz/useConstant.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/VTUDdizacRHpwbkOamr7/AykinQJbgwl92LvMGZwu/constants.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/afBE9Yx1W6bY5q32qPxe/m3q7puE2tbo1S2C0s0CT/useRenderTarget.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/cuQH4dmpDnV8YK1mSgQX/KqRXqunFjE6ufhpc7ZRu/useFontControls.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/eMBrwoqQK7h6mEeGQUH8/GuplvPJVjmxpk9zqOTcb/isBrowser.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/kNDwabfjDEb3vUxkQlZS/fSIr3AOAYbGlfSPgXpYu/useAutoMotionValue.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/v9AWX2URmiYsHf7GbctE/XxKAZ9KlhWqf5x1JMyyF/useOnChange.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/xDiQsqBGXzmMsv7AlEVy/uhunpMiNsbXxzjlXsg1y/useUniqueClassName.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/zGkoP8tPDCkoBzMdt5uq/0zFSjxIYliHxrQQnryFX/useControlledState.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/eMBrwoqQK7h6mEeGQUH8/GuplvPJVjmxpk9zqOTcb/isBrowser.js",
+      "filename": "isBrowser.js",
+      "stem": "isBrowser",
+      "display_name": "isBrowser",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 748,
+      "sha256": "c757a315b42e02a5ab55d1e9fae1e76c22074e7a85df0422bb812926a9bd7380",
+      "module_id": "eMBrwoqQK7h6mEeGQUH8",
+      "version": "GuplvPJVjmxpk9zqOTcb",
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js",
+      "filename": "isMotionValue.js",
+      "stem": "isMotionValue",
+      "display_name": "isMotionValue",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 273,
+      "sha256": "afa5a96b9778896d3625e83d3616daee5aca56fac48de5a72645342547fc0a6c",
+      "module_id": "3mKFSGQqKHV82uOV1eBc",
+      "version": "5fbRLvOpxZC0JOXugvwm",
+      "framer_apis": [
+        "MotionValue"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/5SM58HxZHxjjv7aLMOgQ/WXz9i6mVki0bBCrKdqB3/propUtils.js",
+      "filename": "propUtils.js",
+      "stem": "propUtils",
+      "display_name": "useRadius",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 2731,
+      "sha256": "47d178d3d069bcf9ba1633d6e5525e2f4dd3398183f9ef5940ed7bdabc5c2a5a",
+      "module_id": "5SM58HxZHxjjv7aLMOgQ",
+      "version": "WXz9i6mVki0bBCrKdqB3",
+      "framer_apis": [
+        "ControlType"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/4zHZnO5JojN1PrIbu2jm/revv9QCWpkh8lPzi2jje/time.js",
+      "filename": "time.js",
+      "stem": "time",
+      "display_name": "mstoMinAndSec",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 659,
+      "sha256": "de739f165e7cc78d5b1a757984e18b312a43d90442fdcba9ee04ca6ae77b9467",
+      "module_id": "4zHZnO5JojN1PrIbu2jm",
+      "version": "revv9QCWpkh8lPzi2jje",
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/kNDwabfjDEb3vUxkQlZS/fSIr3AOAYbGlfSPgXpYu/useAutoMotionValue.js",
+      "filename": "useAutoMotionValue.js",
+      "stem": "useAutoMotionValue",
+      "display_name": "useAutoMotionValue",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 2638,
+      "sha256": "fdf16b1b828b2e2fc80fabe5337d36570d8145179ed93522d5ed84dec434fd19",
+      "module_id": "kNDwabfjDEb3vUxkQlZS",
+      "version": "fSIr3AOAYbGlfSPgXpYu",
+      "framer_apis": [
+        "RenderTarget",
+        "animate",
+        "motionValue"
+      ],
+      "imports_resolved": [
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js",
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/ExNgrA7EJTKUPpH6vIlN/eiOrSJ2Ab5M9jPCvVwUz/useConstant.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/ExNgrA7EJTKUPpH6vIlN/eiOrSJ2Ab5M9jPCvVwUz/useConstant.js",
+      "filename": "useConstant.js",
+      "stem": "useConstant",
+      "display_name": "useConstant",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 693,
+      "sha256": "49b8402bbe06839c4a1fc444ac1227749b62811584945407245cfde16458d39a",
+      "module_id": "ExNgrA7EJTKUPpH6vIlN",
+      "version": "eiOrSJ2Ab5M9jPCvVwUz",
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/zGkoP8tPDCkoBzMdt5uq/0zFSjxIYliHxrQQnryFX/useControlledState.js",
+      "filename": "useControlledState.js",
+      "stem": "useControlledState",
+      "display_name": "useControlledState",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 479,
+      "sha256": "a281182caac11d7fc247ca0e1fa6107819703c2ca1396c42c64e8ef285645550",
+      "module_id": "zGkoP8tPDCkoBzMdt5uq",
+      "version": "0zFSjxIYliHxrQQnryFX",
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/cuQH4dmpDnV8YK1mSgQX/KqRXqunFjE6ufhpc7ZRu/useFontControls.js",
+      "filename": "useFontControls.js",
+      "stem": "useFontControls",
+      "display_name": "useFontControls",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 1177,
+      "sha256": "271789183cafcf5b2f05c6133590884a297133174e9cbf4d64f6669147a8646a",
+      "module_id": "cuQH4dmpDnV8YK1mSgQX",
+      "version": "KqRXqunFjE6ufhpc7ZRu",
+      "framer_apis": [
+        "fontStore"
+      ],
+      "imports_resolved": [
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/VTUDdizacRHpwbkOamr7/AykinQJbgwl92LvMGZwu/constants.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/v9AWX2URmiYsHf7GbctE/XxKAZ9KlhWqf5x1JMyyF/useOnChange.js",
+      "filename": "useOnChange.js",
+      "stem": "useOnChange",
+      "display_name": "useOnChange",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 977,
+      "sha256": "2c94d2461c5b172e8cf39bc7a1ba2fcc940abaaf3b78e85012df0e54a2bb2de6",
+      "module_id": "v9AWX2URmiYsHf7GbctE",
+      "version": "XxKAZ9KlhWqf5x1JMyyF",
+      "framer_apis": [],
+      "imports_resolved": [
+        "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/D4TWeLfcxT6Tysr2BlYg/iZjmqdxVx1EOiM3k1FaW/useOnNavigationTargetChange.js",
+      "filename": "useOnNavigationTargetChange.js",
+      "stem": "useOnNavigationTargetChange",
+      "display_name": "useOnEnter",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 826,
+      "sha256": "a77af5305267f05c5fef324a27c74764877070c34e7a9c556cdb443b1a9f8159",
+      "module_id": "D4TWeLfcxT6Tysr2BlYg",
+      "version": "iZjmqdxVx1EOiM3k1FaW",
+      "framer_apis": [
+        "useIsInCurrentNavigationTarget"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/afBE9Yx1W6bY5q32qPxe/m3q7puE2tbo1S2C0s0CT/useRenderTarget.js",
+      "filename": "useRenderTarget.js",
+      "stem": "useRenderTarget",
+      "display_name": "useRenderTarget",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 873,
+      "sha256": "f600ce5f220c4fe6b377f9c5c1e198045d6ce6015b38c4b5eff29283945c8bd2",
+      "module_id": "afBE9Yx1W6bY5q32qPxe",
+      "version": "m3q7puE2tbo1S2C0s0CT",
+      "framer_apis": [
+        "RenderTarget"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/xDiQsqBGXzmMsv7AlEVy/uhunpMiNsbXxzjlXsg1y/useUniqueClassName.js",
+      "filename": "useUniqueClassName.js",
+      "stem": "useUniqueClassName",
+      "display_name": "useUniqueClassName",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 893,
+      "sha256": "db1b2d7856cb8c4a6773517c851dd86d98c99bfc91959675441660222edcd54a",
+      "module_id": "xDiQsqBGXzmMsv7AlEVy",
+      "version": "uhunpMiNsbXxzjlXsg1y",
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/ETACN5BJyFTSo0VVDJfu/NHRqowOiXkF9UwOzczF7/variantUtils.js",
+      "filename": "variantUtils.js",
+      "stem": "variantUtils",
+      "display_name": "getVariantControls",
+      "imported_as": [],
+      "role": "util",
+      "bytes": 1780,
+      "sha256": "e55324c0462b1c448f0903c0330d48b0113112eae0eeb00409715145aac2f5dd",
+      "module_id": "ETACN5BJyFTSo0VVDJfu",
+      "version": "NHRqowOiXkF9UwOzczF7",
+      "framer_apis": [
+        "ControlType"
+      ],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/index/ga.jspm.io/npm_@motionone/dom@10.12.0/dist/index.es.js",
+      "filename": "index.es.js",
+      "stem": "index.es",
+      "display_name": "index.es",
+      "imported_as": [],
+      "role": "vendor",
+      "bytes": 22115,
+      "sha256": "07352ac5f02a1db175f425d3237104d2c4c54ede0b77977e1cb8969c552746b1",
+      "module_id": null,
+      "version": null,
+      "framer_apis": [],
+      "imports_resolved": [
+        "src/index/ga.jspm.io/npm_@motionone/animation@10.12.0/dist/index.es.js",
+        "src/index/ga.jspm.io/npm_@motionone/generators@10.12.0/dist/index.es.js",
+        "src/index/ga.jspm.io/npm_@motionone/utils@10.14.0/dist/index.es.js",
+        "src/index/ga.jspm.io/npm_hey-listen@1.0.8/dist/index.js",
+        "src/index/ga.jspm.io/npm_tslib@2.4.0/tslib.es6.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/index/ga.jspm.io/npm_@motionone/utils@10.14.0/dist/index.es.js",
+      "filename": "index.es.js",
+      "stem": "index.es",
+      "display_name": "index.es",
+      "imported_as": [],
+      "role": "vendor",
+      "bytes": 1753,
+      "sha256": "0dfa67b7af764af015fcbd9fa512b0cc71098ab2158bd5bc4d996ba0df043f6c",
+      "module_id": null,
+      "version": null,
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/index/ga.jspm.io/npm_@motionone/animation@10.12.0/dist/index.es.js",
+      "filename": "index.es.js",
+      "stem": "index.es",
+      "display_name": "index.es",
+      "imported_as": [],
+      "role": "vendor",
+      "bytes": 2927,
+      "sha256": "08429bb3dd1a95d9985fcf6deb3de0ecdf0a79ab58432af12993c5dc2ea784bc",
+      "module_id": null,
+      "version": null,
+      "framer_apis": [],
+      "imports_resolved": [
+        "src/index/ga.jspm.io/npm_@motionone/easing@10.12.0/dist/index.es.js",
+        "src/index/ga.jspm.io/npm_@motionone/utils@10.14.0/dist/index.es.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/index/ga.jspm.io/npm_@motionone/generators@10.12.0/dist/index.es.js",
+      "filename": "index.es.js",
+      "stem": "index.es",
+      "display_name": "index.es",
+      "imported_as": [],
+      "role": "vendor",
+      "bytes": 2510,
+      "sha256": "f05f4b056fdf4a818d2e06cf605e55137c5e937cb0c938fc02e990244a02e0d4",
+      "module_id": null,
+      "version": null,
+      "framer_apis": [],
+      "imports_resolved": [
+        "src/index/ga.jspm.io/npm_@motionone/utils@10.14.0/dist/index.es.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/index/ga.jspm.io/npm_@motionone/easing@10.12.0/dist/index.es.js",
+      "filename": "index.es.js",
+      "stem": "index.es",
+      "display_name": "index.es",
+      "imported_as": [],
+      "role": "vendor",
+      "bytes": 655,
+      "sha256": "29208a87739a1a5e5dd8028f1cc7747632aebb625061775e2ed16ac40b3cc9b7",
+      "module_id": null,
+      "version": null,
+      "framer_apis": [],
+      "imports_resolved": [
+        "src/index/ga.jspm.io/npm_@motionone/utils@10.14.0/dist/index.es.js"
+      ],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/index/ga.jspm.io/npm_hey-listen@1.0.8/dist/index.js",
+      "filename": "index.js",
+      "stem": "index",
+      "display_name": "index",
+      "imported_as": [],
+      "role": "vendor",
+      "bytes": 261,
+      "sha256": "55d4c486c3e72319ee273a14bd7b5042d5819cc0ce6b833bed5e4f31d57392ba",
+      "module_id": null,
+      "version": null,
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    },
+    {
+      "file": "src/index/ga.jspm.io/npm_tslib@2.4.0/tslib.es6.js",
+      "filename": "tslib.es6.js",
+      "stem": "tslib.es6",
+      "display_name": "tslib.es6",
+      "imported_as": [],
+      "role": "vendor",
+      "bytes": 7932,
+      "sha256": "7d92218d55ac01c4c577427660dca7578e21c8910c5b522d355e548bf708c263",
+      "module_id": null,
+      "version": null,
+      "framer_apis": [],
+      "imports_resolved": [],
+      "demo_only": {
+        "is_demo_only_file": false,
+        "reasons": [],
+        "demo_only_nodes": [],
+        "demo_only_links": [],
+        "editor_only_mentions": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/1tvZJtfLx4QCIQ3dp9L1/3Hl8JNhNXp9SZuYSj2fc/ClhOBRucY.js",
+      "specifier": "https://framerusercontent.com/modules/1tvZJtfLx4QCIQ3dp9L1/3Hl8JNhNXp9SZuYSj2fc/ClhOBRucY.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "1tvZJtfLx4QCIQ3dp9L1",
+      "version": "3Hl8JNhNXp9SZuYSj2fc"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/48PRepyL4Jprj6ANRnKQ/M5K40ZzirXKXElGezj3u/ftiPQbUw_.js",
+      "specifier": "https://framerusercontent.com/modules/48PRepyL4Jprj6ANRnKQ/M5K40ZzirXKXElGezj3u/ftiPQbUw_.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "48PRepyL4Jprj6ANRnKQ",
+      "version": "M5K40ZzirXKXElGezj3u"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/4vS622qw5omtNDQ2SByX/1nU7netFgTqXqkqPmTjg/J_V2gm_ky.js",
+      "specifier": "https://framerusercontent.com/modules/4vS622qw5omtNDQ2SByX/1nU7netFgTqXqkqPmTjg/J_V2gm_ky.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "4vS622qw5omtNDQ2SByX",
+      "version": "1nU7netFgTqXqkqPmTjg"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/6iHEGLPSuycIgSgIPJLn/jQGnuT2C7VO6OOC0dStx/Combined.js",
+      "specifier": "https://framerusercontent.com/modules/6iHEGLPSuycIgSgIPJLn/jQGnuT2C7VO6OOC0dStx/Combined.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "6iHEGLPSuycIgSgIPJLn",
+      "version": "jQGnuT2C7VO6OOC0dStx"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/9jZUNfRel81YslBbL7Nb/iXO0D5BllpMzDvjzpAb0/e3redO9RH.js",
+      "specifier": "https://framerusercontent.com/modules/9jZUNfRel81YslBbL7Nb/iXO0D5BllpMzDvjzpAb0/e3redO9RH.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "9jZUNfRel81YslBbL7Nb",
+      "version": "iXO0D5BllpMzDvjzpAb0"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/BKHQUjpaSRIlxlp07fYY/hrIhMRlq0fY9nnQvgeIy/j34G6PvoD.js",
+      "specifier": "https://framerusercontent.com/modules/BKHQUjpaSRIlxlp07fYY/hrIhMRlq0fY9nnQvgeIy/j34G6PvoD.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "BKHQUjpaSRIlxlp07fYY",
+      "version": "hrIhMRlq0fY9nnQvgeIy"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/EED4UkmPHrwb71dxaC94/Pv9Yp0dR0QIlTaDiRBwc/kAiZHRdIn.js",
+      "specifier": "https://framerusercontent.com/modules/EED4UkmPHrwb71dxaC94/Pv9Yp0dR0QIlTaDiRBwc/kAiZHRdIn.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "EED4UkmPHrwb71dxaC94",
+      "version": "Pv9Yp0dR0QIlTaDiRBwc"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/EkNLUrjAQiVAGL3a269O/utpcz6HhlgIGQ0o1twwf/twZVr7RBe.js",
+      "specifier": "https://framerusercontent.com/modules/EkNLUrjAQiVAGL3a269O/utpcz6HhlgIGQ0o1twwf/twZVr7RBe.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "EkNLUrjAQiVAGL3a269O",
+      "version": "utpcz6HhlgIGQ0o1twwf"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/F5rEbgiFbC3tRsk2IVq6/QoNWYMpPUOBFEuH35MRF/br2HAvaT7.js",
+      "specifier": "https://framerusercontent.com/modules/F5rEbgiFbC3tRsk2IVq6/QoNWYMpPUOBFEuH35MRF/br2HAvaT7.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "F5rEbgiFbC3tRsk2IVq6",
+      "version": "QoNWYMpPUOBFEuH35MRF"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/hueziw6JhFdN0nh6aI2E/t7K7cYgou1BonZWCAz4K/LalpB96kJ.js",
+      "specifier": "https://framerusercontent.com/modules/hueziw6JhFdN0nh6aI2E/t7K7cYgou1BonZWCAz4K/LalpB96kJ.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "hueziw6JhFdN0nh6aI2E",
+      "version": "t7K7cYgou1BonZWCAz4K"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/JTZ1dhByvcur1IodC88z/EqRkzVpGv1kDSvcXTBBF/DoVf9TWIP.js",
+      "specifier": "https://framerusercontent.com/modules/JTZ1dhByvcur1IodC88z/EqRkzVpGv1kDSvcXTBBF/DoVf9TWIP.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "JTZ1dhByvcur1IodC88z",
+      "version": "EqRkzVpGv1kDSvcXTBBF"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/m1M5IJRyq1XdlZJEgv2w/70GlHrS9iHnvHEjakMdI/ne2YdLMMv.js",
+      "specifier": "https://framerusercontent.com/modules/m1M5IJRyq1XdlZJEgv2w/70GlHrS9iHnvHEjakMdI/ne2YdLMMv.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "m1M5IJRyq1XdlZJEgv2w",
+      "version": "70GlHrS9iHnvHEjakMdI"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/MnfhkIzEcWbqzF6xebdT/KXrP59bbglegHutOqJNb/ParticlesBackground_1.js",
+      "specifier": "https://framerusercontent.com/modules/MnfhkIzEcWbqzF6xebdT/KXrP59bbglegHutOqJNb/ParticlesBackground_1.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "MnfhkIzEcWbqzF6xebdT",
+      "version": "KXrP59bbglegHutOqJNb"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+      "specifier": "https://framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "NRKVbMFYrBaqL0rx532t",
+      "version": "o1XmI0MqgEIlgDIKXNDR"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/OK6Lsj6mhXvuLcpgZprt/kCgjk03lS508a5cpBNME/UdyaGDSE3.js",
+      "specifier": "https://framerusercontent.com/modules/OK6Lsj6mhXvuLcpgZprt/kCgjk03lS508a5cpBNME/UdyaGDSE3.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "OK6Lsj6mhXvuLcpgZprt",
+      "version": "kCgjk03lS508a5cpBNME"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/reMhLpbxNWMowoNSYLlA/F3VMhlkFEpAGkuD6kF2Q/kDFG8xPG9.js",
+      "specifier": "https://framerusercontent.com/modules/reMhLpbxNWMowoNSYLlA/F3VMhlkFEpAGkuD6kF2Q/kDFG8xPG9.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "reMhLpbxNWMowoNSYLlA",
+      "version": "F3VMhlkFEpAGkuD6kF2Q"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/gqfz2vchd/framerusercontent.com/modules/uAQSYTDU3L75u2VVDFdJ/pxLe8uTZ6eZza2zAi7xW/gqfz2vchd.js",
+      "specifier": "https://framerusercontent.com/modules/uAQSYTDU3L75u2VVDFdJ/pxLe8uTZ6eZza2zAi7xW/gqfz2vchd.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "uAQSYTDU3L75u2VVDFdJ",
+      "version": "pxLe8uTZ6eZza2zAi7xW"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/vSqktDH7C4E4ziYr6XzQ/kHCqfT6cL7ELbVo5xHWO/Y5Bz9B2FY.js",
+      "specifier": "https://framerusercontent.com/modules/vSqktDH7C4E4ziYr6XzQ/kHCqfT6cL7ELbVo5xHWO/Y5Bz9B2FY.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "vSqktDH7C4E4ziYr6XzQ",
+      "version": "kHCqfT6cL7ELbVo5xHWO"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/WuvYGU6kMS40DAhQxQ6K/jWSDFK51SHxRl1amPe0i/xzrcXWIRo.js",
+      "specifier": "https://framerusercontent.com/modules/WuvYGU6kMS40DAhQxQ6K/jWSDFK51SHxRl1amPe0i/xzrcXWIRo.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "WuvYGU6kMS40DAhQxQ6K",
+      "version": "jWSDFK51SHxRl1amPe0i"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/SlideShow/framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+      "specifier": "https://framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "YA3iK3Afo27kYzYjpTSi",
+      "version": "LbfyNKjmoEsUNmmvdFOc"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/msn45T8vUDr2dLBY5IQ2/UWKGMJg6HqNaNrfbiaR0/bhMr0UrCJ.js",
+      "specifier": "#framer/local/canvasComponent/bhMr0UrCJ/bhMr0UrCJ.js",
+      "resolution_type": "framer-local-canvasComponent",
+      "match_method": "filename/id"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/KHQgVYK_f/framerusercontent.com/modules/9385S7VAUetG1ggUmXL4/hGAkpfybG30whn3MqLVP/KHQgVYK_f.js",
+      "specifier": "#framer/local/canvasComponent/KHQgVYK_f/KHQgVYK_f.js",
+      "resolution_type": "framer-local-canvasComponent",
+      "match_method": "filename/id"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/LpQMHSxlP/framerusercontent.com/modules/EKd50zxPNo2T6wjYZo90/9v2Dq260MavxErwySvDN/LpQMHSxlP.js",
+      "specifier": "#framer/local/canvasComponent/LpQMHSxlP/LpQMHSxlP.js",
+      "resolution_type": "framer-local-canvasComponent",
+      "match_method": "filename/id"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/x0Lo3VJhcWPZD203KDKM/yR2VWmqlhycM2Hdf00H5/g7ZbE6h0_.js",
+      "specifier": "#framer/local/css/g7ZbE6h0_/g7ZbE6h0_.js",
+      "resolution_type": "framer-local-css",
+      "match_method": "filename/id"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/yvlGdmXuhr9Myuiy5rPG/gQ027VaWBmjjLOygNDmJ/Z3nUQBeos.js",
+      "to": "src/Z3nUQBeos/framerusercontent.com/modules/N2YdjuPPt6PYo369Ta6C/AF5BbG6RG7Q9mVidVWoA/Z3nUQBeos.js",
+      "specifier": "#framer/local/webPageMetadata/Z3nUQBeos/Z3nUQBeos.js",
+      "resolution_type": "framer-local-webPageMetadata",
+      "match_method": "filename/id",
+      "other_copies_count": 1,
+      "all_copies_identical": false
+    },
+    {
+      "from": "src/gqfz2vchd/framerusercontent.com/modules/F5rEbgiFbC3tRsk2IVq6/QoNWYMpPUOBFEuH35MRF/br2HAvaT7.js",
+      "to": "src/Fx74wAGLE/framerusercontent.com/modules/bGC8reWHKacWXhSAz3H4/6wQmHiojION5gAv66KLE/Fx74wAGLE.js",
+      "specifier": "https://framerusercontent.com/modules/bGC8reWHKacWXhSAz3H4/6wQmHiojION5gAv66KLE/Fx74wAGLE.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "bGC8reWHKacWXhSAz3H4",
+      "version": "6wQmHiojION5gAv66KLE"
+    },
+    {
+      "from": "src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+      "to": "src/SlideShow/framer.com/m/framer/default-utils.js@^0.45.0.js",
+      "specifier": "https://framer.com/m/framer/default-utils.js@^0.45.0",
+      "resolution_type": "framer-m-module",
+      "match_method": "framer.com/m"
+    },
+    {
+      "from": "src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+      "to": "src/SlideShow/framerusercontent.com/modules/AHY1z1xp5QsxaZBkEL9H/7Qvf2RhlgA8L1UHMchaV/Slider.js",
+      "specifier": "https://framerusercontent.com/modules/AHY1z1xp5QsxaZBkEL9H/7Qvf2RhlgA8L1UHMchaV/Slider.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "AHY1z1xp5QsxaZBkEL9H",
+      "version": "7Qvf2RhlgA8L1UHMchaV"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/WuvYGU6kMS40DAhQxQ6K/jWSDFK51SHxRl1amPe0i/xzrcXWIRo.js",
+      "to": "src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+      "specifier": "https://framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "zvkTOpMSuRzRhLzZZIwG",
+      "version": "vzgdvq3ezmf3RWurtT17"
+    },
+    {
+      "from": "src/Qd2i41PqrT_XtIGiEY9skDN8Rrz2cbsTqUA1pzR5m5Q/framerusercontent.com/modules/msn45T8vUDr2dLBY5IQ2/UWKGMJg6HqNaNrfbiaR0/bhMr0UrCJ.js",
+      "to": "src/rwZOO6yQ4/framerusercontent.com/modules/AKQSauPkl7syVkxXdasT/riOajvzODwuJcM9WKn1c/rwZOO6yQ4.js",
+      "specifier": "https://framerusercontent.com/modules/AKQSauPkl7syVkxXdasT/riOajvzODwuJcM9WKn1c/rwZOO6yQ4.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "AKQSauPkl7syVkxXdasT",
+      "version": "riOajvzODwuJcM9WKn1c"
+    },
+    {
+      "from": "src/Z3nUQBeos/framerusercontent.com/modules/N2YdjuPPt6PYo369Ta6C/AF5BbG6RG7Q9mVidVWoA/Z3nUQBeos.js",
+      "to": "src/siteMetadata/framerusercontent.com/modules/zxW7uTDQCU5UYUcSUmbQ/x5B3OJr9aDhNs52xL2D8/siteMetadata.js",
+      "specifier": "#framer/local/siteMetadata/siteMetadata/siteMetadata.js",
+      "resolution_type": "framer-local-siteMetadata",
+      "match_method": "filename/id"
+    },
+    {
+      "from": "src/SlideShow/framer.com/m/framer/default-utils.js@^0.45.0.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "specifier": "https://framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "G4IfyjvwmaeSBpdb4TWu",
+      "version": "OIjZRBmWDcIE2B6qgG1j"
+    },
+    {
+      "from": "src/SlideShow/framerusercontent.com/modules/AHY1z1xp5QsxaZBkEL9H/7Qvf2RhlgA8L1UHMchaV/Slider.js",
+      "to": "src/SlideShow/framer.com/m/framer/default-utils.js@^0.45.0.js",
+      "specifier": "https://framer.com/m/framer/default-utils.js@^0.45.0",
+      "resolution_type": "framer-m-module",
+      "match_method": "framer.com/m"
+    },
+    {
+      "from": "src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+      "to": "src/index/ga.jspm.io/npm_@motionone/dom@10.12.0/dist/index.es.js",
+      "specifier": "@motionone/dom",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    },
+    {
+      "from": "src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+      "to": "src/SlideShow/framerusercontent.com/modules/V9ryrjN5Am9WM1dJeyyJ/GzHgU466IQmt8g4qOKj8/UsePageVisibility.js",
+      "specifier": "https://framerusercontent.com/modules/V9ryrjN5Am9WM1dJeyyJ/GzHgU466IQmt8g4qOKj8/UsePageVisibility.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "V9ryrjN5Am9WM1dJeyyJ",
+      "version": "GzHgU466IQmt8g4qOKj8"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/VTUDdizacRHpwbkOamr7/AykinQJbgwl92LvMGZwu/constants.js",
+      "specifier": "https://framerusercontent.com/modules/VTUDdizacRHpwbkOamr7/AykinQJbgwl92LvMGZwu/constants.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "VTUDdizacRHpwbkOamr7",
+      "version": "AykinQJbgwl92LvMGZwu"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/D4TWeLfcxT6Tysr2BlYg/iZjmqdxVx1EOiM3k1FaW/useOnNavigationTargetChange.js",
+      "specifier": "https://framerusercontent.com/modules/D4TWeLfcxT6Tysr2BlYg/iZjmqdxVx1EOiM3k1FaW/useOnNavigationTargetChange.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "D4TWeLfcxT6Tysr2BlYg",
+      "version": "iZjmqdxVx1EOiM3k1FaW"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/ExNgrA7EJTKUPpH6vIlN/eiOrSJ2Ab5M9jPCvVwUz/useConstant.js",
+      "specifier": "https://framerusercontent.com/modules/ExNgrA7EJTKUPpH6vIlN/eiOrSJ2Ab5M9jPCvVwUz/useConstant.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "ExNgrA7EJTKUPpH6vIlN",
+      "version": "eiOrSJ2Ab5M9jPCvVwUz"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/D2Lz5CmnNVPZFFiZXalt/QaCzPbriZBfXWZIIycFI/colorFromToken.js",
+      "specifier": "https://framerusercontent.com/modules/D2Lz5CmnNVPZFFiZXalt/QaCzPbriZBfXWZIIycFI/colorFromToken.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "D2Lz5CmnNVPZFFiZXalt",
+      "version": "QaCzPbriZBfXWZIIycFI"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js",
+      "specifier": "https://framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "3mKFSGQqKHV82uOV1eBc",
+      "version": "5fbRLvOpxZC0JOXugvwm"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/xDiQsqBGXzmMsv7AlEVy/uhunpMiNsbXxzjlXsg1y/useUniqueClassName.js",
+      "specifier": "https://framerusercontent.com/modules/xDiQsqBGXzmMsv7AlEVy/uhunpMiNsbXxzjlXsg1y/useUniqueClassName.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "xDiQsqBGXzmMsv7AlEVy",
+      "version": "uhunpMiNsbXxzjlXsg1y"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/ETACN5BJyFTSo0VVDJfu/NHRqowOiXkF9UwOzczF7/variantUtils.js",
+      "specifier": "https://framerusercontent.com/modules/ETACN5BJyFTSo0VVDJfu/NHRqowOiXkF9UwOzczF7/variantUtils.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "ETACN5BJyFTSo0VVDJfu",
+      "version": "NHRqowOiXkF9UwOzczF7"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/eMBrwoqQK7h6mEeGQUH8/GuplvPJVjmxpk9zqOTcb/isBrowser.js",
+      "specifier": "https://framerusercontent.com/modules/eMBrwoqQK7h6mEeGQUH8/GuplvPJVjmxpk9zqOTcb/isBrowser.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "eMBrwoqQK7h6mEeGQUH8",
+      "version": "GuplvPJVjmxpk9zqOTcb"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/v9AWX2URmiYsHf7GbctE/XxKAZ9KlhWqf5x1JMyyF/useOnChange.js",
+      "specifier": "https://framerusercontent.com/modules/v9AWX2URmiYsHf7GbctE/XxKAZ9KlhWqf5x1JMyyF/useOnChange.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "v9AWX2URmiYsHf7GbctE",
+      "version": "XxKAZ9KlhWqf5x1JMyyF"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/4zHZnO5JojN1PrIbu2jm/revv9QCWpkh8lPzi2jje/time.js",
+      "specifier": "https://framerusercontent.com/modules/4zHZnO5JojN1PrIbu2jm/revv9QCWpkh8lPzi2jje/time.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "4zHZnO5JojN1PrIbu2jm",
+      "version": "revv9QCWpkh8lPzi2jje"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/kNDwabfjDEb3vUxkQlZS/fSIr3AOAYbGlfSPgXpYu/useAutoMotionValue.js",
+      "specifier": "https://framerusercontent.com/modules/kNDwabfjDEb3vUxkQlZS/fSIr3AOAYbGlfSPgXpYu/useAutoMotionValue.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "kNDwabfjDEb3vUxkQlZS",
+      "version": "fSIr3AOAYbGlfSPgXpYu"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/cuQH4dmpDnV8YK1mSgQX/KqRXqunFjE6ufhpc7ZRu/useFontControls.js",
+      "specifier": "https://framerusercontent.com/modules/cuQH4dmpDnV8YK1mSgQX/KqRXqunFjE6ufhpc7ZRu/useFontControls.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "cuQH4dmpDnV8YK1mSgQX",
+      "version": "KqRXqunFjE6ufhpc7ZRu"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/afBE9Yx1W6bY5q32qPxe/m3q7puE2tbo1S2C0s0CT/useRenderTarget.js",
+      "specifier": "https://framerusercontent.com/modules/afBE9Yx1W6bY5q32qPxe/m3q7puE2tbo1S2C0s0CT/useRenderTarget.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "afBE9Yx1W6bY5q32qPxe",
+      "version": "m3q7puE2tbo1S2C0s0CT"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/zGkoP8tPDCkoBzMdt5uq/0zFSjxIYliHxrQQnryFX/useControlledState.js",
+      "specifier": "https://framerusercontent.com/modules/zGkoP8tPDCkoBzMdt5uq/0zFSjxIYliHxrQQnryFX/useControlledState.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "zGkoP8tPDCkoBzMdt5uq",
+      "version": "0zFSjxIYliHxrQQnryFX"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/G4IfyjvwmaeSBpdb4TWu/OIjZRBmWDcIE2B6qgG1j/index.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/5SM58HxZHxjjv7aLMOgQ/WXz9i6mVki0bBCrKdqB3/propUtils.js",
+      "specifier": "https://framerusercontent.com/modules/5SM58HxZHxjjv7aLMOgQ/WXz9i6mVki0bBCrKdqB3/propUtils.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "5SM58HxZHxjjv7aLMOgQ",
+      "version": "WXz9i6mVki0bBCrKdqB3"
+    },
+    {
+      "from": "src/index/ga.jspm.io/npm_@motionone/dom@10.12.0/dist/index.es.js",
+      "to": "src/index/ga.jspm.io/npm_@motionone/utils@10.14.0/dist/index.es.js",
+      "specifier": "@motionone/utils",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    },
+    {
+      "from": "src/index/ga.jspm.io/npm_@motionone/dom@10.12.0/dist/index.es.js",
+      "to": "src/index/ga.jspm.io/npm_@motionone/animation@10.12.0/dist/index.es.js",
+      "specifier": "@motionone/animation",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    },
+    {
+      "from": "src/index/ga.jspm.io/npm_@motionone/dom@10.12.0/dist/index.es.js",
+      "to": "src/index/ga.jspm.io/npm_tslib@2.4.0/tslib.es6.js",
+      "specifier": "tslib",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    },
+    {
+      "from": "src/index/ga.jspm.io/npm_@motionone/dom@10.12.0/dist/index.es.js",
+      "to": "src/index/ga.jspm.io/npm_hey-listen@1.0.8/dist/index.js",
+      "specifier": "hey-listen",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    },
+    {
+      "from": "src/index/ga.jspm.io/npm_@motionone/dom@10.12.0/dist/index.es.js",
+      "to": "src/index/ga.jspm.io/npm_@motionone/generators@10.12.0/dist/index.es.js",
+      "specifier": "@motionone/generators",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/v9AWX2URmiYsHf7GbctE/XxKAZ9KlhWqf5x1JMyyF/useOnChange.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js",
+      "specifier": "https://framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "3mKFSGQqKHV82uOV1eBc",
+      "version": "5fbRLvOpxZC0JOXugvwm"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/kNDwabfjDEb3vUxkQlZS/fSIr3AOAYbGlfSPgXpYu/useAutoMotionValue.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js",
+      "specifier": "https://framerusercontent.com/modules/3mKFSGQqKHV82uOV1eBc/5fbRLvOpxZC0JOXugvwm/isMotionValue.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "3mKFSGQqKHV82uOV1eBc",
+      "version": "5fbRLvOpxZC0JOXugvwm"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/kNDwabfjDEb3vUxkQlZS/fSIr3AOAYbGlfSPgXpYu/useAutoMotionValue.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/ExNgrA7EJTKUPpH6vIlN/eiOrSJ2Ab5M9jPCvVwUz/useConstant.js",
+      "specifier": "https://framerusercontent.com/modules/ExNgrA7EJTKUPpH6vIlN/eiOrSJ2Ab5M9jPCvVwUz/useConstant.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "ExNgrA7EJTKUPpH6vIlN",
+      "version": "eiOrSJ2Ab5M9jPCvVwUz"
+    },
+    {
+      "from": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/cuQH4dmpDnV8YK1mSgQX/KqRXqunFjE6ufhpc7ZRu/useFontControls.js",
+      "to": "src/OIjZRBmWDcIE2B6qgG1j/framerusercontent.com/modules/VTUDdizacRHpwbkOamr7/AykinQJbgwl92LvMGZwu/constants.js",
+      "specifier": "https://framerusercontent.com/modules/VTUDdizacRHpwbkOamr7/AykinQJbgwl92LvMGZwu/constants.js",
+      "resolution_type": "framer-module",
+      "match_method": "exact-mod-ver-name",
+      "module_id": "VTUDdizacRHpwbkOamr7",
+      "version": "AykinQJbgwl92LvMGZwu"
+    },
+    {
+      "from": "src/index/ga.jspm.io/npm_@motionone/animation@10.12.0/dist/index.es.js",
+      "to": "src/index/ga.jspm.io/npm_@motionone/utils@10.14.0/dist/index.es.js",
+      "specifier": "@motionone/utils",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    },
+    {
+      "from": "src/index/ga.jspm.io/npm_@motionone/animation@10.12.0/dist/index.es.js",
+      "to": "src/index/ga.jspm.io/npm_@motionone/easing@10.12.0/dist/index.es.js",
+      "specifier": "@motionone/easing",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    },
+    {
+      "from": "src/index/ga.jspm.io/npm_@motionone/generators@10.12.0/dist/index.es.js",
+      "to": "src/index/ga.jspm.io/npm_@motionone/utils@10.14.0/dist/index.es.js",
+      "specifier": "@motionone/utils",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    },
+    {
+      "from": "src/index/ga.jspm.io/npm_@motionone/easing@10.12.0/dist/index.es.js",
+      "to": "src/index/ga.jspm.io/npm_@motionone/utils@10.14.0/dist/index.es.js",
+      "specifier": "@motionone/utils",
+      "resolution_type": "vendored-npm",
+      "match_method": "ga.jspm.io"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+ "page": "refund-policy",
+ "url": "https://www.missingpieceinvites.com/refund-policy",
+ "status": 200,
+ "response_headers": {
+  "Cache-Control": "public, max-age=0, must-revalidate",
+  "Content-Type": "text/html",
+  "Link": "<https://framerusercontent.com>; rel=\"preconnect\", <https://framerusercontent.com>; rel=\"preconnect\"; crossorigin=\"\"",
+  "Server": "Framer/3e471b4",
+  "Server-Timing": "region;desc=\"ap-south-1\", cache;desc=\"not-cached\", ssg-status;desc=\"optimized\", version;desc=\"3e471b4\", instance;desc=\"59497d0\", route;desc=\"id=CiiiQJ7Ve&locale=default\", country;desc=\"IN\", ss-only-routes",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "title": "Refund Policy | Missing Piece – Modern Wedding Website Invites",
+ "html_lang": null,
+ "canonical": "https://www.missingpieceinvites.com/refund-policy",
+ "favicon": "https://framerusercontent.com/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
+ "apple_touch_icon": "https://framerusercontent.com/images/crQk5UzfRd9W9n54FdrUY2WUTU.png",
+ "meta": {
+  "viewport": "width=device-width",
+  "generator": "Framer 559aa4d",
+  "og:url": "https://www.missingpieceinvites.com/refund-policy",
+  "description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "framer-search-index": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/searchIndex-ak9BdwkbSkrp.json",
+  "framer-search-index-fallback": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/searchIndex-AYps5bSdUDBP.json",
+  "framer-html-plugin": "disable",
+  "og:type": "website",
+  "og:title": "Refund Policy | Missing Piece – Modern Wedding Website Invites",
+  "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Refund Policy | Missing Piece – Modern Wedding Website Invites",
+  "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "robots": "max-image-preview:large"
+ },
+ "json_ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "head_scripts": [
+  "https://t.contentsquare.net/uxa/ce8a8d35ab051.js",
+  "https://www.googletagmanager.com/gtag/js?id=G-VCMPQ02N6E",
+  "https://events.framer.com/script?v=2",
+  "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs"
+ ],
+ "inline_script_snippets": [
+  "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElement(\"link\");n.rel=\"modulepreload\";n.href=\"https://framer.com/edit/init.mjs\";document.head.appendChild(n)}}catch(e){}",
+  "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(arguments);};p[f].l=1*new Date();o=i.createElement(x);w=i.getElementsByTagName(x)[0];o.src=l;o.async=1;p[f].apiKey=\"784f02f4cb0afe3e5aba42e5d5c8670a93b6651937f02c0e6b974f7b7683f9df\";p[f].siteId=\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\";p[f].apiEndpoint=\"https://api.pixelflow.so/",
+  "window.dataLayer = window.dataLayer || [];\n\t  function gtag(){window.dataLayer.push(arguments);}\n\t  gtag('js', new Date());\n\t  gtag('config', 'G-VCMPQ02N6E');",
+  "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,document.body.appendChild(r),r.click(),r.remove()}function o(t){if(this.dataset.hydrated){this.removeEventListener(\"click\",o);return}t.preventDefault(),t.stopPropagation();let e=this.getAttribute(\"href\");if(!e)return;if(/Mac|iPod|iPhone|iPad/u.test(navigator.userAgent)?t.metaKey:t.ctrlKey)return n(e,",
+  "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),o=e===-1?\"\":r.substring(e),n=t.indexOf(\"?\"),h=n===-1?t:t.substring(0,n),d=n===-1?\"\":t.substring(n),s=new URLSearchParams(d),m=new URLSearchParams(a);for(let[i,l]of m)s.has(i)||i!==w&&s.append(i,l);let c=s.toString();return c===\"\"?t+o:h+\"?\"+c+o}var g='div#main a[href^=\"#\"],div#main a[href^=\"/\"],div#m",
+  "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}});"
+ ],
+ "preconnect": [
+  "https://fonts.gstatic.com",
+  "https://fonts.gstatic.com"
+ ],
+ "breakpoints": null,
+ "appear_animation_count": null,
+ "page_height": {
+  "mobile": 3730,
+  "desktop": 2391
+ },
+ "fonts_used": {
+  "mobile": [
+   {
+    "family": "Manrope",
+    "chars": 4520
+   },
+   {
+    "family": "Inter",
+    "chars": 863
+   }
+  ],
+  "desktop": [
+   {
+    "family": "Manrope",
+    "chars": 4523
+   },
+   {
+    "family": "Inter",
+    "chars": 863
+   }
+  ]
+ },
+ "fonts_loaded": [
+  "Inter 400 normal",
+  "Inter 700 normal",
+  "Inter Placeholder normal normal",
+  "Manrope 400 normal",
+  "Manrope 500 normal",
+  "Manrope 600 normal",
+  "Manrope 700 normal",
+  "Manrope Placeholder normal normal"
+ ],
+ "palette_bg": [
+  {
+   "hex": "#ffffff",
+   "share": 0.994
+  },
+  {
+   "hex": "#000000",
+   "share": 0.006
+  }
+ ],
+ "palette_text": [
+  {
+   "hex": "#000000",
+   "share": 0.977
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.011
+  },
+  {
+   "hex": "#1c1c1c",
+   "share": 0.007
+  },
+  {
+   "hex": "#5e5e5e",
+   "share": 0.005
+  }
+ ],
+ "framer_layer_names_desktop": {
+  "Main ": 1,
+  "Navigation Bar": 1,
+  "MP Logo": 2,
+  "Logo": 2,
+  "Content": 2,
+  "Center line": 2,
+  "NB Part 3 (CTA)": 2,
+  "Main CTA": 1,
+  "See Wedding Templates": 3,
+  "NB Menu": 2,
+  "NB Part 4 (Menu)": 2,
+  "Variant 1": 25,
+  "Ellipse 2": 1,
+  "Section 1": 1,
+  "FAQ": 1,
+  "Closed": 21,
+  "Top": 21,
+  "Answer": 21,
+  "Section 7": 1,
+  "Main Footer": 1,
+  "Footer - left side stack": 1,
+  "Get in touch stack": 1,
+  "Need Help? WhatsApp Us": 7,
+  "hello@missingpiecedesign.com": 1,
+  "Social": 1,
+  "Instagram": 2,
+  "Information Stack": 1,
+  "Get in touch": 1,
+  "Footer - Right Side": 1,
+  "Couple ad": 1,
+  "Footer": 1,
+  "Mp Logo Single": 1,
+  "5 2": 1,
+  "®": 1
+ },
+ "sticky_elements": {
+  "mobile": [],
+  "desktop": []
+ },
+ "fixed_elements": {
+  "mobile": [],
+  "desktop": []
+ },
+ "overflow_tracks_marquee_like": {
+  "mobile": [],
+  "desktop": []
+ },
+ "hover_effects_desktop": [],
+ "external_links": [
+  "https://www.instagram.com/missingpieceinvites",
+  "https://www.youtube.com/@MissingPieceInvites",
+  "mailto:hello@missingpiecedesign.com",
+  "mailto:hello@missingpieceinvites.com"
+ ],
+ "forms_inputs": [],
+ "non_get_requests": [
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za208zd9230496981xf1&_p=1795494543606&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=460019650.1795494546&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=390x844&uaa=arm&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=1&uap=iOS&uapv=17_5&uaw=0&ul=en-in&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795494546&sct=1&seg=0&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Frefund-policy&dt=Refund%20Policy%20%7C%20Missing%20Piece%20%E2%80%93%20Modern%20Wedding%20Website%20Invites&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=5321",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=621&pvt=n&la=en-IN&uc=0&url=https%3A%2F%2Fwww.missingpieceinvites.com%2Frefund-policy&dr=&dw=390&dh=3722&ww=390&wh=844&sw=390&sh=844&uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&ct=0",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=23&mdh=3722&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":0,\"ts\":2,\"x\":390,\"y\":844}]"
+  },
+  {
+   "url": "https://events.framer.com/anonymous",
+   "method": "POST",
+   "post": "[{\"source\":\"framer.site\",\"timestamp\":1795494550521,\"sentTimestamp\":1795494550523,\"data\":{\"type\":\"track\",\"uuid\":\"bfe008ed-5de6-b511-831c-c78d1fcd2eae\",\"event\":\"published_site_pageview\",\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"version\":2,\"routePath\":\"/refund-policy\",\"collectionItemId\":null,\"framerLocale\":\"en-US\",\"webPageId\":\"CiiiQJ7Ve\",\"referrer\":null,\"url\":\"https://www.missingpieceinvites.com/refund-policy\",\"hostname\":\"www.missingpieceinvites.com\",\"pathname\":\"/refund-policy\",\"hash\":null,\"search\":null,\"timezone\":\"Asia/Calcutta\",\"locale\":\"en-IN\",\"countryCode\":\"IN\",\"context\":{\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"visitTimeOrigin\":1795494541000.7,\"origin\":\"https://www.missingpieceinvites.com\",\"pathname\":\"/refund-policy\",\"search\":\"\"}}}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=23&mdh=3722&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":19,\"name\":\"TTFB\",\"val\":2554.7999999970198,\"ts\":3224},{\"type\":19,\"name\":\"FCP\",\"val\":9508,\"ts\":3724},{\"type\":19,\"name\":\"LCP\",\"val\":9508,\"ts\":3725},{\"type\":19,\"name\":\"CLS\",\"val\":0.0058911006447943896,\"ts\":3727}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=36&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":9942,\"x\":0,\"y\":506,\"d\":150.70000000298023}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=50&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":10770,\"x\":0,\"y\":1012,\"d\":161.3999999910593}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=77&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":11794,\"x\":0,\"y\":1518,\"d\":151.29999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=77&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":12575,\"x\":0,\"y\":2024,\"d\":167.5}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=90&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":13344,\"x\":0,\"y\":2530,\"d\":170.19999998807907}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=100&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":14286,\"x\":0,\"y\":2886,\"d\":161.6000000089407}]"
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za200zd9230496981xf1&_p=1795494543606&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=460019650.1795494546&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=390x844&uaa=arm&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=1&uap=iOS&uapv=17_5&uaw=0&ul=en-in&_s=2&tag_exp=115616985~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795494546&sct=1&seg=1&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Frefund-policy&dt=Refund%20Policy%20%7C%20Missing%20Piece%20%E2%80%93%20Modern%20Wedding%20Website%20Invites&en=scroll&epn.percent_scrolled=90&_et=13667&tfd=23999",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=100&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":17720,\"x\":0,\"y\":0,\"d\":166.59999999403954}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=100&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":21346,\"x\":0,\"y\":844,\"d\":166.29999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=100&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":23937,\"x\":0,\"y\":1688,\"d\":163.8999999910593}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b67ca353-a40b-ae31-8bc2-6a6b94b52c03&sn=1&hd=1795494546&v=15.285.0&pid=451732&pn=1&sr=100&mdh=3730&str=15&di=1877&dc=6418&fl=6419&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":25342,\"x\":0,\"y\":2532,\"d\":166.5}]"
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za208zd9230496981xf1&_p=1795494613083&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=260383871.1795494618&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-in&_s=1&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795494618&sct=1&seg=0&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Frefund-policy&dt=Refund%20Policy%20%7C%20Missing%20Piece%20%E2%80%93%20Modern%20Wedding%20Website%20Invites&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=7902",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=2791&pvt=n&la=en-IN&uc=0&url=https%3A%2F%2Fwww.missingpieceinvites.com%2Frefund-policy&dr=&dw=1440&dh=2391&ww=1440&wh=900&sw=1440&sh=900&uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&ct=0",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&sr=38&mdh=2391&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":0,\"ts\":2,\"x\":1440,\"y\":900},{\"type\":19,\"name\":\"FCP\",\"val\":11008,\"ts\":1295},{\"type\":19,\"name\":\"LCP\",\"val\":11008,\"ts\":1297},{\"type\":19,\"name\":\"CLS\",\"val\":0,\"ts\":1313}]"
+  },
+  {
+   "url": "https://events.framer.com/anonymous",
+   "method": "POST",
+   "post": "[{\"source\":\"framer.site\",\"timestamp\":1795494621533,\"sentTimestamp\":1795494622048,\"data\":{\"type\":\"track\",\"uuid\":\"b9082375-2648-52f3-d38d-23d19dce7482\",\"event\":\"published_site_pageview\",\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"version\":2,\"routePath\":\"/refund-policy\",\"collectionItemId\":null,\"framerLocale\":\"en-US\",\"webPageId\":\"CiiiQJ7Ve\",\"referrer\":null,\"url\":\"https://www.missingpieceinvites.com/refund-policy\",\"hostname\":\"www.missingpieceinvites.com\",\"pathname\":\"/refund-policy\",\"hash\":null,\"search\":null,\"timezone\":\"Asia/Calcutta\",\"locale\":\"en-IN\",\"countryCode\":\"IN\",\"context\":{\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"visitTimeOrigin\":1795494610483.7,\"origin\":\"https://www.missingpieceinvites.com\",\"pathname\":\"/refund-policy\",\"search\":\"\"}}}]"
+  },
+  {
+   "url": "https://events.framer.com/anonymous",
+   "method": "POST",
+   "post": "[{\"source\":\"framer.site\",\"timestamp\":1795494631844,\"sentTimestamp\":1795494631844,\"data\":{\"type\":\"track\",\"uuid\":\"9c6cbe24-aca3-ffd6-5308-6ba8ccfb2166\",\"event\":\"published_site_performance_loaf\",\"loafFrames\":[{\"startTimeMs\":15027,\"durationMs\":1210,\"blockingDurationMs\":1155,\"renderStartMs\":16220,\"styleAndLayoutStartMs\":16221,\"firstUIEventTimestampMs\":0,\"totalScriptCount\":0,\"scripts\":[]},{\"startTimeMs\":2590,\"durationMs\":3618,\"blockingDurationMs\":234,\"renderStartMs\":6036,\"styleAndLayoutStartMs\":6036,\"firstUIEventTimestampMs\":0,\"totalScriptCount\":1,\"scripts\":[{\"sourceURL\":\"https://slrgkgulru.pixelflow.so/pfm.js\",\"sourceCharPosition\":0,\"invokerType\":\"classic-script\",\"sourceFunctionName\":\"\",\"invoker\":\"https://slrgkgulru.pixelflow.so/pfm.js\",\"startTimeMs\":5271,\"executionStartMs\":5271,\"durationMs\":112,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0}]},{\"startTimeMs\":8352,\"durationMs\":2679,\"blockingDurationMs\":233,\"renderStartMs\":11030,\"styleAndLayoutStartMs\":11030,\"firstUIEventTimestampMs\":0,\"totalScriptCount\":10,\"scripts\":[{\"sourceURL\":\"https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js\",\"sourceCharPosition\":0,\"invokerType\":\"classic-script\",\"sourceFunctionName\":\"\",\"invoker\":\"https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js\",\"startTimeMs\":9426,\"executionStartMs\":9426,\"durationMs\":63,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js\",\"sourceCharPosition\":205,\"invokerType\":\"resolve-promise\",\"sourceFunctionName\":\"\",\"invoker\":\"Scheduler.yield.then\",\"startTimeMs\":9490,\"executionStartMs\":9490,\"durationMs\":185,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js\",\"sourceCharPosition\":50773,\"invokerType\":\"resolve-promise\",\"sourceFunctionName\":\"\",\"invoker\":\"Scheduler.yield.then\",\"startTimeMs\":9675,\"executionStartMs\":9675,\"durationMs\":24,\"forcedStyleAndLa"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&sr=38&mdh=2391&str=32&di=3701&dc=13821&fl=13823&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":19,\"name\":\"CLS\",\"val\":0.0028603853871956445,\"ts\":5200},{\"type\":19,\"name\":\"TTFB\",\"val\":2564.2000000029802,\"ts\":6610}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&sr=60&mdh=2391&str=32&di=3701&dc=13821&fl=13823&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":34486,\"x\":0,\"y\":540,\"d\":150.6000000089407}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&sr=83&mdh=2391&str=32&di=3701&dc=13821&fl=13823&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":35690,\"x\":0,\"y\":1080,\"d\":150.79999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&sr=100&mdh=2391&str=32&di=3701&dc=13821&fl=13823&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":36884,\"x\":0,\"y\":1491,\"d\":179.79999999701977}]"
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za200zd9230496981xf1&_p=1795494613083&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=260383871.1795494618&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-in&_s=2&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795494618&sct=1&seg=1&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Frefund-policy&dt=Refund%20Policy%20%7C%20Missing%20Piece%20%E2%80%93%20Modern%20Wedding%20Website%20Invites&en=scroll&epn.percent_scrolled=90&_et=38619&tfd=51687",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&sr=100&mdh=2391&str=32&di=3701&dc=13821&fl=13823&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":40300,\"x\":0,\"y\":0,\"d\":150.70000000298023}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&sr=100&mdh=2391&str=32&di=3701&dc=13821&fl=13823&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":50565,\"x\":0,\"y\":900,\"d\":150.5}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&sr=100&mdh=2391&str=32&di=3701&dc=13821&fl=13823&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":53532,\"x\":0,\"y\":1491,\"d\":150.29999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=1fd95b99-e5f6-a031-9bd1-87a995d04853&sn=1&hd=1795494620&v=15.285.0&pid=451732&pn=1&sr=100&mdh=2391&str=32&di=3701&dc=13821&fl=13823&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":55795,\"x\":0,\"y\":0,\"d\":152.29999999701977},{\"type\":6,\"ts\":58288,\"x\":180,\"y\":50,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>a:eq(0)>div:eq(0)>img:eq(0)\"},{\"type\":2,\"ts\":58290,\"x\":180,\"y\":50,\"xRel\":32596,\"yRel\":32768,\"tgtHM\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>a:eq(0)>div:eq(0)>img:eq(0)\",\"tgtHMH\":1294700604},{\"type\":7,\"ts\":60433,\"x\":2,\"y\":2,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>a:eq(0)>div:eq(0)>img:eq(0)\"},{\"type\":2,\"ts\":60434,\"x\":2,\"y\":2,\"xRel\":91,\"yRel\":1425,\"tgtHM\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)\",\"tgtHMH\":3331338208},{\"type\":6,\"ts\":65533,\"x\":1152,\"y\":52,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(1)>div:eq(0)>div:eq(0)>div:eq(1)>div:eq(0)>a:eq(0)>div:eq(0)>p:eq(0)\"},{\"type\":2,\"ts\":65533,\"x\":1152,\"y\":52,\"xRel\":32490,\"yRel\":32406,\"tgtHM\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(1)>div:eq(0)>div:eq(0)>div:eq(1)>div:eq(0)>a:eq(0)>div:eq(0)>p:eq(0)\",\"tgtHMH\":3359626377},{\"type\":7,\"ts\":67482,\"x\":2,\"y\":2,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(1)>div:eq(0)>div:eq(0)>div:eq(1)>div:eq(0)>a:eq(0)>div:eq(0)>p:eq(0)\"},{\"type\":2,\"ts\":67483,\"x\":2,\"y\":2,\"xRel\":91,\"yRel\":1425,\"tgtHM\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)\",\"tgtHMH\":3331338208},{\"type\":2,\"ts\":69568,\"x\":1318,\"y\":52,\"xRel\":32085,\"yRel\":32768,\"tgtHM\":\"div#1nwr1i3>div:eq(0)>div:eq(0)\",\"tgtHMH\":3271380700},{\"type\":2,\"ts\":73616,\"x\":2,\"y\":2,\"xRel\":91,\"yRel\":1425,\"tgtHM\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>div:eq(0)\",\"tgtHMH\":3331338208}]"
+  }
+ ]
+}

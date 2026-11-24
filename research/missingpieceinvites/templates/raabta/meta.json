@@ -1,0 +1,409 @@
+{
+  "slug": "raabta",
+  "template_name": "Raabta",
+  "demo_url": "https://www.missingpieceinvites.com/demos/raabta",
+  "product_card_url": "https://www.missingpieceinvites.com/product-cards/product-card-raabta",
+  "page_title": {
+    "demo": "Raabta – Muslim Wedding Invitation Website Template",
+    "product_card": "Raabta - Muslim Wedding Invitation Website Template"
+  },
+  "meta_description": {
+    "demo": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+    "product_card": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony."
+  },
+  "canonical": {
+    "demo": "https://www.missingpieceinvites.com/demos/raabta",
+    "product_card": "https://www.missingpieceinvites.com/product-cards/product-card-raabta"
+  },
+  "generator": "Framer 559aa4d",
+  "og_tags": {
+    "demo": {
+      "og:url": "https://www.missingpieceinvites.com/demos/raabta",
+      "og:type": "website",
+      "og:title": "Raabta – Muslim Wedding Invitation Website Template",
+      "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Raabta – Muslim Wedding Invitation Website Template",
+      "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+    },
+    "product_card": {
+      "og:url": "https://www.missingpieceinvites.com/product-cards/product-card-raabta",
+      "og:type": "website",
+      "og:title": "Raabta - Muslim Wedding Invitation Website Template",
+      "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Raabta - Muslim Wedding Invitation Website Template",
+      "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+    }
+  },
+  "price": {
+    "displayed": [
+      "INR 3999"
+    ],
+    "buy_links": [
+      "https://rzp.io/rzp/raabta"
+    ],
+    "note": "Prices parsed from visible text; layer names may contain stale prices (e.g. '₹ 5999')."
+  },
+  "product_card_description": "Perfect for Muslim weddings, Easy to edit, share, and make uniquely yours.",
+  "religion_category": "Muslim / Muslim weddings",
+  "fonts_used": [
+    {
+      "family": "Yaldevi",
+      "chars": 1900
+    },
+    {
+      "family": "Cormorant",
+      "chars": 902
+    },
+    {
+      "family": "Cormorant Upright",
+      "chars": 802
+    },
+    {
+      "family": "Aboreto",
+      "chars": 285
+    },
+    {
+      "family": "Gotu",
+      "chars": 130
+    },
+    {
+      "family": "Manrope",
+      "chars": 30
+    },
+    {
+      "family": "Cormorant Infant",
+      "chars": 12
+    }
+  ],
+  "font_face_families_declared": [
+    "&quot",
+    "'Aboreto'",
+    "'Cormorant Infant'",
+    "'Cormorant Unicase'",
+    "'Cormorant Upright'",
+    "'Cormorant'",
+    "'Gotu'",
+    "'Manrope'",
+    "'Yaldevi'",
+    "Inter",
+    "Manrope",
+    "sans-serif",
+    "var(--font-family)",
+    "var(--framer-blockquote-font-family-bold,var(--framer-font-family-bold))",
+    "var(--framer-blockquote-font-family-bold-italic,var(--framer-font-family-bold-italic))",
+    "var(--framer-blockquote-font-family-italic,var(--framer-font-family-italic))",
+    "var(--framer-font-family)",
+    "var(--framer-link-current-font-family,var(--framer-link-font-family,var(--framer-font-family)))",
+    "var(--framer-link-font-family,var(--framer-font-family))",
+    "var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family)))"
+  ],
+  "color_palette": {
+    "text_colors_computed": [
+      {
+        "hex": "#696b36",
+        "weight": 537
+      },
+      {
+        "hex": "#fbede2",
+        "weight": 480
+      },
+      {
+        "hex": "#45a086",
+        "weight": 475
+      },
+      {
+        "hex": "#f3ecba",
+        "weight": 310
+      },
+      {
+        "hex": "#e79300",
+        "weight": 179
+      },
+      {
+        "hex": "#dadca3",
+        "weight": 21
+      },
+      {
+        "hex": "#dcdda6",
+        "weight": 13
+      },
+      {
+        "hex": "#ffffff",
+        "weight": 8
+      }
+    ],
+    "background_colors_computed": [
+      {
+        "hex": "#ffffff",
+        "weight": 5012024
+      },
+      {
+        "hex": "#000000",
+        "weight": 3751
+      },
+      {
+        "hex": "#f86800",
+        "weight": 1596
+      }
+    ],
+    "dominant_colors_from_screenshots": [
+      {
+        "hex": "#50967b",
+        "share": 0.205
+      },
+      {
+        "hex": "#bcc16c",
+        "share": 0.173
+      },
+      {
+        "hex": "#d1adcc",
+        "share": 0.137
+      },
+      {
+        "hex": "#1e3442",
+        "share": 0.128
+      },
+      {
+        "hex": "#6e5637",
+        "share": 0.083
+      },
+      {
+        "hex": "#d0d28c",
+        "share": 0.081
+      },
+      {
+        "hex": "#ebe7bc",
+        "share": 0.065
+      },
+      {
+        "hex": "#d3be69",
+        "share": 0.05
+      },
+      {
+        "hex": "#6aab85",
+        "share": 0.04
+      },
+      {
+        "hex": "#bb9682",
+        "share": 0.038
+      }
+    ],
+    "note": "Backgrounds are mostly raster illustrations, so the screenshot-quantized palette is the more representative one."
+  },
+  "sections_mobile": [
+    {
+      "name": "Section 1",
+      "top": 7,
+      "height": 6583,
+      "text_start": "IMRAN WEDS ZOYA بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْم Bismillahir Rahmanir Rahee"
+    },
+    {
+      "name": "Section 2",
+      "top": 6590,
+      "height": 2781,
+      "text_start": "meet the bride and groom We are both so delighted that you will be joining us to"
+    },
+    {
+      "name": "Section 3",
+      "top": 9371,
+      "height": 3363,
+      "text_start": "Things to know To help you feel at ease and enjoy every moment of the celebratio"
+    },
+    {
+      "name": "Footer",
+      "top": 12734,
+      "height": 1268,
+      "text_start": "The countdown begins 00:00:00:00 Our families are excited that you are able to j"
+    }
+  ],
+  "sections_desktop": [
+    {
+      "name": "Section 1",
+      "top": 7,
+      "height": 6288
+    },
+    {
+      "name": "Section 2",
+      "top": 6295,
+      "height": 3252
+    },
+    {
+      "name": "Section 3",
+      "top": 9547,
+      "height": 2153
+    },
+    {
+      "name": "Footer",
+      "top": 11700,
+      "height": 1229
+    }
+  ],
+  "sticky_overlays": [
+    "Buy button stack",
+    "Music",
+    "Watermark"
+  ],
+  "has_music": true,
+  "music_urls": [
+    "https://framerusercontent.com/assets/7dqA8jlZHij9fuyhj602jarV4eg.mp3",
+    "https://framerusercontent.com/assets/7dqA8jlZHij9fuyhj602jarV4eg.mp3"
+  ],
+  "has_countdown": true,
+  "has_rsvp": true,
+  "has_map": true,
+  "has_gallery": true,
+  "has_video": false,
+  "video_urls": [],
+  "languages_scripts": {
+    "demo": {
+      "Latin": 1597,
+      "Arabic/Urdu": 34
+    },
+    "product_card": {
+      "Latin": 5716
+    }
+  },
+  "page_height_px": {
+    "demo_mobile": 14003,
+    "demo_desktop": 12929,
+    "product_card_mobile": 9802,
+    "product_card_desktop": 7898
+  },
+  "framer": {
+    "site_ids": [
+      "3bR6R2YrHoycodLqL6z8ep"
+    ],
+    "code_modules_demo": [
+      "Badge",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "OIjZRBmWDcIE2B6qgG1j",
+      "SlideShow",
+      "SmoothScroll_Prod",
+      "bKXkkad3R11VPbbI_CQgPGqCpAB9TMZPsedP0zkIb_Q",
+      "bMSELzOfJ",
+      "framer",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "script_main",
+      "siteMetadata",
+      "toplevel-deps",
+      "z2hMi6BSQ"
+    ],
+    "code_modules_product_card": [
+      "AnimatedLiquidBackground_Prod",
+      "BuJWZlyHtF2Zz4SrepcTXNj8EFR6HLUGCePSrTR6fn0",
+      "GsFmABblP",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "MsQM3UoGN",
+      "S31szeQ8U",
+      "WCpNorLVw",
+      "ZesZMpwC0",
+      "framer",
+      "lPJHaqiBB",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "rwZOO6yQ4",
+      "script_main",
+      "toplevel-deps",
+      "uPJGykgEo"
+    ],
+    "component_types_demo": {
+      "RichTextContainer": 70
+    },
+    "appear_animation_elements_demo": 66,
+    "appear_animations_on_load_by_breakpoint": {
+      "default (all breakpoints)": {
+        "count": 63,
+        "durations_s": {
+          "5.2": 61,
+          "5.6": 1,
+          "0.4": 1
+        },
+        "transition_types": {
+          "spring": 63
+        },
+        "animated_from": {
+          "rotate": 61,
+          "y": 62,
+          "opacity": 1
+        }
+      },
+      "(min-width: 810px) and (max-width: 1199.98px)": {
+        "count": 63,
+        "durations_s": {
+          "5.2": 61,
+          "5.6": 1,
+          "0.4": 1
+        },
+        "transition_types": {
+          "spring": 63
+        },
+        "animated_from": {
+          "rotate": 61,
+          "y": 62,
+          "opacity": 1
+        }
+      },
+      "(max-width: 809.98px)": {
+        "count": 63,
+        "durations_s": {
+          "5.2": 61,
+          "5.6": 1,
+          "0.4": 1
+        },
+        "transition_types": {
+          "spring": 63
+        },
+        "animated_from": {
+          "rotate": 61,
+          "y": 62,
+          "opacity": 1
+        }
+      }
+    },
+    "dom_media_counts_demo": {
+      "img": 106,
+      "audio": 1,
+      "iframe": 1
+    }
+  },
+  "demo_links": [
+    "https://missingpieceinvites.com/",
+    "https://missingpiecevites.com/",
+    "https://rzp.io/rzp/raabta",
+    "https://wa.me/91XXXXXXXXXX"
+  ],
+  "assets": {
+    "total_count": 180,
+    "total_bytes": 27354722,
+    "by_type": {
+      "image": {
+        "count": 62,
+        "bytes": 22867091
+      },
+      "font": {
+        "count": 100,
+        "bytes": 1669356
+      },
+      "audio": {
+        "count": 1,
+        "bytes": 1667166
+      },
+      "other": {
+        "count": 17,
+        "bytes": 1151109
+      }
+    },
+    "failed": []
+  }
+}

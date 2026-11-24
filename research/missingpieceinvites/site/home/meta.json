@@ -1,0 +1,705 @@
+{
+ "page": "home",
+ "url": "https://www.missingpieceinvites.com/",
+ "status": 200,
+ "response_headers": {
+  "Cache-Control": "public, max-age=0, must-revalidate",
+  "Content-Type": "text/html",
+  "Link": "<https://framerusercontent.com>; rel=\"preconnect\", <https://framerusercontent.com>; rel=\"preconnect\"; crossorigin=\"\"",
+  "Server": "Framer/3e471b4",
+  "Server-Timing": "region;desc=\"ap-south-1\", cache;desc=\"cached\", ssg-status;desc=\"optimized\", version;desc=\"3e471b4\", instance;desc=\"59497d0\", route;desc=\"id=NU5gDu6ml&locale=default\", country;desc=\"IN\", ss-only-routes",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "title": "Wedding Invitation Templates – Missing Piece",
+ "html_lang": null,
+ "canonical": "https://www.missingpieceinvites.com/",
+ "favicon": "https://framerusercontent.com/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
+ "apple_touch_icon": "https://framerusercontent.com/images/crQk5UzfRd9W9n54FdrUY2WUTU.png",
+ "meta": {
+  "viewport": "width=device-width",
+  "generator": "Framer 559aa4d",
+  "og:url": "https://www.missingpieceinvites.com/",
+  "description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "framer-search-index": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/searchIndex-ak9BdwkbSkrp.json",
+  "framer-search-index-fallback": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/searchIndex-AYps5bSdUDBP.json",
+  "framer-html-plugin": "disable",
+  "og:type": "website",
+  "og:title": "Wedding Invitation Templates – Missing Piece",
+  "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Wedding Invitation Templates – Missing Piece",
+  "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "robots": "max-image-preview:large"
+ },
+ "json_ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "head_scripts": [
+  "https://t.contentsquare.net/uxa/ce8a8d35ab051.js",
+  "https://www.googletagmanager.com/gtag/js?id=G-VCMPQ02N6E",
+  "https://events.framer.com/script?v=2",
+  "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs"
+ ],
+ "inline_script_snippets": [
+  "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElement(\"link\");n.rel=\"modulepreload\";n.href=\"https://framer.com/edit/init.mjs\";document.head.appendChild(n)}}catch(e){}",
+  "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(arguments);};p[f].l=1*new Date();o=i.createElement(x);w=i.getElementsByTagName(x)[0];o.src=l;o.async=1;p[f].apiKey=\"784f02f4cb0afe3e5aba42e5d5c8670a93b6651937f02c0e6b974f7b7683f9df\";p[f].siteId=\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\";p[f].apiEndpoint=\"https://api.pixelflow.so/",
+  "window.dataLayer = window.dataLayer || [];\n\t  function gtag(){window.dataLayer.push(arguments);}\n\t  gtag('js', new Date());\n\t  gtag('config', 'G-VCMPQ02N6E');",
+  "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,document.body.appendChild(r),r.click(),r.remove()}function o(t){if(this.dataset.hydrated){this.removeEventListener(\"click\",o);return}t.preventDefault(),t.stopPropagation();let e=this.getAttribute(\"href\");if(!e)return;if(/Mac|iPod|iPhone|iPad/u.test(navigator.userAgent)?t.metaKey:t.ctrlKey)return n(e,",
+  "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),o=e===-1?\"\":r.substring(e),n=t.indexOf(\"?\"),h=n===-1?t:t.substring(0,n),d=n===-1?\"\":t.substring(n),s=new URLSearchParams(d),m=new URLSearchParams(a);for(let[i,l]of m)s.has(i)||i!==w&&s.append(i,l);let c=s.toString();return c===\"\"?t+o:h+\"?\"+c+o}var g='div#main a[href^=\"#\"],div#main a[href^=\"/\"],div#m",
+  "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void 0&&(t=e()),t)}var q=e=>e;var D=e=>e*1e3,P=e=>e/1e3;var U=e=>Array.isArray(e)&&typeof e[0]==\"number\";var F=(e,t,r=10)=>{let n=\"\",o=Math.max(Math.round(t/r),2);for(let i=0;i<o;i++)n+=Math.round(e(i/(o-1))*1e4)/1e4+\", \";return`linear(${n.substring(0,n.length-2)})`};function N(e,t=50,r=2e4,n){let o=0,i",
+  "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u\")return;let e={detail:{bg:document.hidden}};requestAnimationFrame(()=>{let a=\"framer-appear-start\";performance.mark(a,e),animator.animateAppearEffects(JSON.parse(window.__framer__appearAnimationsContent.text),(m,p,d)=>{let t=document.querySelector(m);if(t)for(let[r,f]of Object.entries(p))animator.s",
+  "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}});"
+ ],
+ "preconnect": [
+  "https://fonts.gstatic.com",
+  "https://fonts.gstatic.com"
+ ],
+ "breakpoints": [
+  {
+   "hash": "18rapg7",
+   "mediaQuery": "(min-width: 2000px)"
+  },
+  {
+   "hash": "1bzh3nq",
+   "mediaQuery": "(min-width: 1200px) and (max-width: 1999.98px)"
+  },
+  {
+   "hash": "tp2gaq",
+   "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+  },
+  {
+   "hash": "fpt4qn",
+   "mediaQuery": "(max-width: 809.98px)"
+  },
+  {
+   "hash": "1e77eq1",
+   "mediaQuery": "(min-width: 1094px)"
+  },
+  {
+   "hash": "32ruxk",
+   "mediaQuery": "(min-width: 810px) and (max-width: 1093.98px)"
+  },
+  {
+   "hash": "1k1qxhe",
+   "mediaQuery": "(max-width: 809.98px)"
+  }
+ ],
+ "appear_animation_count": 10,
+ "page_height": {
+  "mobile": 16908,
+  "desktop": 9852
+ },
+ "fonts_used": {
+  "mobile": [
+   {
+    "family": "Manrope",
+    "chars": 8215
+   }
+  ],
+  "desktop": [
+   {
+    "family": "Manrope",
+    "chars": 8374
+   }
+  ]
+ },
+ "fonts_loaded": [
+  "Manrope 400 normal",
+  "Manrope 500 normal",
+  "Manrope 600 normal",
+  "Manrope 700 normal",
+  "Manrope 800 normal",
+  "Manrope Placeholder normal normal"
+ ],
+ "palette_bg": [
+  {
+   "hex": "#ffffff",
+   "share": 0.703
+  },
+  {
+   "hex": "#f7f7f7",
+   "share": 0.229
+  },
+  {
+   "hex": "#f6f6f6",
+   "share": 0.059
+  },
+  {
+   "hex": "#000000",
+   "share": 0.009
+  }
+ ],
+ "palette_text": [
+  {
+   "hex": "#000000",
+   "share": 0.715
+  },
+  {
+   "hex": "#1c1c1c",
+   "share": 0.104
+  },
+  {
+   "hex": "#1e1e1e",
+   "share": 0.069
+  },
+  {
+   "hex": "#3b3b3b",
+   "share": 0.04
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.026
+  },
+  {
+   "hex": "#444444",
+   "share": 0.017
+  },
+  {
+   "hex": "#a6a6a6",
+   "share": 0.016
+  },
+  {
+   "hex": "#5e5e5e",
+   "share": 0.011
+  },
+  {
+   "hex": "#666666",
+   "share": 0.002
+  }
+ ],
+ "framer_layer_names_desktop": {
+  "Main Container": 1,
+  "Section 1 (Desktop)": 1,
+  "Navigation Bar": 1,
+  "MP Logo": 2,
+  "Logo": 2,
+  "Content": 6,
+  "Center line": 2,
+  "NB Part 3 (CTA)": 2,
+  "Main CTA": 2,
+  "See Wedding Templates": 9,
+  "NB Menu": 2,
+  "NB Part 4 (Menu)": 2,
+  "Variant 1": 80,
+  "Ellipse 2": 1,
+  "Content: Heading + Ticker": 1,
+  "Hero Content - Phone": 1,
+  "H1+H2+CTA": 1,
+  "Eye brow": 1,
+  "Heading": 1,
+  "Subheading": 1,
+  "Desktop Ticker Stack": 1,
+  "Carousels": 1,
+  "Right Mask": 1,
+  "Carousel": 1,
+  "Arms": 1,
+  "Image": 10,
+  "Center 0": 1,
+  "Arm 2": 1,
+  "Center left 2": 1,
+  "Arm 3": 1,
+  "Center left 3": 1,
+  "Arm 4": 1,
+  "Arm 5": 1,
+  "Arm 6": 1,
+  "Arm 7": 1,
+  "Center right 2": 1,
+  "Section 2": 2,
+  "Heading Section 2 - Phone": 1,
+  "Desktop View": 1,
+  "Left": 6,
+  "Combination": 3,
+  "Right": 3,
+  "Product cards": 1,
+  "Stack 1": 1,
+  "Stack 2": 1,
+  "Active": 1,
+  "Title": 7,
+  "Default": 7,
+  "Main - Product Card (CMS)": 9,
+  "Frame": 9,
+  "Macbook": 9,
+  "Missing Piece Logo": 9,
+  "Card details": 9,
+  "Car title": 9,
+  "Udaipur": 9,
+  "Stack": 9,
+  "Buttons/Price Button": 9,
+  "INR Price": 9,
+  "Card description": 9,
+  "Download, customize, preview, and publish your personalized Framer template effortlessly in just a few": 9,
+  "Section 3": 1,
+  "Features desktop": 1,
+  "All features combined": 1,
+  "Main features heading": 1,
+  "CTA stack": 1,
+  "Home-Desktop-Scroll": 4,
+  "Feature Combined": 1,
+  "Desktop": 7,
+  "Line stack": 6,
+  "Line 91": 6,
+  "Pointers": 6,
+  "IMG_8247 1": 6,
+  "Elder-Friendly Design": 6,
+  "No more squinting at tiny-boring whatsapp videos": 6,
+  "Section 4": 1,
+  "How to 1": 3,
+  "Container": 3,
+  "Section 5": 1,
+  "Printed Invites": 1,
+  "Video Invites": 1,
+  "Missing Piece Logo - PNG": 1,
+  "Group": 1,
+  "Cost": 1,
+  "High": 1,
+  "Moderate": 1,
+  "Low": 1,
+  "Line 80": 3,
+  "Customization": 2,
+  "Limited": 3,
+  "Hard": 3,
+  "Easy": 3,
+  "Interactivity": 1,
+  "Vector": 1,
+  "Section 6": 1,
+  "Testimonials": 1,
+  "Testimonial card": 3,
+  "Section 7": 2,
+  "FAQ": 1,
+  "Closed": 24,
+  "Top": 24,
+  "Answer": 24,
+  "Instagram CTA": 1,
+  "Subscribe box": 1,
+  "Main Footer": 1,
+  "Footer - left side stack": 1,
+  "Get in touch stack": 1,
+  "Need Help? WhatsApp Us": 7,
+  "hello@missingpiecedesign.com": 1,
+  "Social": 1,
+  "Instagram": 2,
+  "Information Stack": 1,
+  "Get in touch": 1,
+  "Footer - Right Side": 1,
+  "Couple ad": 1,
+  "Footer": 1,
+  "Mp Logo Single": 1,
+  "5 2": 1,
+  "®": 1
+ },
+ "sticky_elements": {
+  "mobile": [
+   {
+    "chain": [
+     "Main Container",
+     "Section 3",
+     "Main features heading"
+    ],
+    "top": "50px",
+    "x": 0,
+    "y": 9634,
+    "w": 390,
+    "h": 161
+   },
+   {
+    "chain": [
+     "Main Container",
+     "Section 3",
+     "Features"
+    ],
+    "top": "200px",
+    "x": 0,
+    "y": 7750,
+    "w": 390,
+    "h": 2046
+   },
+   {
+    "chain": [
+     "Section 3",
+     "Features",
+     "Content"
+    ],
+    "top": "200px",
+    "x": 0,
+    "y": 7750,
+    "w": 390,
+    "h": 2046
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "200px",
+    "x": 18,
+    "y": 9425,
+    "w": 354,
+    "h": 299
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "200px",
+    "x": 18,
+    "y": 9425,
+    "w": 354,
+    "h": 299
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "200px",
+    "x": 18,
+    "y": 9425,
+    "w": 354,
+    "h": 299
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "200px",
+    "x": 18,
+    "y": 9425,
+    "w": 354,
+    "h": 299
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "200px",
+    "x": 18,
+    "y": 9425,
+    "w": 354,
+    "h": 299
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "200px",
+    "x": 18,
+    "y": 9425,
+    "w": 354,
+    "h": 299
+   }
+  ],
+  "desktop": [
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Main features heading"
+    ],
+    "top": "50px",
+    "x": 80,
+    "y": 4082,
+    "w": 640,
+    "h": 195
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "50px",
+    "x": 720,
+    "y": 4094,
+    "w": 640,
+    "h": 184
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "50px",
+    "x": 720,
+    "y": 4094,
+    "w": 640,
+    "h": 184
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "50px",
+    "x": 720,
+    "y": 4094,
+    "w": 640,
+    "h": 184
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "50px",
+    "x": 720,
+    "y": 4094,
+    "w": 640,
+    "h": 184
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "50px",
+    "x": 720,
+    "y": 4094,
+    "w": 640,
+    "h": 184
+   },
+   {
+    "chain": [
+     "Content",
+     "All features combined",
+     "Feature Combined"
+    ],
+    "top": "50px",
+    "x": 720,
+    "y": 4094,
+    "w": 640,
+    "h": 184
+   }
+  ]
+ },
+ "fixed_elements": {
+  "mobile": [],
+  "desktop": []
+ },
+ "overflow_tracks_marquee_like": {
+  "mobile": [
+   {
+    "chain": [
+     "Main Container",
+     "Section 6"
+    ],
+    "sw": 4013,
+    "cw": 390,
+    "x": 0,
+    "y": 13051,
+    "w": 390,
+    "h": 550
+   }
+  ],
+  "desktop": [
+   {
+    "chain": [
+     "Main Container",
+     "Section 6"
+    ],
+    "sw": 5981,
+    "cw": 1440,
+    "x": 0,
+    "y": 6766,
+    "w": 1440,
+    "h": 550
+   }
+  ]
+ },
+ "hover_effects_desktop": [],
+ "external_links": [
+  "https://rzp.io/rzp/ayodhyaa",
+  "https://rzp.io/rzp/city",
+  "https://rzp.io/rzp/city2",
+  "https://rzp.io/rzp/city3",
+  "https://rzp.io/rzp/laavan",
+  "https://rzp.io/rzp/meenaaya",
+  "https://rzp.io/rzp/meenaya2",
+  "https://rzp.io/rzp/mountain",
+  "https://rzp.io/rzp/raabta2",
+  "https://www.instagram.com/missingpieceinvites",
+  "https://www.instagram.com/missingpieceinvites/",
+  "https://www.youtube.com/@MissingPieceInvites",
+  "mailto:hello@missingpiecedesign.com",
+  "mailto:hello@missingpieceinvites.com"
+ ],
+ "forms_inputs": [],
+ "non_get_requests": [
+  {
+   "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=853&pvt=n&la=en-IN&uc=0&url=https%3A%2F%2Fwww.missingpieceinvites.com%2F&dr=&dw=390&dh=16871&ww=390&wh=844&sw=390&sh=844&uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&ct=0",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bi0h2v9230496981za208zd9230496981xf1&_p=1795491773641&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=723986030.1795491779&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=390x844&uaa=arm&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=1&uap=iOS&uapv=17_5&uaw=0&ul=en-in&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795491778&sct=1&seg=0&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2F&dt=Wedding%20Invitation%20Templates%20%E2%80%93%20Missing%20Piece&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=5526",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=5&mdh=16871&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":0,\"ts\":2,\"x\":390,\"y\":844},{\"type\":19,\"name\":\"FCP\",\"val\":680,\"ts\":7},{\"type\":19,\"name\":\"LCP\",\"val\":680,\"ts\":8},{\"type\":19,\"name\":\"LCP\",\"val\":2284,\"ts\":8},{\"type\":19,\"name\":\"CLS\",\"val\":0,\"ts\":9}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=5&mdh=16871&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":19,\"name\":\"TTFB\",\"val\":192.39999999850988,\"ts\":789},{\"type\":19,\"name\":\"CLS\",\"val\":0.001296017609667348,\"ts\":790}]"
+  },
+  {
+   "url": "https://events.framer.com/anonymous",
+   "method": "POST",
+   "post": "[{\"source\":\"framer.site\",\"timestamp\":1795491779704,\"sentTimestamp\":1795491780426,\"data\":{\"type\":\"track\",\"uuid\":\"83ca04c3-b7b1-fb81-17d3-d416bd724dbf\",\"event\":\"published_site_pageview\",\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"version\":2,\"routePath\":\"/\",\"collectionItemId\":null,\"framerLocale\":\"en-US\",\"webPageId\":\"NU5gDu6ml\",\"referrer\":null,\"url\":\"https://www.missingpieceinvites.com/\",\"hostname\":\"www.missingpieceinvites.com\",\"pathname\":\"/\",\"hash\":null,\"search\":null,\"timezone\":\"Asia/Calcutta\",\"locale\":\"en-IN\",\"countryCode\":\"IN\",\"context\":{\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"visitTimeOrigin\":1795491773403.7,\"origin\":\"https://www.missingpieceinvites.com\",\"pathname\":\"/\",\"search\":\"\"}}}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=8&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":8948,\"x\":0,\"y\":506,\"d\":158.5}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=11&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":9486,\"x\":0,\"y\":1012,\"d\":150.79999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=14&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":10009,\"x\":0,\"y\":1518,\"d\":156.30000000447035}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=17&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":10768,\"x\":0,\"y\":2024,\"d\":151.10000000149012}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=20&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":18521,\"x\":0,\"y\":2530,\"d\":151.70000000298023}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=23&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":19203,\"x\":0,\"y\":3036,\"d\":152.19999999552965}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=26&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":20003,\"x\":0,\"y\":3542,\"d\":152.19999999552965}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=29&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":21450,\"x\":0,\"y\":4048,\"d\":150.29999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=32&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":31574,\"x\":0,\"y\":4554,\"d\":152.89999999850988}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=35&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":32188,\"x\":0,\"y\":5060,\"d\":153.89999999850988}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=38&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":32786,\"x\":0,\"y\":5566,\"d\":152.30000000447035}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=41&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":33651,\"x\":0,\"y\":6072,\"d\":152.10000000149012}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=44&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":41077,\"x\":0,\"y\":6578,\"d\":155.10000000149012}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=47&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":41835,\"x\":0,\"y\":7084,\"d\":152.10000000149012}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=50&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":42428,\"x\":0,\"y\":7590,\"d\":194.70000000298023}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=53&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":42934,\"x\":0,\"y\":8096,\"d\":152.60000000149012}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=56&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":43767,\"x\":0,\"y\":8602,\"d\":152.60000000149012}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=59&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":44084,\"x\":0,\"y\":9108,\"d\":151.80000000447035}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=62&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":44621,\"x\":0,\"y\":9614,\"d\":155.89999999850988},{\"type\":0,\"ts\":44759,\"x\":390,\"y\":844,\"d\":150.30000000447035}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=65&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":45135,\"x\":0,\"y\":10120,\"d\":151.5},{\"type\":0,\"ts\":45418,\"x\":390,\"y\":844,\"d\":159.5}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=68&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":45758,\"x\":0,\"y\":10626,\"d\":152},{\"type\":0,\"ts\":45969,\"x\":390,\"y\":844,\"d\":157.70000000298023}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=71&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":46602,\"x\":0,\"y\":11132,\"d\":151.5}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=74&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":47221,\"x\":0,\"y\":11638,\"d\":153.79999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=77&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":47720,\"x\":0,\"y\":12144,\"d\":150.79999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=b41029e0-a40b-a8f0-9825-ae9f5b356d67&sn=1&hd=1795491778&v=15.285.0&pid=451732&pn=1&sr=80&mdh=16908&str=15&di=884&dc=5923&fl=5927&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":48237,\"x\":0,\"y\":12650,\"d\":154.30000000447035}]"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+/* Extracted from templates/city-3/raw/demo.html
+ * <style data-framer-breakpoint-css>
+ */
+
+@media(min-width: 1400px) {
+  .hidden-h384p3 {
+    display: none !important
+  }
+}
+
+@media(min-width: 810px) and (max-width: 1399.98px) {
+  .hidden-1epvglb {
+    display: none !important
+  }
+}
+
+@media(max-width: 809.98px) {
+  .hidden-geqafa {
+    display: none !important
+  }
+}

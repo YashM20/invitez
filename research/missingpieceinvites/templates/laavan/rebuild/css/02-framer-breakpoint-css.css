@@ -1,0 +1,21 @@
+/* Extracted from templates/laavan/raw/demo.html
+ * <style data-framer-breakpoint-css>
+ */
+
+@media(min-width: 1200px) {
+  .hidden-1c5acqi {
+    display: none !important
+  }
+}
+
+@media(min-width: 810px) and (max-width: 1199.98px) {
+  .hidden-11qgj4d {
+    display: none !important
+  }
+}
+
+@media(max-width: 809.98px) {
+  .hidden-1kn64p5 {
+    display: none !important
+  }
+}

@@ -1,0 +1,2235 @@
+{
+ "template": "ayodhya",
+ "framer_semantics": {
+  "appear_on_load": "Framer 'Appear' effect (optimized): element starts at `initial` (rendered into SSR inline style) and animates to `animate` immediately on load. Springs use Framer's duration/bounce form: {type:'spring', duration, bounce} -> in Motion: transition={{type:'spring', duration, bounce}} (visualDuration semantics as Framer).",
+  "in_view": "__framer__styleAppearEffectEnabled: animates from __framer__enter to the layer's resting style when it enters the viewport (threshold = fraction visible), back to __framer__exit when it leaves (unless animateOnce). Motion: whileInView / useInView.",
+  "parallax": "__framer__parallaxTransformEnabled + __framer__speed S: layer translates by scrollDelta*(1 - S/100) (S=100 -> normal scroll, S<100 -> lags/moves slower, observed dTy/dScroll = 1 - S/100). Motion: useScroll + useTransform(scrollY, v => v*(1-S/100)).",
+  "scroll_transform": "__framer__styleTransformEffectEnabled: interpolates between transformTargets as the layer scrolls through the viewport (or relative to a `ref` target). Motion: useScroll({target, offset}) + useTransform.",
+  "loop": "__framer__loopEffectEnabled: infinite animation to __framer__loop with __framer__loopTransition, repeatType mirror/loop.",
+  "presence": "__framer__presenceInitial/Animate: mount animation inside components (variant switch / first render).",
+  "transformTemplate": "custom transform prefix, e.g. translateX(-50%) for centred absolutely-positioned layers."
+ },
+ "appear_on_load": [
+  {
+   "name": "Mandir",
+   "class": "1a5xx1u",
+   "type": "Image1",
+   "initial": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 2,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 520
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0,
+     "delay": 0,
+     "duration": 3.6,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {scale:2, y:520} -> {identity} [type=spring duration=3.6 bounce=0 delay=0]",
+   "ssr_per_breakpoint": {
+    "default": "{scale:2, y:520} -> {identity} [type=spring duration=3.6 bounce=0 delay=0]",
+    "Tablet": "{scale:2, y:520} -> {identity} [type=spring duration=3.6 bounce=0 delay=0]",
+    "Phone": "{scale:2, y:520} -> {identity} [type=spring duration=3.6 bounce=0 delay=0]"
+   }
+  },
+  {
+   "name": "DO NOT EDIT",
+   "class": "easnpm-container",
+   "type": "Animated Gradient Background",
+   "initial": {
+    "opacity": 0.001,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 1.4,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {opacity:0.001} -> {identity} [type=spring duration=3 bounce=0.2 delay=1.4]"
+  },
+  {
+   "name": "DO NOT EDIT",
+   "class": "1fw1gcj-container",
+   "type": "Animated Gradient Background",
+   "initial": {
+    "opacity": 0.001,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 1.4,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "summary": "appear(on load, optimized): {opacity:0.001} -> {identity} [type=spring duration=3 bounce=0.2 delay=1.4]"
+  }
+ ],
+ "in_view": [
+  {
+   "name": "Buy button stack",
+   "class": "hphrkk",
+   "type": "motion.div",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 3,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  },
+  {
+   "name": "Floating button",
+   "class": "1hqs1ma-container",
+   "type": "Floating button",
+   "enter": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "animate": {
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    }
+   },
+   "exit": {
+    "opacity": 0,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1,
+    "skewX": 0,
+    "skewY": 0,
+    "transition": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    },
+    "x": 0,
+    "y": 0
+   },
+   "once": false,
+   "threshold": 0,
+   "targetOpacity": 1
+  }
+ ],
+ "parallax": [
+  {
+   "name": "Section 1",
+   "class": "73padj",
+   "type": "motion.div",
+   "speed": 70,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_desktop": 0.3
+  },
+  {
+   "name": "Names",
+   "class": "3bge7t",
+   "type": "motion.div",
+   "speed": 80,
+   "offset": 0,
+   "adjustPosition": false,
+   "observed_dTy_per_px_desktop": 0.2
+  }
+ ],
+ "scroll_transforms": [
+  {
+   "name": "Paper CTA",
+   "class": "1dhtsls",
+   "type": "motion.div",
+   "targets": [
+    {
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "ref": {
+      "$ref": "ref3",
+      "$expr": "React.useRef(null)"
+     },
+     "target": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 700
+     }
+    }
+   ],
+   "trigger": "onScrollTarget",
+   "viewportThreshold": 0,
+   "summary": [
+    "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}"
+   ],
+   "observed_translateY_mobile": [
+    [
+     7174,
+     0.0
+    ],
+    [
+     7596,
+     292.8
+    ],
+    [
+     8018,
+     673.0
+    ],
+    [
+     8440,
+     700.0
+    ],
+    [
+     8862,
+     700.0
+    ],
+    [
+     9284,
+     700.0
+    ],
+    [
+     9706,
+     700.0
+    ],
+    [
+     10128,
+     700.0
+    ],
+    [
+     10550,
+     700.0
+    ],
+    [
+     10972,
+     700.0
+    ],
+    [
+     11394,
+     700.0
+    ],
+    [
+     11816,
+     700.0
+    ],
+    [
+     12238,
+     700.0
+    ],
+    [
+     12660,
+     700.0
+    ],
+    [
+     13082,
+     700.0
+    ],
+    [
+     13504,
+     700.0
+    ],
+    [
+     13926,
+     700.0
+    ],
+    [
+     14348,
+     700.0
+    ],
+    [
+     14770,
+     700.0
+    ]
+   ],
+   "observed_translateY_desktop": [
+    [
+     4050,
+     0.0
+    ],
+    [
+     4500,
+     1.3
+    ],
+    [
+     4950,
+     543.0
+    ],
+    [
+     5400,
+     700.0
+    ],
+    [
+     5850,
+     700.0
+    ],
+    [
+     6300,
+     700.0
+    ],
+    [
+     6750,
+     700.0
+    ],
+    [
+     7200,
+     700.0
+    ],
+    [
+     7650,
+     700.0
+    ],
+    [
+     8100,
+     700.0
+    ],
+    [
+     8550,
+     700.0
+    ],
+    [
+     9000,
+     700.0
+    ],
+    [
+     9450,
+     700.0
+    ],
+    [
+     9900,
+     700.0
+    ],
+    [
+     10350,
+     700.0
+    ]
+   ]
+  }
+ ],
+ "loops": [
+  {
+   "name": "Add your music file",
+   "class": "thelnv-container",
+   "type": "Audio",
+   "to": {
+    "opacity": 1,
+    "rotate": 0,
+    "rotateX": 0,
+    "rotateY": 0,
+    "scale": 1.1,
+    "skewX": 0,
+    "skewY": 0,
+    "x": 0,
+    "y": 0
+   },
+   "transition": {
+    "bounce": 0.15,
+    "delay": 0,
+    "duration": 1,
+    "type": "spring"
+   },
+   "repeatType": "mirror",
+   "repeatDelay": 0,
+   "pauseOffscreen": false
+  }
+ ],
+ "presence": [],
+ "transform_templates": [],
+ "sticky": [
+  {
+   "class": "1p73rcv",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 843
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 10350,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "znmv61",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "130px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 843
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 10350,
+     "viewport_top": 130
+    }
+   ]
+  },
+  {
+   "class": "1ee1h2g",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 843
+    }
+   ]
+  },
+  {
+   "class": "13yb212",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "150px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 843
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 10350,
+     "viewport_top": 150
+    }
+   ]
+  },
+  {
+   "class": "htarma",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "150px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 843
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 10350,
+     "viewport_top": 150
+    }
+   ]
+  },
+  {
+   "class": "kxxrnv",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "150px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 843
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 10350,
+     "viewport_top": 150
+    }
+   ]
+  },
+  {
+   "class": "dt0jnx",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "150px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 843
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 10350,
+     "viewport_top": 150
+    }
+   ]
+  },
+  {
+   "class": "13497uy",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "100px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 843
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 10350,
+     "viewport_top": 100
+    }
+   ]
+  },
+  {
+   "class": "1prg4x9",
+   "name": "Watermark",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "100px",
+   "bottom": "0px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 843
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 10350,
+     "viewport_top": 100
+    }
+   ]
+  },
+  {
+   "class": "hphrkk",
+   "name": "Buy button stack",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "0px",
+   "bottom": "10px",
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 833
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 450,
+     "scrollY_to": 10350,
+     "viewport_top": 0
+    }
+   ]
+  },
+  {
+   "class": "56dvpr",
+   "name": "Music",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": "10",
+   "height": "1px",
+   "observed_pinned_mobile": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 14770,
+     "viewport_top": 620
+    }
+   ],
+   "observed_pinned_desktop": [
+    {
+     "scrollY_from": 0,
+     "scrollY_to": 10350,
+     "viewport_top": 10
+    }
+   ]
+  },
+  {
+   "class": "1joa6vh",
+   "name": null,
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": null,
+   "bottom": null,
+   "z-index": "8",
+   "height": "897px"
+  },
+  {
+   "class": "1dhtsls",
+   "name": "Paper CTA",
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "0px",
+   "bottom": null,
+   "z-index": "2",
+   "height": "min-content"
+  },
+  {
+   "class": "1uizx46",
+   "name": null,
+   "breakpoint": "Desktop",
+   "position": "sticky",
+   "top": "0px",
+   "bottom": null,
+   "z-index": null,
+   "height": "min-content"
+  },
+  {
+   "class": "dsks2b",
+   "name": "Stack",
+   "breakpoint": "Phone",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": null,
+   "height": null
+  },
+  {
+   "class": "5gzxhi-container",
+   "name": "Button",
+   "breakpoint": "Phone",
+   "position": "sticky",
+   "top": "10px",
+   "bottom": null,
+   "z-index": null,
+   "height": null
+  }
+ ],
+ "breakpoint_fx_overrides": [
+  {
+   "name": "Section 1",
+   "class": "73padj",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "{\"__framer__parallaxTransformEnabled\": null}"
+    ]
+   }
+  },
+  {
+   "name": "Names",
+   "class": "3bge7t",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "{\"__framer__parallaxTransformEnabled\": null}"
+    ]
+   }
+  },
+  {
+   "name": "Spacer",
+   "class": "1jzr18e",
+   "type": "motion.div",
+   "by_breakpoint": {
+    "Phone": [
+     "scroll-transform (trigger=onScrollTarget, viewportThreshold=0): @start {identity} -> @ref {y:700}"
+    ]
+   }
+  }
+ ],
+ "component_internal_fx": {
+  "Couple's names 3": [
+   {
+    "layer": "Desktop",
+    "class": "3lhjik",
+    "fx": [
+     "parallax: speed=70% offset=0 adjustPosition=False"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "s9ty28",
+    "fx": [
+     "appear(on load, optimized): {rotate:12, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "6owqow",
+    "fx": [
+     "appear(on load, optimized): {rotate:15, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "yowxns",
+    "fx": [
+     "appear(on load, optimized): {rotate:-10, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    ]
+   }
+  ],
+  "Join us": [
+   {
+    "layer": "You to join us in the wedding celebrations of",
+    "class": "1sgfkcc",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translate(-50%, -50%) ${t}`'}"
+    ]
+   }
+  ],
+  "Event Card": [
+   {
+    "layer": "Event Card - Desktop ",
+    "class": "1m1xn83",
+    "fx": [
+     "presence: {opacity:0.001} -> {identity} [type=spring duration=0.4 bounce=0.2 delay=0]"
+    ]
+   },
+   {
+    "layer": null,
+    "class": "21z3c",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateY(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "CTA - 1": [
+   {
+    "layer": "join our journey",
+    "class": "78j2p3",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   },
+   {
+    "layer": "Arroww",
+    "class": "jcxodx",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "CTA - 3": [
+   {
+    "layer": "Closet open",
+    "class": "bfecvp",
+    "fx": [
+     "loop: to {opacity:0} [type=tween duration=1 delay=2 ease=[0.7, -0.35, 0.3, 1.35]] repeatType=loop repeatDelay=0 pauseOffscreen=False",
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "WhatsApp link": [
+   {
+    "layer": "Star 2",
+    "class": "tphhzz",
+    "fx": [
+     "scroll-transform (trigger=onScroll, viewportThreshold=None): @start {identity} -> @start {rotate:580}"
+    ]
+   },
+   {
+    "layer": "Looking forward to see you",
+    "class": "15rh2is",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   },
+   {
+    "layer": "Click the link to RSVP",
+    "class": "mr9uck",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   },
+   {
+    "layer": "WhatsApp Link",
+    "class": "1l1mau6",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "Button": [
+   {
+    "layer": "Ellipse 2",
+    "class": "1vsrqv2",
+    "fx": [
+     "loop: to {rotate:360, scale:1.1} [type=tween duration=1 delay=0 ease=[0, 0, 1, 1]] repeatType=mirror repeatDelay=0 pauseOffscreen=False"
+    ]
+   },
+   {
+    "layer": "Ellipse 1",
+    "class": "stgyg9",
+    "fx": [
+     "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+    ]
+   }
+  ],
+  "Watermark": [
+   {
+    "layer": "Variant 1",
+    "class": "15br9zz",
+    "fx": [
+     "in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0"
+    ]
+   }
+  ]
+ },
+ "hover_and_press": {},
+ "code_components": {
+  "withoutFramerUI": {
+   "source": "../../framer-source/src/Combined/framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js",
+   "module": "https://framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js",
+   "summary": "`withoutFramerUI` code override (HOC): injects a <style> hiding `#__framer-badge-container` and the Framer editor bar. Not needed in a rebuild.",
+   "controls": {}
+  },
+  "Audio": {
+   "source": "../../framer-source/src/SlideShow/framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+   "module": "https://framerusercontent.com/modules/NRKVbMFYrBaqL0rx532t/o1XmI0MqgEIlgDIKXNDR/Audio.js",
+   "summary": "Framer's stock Audio player (default-utils). Renders a <div> (background colour, padding, radius) containing `<audio class='framer-audio' preload='metadata' loop>` and a 16px play/pause SVG icon (no track/time in these templates: showTrack=false, showTime=false). Starts paused (`playing:false`; autoplay is blocked anyway); clicking the icon toggles `audio.play()`/`pause()`; `pauseOnExit:true` pauses it when the player scrolls out of view (the player sits in a sticky 'Music' frame so it stays in view); `onPlayGlobalPauseOption` 'continue'. Rebuild: a fixed round button toggling a looping <audio>.",
+   "controls": {
+    "srcType": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "Source",
+     "options": [
+      "URL",
+      "Upload"
+     ]
+    },
+    "srcUrl": {
+     "type": {
+      "$expr": "ControlType.String"
+     },
+     "title": " "
+    },
+    "srcFile": {
+     "type": {
+      "$expr": "ControlType.File"
+     },
+     "title": " "
+    },
+    "playing": {
+     "title": "Playing",
+     "type": {
+      "$expr": "ControlType.Boolean"
+     }
+    },
+    "loop": {
+     "title": "Loop",
+     "type": {
+      "$expr": "ControlType.Boolean"
+     }
+    },
+    "progress": {
+     "title": "Progress",
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "max": 100,
+     "min": 0
+    },
+    "volume": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "max": 100,
+     "min": 0
+    },
+    "progressColor": {
+     "title": "Progress",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": {
+      "$expr": "Audio.defaultProps.progressColor"
+     }
+    },
+    "trackColor": {
+     "title": "Track",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": {
+      "$expr": "Audio.defaultProps.trackColor"
+     }
+    },
+    "background": {
+     "title": "Player",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": {
+      "$expr": "Audio.defaultProps.background"
+     }
+    },
+    "font": {
+     "title": "Font"
+    },
+    "gap": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "min": 0,
+     "max": 100
+    },
+    "showPlayPause": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Play/Pause"
+    },
+    "showTrack": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Track"
+    },
+    "showTime": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Time"
+    },
+    "pauseOnExit": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "On Leave"
+    },
+    "onPlayGlobalPauseOption": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "On Play",
+     "options": [
+      "continue",
+      "pause"
+     ],
+     "optionTitles": [
+      "Continue All",
+      "Pause All"
+     ]
+    },
+    "onPlay": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    },
+    "onPause": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    },
+    "onEnd": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    },
+    "onTimeUpdate": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    }
+   }
+  },
+  "Animated Gradient Background": {
+   "source": "../../framer-source/src/AnimatedLiquidBackground_Prod/framerusercontent.com/modules/xx99X8dO7V1Egbc8GwnH/ghH1aHLmGZ0iE7qXDFVk/AnimatedLiquidBackground_Prod.js",
+   "module": "https://framerusercontent.com/modules/xx99X8dO7V1Egbc8GwnH/ghH1aHLmGZ0iE7qXDFVk/AnimatedLiquidBackground_Prod.js",
+   "summary": "Framer-University 'Animated Gradient Background' (layer named 'DO NOT EDIT'): a WebGL warp shader (Paper Shaders `ShaderMount` + `warpFragmentShader`) with presets Prism/Lava/Plasma/Pulse/Vortex/Mist or custom colours (color1-3, proportion, softness, distortion, swirl, shape Checks/Stripes/Edge, scale, rotation, speed). Animates only while in view (useInView amount 0.1); speed = cubicBezier(.65,0,.88,.77)(speed/100)*5. Rebuild: `@paper-design/shaders-react` <Warp/> with the same params, or a pre-rendered looping video/gradient.",
+   "controls": {
+    "preset": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "defaultValue": {
+      "$expr": "Object.keys(templates)[0]"
+     },
+     "options": [
+      {
+       "$expr": "...Object.keys(templates)"
+      },
+      "custom"
+     ],
+     "optionTitles": [
+      {
+       "$expr": "...Object.keys(templates)"
+      },
+      "Custom"
+     ]
+    },
+    "preview": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "defaultValue": false
+    },
+    "colorMode": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "defaultValue": "preset",
+     "options": [
+      "preset",
+      "custom"
+     ],
+     "optionTitles": [
+      "Preset",
+      "Custom"
+     ],
+     "title": "Colors"
+    },
+    "color1": {
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": "#262626"
+    },
+    "color2": {
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": "#75c1f0"
+    },
+    "color3": {
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": "#ffffff"
+    },
+    "noise": {
+     "type": {
+      "$expr": "ControlType.Object"
+     }
+    },
+    "rotation": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 0,
+     "min": -360,
+     "max": 360
+    },
+    "proportion": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 35,
+     "min": 0,
+     "max": 100
+    },
+    "scale": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 1,
+     "min": 0,
+     "max": 10
+    },
+    "speed": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 25,
+     "min": 0,
+     "max": 100
+    },
+    "distortion": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 12,
+     "min": 0,
+     "max": 100
+    },
+    "swirl": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 80,
+     "min": 0,
+     "max": 100
+    },
+    "swirlIterations": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 10,
+     "min": 0,
+     "max": 20,
+     "title": "Iterations"
+    },
+    "softness": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 100,
+     "min": 0,
+     "max": 100
+    },
+    "offset": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 0,
+     "min": -1000,
+     "max": 1000
+    },
+    "shape": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "defaultValue": "Checks",
+     "options": {
+      "$expr": "Object.keys(PatternShapes)"
+     }
+    },
+    "shapeSize": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 10,
+     "min": 0,
+     "max": 100
+    },
+    "radius": {
+     "type": {
+      "$expr": "ControlType.BorderRadius"
+     },
+     "defaultValue": "0px"
+    }
+   }
+  },
+  "Countdown": {
+   "source": "../../framer-source/src/SlideShow/framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+   "module": "https://framerusercontent.com/modules/YA3iK3Afo27kYzYjpTSi/LbfyNKjmoEsUNmmvdFOc/Countdown.js",
+   "summary": "Benjamin den Boer's Countdown. `difference = new Date(date).setUTCHours(pickTime) - now`; re-renders every second (setTimeout aligned to the next whole second); renders `<p>` with days/hours/minutes(/seconds) and either ':' separators (labelType=true) or custom labels D/H/M/S (labelType=false) coloured with labelColor; tabular-nums; when the date has passed it renders the literal string `00:00:00:00`. Hidden (visibility) until first client render.",
+   "controls": {
+    "date": {
+     "type": {
+      "$expr": "ControlType.Date"
+     },
+     "title": "Date",
+     "defaultValue": {
+      "$expr": "defaultDate.toISOString()"
+     }
+    },
+    "pickTime": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "min": 0,
+     "max": 24,
+     "defaultValue": 0,
+     "title": "UTC"
+    },
+    "displayProps": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Style"
+    },
+    "font": {
+     "type": {
+      "$expr": "ControlType.Font"
+     }
+    },
+    "color": {
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": "#999"
+    },
+    "labelColor": {
+     "title": "Label",
+     "type": {
+      "$expr": "ControlType.Color"
+     },
+     "defaultValue": "rgba(153,153,153,0.5)"
+    },
+    "onComplete": {
+     "type": {
+      "$expr": "ControlType.EventHandler"
+     }
+    }
+   }
+  },
+  "Smooth Scroll": {
+   "source": "../../framer-source/src/SmoothScroll_Prod/framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js",
+   "module": "https://framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js",
+   "summary": "Framer-University 'Smooth Scroll' code component. Instantiates Lenis 1.1.9 (`new Lenis({duration: intensity/10})`, so intensity 10 -> duration 1.0s), drives it with a requestAnimationFrame loop, scrolls to top on mount, stops Lenis when any element has `data-frameruni-stop-scroll` or <html> has overflow:hidden (MutationObserver), adds `data-lenis-prevent` to every element with overflow:auto, and hijacks same-page #anchor links to `lenis.scrollTo(hash, {offset: -scrollMarginTop})`. Injects CSS: `html.lenis{height:auto}`, `.lenis.lenis-smooth{scroll-behavior:auto!important}`, `.lenis.lenis-stopped{overflow:hidden}`. Rebuild: `new Lenis({ duration: 1 })` + rAF loop (or lenis/react).",
+   "controls": {
+    "intensity": {
+     "title": "Intensity",
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 10,
+     "min": 0
+    }
+   }
+  },
+  "Slideshow": {
+   "source": "../../framer-source/src/SlideShow/framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+   "module": "https://framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/vzgdvq3ezmf3RWurtT17/SlideShow.js",
+   "summary": "Framer's stock Slideshow (v2) code component: infinite looping carousel of slot children with autoplay every `intervalControl` seconds, spring transition (`transitionControl`), optional drag, arrows (arrowOptions), progress dots (progressOptions), fade/clipping (fadeOptions), 3D effects (effectsOptions: scale/rotate/opacity/perspective for non-active slides), pauses when off-screen unless playOffscreen. Rebuild: Embla/Swiper/Keen with loop+autoplay, or a small custom Motion carousel.",
+   "controls": {
+    "slots": {
+     "type": {
+      "$expr": "ControlType.Array"
+     },
+     "title": "Content"
+    },
+    "direction": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "Direction",
+     "options": [
+      "left",
+      "right",
+      "top",
+      "bottom"
+     ],
+     "optionTitles": [
+      "Left",
+      "Right",
+      "Top",
+      "Bottom"
+     ],
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.direction"
+     }
+    },
+    "autoPlayControl": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Auto Play",
+     "defaultValue": true
+    },
+    "intervalControl": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Interval",
+     "defaultValue": 1.5,
+     "min": 0.5,
+     "max": 10
+    },
+    "dragControl": {
+     "type": {
+      "$expr": "ControlType.Boolean"
+     },
+     "title": "Draggable",
+     "defaultValue": false
+    },
+    "startFrom": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Current",
+     "min": 0,
+     "max": 10,
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.startFrom"
+     }
+    },
+    "effectsOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Effects"
+    },
+    "alignment": {
+     "type": {
+      "$expr": "ControlType.Enum"
+     },
+     "title": "Align",
+     "options": [
+      "flex-start",
+      "center",
+      "flex-end"
+     ],
+     "defaultValue": "center"
+    },
+    "itemAmount": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Items",
+     "min": 1,
+     "max": 10,
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.itemAmount"
+     }
+    },
+    "gap": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Gap",
+     "min": 0
+    },
+    "padding": {
+     "title": "Padding",
+     "type": {
+      "$expr": "ControlType.FusedNumber"
+     },
+     "defaultValue": 0,
+     "min": 0
+    },
+    "borderRadius": {
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "title": "Radius",
+     "min": 0,
+     "max": 500,
+     "defaultValue": 0
+    },
+    "transitionControl": {
+     "type": {
+      "$expr": "ControlType.Transition"
+     },
+     "defaultValue": {
+      "$expr": "Slideshow.defaultProps.transitionControl"
+     },
+     "title": "Transition"
+    },
+    "fadeOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Clipping"
+    },
+    "arrowOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Arrows"
+    },
+    "progressOptions": {
+     "type": {
+      "$expr": "ControlType.Object"
+     },
+     "title": "Dots"
+    }
+   }
+  }
+ },
+ "observed": {
+  "mobile": {
+   "html_class_after_load": "lenis",
+   "appear_translateY_opacity_timeline": {
+    "1a5xx1u": [
+     [
+      0,
+      520.0,
+      1
+     ],
+     [
+      0.3,
+      520.0,
+      1
+     ],
+     [
+      0.6,
+      520.0,
+      1
+     ],
+     [
+      1.0,
+      520.0,
+      1
+     ],
+     [
+      1.5,
+      520.0,
+      1
+     ],
+     [
+      2.0,
+      520.0,
+      1
+     ],
+     [
+      3.0,
+      520.0,
+      1
+     ],
+     [
+      4.0,
+      520.0,
+      1
+     ],
+     [
+      5.5,
+      520.0,
+      1
+     ],
+     [
+      7.0,
+      520.0,
+      1
+     ]
+    ],
+    "s9ty28": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      400.0,
+      1
+     ]
+    ],
+    "6owqow": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      400.0,
+      1
+     ]
+    ],
+    "yowxns": [
+     [
+      0,
+      400.0,
+      1
+     ],
+     [
+      0.3,
+      400.0,
+      1
+     ],
+     [
+      0.6,
+      400.0,
+      1
+     ],
+     [
+      1.0,
+      400.0,
+      1
+     ],
+     [
+      1.5,
+      400.0,
+      1
+     ],
+     [
+      2.0,
+      400.0,
+      1
+     ],
+     [
+      3.0,
+      400.0,
+      1
+     ],
+     [
+      4.0,
+      400.0,
+      1
+     ],
+     [
+      5.5,
+      400.0,
+      1
+     ],
+     [
+      7.0,
+      400.0,
+      1
+     ]
+    ],
+    "1m1xn83": [
+     [
+      0,
+      0.0,
+      0.001
+     ],
+     [
+      0.3,
+      0.0,
+      0.001
+     ],
+     [
+      0.6,
+      0.0,
+      0.001
+     ],
+     [
+      1.0,
+      0.0,
+      0.001
+     ],
+     [
+      1.5,
+      0.0,
+      0.001
+     ],
+     [
+      2.0,
+      0.0,
+      0.001
+     ],
+     [
+      3.0,
+      0.0,
+      0.001
+     ],
+     [
+      4.0,
+      0.0,
+      0.001
+     ],
+     [
+      5.5,
+      0.0,
+      0.001
+     ],
+     [
+      7.0,
+      0.0,
+      0.001
+     ]
+    ]
+   }
+  },
+  "desktop": {
+   "html_class_after_load": "lenis",
+   "appear_translateY_opacity_timeline": {
+    "1a5xx1u": [
+     [
+      0,
+      402.8,
+      1
+     ],
+     [
+      0.3,
+      283.9,
+      1
+     ],
+     [
+      0.6,
+      192.9,
+      1
+     ],
+     [
+      1.0,
+      0.0,
+      1
+     ],
+     [
+      1.5,
+      0.0,
+      1
+     ],
+     [
+      2.0,
+      0.0,
+      1
+     ],
+     [
+      3.0,
+      0.0,
+      1
+     ],
+     [
+      4.0,
+      0.0,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "s9ty28": [
+     [
+      0,
+      347.5,
+      1
+     ],
+     [
+      0.3,
+      277.7,
+      1
+     ],
+     [
+      0.6,
+      210.4,
+      1
+     ],
+     [
+      1.0,
+      0.0,
+      1
+     ],
+     [
+      1.5,
+      0.0,
+      1
+     ],
+     [
+      2.0,
+      0.0,
+      1
+     ],
+     [
+      3.0,
+      0.0,
+      1
+     ],
+     [
+      4.0,
+      0.0,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "6owqow": [
+     [
+      0,
+      347.5,
+      1
+     ],
+     [
+      0.3,
+      277.7,
+      1
+     ],
+     [
+      0.6,
+      210.4,
+      1
+     ],
+     [
+      1.0,
+      0.0,
+      1
+     ],
+     [
+      1.5,
+      0.0,
+      1
+     ],
+     [
+      2.0,
+      0.0,
+      1
+     ],
+     [
+      3.0,
+      0.0,
+      1
+     ],
+     [
+      4.0,
+      0.0,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "yowxns": [
+     [
+      0,
+      347.5,
+      1
+     ],
+     [
+      0.3,
+      277.7,
+      1
+     ],
+     [
+      0.6,
+      210.4,
+      1
+     ],
+     [
+      1.0,
+      0.0,
+      1
+     ],
+     [
+      1.5,
+      0.0,
+      1
+     ],
+     [
+      2.0,
+      0.0,
+      1
+     ],
+     [
+      3.0,
+      0.0,
+      1
+     ],
+     [
+      4.0,
+      0.0,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ],
+    "1m1xn83": [
+     [
+      0,
+      0.0,
+      1
+     ],
+     [
+      0.3,
+      0.0,
+      1
+     ],
+     [
+      0.6,
+      0.0,
+      1
+     ],
+     [
+      1.0,
+      0.0,
+      1
+     ],
+     [
+      1.5,
+      0.0,
+      1
+     ],
+     [
+      2.0,
+      0.0,
+      1
+     ],
+     [
+      3.0,
+      0.0,
+      1
+     ],
+     [
+      4.0,
+      0.0,
+      1
+     ],
+     [
+      5.5,
+      0.0,
+      1
+     ],
+     [
+      7.0,
+      0.0,
+      1
+     ]
+    ]
+   },
+   "music_test": {
+    "before": [
+     {
+      "src": "https://framerusercontent.com/assets/jvNWZpzIVC6ztmWqc4f1j7AFNC0.mp3",
+      "paused": false,
+      "loop": true,
+      "autoplay": true,
+      "preload": "metadata",
+      "cls": "framer-audio"
+     }
+    ],
+    "toggle_box": {
+     "x": 1245.975830078125,
+     "y": 45.80785369873047,
+     "width": 17.38427734375,
+     "height": 17.384292602539062
+    },
+    "error": "ElementHandle.click: Timeout 5000ms exceeded.\nCall log:\n  - attempting click action\n    - scrolling into view if needed\n    - done scrolling\n"
+   }
+  }
+ },
+ "code_component_instances": [
+  {
+   "name": "Smooth Scroll",
+   "component": "Smooth Scroll",
+   "class": "6ei5yd-container",
+   "props": {
+    "Intensity (intensity)": 0
+   }
+  },
+  {
+   "name": "Add your music file",
+   "component": "Audio",
+   "class": "thelnv-container",
+   "props": {
+    "Player (background)": "rgb(1, 255, 60)",
+    "borderRadius": 8,
+    "bottomLeftRadius": 8,
+    "bottomRightRadius": 8,
+    "Font (font)": {},
+    "gap": 15,
+    "isMixedBorderRadius": false,
+    "Loop (loop)": true,
+    "padding": 14,
+    "paddingBottom": 14,
+    "paddingLeft": 14,
+    "paddingPerSide": false,
+    "paddingRight": 14,
+    "paddingTop": 14,
+    "On Leave (pauseOnExit)": true,
+    "Playing (playing)": true,
+    "Progress (progress)": 0,
+    "Progress (progressColor)": "rgb(255, 255, 255)",
+    "Play/Pause (showPlayPause)": true,
+    "Time (showTime)": false,
+    "Track (showTrack)": false,
+    "srcFile": "https://framerusercontent.com/assets/jvNWZpzIVC6ztmWqc4f1j7AFNC0.mp3",
+    "Source (srcType)": "Upload",
+    "srcUrl": "https://assets.mixkit.co/music/preview/mixkit-tech-house-vibes-130.mp3",
+    "topLeftRadius": 8,
+    "topRightRadius": 8,
+    "Track (trackColor)": "rgb(255, 255, 255)",
+    "volume": 100
+   }
+  },
+  {
+   "name": "DO NOT EDIT",
+   "component": "Animated Gradient Background",
+   "class": "easnpm-container",
+   "props": {
+    "color1": "rgb(0, 194, 194)",
+    "color2": "rgb(93, 255, 84)",
+    "color3": "rgba(194, 89, 180, 0.23)",
+    "Colors (colorMode)": "custom",
+    "distortion": 12,
+    "offset": 0,
+    "preset": "Lava",
+    "preview": true,
+    "proportion": 35,
+    "radius": "0px",
+    "rotation": 0,
+    "scale": 1,
+    "shape": "Checks",
+    "shapeSize": 10,
+    "softness": 100,
+    "speed": 40,
+    "swirl": 80,
+    "Iterations (swirlIterations)": 10
+   }
+  },
+  {
+   "name": "Slideshow",
+   "component": "Slideshow",
+   "class": "ysiviy-container",
+   "props": {
+    "Align (alignment)": "center",
+    "Arrows (arrowOptions)": {
+     "arrowFill": "rgba(0, 0, 0, 0.2)",
+     "arrowGap": 10,
+     "arrowPadding": 20,
+     "arrowPaddingBottom": 0,
+     "arrowPaddingLeft": 0,
+     "arrowPaddingRight": 0,
+     "arrowPaddingTop": 0,
+     "arrowPosition": "auto",
+     "arrowRadius": 40,
+     "arrowShouldFadeIn": false,
+     "arrowShouldSpace": true,
+     "arrowSize": 40,
+     "showMouseControls": true
+    },
+    "Auto Play (autoPlayControl)": true,
+    "Radius (borderRadius)": 0,
+    "Direction (direction)": "left",
+    "Draggable (dragControl)": true,
+    "Effects (effectsOptions)": {
+     "effectsHover": true,
+     "effectsOpacity": 1,
+     "effectsPerspective": 1200,
+     "effectsRotate": 0,
+     "effectsScale": 1,
+     "playOffscreen": false
+    },
+    "Clipping (fadeOptions)": {
+     "fadeAlpha": 0,
+     "fadeContent": false,
+     "fadeInset": 0,
+     "fadeWidth": 25,
+     "overflow": false
+    },
+    "Gap (gap)": 10,
+    "Interval (intervalControl)": 3,
+    "Items (itemAmount)": 3,
+    "Padding (padding)": 47,
+    "paddingBottom": 47,
+    "paddingLeft": 47,
+    "paddingPerSide": false,
+    "paddingRight": 47,
+    "paddingTop": 47,
+    "Dots (progressOptions)": {
+     "dotsActiveOpacity": 1,
+     "dotsBackground": "rgba(0, 0, 0, 0.2)",
+     "dotsBlur": 0,
+     "dotsFill": "rgb(255, 255, 255)",
+     "dotsGap": 10,
+     "dotsInset": 10,
+     "dotSize": 10,
+     "dotsOpacity": 0.5,
+     "dotsPadding": 10,
+     "dotsRadius": 50,
+     "showProgressDots": true
+    },
+    "Content (slots)": [
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:734.5,intrinsicWidth:589.5,pixelHeight:1469,pixelWidth:1179,sizes:\"218px\",src:\"https://framerusercontent.com/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg?width=1179&height=1469\",srcSet:\"https://framerusercontent.com/images/nVT2xvaG4DMjbK14BNg9TQxa"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:751,intrinsicWidth:589.5,pixelHeight:1502,pixelWidth:1179,sizes:\"218px\",src:\"https://framerusercontent.com/images/c69vfepRrwo1082y4Ab2XioZY.jpg?width=1179&height=1502\",srcSet:\"https://framerusercontent.com/images/c69vfepRrwo1082y4Ab2XioZY.jp"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:819,intrinsicWidth:549,pixelHeight:1638,pixelWidth:1098,sizes:\"203px\",src:\"https://framerusercontent.com/images/z2dp08I4oxMD54tEsBtbsgHf8gA.jpg?width=1098&height=1638\",srcSet:\"https://framerusercontent.com/images/z2dp08I4oxMD54tEsBtbsgHf8gA."
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:762,intrinsicWidth:589.5,pixelHeight:1524,pixelWidth:1179,sizes:\"218px\",src:\"https://framerusercontent.com/images/WxfMbWWVqbjMdJ05uYHtlO6Gs.jpg?width=1179&height=1524\",srcSet:\"https://framerusercontent.com/images/WxfMbWWVqbjMdJ05uYHtlO6Gs.jp"
+     },
+     {
+      "$expr": "_jsx(Image1,{background:{alt:\"\",fit:\"fill\",intrinsicHeight:704.5,intrinsicWidth:558,pixelHeight:1409,pixelWidth:1116,sizes:\"207px\",src:\"https://framerusercontent.com/images/EUxHEIyQa74rSBaqcJl1ymac.png?width=1116&height=1409\",srcSet:\"https://framerusercontent.com/images/EUxHEIyQa74rSBaqcJl1ymac.png?"
+     }
+    ],
+    "Current (startFrom)": 0,
+    "Transition (transitionControl)": {
+     "damping": 40,
+     "delay": 0,
+     "mass": 1,
+     "stiffness": 200,
+     "type": "spring"
+    }
+   }
+  },
+  {
+   "name": "Countdown",
+   "component": "Countdown",
+   "class": "fmmelr-container",
+   "props": {
+    "color": "rgb(255, 255, 255)",
+    "Date (date)": "2026-03-10T00:00:00.000Z",
+    "Style (displayProps)": {
+     "dayLabel": "D",
+     "digitCount": false,
+     "hourLabel": "H",
+     "labelSpace": true,
+     "labelType": false,
+     "minuteLabel": "M",
+     "numberSpace": false,
+     "secondLabel": "S",
+     "showHours": true,
+     "showMinutes": true,
+     "showSeconds": false,
+     "tabularFont": true
+    },
+    "font": {
+     "fontFamily": "\"Cormorant Upright\", \"Cormorant Upright Placeholder\", serif",
+     "fontSize": "54px",
+     "fontStyle": "normal",
+     "fontWeight": 500,
+     "letterSpacing": "0em",
+     "lineHeight": "1em"
+    },
+    "Label (labelColor)": "rgb(255, 255, 255)",
+    "UTC (pickTime)": 0
+   }
+  },
+  {
+   "name": "DO NOT EDIT",
+   "component": "Animated Gradient Background",
+   "class": "1fw1gcj-container",
+   "props": {
+    "color1": "rgb(0, 194, 194)",
+    "color2": "rgb(93, 255, 84)",
+    "color3": "rgba(194, 89, 180, 0.23)",
+    "Colors (colorMode)": "custom",
+    "distortion": 12,
+    "offset": 0,
+    "preset": "Lava",
+    "preview": true,
+    "proportion": 35,
+    "radius": "0px",
+    "rotation": 0,
+    "scale": 1,
+    "shape": "Checks",
+    "shapeSize": 10,
+    "softness": 100,
+    "speed": 40,
+    "swirl": 80,
+    "Iterations (swirlIterations)": 10
+   }
+  }
+ ]
+}

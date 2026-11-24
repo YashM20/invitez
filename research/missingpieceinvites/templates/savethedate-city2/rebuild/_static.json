@@ -1,0 +1,4468 @@
+{
+ "slug": "savethedate-city2",
+ "route": "/demos/savethedate-city2",
+ "page_chunk": "fuKaX0xNTpfD20C0tbLCacIHnDkaOiy8nYJMUcwcyJM._zbsZx16.mjs",
+ "site_routes": [
+  "/",
+  "/demos/ayodhya",
+  "/blogs/blog",
+  "/demos/city",
+  "/demos/raabta-2",
+  "/demos/city-2",
+  "/demos/mountain",
+  "/templates",
+  "/demos/beach",
+  "/demos/laavan",
+  "/demos/whimsical",
+  "/about-page",
+  "/blogs/10-reasons-to-choose-missing-piece-over-whatsapp-invites-and-printed-wedding-cards",
+  "/blogs/why-modern-couples-are-choosing-missing-piece-instead-of-traditional-invitations",
+  "/contact-us",
+  "/privacy-policy",
+  "/terms",
+  "/refund-policy",
+  "/product-cards/product-card-mountain",
+  "/product-cards/product-card-beach",
+  "/product-cards/product-card-city",
+  "/product-cards/product-card-city-3",
+  "/demos/city-3",
+  "/product-cards/product-card-laavan",
+  "/product-cards/product-card-whimsical",
+  "/product-cards/product-card-raabta",
+  "/product-cards/product-card-raabta-2",
+  "/product-cards/product-card-city-2",
+  "/product-cards/product-card-ayodhya",
+  "/product-cards/product-card-save-the-date-city-2",
+  "/demos/savethedate-city2",
+  "/demos/meenaya-2",
+  "/product-cards/product-card-meenaya",
+  "/product-cards/product-card-meenaya-2",
+  "/product-cards/product-card-thalassa",
+  "/demos/thalassa",
+  "/demos/raabta",
+  "/demos/meenaya"
+ ],
+ "page_source": "../../framer-source/src/fuKaX0xNTpfD20C0tbLCacIHnDkaOiy8nYJMUcwcyJM/framerusercontent.com/modules/cozsW6wVCyfgbxa0tskv/Y23KzZPih9QlziannV6e/AiXqSsjUI.js",
+ "breakpoints": [
+  {
+   "name": "Phone",
+   "variant_id": "mZL6WLwSU",
+   "media": "(max-width: 809.98px)",
+   "class_hash": "jwicln"
+  },
+  {
+   "name": "Desktop",
+   "variant_id": "s3ywJTZG2",
+   "media": "(min-width: 1200px)",
+   "class_hash": "19iovep"
+  },
+  {
+   "name": "Tablet",
+   "variant_id": "WWuZ7m6kO",
+   "media": "(min-width: 810px) and (max-width: 1199.98px)",
+   "class_hash": "4ksu2c"
+  }
+ ],
+ "tree": [
+  {
+   "type": "motion.div",
+   "hocs": [
+    "withCodeBoundaryForOverrides"
+   ],
+   "code_overrides": [
+    "withoutFramerUI1"
+   ],
+   "class": "19iovep",
+   "inline_style": {
+    "$spread": [
+     "style"
+    ]
+   },
+   "role": "frame",
+   "name": null,
+   "children": [
+    {
+     "type": "SmoothScroll",
+     "hocs": [
+      "withCodeBoundaryForOverrides"
+     ],
+     "code_overrides": [
+      "withoutFramerBadge"
+     ],
+     "class": "1l20myd-container",
+     "container_class": "1l20myd-container",
+     "bp_overrides": {
+      "Phone": {
+       "intensity": 20
+      }
+     },
+     "role": "code-component",
+     "component": "Smooth Scroll",
+     "module": "https://framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js",
+     "name": "Smooth Scroll",
+     "props": {
+      "Intensity (intensity)": 16
+     },
+     "props_by_breakpoint": {
+      "Phone": {
+       "intensity": 20
+      }
+     }
+    },
+    {
+     "type": "motion.div",
+     "class": "1lelguc",
+     "role": "frame",
+     "name": "Main Container",
+     "children": [
+      {
+       "type": "motion.div",
+       "class": "ii6v2e",
+       "role": "frame",
+       "name": "Watermark",
+       "children": [
+        {
+         "type": "Watermark",
+         "class": "1s7f83k-container",
+         "container_class": "1s7f83k-container",
+         "bp_overrides": {
+          "Phone": {
+           "height": 77,
+           "width": "343px"
+          },
+          "Tablet": {
+           "height": 88,
+           "width": "394px"
+          }
+         },
+         "inline_style": {
+          "height": "100%",
+          "width": "100%"
+         },
+         "role": "component",
+         "component": "Watermark",
+         "module": "#framer/local/canvasComponent/KHQgVYK_f/KHQgVYK_f.js",
+         "name": "Watermark",
+         "props": {}
+        }
+       ]
+      },
+      {
+       "type": "motion.div",
+       "class": "18bl2iw",
+       "hidden_on": [
+        "Desktop",
+        "Tablet"
+       ],
+       "role": "frame",
+       "name": "Watermark",
+       "children": [
+        {
+         "type": "Watermark",
+         "class": "84hx0c-container",
+         "container_class": "84hx0c-container",
+         "inline_style": {
+          "height": "100%",
+          "width": "100%"
+         },
+         "role": "component",
+         "component": "Watermark",
+         "module": "#framer/local/canvasComponent/KHQgVYK_f/KHQgVYK_f.js",
+         "name": "Watermark",
+         "props": {}
+        },
+        {
+         "type": "Image1",
+         "class": "rqqkvd",
+         "bp_overrides": {
+          "Phone": {
+           "background": {
+            "alt": "",
+            "fit": "fill",
+            "intrinsicHeight": 426,
+            "intrinsicWidth": 196.5,
+            "pixelHeight": 852,
+            "pixelWidth": 393,
+            "sizes": {
+             "$expr": "`calc(min(${componentViewport?.width||\"100vw\"}, 1500px) + 2px)`"
+            },
+            "src": "https://framerusercontent.com/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png?width=393&height=852",
+            "srcSet": "https://framerusercontent.com/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png?width=393&height=852 393w"
+           }
+          }
+         },
+         "role": "image",
+         "name": "Trans",
+         "asset_url": "https://framerusercontent.com/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png",
+         "asset": "assets/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png",
+         "image": {
+          "fit": "fill",
+          "pixelWidth": 393,
+          "pixelHeight": 852
+         }
+        }
+       ]
+      },
+      {
+       "type": "motion.div",
+       "class": "15s66gi",
+       "role": "frame",
+       "name": "Watermark",
+       "children": [
+        {
+         "type": "Watermark",
+         "class": "gvop63-container",
+         "container_class": "gvop63-container",
+         "bp_overrides": {
+          "Phone": {
+           "height": 77,
+           "width": "343px"
+          },
+          "Tablet": {
+           "height": 88,
+           "width": "394px"
+          }
+         },
+         "inline_style": {
+          "height": "100%",
+          "width": "100%"
+         },
+         "role": "component",
+         "component": "Watermark",
+         "module": "#framer/local/canvasComponent/KHQgVYK_f/KHQgVYK_f.js",
+         "name": "Watermark",
+         "props": {}
+        }
+       ]
+      },
+      {
+       "type": "motion.div",
+       "hocs": [
+        "withFX"
+       ],
+       "class": "qwlorg",
+       "fx": {
+        "__framer__animate": {
+         "transition": {
+          "bounce": 0.2,
+          "delay": 0,
+          "duration": 3,
+          "type": "spring"
+         }
+        },
+        "__framer__animateOnce": false,
+        "__framer__enter": {
+         "opacity": 0,
+         "rotate": 0,
+         "rotateX": 0,
+         "rotateY": 0,
+         "scale": 1,
+         "skewX": 0,
+         "skewY": 0,
+         "x": 0,
+         "y": 0
+        },
+        "__framer__exit": {
+         "opacity": 0,
+         "rotate": 0,
+         "rotateX": 0,
+         "rotateY": 0,
+         "scale": 1,
+         "skewX": 0,
+         "skewY": 0,
+         "transition": {
+          "bounce": 0.2,
+          "delay": 0,
+          "duration": 3,
+          "type": "spring"
+         },
+         "x": 0,
+         "y": 0
+        },
+        "__framer__styleAppearEffectEnabled": true,
+        "__framer__threshold": 0
+       },
+       "fx_summary": [
+        "in-view: enter {opacity:0} -> visible [type=spring duration=3 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0"
+       ],
+       "role": "frame",
+       "name": "Buy button stack",
+       "children": [
+        {
+         "type": "FloatingButton",
+         "class": "1qwh3d5-container",
+         "container_class": "1qwh3d5-container",
+         "bp_overrides": {
+          "Phone": {
+           "__framer__animate": {
+            "transition": {
+             "bounce": 0.2,
+             "delay": 2,
+             "duration": 2,
+             "type": "spring"
+            }
+           },
+           "__framer__exit": {
+            "opacity": 0,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "scale": 1,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+             "bounce": 0.2,
+             "delay": 2,
+             "duration": 2,
+             "type": "spring"
+            },
+            "x": 0,
+            "y": 0
+           },
+           "transformTemplate": {
+            "$ref": "transformTemplate1",
+            "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+           }
+          }
+         },
+         "fx": {
+          "__framer__animate": {
+           "transition": {
+            "bounce": 0.2,
+            "delay": 0,
+            "duration": 1,
+            "type": "spring"
+           }
+          },
+          "__framer__animateOnce": false,
+          "__framer__enter": {
+           "opacity": 0,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "scale": 1,
+           "skewX": 0,
+           "skewY": 0,
+           "x": 0,
+           "y": 0
+          },
+          "__framer__exit": {
+           "opacity": 0,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "scale": 1,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "bounce": 0.2,
+            "delay": 0,
+            "duration": 1,
+            "type": "spring"
+           },
+           "x": 0,
+           "y": 0
+          },
+          "__framer__styleAppearEffectEnabled": true,
+          "__framer__threshold": 0
+         },
+         "fx_summary": [
+          "in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0"
+         ],
+         "fx_summary_by_breakpoint": {
+          "Phone": [
+           "in-view: enter {opacity:0} -> visible [type=spring duration=2 bounce=0.2 delay=2]; exit {opacity:0}; once=False threshold=0",
+           "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+          ]
+         },
+         "inline_style": {
+          "height": "100%"
+         },
+         "role": "component",
+         "component": "Floating button",
+         "module": "#framer/local/canvasComponent/LpQMHSxlP/LpQMHSxlP.js",
+         "name": "Floating button",
+         "props": {
+          "JuLpviV81": "IN, 1999, INR\nUS, 22, USD\nCA, 29, CAD\nGB, 16, GBP\nAU, 30, AUD\nNZ, 35, NZD\nSG, 27, SGD\nAE, 76, AED\nSA, 87, SAR\nQA, 76, QAR\nKW, 7, KWD\nBH, 8, BHD\nOM, 8, OMR\nCH, 17, CHF\nDE, 18, EUR\nFR, 18, EUR\nIT, 18, EUR\nES, 18, EUR\nNL, 18, EUR\nBE, 18, EUR\nAT, 18, EUR\nIE, 18, EUR\nSE, 207, SEK\nNO, 216, NOK\nDK, 135, DKK\nPL, 78, PLN\nCZ, 443, CZK\nHU, 7200, HUF\nTR, 860, TRY\nJP, 3369, JPY\nCN, 141, CNY\nHK, 165, HKD\nTW, 730, TWD\nMY, 85, MYR\nTH, 760, THB\nID, 375000, IDR\nPH, 1400, PHP\nZA, 380, ZAR\nKE, 3000, KES\nEG, 1200, EGP\nBR, 115, BRL\nMX, 395, MXN\nPK, 5900, PKR\nBD, 2550, BDT\nLK, 7000, LKR",
+          "Link (oYsZVBOnc)": "https://rzp.io/rzp/savethedatecity2",
+          "Variant (variant)": "Buy button - 1999"
+         },
+         "props_by_breakpoint": {
+          "Phone": {
+           "transformTemplate": {
+            "$ref": "transformTemplate1",
+            "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+           }
+          }
+         }
+        }
+       ]
+      },
+      {
+       "type": "motion.div",
+       "class": "15afyjz",
+       "role": "frame",
+       "name": "Watermark",
+       "children": [
+        {
+         "type": "Watermark",
+         "class": "vmjixx-container",
+         "container_class": "vmjixx-container",
+         "bp_overrides": {
+          "Phone": {
+           "height": 77,
+           "width": "343px"
+          },
+          "Tablet": {
+           "height": 88,
+           "width": "394px"
+          }
+         },
+         "inline_style": {
+          "height": "100%",
+          "width": "100%"
+         },
+         "role": "component",
+         "component": "Watermark",
+         "module": "#framer/local/canvasComponent/KHQgVYK_f/KHQgVYK_f.js",
+         "name": "Watermark",
+         "props": {}
+        }
+       ]
+      },
+      {
+       "type": "motion.div",
+       "class": "pydjg2",
+       "role": "frame",
+       "name": "Watermark",
+       "children": [
+        {
+         "type": "Watermark",
+         "class": "n0d077-container",
+         "container_class": "n0d077-container",
+         "bp_overrides": {
+          "Phone": {
+           "height": 77,
+           "width": "343px"
+          },
+          "Tablet": {
+           "height": 88,
+           "width": "394px"
+          }
+         },
+         "inline_style": {
+          "height": "100%",
+          "width": "100%"
+         },
+         "role": "component",
+         "component": "Watermark",
+         "module": "#framer/local/canvasComponent/KHQgVYK_f/KHQgVYK_f.js",
+         "name": "Watermark",
+         "props": {}
+        }
+       ]
+      },
+      {
+       "type": "motion.div",
+       "class": "1hns9li",
+       "role": "frame",
+       "name": "Section 1",
+       "children": [
+        {
+         "type": "motion.div",
+         "class": "14or7w2",
+         "role": "frame",
+         "name": "Content",
+         "children": [
+          {
+           "type": "withFX",
+           "hocs": [
+            "withOptimizedAppearEffect"
+           ],
+           "class": "uhwxq9",
+           "bp_overrides": {
+            "Phone": {
+             "__framer__transformTargets": [
+              {
+               "target": {
+                "opacity": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "scale": 1,
+                "skewX": 0,
+                "skewY": 0,
+                "x": 0,
+                "y": 0
+               }
+              },
+              {
+               "ref": {
+                "$ref": "ref1",
+                "$expr": "React.useRef(null)"
+               },
+               "target": {
+                "opacity": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "scale": 0.2,
+                "skewX": 0,
+                "skewY": 0,
+                "x": 290,
+                "y": -20
+               }
+              }
+             ],
+             "animate": {
+              "opacity": 1,
+              "rotate": 0,
+              "rotateX": 0,
+              "rotateY": 0,
+              "scale": 1,
+              "skewX": 0,
+              "skewY": 0,
+              "transition": {
+               "damping": 73,
+               "delay": 0,
+               "mass": 1.6,
+               "stiffness": 70,
+               "type": "spring"
+              },
+              "x": 0,
+              "y": 0
+             },
+             "background": {
+              "alt": "",
+              "fit": "fill",
+              "intrinsicHeight": 701.5,
+              "intrinsicWidth": 1029.5,
+              "pixelHeight": 1403,
+              "pixelWidth": 2059,
+              "sizes": "631px",
+              "src": "https://framerusercontent.com/images/0VfGPTieZBqRnGtOTVKFd5d6t0.png?width=2059&height=1403",
+              "srcSet": "https://framerusercontent.com/images/0VfGPTieZBqRnGtOTVKFd5d6t0.png?scale-down-to=512&width=2059&height=1403 512w,https://framerusercontent.com/images/0VfGPTieZBqRnGtOTVKFd5d6t0.png?scale-down-to=1024&width=2059&height=1403 1024w,https://framerusercontent.com/images/0VfGPTieZBqRnGtOTVKFd5d6t0.png?scale-down-to=2048&width=2059&height=1403 2048w,https://framerusercontent.com/images/0VfGPTieZBqRnGtOTVKFd5d6t0.png?width=2059&height=1403 2059w"
+             },
+             "initial": {
+              "opacity": 1,
+              "rotate": 0,
+              "rotateX": 0,
+              "rotateY": 0,
+              "scale": 1.9,
+              "skewX": 0,
+              "skewY": 0,
+              "x": -660,
+              "y": 250
+             },
+             "transformTemplate": null
+            },
+            "Tablet": {
+             "__framer__transformTargets": [
+              {
+               "target": {
+                "opacity": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "scale": 1,
+                "skewX": 0,
+                "skewY": 0,
+                "x": 0,
+                "y": 0
+               }
+              },
+              {
+               "ref": {
+                "$ref": "ref1",
+                "$expr": "React.useRef(null)"
+               },
+               "target": {
+                "opacity": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "scale": 0.2,
+                "skewX": 0,
+                "skewY": 0,
+                "x": 521,
+                "y": -226
+               }
+              }
+             ]
+            }
+           },
+           "fx": {
+            "__framer__styleTransformEffectEnabled": true,
+            "__framer__transformTargets": [
+             {
+              "target": {
+               "opacity": 1,
+               "rotate": 0,
+               "rotateX": 0,
+               "rotateY": 0,
+               "scale": 1,
+               "skewX": 0,
+               "skewY": 0,
+               "x": 0,
+               "y": 0
+              }
+             },
+             {
+              "ref": {
+               "$ref": "ref1",
+               "$expr": "React.useRef(null)"
+              },
+              "target": {
+               "opacity": 1,
+               "rotate": 0,
+               "rotateX": 0,
+               "rotateY": 0,
+               "scale": 0.2,
+               "skewX": 0,
+               "skewY": 0,
+               "x": 911,
+               "y": -16
+              }
+             }
+            ],
+            "__framer__transformTrigger": "onScrollTarget",
+            "__framer__transformViewportThreshold": 0.5,
+            "animate": {
+             "opacity": 1,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "scale": 1,
+             "skewX": 0,
+             "skewY": 0,
+             "transition": {
+              "damping": 53,
+              "delay": 0,
+              "mass": 1.6,
+              "stiffness": 70,
+              "type": "spring"
+             },
+             "x": 0,
+             "y": 0
+            },
+            "data-framer-appear-id": "uhwxq9",
+            "initial": {
+             "opacity": 1,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "scale": 2,
+             "skewX": 0,
+             "skewY": 0,
+             "x": -920,
+             "y": 340
+            },
+            "optimized": true,
+            "transformTemplate": {
+             "$ref": "transformTemplate1",
+             "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+            }
+           },
+           "fx_summary": [
+            "appear(on load, optimized): {scale:2, x:-920, y:340} -> {identity} [type=spring delay=0 stiffness=70 damping=53 mass=1.6]",
+            "scroll-transform (trigger=onScrollTarget, viewportThreshold=0.5): @start {identity} -> @ref {scale:0.2, x:911, y:-16}",
+            "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+           ],
+           "fx_summary_by_breakpoint": {
+            "Phone": [
+             "appear(on load, optimized): {scale:1.9, x:-660, y:250} -> {identity} [type=spring delay=0 stiffness=70 damping=73 mass=1.6]",
+             "scroll-transform (trigger=onScrollTarget, viewportThreshold=0.5): @start {identity} -> @ref {scale:0.2, x:290, y:-20}",
+             "transformTemplate: None"
+            ],
+            "Tablet": [
+             "appear(on load, optimized): {scale:2, x:-920, y:340} -> {identity} [type=spring delay=0 stiffness=70 damping=53 mass=1.6]",
+             "scroll-transform (trigger=onScrollTarget, viewportThreshold=0.5): @start {identity} -> @ref {scale:0.2, x:521, y:-226}",
+             "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+            ]
+           },
+           "role": "frame",
+           "name": "CAR"
+          },
+          {
+           "type": "Image1",
+           "hocs": [
+            "withFX"
+           ],
+           "class": "9vrac1",
+           "bp_overrides": {
+            "Phone": {
+             "__framer__adjustPosition": false,
+             "__framer__offset": 0,
+             "__framer__parallaxTransformEnabled": true,
+             "__framer__speed": 70,
+             "__perspectiveFX": false,
+             "__targetOpacity": 1,
+             "background": {
+              "alt": "",
+              "fit": "fill",
+              "intrinsicHeight": 3346,
+              "intrinsicWidth": 298,
+              "pixelHeight": 1536,
+              "pixelWidth": 1024,
+              "sizes": {
+               "$expr": "`min(${componentViewport?.width||\"100vw\"}, 1500px)`"
+              },
+              "src": "https://framerusercontent.com/images/VK82mhlvO3lYX73FCJltFYRe4c.png?width=1024&height=1536",
+              "srcSet": "https://framerusercontent.com/images/VK82mhlvO3lYX73FCJltFYRe4c.png?scale-down-to=1024&width=1024&height=1536 682w,https://framerusercontent.com/images/VK82mhlvO3lYX73FCJltFYRe4c.png?width=1024&height=1536 1024w"
+             }
+            }
+           },
+           "fx_summary_by_breakpoint": {
+            "Phone": [
+             "parallax: speed=70% offset=0 adjustPosition=False"
+            ]
+           },
+           "role": "image",
+           "name": "SKY",
+           "asset_url": "https://framerusercontent.com/images/hrK85fLz3JMomYR8SI0Gn21Lnn0.png",
+           "asset": "assets/images/hrK85fLz3JMomYR8SI0Gn21Lnn0.png",
+           "image": {
+            "fit": "fill",
+            "pixelWidth": 1569,
+            "pixelHeight": 1056
+           }
+          },
+          {
+           "type": "motion.div",
+           "class": "5rffsp",
+           "role": "frame",
+           "name": "Names + Lanterns 2",
+           "children": [
+            {
+             "type": "CoupleSNames4",
+             "class": "1s8hic6-container",
+             "container_class": "1s8hic6-container",
+             "bp_overrides": {
+              "Phone": {
+               "variant": {
+                "$variant": "UoHWHohW0"
+               }
+              }
+             },
+             "inline_style": {
+              "width": "100%"
+             },
+             "role": "component",
+             "component": "Couple's names 4",
+             "module": "#framer/local/canvasComponent/waLOL4EMC/waLOL4EMC.js",
+             "name": "Couple's names 4",
+             "props": {
+              "Name 2 (BGQVPX9uc)": "KANIKA",
+              "Name 1 (q_Mw9gntU)": "ABHISHEK",
+              "Variant (variant)": "Desktop"
+             },
+             "props_by_breakpoint": {
+              "Phone": {
+               "variant": "Phone"
+              }
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Image1",
+       "class": "txexzy",
+       "role": "image",
+       "name": "Section 2",
+       "asset_url": "https://framerusercontent.com/images/CxMq9eNVYFWeipRkOH7L6BF7EV4.png",
+       "asset": "assets/images/CxMq9eNVYFWeipRkOH7L6BF7EV4.png",
+       "image": {
+        "fit": "fill",
+        "pixelWidth": 1350,
+        "pixelHeight": 3716
+       },
+       "children": [
+        {
+         "type": "motion.div",
+         "class": "gt29do",
+         "role": "frame",
+         "name": "Breaker"
+        },
+        {
+         "type": "motion.div",
+         "class": "19ofyd4",
+         "role": "frame",
+         "name": "Save the date",
+         "children": [
+          {
+           "type": "motion.div",
+           "class": "1i31j47",
+           "role": "frame",
+           "name": "Content",
+           "children": [
+            {
+             "type": "motion.div",
+             "class": "17boatl",
+             "role": "frame",
+             "name": "Heading",
+             "children": [
+              {
+               "type": "RichText",
+               "class": "1heazad",
+               "bp_overrides": {
+                "Phone": {
+                 "children": {
+                  "$children": true
+                 }
+                }
+               },
+               "role": "text",
+               "name": "Title",
+               "text": "Save the date",
+               "text_by_breakpoint": {
+                "Phone": "Save the date"
+               },
+               "font_styles": [
+                {
+                 "--font-selector": "R0Y7QWJvcmV0by1yZWd1bGFy",
+                 "--framer-font-family": "\"Aboreto\", sans-serif",
+                 "--framer-font-size": "70px",
+                 "--framer-text-alignment": "center",
+                 "--framer-text-color": "rgb(130, 0, 80)"
+                }
+               ],
+               "fonts": [
+                "GF;Aboreto-regular"
+               ]
+              },
+              {
+               "type": "RichText",
+               "class": "urm81l",
+               "bp_overrides": {
+                "Phone": {
+                 "children": {
+                  "$children": true
+                 }
+                }
+               },
+               "role": "text",
+               "name": "Sub-heading",
+               "text": "FOR THE FOLLWING EVENTS",
+               "text_by_breakpoint": {
+                "Phone": "FOR THE FOLLWING EVENTS"
+               },
+               "font_styles": [
+                {
+                 "--font-selector": "R0Y7QWJvcmV0by1yZWd1bGFy",
+                 "--framer-font-family": "\"Aboreto\", sans-serif",
+                 "--framer-font-size": "30px",
+                 "--framer-text-alignment": "center",
+                 "--framer-text-color": "rgb(130, 0, 80)"
+                }
+               ],
+               "fonts": [
+                "GF;Aboreto-regular"
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "motion.div",
+         "hocs": [
+          "withCodeBoundaryForOverrides"
+         ],
+         "code_overrides": [
+          "withoutFramerUI"
+         ],
+         "class": "cd2ctp",
+         "role": "frame",
+         "name": "Events",
+         "children": [
+          {
+           "type": "EventCard2",
+           "class": "d3nnbl-container",
+           "container_class": "d3nnbl-container",
+           "bp_overrides": {
+            "Phone": {
+             "style": {
+              "width": "100%"
+             },
+             "variant": {
+              "$variant": "OjjXtS6kj"
+             }
+            },
+            "Tablet": {
+             "variant": {
+              "$variant": "vihYCpOTW"
+             }
+            }
+           },
+           "inline_style": {
+            "height": "100%",
+            "width": "100%"
+           },
+           "role": "component",
+           "component": "Event Card 2",
+           "module": "https://framerusercontent.com/modules/ytkLUi3nX1uleOCG07Nn/rmDnmvLDeZTpwJ6Gj21c/jd8hscT2D.js",
+           "name": "Card 1",
+           "props": {
+            "Event (b0Odmcs_Z)": "Mehendi",
+            "Time (Ee2cAuq7F)": "Dinner",
+            "Date (I7wqgbAd_)": "Friday, March 9th 2026",
+            "Venue (Oz7wr6hEc)": "",
+            "Variant (variant)": "Event Card - Desktop"
+           },
+           "props_by_breakpoint": {
+            "Phone": {
+             "variant": "Event Card - Phone"
+            },
+            "Tablet": {
+             "variant": "Tablet"
+            }
+           }
+          },
+          {
+           "type": "EventCard2",
+           "class": "tp685z-container",
+           "container_class": "tp685z-container",
+           "bp_overrides": {
+            "Phone": {
+             "style": {
+              "width": "100%"
+             },
+             "variant": {
+              "$variant": "OjjXtS6kj"
+             }
+            },
+            "Tablet": {
+             "variant": {
+              "$variant": "vihYCpOTW"
+             }
+            }
+           },
+           "inline_style": {
+            "height": "100%",
+            "width": "100%"
+           },
+           "role": "component",
+           "component": "Event Card 2",
+           "module": "https://framerusercontent.com/modules/ytkLUi3nX1uleOCG07Nn/rmDnmvLDeZTpwJ6Gj21c/jd8hscT2D.js",
+           "name": "Card 2",
+           "props": {
+            "Event (b0Odmcs_Z)": "Haldi",
+            "Time (Ee2cAuq7F)": "6pm Onwards",
+            "Date (I7wqgbAd_)": "Friday, March 9th 2026",
+            "Venue (Oz7wr6hEc)": "Rambagh, Jaipur",
+            "Variant (variant)": "Event Card - Desktop"
+           },
+           "props_by_breakpoint": {
+            "Phone": {
+             "variant": "Event Card - Phone"
+            },
+            "Tablet": {
+             "variant": "Tablet"
+            }
+           }
+          },
+          {
+           "type": "EventCard2",
+           "class": "prxbyc-container",
+           "container_class": "prxbyc-container",
+           "bp_overrides": {
+            "Phone": {
+             "style": {
+              "width": "100%"
+             },
+             "variant": {
+              "$variant": "OjjXtS6kj"
+             }
+            },
+            "Tablet": {
+             "variant": {
+              "$variant": "vihYCpOTW"
+             }
+            }
+           },
+           "inline_style": {
+            "height": "100%",
+            "width": "100%"
+           },
+           "role": "component",
+           "component": "Event Card 2",
+           "module": "https://framerusercontent.com/modules/ytkLUi3nX1uleOCG07Nn/rmDnmvLDeZTpwJ6Gj21c/jd8hscT2D.js",
+           "name": "Card 3",
+           "props": {
+            "Event (b0Odmcs_Z)": "Cocktail",
+            "Time (Ee2cAuq7F)": "6pm Onwards",
+            "Date (I7wqgbAd_)": "Friday, March 9th 2026",
+            "Venue (Oz7wr6hEc)": "Rambagh, Jaipur",
+            "Variant (variant)": "Event Card - Desktop"
+           },
+           "props_by_breakpoint": {
+            "Phone": {
+             "variant": "Event Card - Phone"
+            },
+            "Tablet": {
+             "variant": "Tablet"
+            }
+           }
+          },
+          {
+           "type": "EventCard2",
+           "class": "19e6kd0-container",
+           "container_class": "19e6kd0-container",
+           "bp_overrides": {
+            "Phone": {
+             "style": {
+              "width": "100%"
+             },
+             "variant": {
+              "$variant": "OjjXtS6kj"
+             }
+            },
+            "Tablet": {
+             "variant": {
+              "$variant": "vihYCpOTW"
+             }
+            }
+           },
+           "inline_style": {
+            "height": "100%",
+            "width": "100%"
+           },
+           "role": "component",
+           "component": "Event Card 2",
+           "module": "https://framerusercontent.com/modules/ytkLUi3nX1uleOCG07Nn/rmDnmvLDeZTpwJ6Gj21c/jd8hscT2D.js",
+           "name": "Card 4",
+           "props": {
+            "Event (b0Odmcs_Z)": "Engagement",
+            "Time (Ee2cAuq7F)": "6pm Onwards",
+            "Date (I7wqgbAd_)": "Friday, March 9th 2026",
+            "Venue (Oz7wr6hEc)": "Rambagh, Jaipur",
+            "Variant (variant)": "Event Card - Desktop"
+           },
+           "props_by_breakpoint": {
+            "Phone": {
+             "variant": "Event Card - Phone"
+            },
+            "Tablet": {
+             "variant": "Tablet"
+            }
+           }
+          },
+          {
+           "type": "EventCard2",
+           "class": "cvsc7g-container",
+           "container_class": "cvsc7g-container",
+           "bp_overrides": {
+            "Phone": {
+             "style": {
+              "width": "100%"
+             },
+             "variant": {
+              "$variant": "OjjXtS6kj"
+             }
+            },
+            "Tablet": {
+             "variant": {
+              "$variant": "vihYCpOTW"
+             }
+            }
+           },
+           "inline_style": {
+            "height": "100%",
+            "width": "100%"
+           },
+           "role": "component",
+           "component": "Event Card 2",
+           "module": "https://framerusercontent.com/modules/ytkLUi3nX1uleOCG07Nn/rmDnmvLDeZTpwJ6Gj21c/jd8hscT2D.js",
+           "name": "Card 5",
+           "props": {
+            "Event (b0Odmcs_Z)": "Wedding",
+            "Time (Ee2cAuq7F)": "6pm Onwards",
+            "Date (I7wqgbAd_)": "Friday, March 9th 2026",
+            "Venue (Oz7wr6hEc)": "Rambagh, Jaipur",
+            "Variant (variant)": "Event Card - Desktop"
+           },
+           "props_by_breakpoint": {
+            "Phone": {
+             "variant": "Event Card - Phone"
+            },
+            "Tablet": {
+             "variant": "Tablet"
+            }
+           }
+          },
+          {
+           "type": "EventCard2",
+           "class": "k8qlj7-container",
+           "container_class": "k8qlj7-container",
+           "bp_overrides": {
+            "Phone": {
+             "style": {
+              "width": "100%"
+             },
+             "variant": {
+              "$variant": "OjjXtS6kj"
+             }
+            },
+            "Tablet": {
+             "variant": {
+              "$variant": "vihYCpOTW"
+             }
+            }
+           },
+           "inline_style": {
+            "height": "100%",
+            "width": "100%"
+           },
+           "role": "component",
+           "component": "Event Card 2",
+           "module": "https://framerusercontent.com/modules/ytkLUi3nX1uleOCG07Nn/rmDnmvLDeZTpwJ6Gj21c/jd8hscT2D.js",
+           "name": "Card 6",
+           "props": {
+            "Event (b0Odmcs_Z)": "Reception",
+            "Time (Ee2cAuq7F)": "6pm Onwards",
+            "Date (I7wqgbAd_)": "Friday, March 9th 2026",
+            "Venue (Oz7wr6hEc)": "Rambagh, Jaipur",
+            "Variant (variant)": "Event Card - Desktop"
+           },
+           "props_by_breakpoint": {
+            "Phone": {
+             "variant": "Event Card - Phone"
+            },
+            "Tablet": {
+             "variant": "Tablet"
+            }
+           }
+          }
+         ]
+        },
+        {
+         "type": "motion.div",
+         "class": "r4o35b",
+         "role": "frame",
+         "name": null,
+         "children": [
+          {
+           "type": "RichText",
+           "class": "1yabxa0",
+           "bp_overrides": {
+            "Phone": {
+             "children": {
+              "$children": true
+             }
+            }
+           },
+           "role": "text",
+           "name": "Title",
+           "text": "Formal invite to follow",
+           "text_by_breakpoint": {
+            "Phone": "Formal invite to follow"
+           },
+           "font_styles": [
+            {
+             "--font-selector": "R0Y7QWJvcmV0by1yZWd1bGFy",
+             "--framer-font-family": "\"Aboreto\", sans-serif",
+             "--framer-font-size": "70px",
+             "--framer-text-alignment": "center",
+             "--framer-text-color": "rgb(130, 0, 80)"
+            }
+           ],
+           "fonts": [
+            "GF;Aboreto-regular"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "motion.div",
+       "class": "5wrwfi",
+       "role": "frame",
+       "name": "Footer",
+       "children": [
+        {
+         "type": "motion.div",
+         "class": "1ywrvqc",
+         "role": "frame",
+         "name": "Content",
+         "children": [
+          {
+           "type": "Image1",
+           "hocs": [
+            "withFX"
+           ],
+           "class": "11krvpj",
+           "bp_overrides": {
+            "Phone": {
+             "__framer__enter": {
+              "opacity": 1,
+              "rotate": 0,
+              "rotateX": 0,
+              "rotateY": 0,
+              "scale": 0.43,
+              "skewX": 0,
+              "skewY": 0,
+              "x": 340,
+              "y": -100
+             },
+             "__framer__exit": {
+              "opacity": 1,
+              "rotate": 0,
+              "rotateX": 0,
+              "rotateY": 0,
+              "scale": 0.43,
+              "skewX": 0,
+              "skewY": 0,
+              "transition": {
+               "damping": 103,
+               "delay": 0,
+               "mass": 14.1,
+               "stiffness": 34,
+               "type": "spring"
+              },
+              "x": 340,
+              "y": -100
+             },
+             "background": {
+              "alt": "",
+              "fit": "fill",
+              "intrinsicHeight": 701.5,
+              "intrinsicWidth": 1029.5,
+              "pixelHeight": 1009,
+              "pixelWidth": 1528,
+              "sizes": "631px",
+              "src": "https://framerusercontent.com/images/clLMX5bth1i8qD0b5VCyPsk9Y.png?width=1528&height=1009",
+              "srcSet": "https://framerusercontent.com/images/clLMX5bth1i8qD0b5VCyPsk9Y.png?scale-down-to=512&width=1528&height=1009 512w,https://framerusercontent.com/images/clLMX5bth1i8qD0b5VCyPsk9Y.png?scale-down-to=1024&width=1528&height=1009 1024w,https://framerusercontent.com/images/clLMX5bth1i8qD0b5VCyPsk9Y.png?width=1528&height=1009 1528w"
+             },
+             "transformTemplate": null
+            }
+           },
+           "fx": {
+            "__framer__animate": {
+             "transition": {
+              "damping": 103,
+              "delay": 0,
+              "mass": 14.1,
+              "stiffness": 34,
+              "type": "spring"
+             }
+            },
+            "__framer__animateOnce": false,
+            "__framer__enter": {
+             "opacity": 1,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "scale": 0.13,
+             "skewX": 0,
+             "skewY": 0,
+             "x": 560,
+             "y": -100
+            },
+            "__framer__exit": {
+             "opacity": 1,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "scale": 0.13,
+             "skewX": 0,
+             "skewY": 0,
+             "transition": {
+              "damping": 103,
+              "delay": 0,
+              "mass": 14.1,
+              "stiffness": 34,
+              "type": "spring"
+             },
+             "x": 560,
+             "y": -100
+            },
+            "__framer__styleAppearEffectEnabled": true,
+            "__framer__targets": [
+             {
+              "ref": {
+               "$ref": "ref3",
+               "$expr": "React.useRef(null)"
+              },
+              "target": "animate"
+             }
+            ],
+            "__framer__threshold": 0.5,
+            "transformTemplate": {
+             "$ref": "transformTemplate1",
+             "$expr": "(_,t)=>`translateX(-50%) ${t}`"
+            }
+           },
+           "fx_summary": [
+            "in-view: enter {scale:0.13, x:560, y:-100} -> visible [type=spring delay=0 stiffness=34 damping=103 mass=14.1]; exit {scale:0.13, x:560, y:-100}; once=False threshold=0.5",
+            "transformTemplate: {'$ref': 'transformTemplate1', '$expr': '(_,t)=>`translateX(-50%) ${t}`'}"
+           ],
+           "fx_summary_by_breakpoint": {
+            "Phone": [
+             "in-view: enter {scale:0.43, x:340, y:-100} -> visible [type=spring delay=0 stiffness=34 damping=103 mass=14.1]; exit {scale:0.43, x:340, y:-100}; once=False threshold=0.5",
+             "transformTemplate: None"
+            ]
+           },
+           "role": "image",
+           "name": "CAR",
+           "asset_url": "https://framerusercontent.com/images/clLMX5bth1i8qD0b5VCyPsk9Y.png",
+           "asset": "assets/images/clLMX5bth1i8qD0b5VCyPsk9Y.png",
+           "image": {
+            "fit": "fill",
+            "pixelWidth": 1528,
+            "pixelHeight": 1009
+           }
+          },
+          {
+           "type": "Image1",
+           "class": "h8kza7",
+           "bp_overrides": {
+            "Phone": {
+             "background": {
+              "alt": "",
+              "fit": "fill",
+              "intrinsicHeight": 3346,
+              "intrinsicWidth": 298,
+              "pixelHeight": 2528,
+              "pixelWidth": 1696,
+              "sizes": {
+               "$expr": "`calc(min(${componentViewport?.width||\"100vw\"}, 1500px) + 66px)`"
+              },
+              "src": "https://framerusercontent.com/images/TajraSxYcTw8FipKFOzmutOmmfQ.jpg?width=1696&height=2528",
+              "srcSet": "https://framerusercontent.com/images/TajraSxYcTw8FipKFOzmutOmmfQ.jpg?scale-down-to=1024&width=1696&height=2528 686w,https://framerusercontent.com/images/TajraSxYcTw8FipKFOzmutOmmfQ.jpg?scale-down-to=2048&width=1696&height=2528 1373w,https://framerusercontent.com/images/TajraSxYcTw8FipKFOzmutOmmfQ.jpg?width=1696&height=2528 1696w"
+             }
+            }
+           },
+           "role": "image",
+           "name": "SKY",
+           "asset_url": "https://framerusercontent.com/images/RRiUZwMvzreuyDIstbsPzVMHMI.png",
+           "asset": "assets/images/RRiUZwMvzreuyDIstbsPzVMHMI.png",
+           "image": {
+            "fit": "fill",
+            "pixelWidth": 2752,
+            "pixelHeight": 1536
+           }
+          },
+          {
+           "type": "motion.div",
+           "class": "13pkaef",
+           "role": "frame",
+           "name": "Names + Lanterns 2",
+           "children": [
+            {
+             "type": "CoupleSNames4",
+             "class": "brnp7a-container",
+             "container_class": "brnp7a-container",
+             "bp_overrides": {
+              "Phone": {
+               "variant": {
+                "$variant": "UoHWHohW0"
+               }
+              }
+             },
+             "inline_style": {
+              "width": "100%"
+             },
+             "role": "component",
+             "component": "Couple's names 4",
+             "module": "#framer/local/canvasComponent/waLOL4EMC/waLOL4EMC.js",
+             "name": "Couple's names 4",
+             "props": {
+              "Name 2 (BGQVPX9uc)": "KANIKA",
+              "Name 1 (q_Mw9gntU)": "ABHISHEK",
+              "Variant (variant)": "Desktop"
+             },
+             "props_by_breakpoint": {
+              "Phone": {
+               "variant": "Phone"
+              }
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "page_css_by_class": {
+  "94mt7p": {
+   "Desktop": {
+    "display": "block"
+   }
+  },
+  "19iovep": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "background-color": "#ffffff",
+    "display": "flex",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "0px",
+    "height": "min-content",
+    "justify-content": "flex-start",
+    "overflow": "var(--overflow-clip-fallback, clip)",
+    "padding": "0px",
+    "position": "relative",
+    "width": "1200px"
+   },
+   "Tablet": {
+    "width": "810px"
+   },
+   "Phone": {
+    "background-color": "#7e8da8",
+    "width": "390px"
+   }
+  },
+  "1l20myd-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "auto",
+    "position": "relative",
+    "width": "auto"
+   }
+  },
+  "1lelguc": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "0px",
+    "height": "min-content",
+    "justify-content": "flex-start",
+    "max-width": "1500px",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "relative",
+    "width": "100%"
+   }
+  },
+  "ii6v2e": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "bottom": "0px",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "nowrap",
+    "gap": "0px",
+    "height": "1px",
+    "justify-content": "center",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "sticky",
+    "top": "130px",
+    "width": "100%",
+    "z-index": "10"
+   },
+   "Tablet": {
+    "top": "50px"
+   },
+   "Phone": {
+    "gap": "10px",
+    "order": "5",
+    "top": "10px"
+   }
+  },
+  "15s66gi": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "bottom": "0px",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "nowrap",
+    "gap": "0px",
+    "height": "1px",
+    "justify-content": "center",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "sticky",
+    "top": "130px",
+    "width": "100%",
+    "z-index": "10"
+   },
+   "Tablet": {
+    "top": "200px"
+   },
+   "Phone": {
+    "gap": "10px",
+    "order": "3",
+    "top": "10px"
+   }
+  },
+  "1s7f83k-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "73px",
+    "left": "calc(80.16666666666669% - 327px / 2)",
+    "opacity": "0.37",
+    "position": "absolute",
+    "top": "calc(35500% - 73px / 2)",
+    "width": "327px",
+    "z-index": "3"
+   },
+   "Tablet": {
+    "height": "88px",
+    "left": "calc(60.12345679012348% - 394px / 2)",
+    "top": "calc(24600% - 88px / 2)",
+    "width": "394px"
+   },
+   "Phone": {
+    "height": "77px",
+    "left": "calc(50.00000000000002% - 343px / 2)",
+    "top": "calc(53500% - 77px / 2)",
+    "width": "343px"
+   }
+  },
+  "18bl2iw": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "bottom": "0px",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "1px",
+    "justify-content": "center",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "sticky",
+    "top": "10px",
+    "width": "100%",
+    "z-index": "10"
+   },
+   "Phone": {
+    "order": "4"
+   }
+  },
+  "84hx0c-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "77px",
+    "left": "calc(50.00000000000002% - 343px / 2)",
+    "opacity": "0.37",
+    "position": "absolute",
+    "top": "calc(69800% - 77px / 2)",
+    "width": "343px",
+    "z-index": "3"
+   }
+  },
+  "rqqkvd": {
+   "Desktop": {
+    "aspect-ratio": "0.4612676056338028 / 1",
+    "flex": "none",
+    "height": "auto",
+    "left": "0px",
+    "overflow": "visible",
+    "pointer-events": "none",
+    "position": "absolute",
+    "right": "-2px",
+    "top": "0px",
+    "z-index": "9"
+   }
+  },
+  "gvop63-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "73px",
+    "left": "calc(22.91666666666669% - 327px / 2)",
+    "opacity": "0.37",
+    "position": "absolute",
+    "top": "calc(35400% - 73px / 2)",
+    "width": "327px",
+    "z-index": "3"
+   },
+   "Tablet": {
+    "height": "88px",
+    "left": "calc(38.14814814814817% - 394px / 2)",
+    "top": "calc(34900% - 88px / 2)",
+    "width": "394px"
+   },
+   "Phone": {
+    "height": "77px",
+    "left": "calc(50.00000000000002% - 343px / 2)",
+    "top": "calc(38500% - 77px / 2)",
+    "width": "343px"
+   }
+  },
+  "qwlorg": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "bottom": "10px",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "1px",
+    "justify-content": "center",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "sticky",
+    "top": "0px",
+    "width": "100%",
+    "z-index": "10"
+   },
+   "Tablet": {
+    "top": "650px"
+   },
+   "Phone": {
+    "order": "0",
+    "top": "620px"
+   }
+  },
+  "1qwh3d5-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "48px",
+    "position": "absolute",
+    "right": "40px",
+    "top": "27px",
+    "width": "auto",
+    "z-index": "3"
+   },
+   "Tablet": {
+    "top": "29px"
+   },
+   "Phone": {
+    "left": "50%",
+    "right": "unset",
+    "top": "16px",
+    "transform": "translateX(-50%)"
+   }
+  },
+  "15afyjz": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "bottom": "0px",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "nowrap",
+    "gap": "0px",
+    "height": "1px",
+    "justify-content": "center",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "sticky",
+    "top": "100px",
+    "width": "100%",
+    "z-index": "10"
+   },
+   "Phone": {
+    "gap": "10px",
+    "order": "1",
+    "top": "10px"
+   }
+  },
+  "vmjixx-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "73px",
+    "left": "calc(50.00000000000002% - 327px / 2)",
+    "opacity": "0.37",
+    "position": "absolute",
+    "top": "calc(14400% - 73px / 2)",
+    "width": "327px",
+    "z-index": "3"
+   },
+   "Tablet": {
+    "height": "88px",
+    "left": "calc(37.160493827160515% - 394px / 2)",
+    "top": "calc(13500% - 88px / 2)",
+    "width": "394px"
+   },
+   "Phone": {
+    "height": "77px",
+    "left": "calc(50.00000000000002% - 343px / 2)",
+    "top": "calc(25700% - 77px / 2)",
+    "width": "343px"
+   }
+  },
+  "pydjg2": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "bottom": "0px",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "nowrap",
+    "gap": "0px",
+    "height": "1px",
+    "justify-content": "center",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "sticky",
+    "top": "150px",
+    "width": "100%",
+    "z-index": "10"
+   },
+   "Tablet": {
+    "top": "160px"
+   },
+   "Phone": {
+    "gap": "10px",
+    "order": "2",
+    "top": "10px"
+   }
+  },
+  "n0d077-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "73px",
+    "left": "calc(50.00000000000002% - 327px / 2)",
+    "opacity": "0.37",
+    "position": "absolute",
+    "top": "calc(55600% - 73px / 2)",
+    "width": "327px",
+    "z-index": "3"
+   },
+   "Tablet": {
+    "height": "88px",
+    "left": "calc(65.06172839506175% - 394px / 2)",
+    "top": "calc(45300% - 88px / 2)",
+    "width": "394px"
+   },
+   "Phone": {
+    "height": "77px",
+    "left": "calc(50.00000000000002% - 343px / 2)",
+    "top": "calc(8200% - 77px / 2)",
+    "width": "343px"
+   }
+  },
+  "1hns9li": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "100vh",
+    "justify-content": "flex-start",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "relative",
+    "width": "100%"
+   },
+   "Phone": {
+    "order": "6",
+    "padding": "0px 0px 150px 0px"
+   }
+  },
+  "5wrwfi": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "100vh",
+    "justify-content": "flex-start",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "relative",
+    "width": "100%"
+   },
+   "Phone": {
+    "height": "110.00000000000001vh",
+    "order": "8",
+    "padding": "0px 0px 150px 0px"
+   }
+  },
+  "14or7w2": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "36px",
+    "height": "min-content",
+    "justify-content": "flex-start",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "relative",
+    "width": "100%"
+   },
+   "Phone": {
+    "gap": "0px"
+   }
+  },
+  "1ywrvqc": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "36px",
+    "height": "min-content",
+    "justify-content": "flex-start",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "relative",
+    "width": "100%"
+   },
+   "Phone": {
+    "gap": "0px",
+    "order": "0",
+    "padding": "45px 0px 45px 0px"
+   }
+  },
+  "uhwxq9": {
+   "Desktop": {
+    "aspect-ratio": "1.4675694939415538 / 1",
+    "flex": "none",
+    "height": "auto",
+    "left": "50%",
+    "overflow": "visible",
+    "position": "absolute",
+    "top": "310px",
+    "transform": "translateX(-50%)",
+    "width": "1030px",
+    "will-change": "var(--framer-will-change-effect-override, transform)",
+    "z-index": "9"
+   },
+   "Tablet": {
+    "top": "400px"
+   },
+   "Phone": {
+    "aspect-ratio": "unset",
+    "height": "423px",
+    "left": "calc(50.00000000000002% - 631px / 2)",
+    "order": "1",
+    "top": "382px",
+    "transform": "unset",
+    "width": "631px",
+    "z-index": "8"
+   }
+  },
+  "9vrac1": {
+   "Desktop": {
+    "flex": "none",
+    "height": "100vh",
+    "left": "0px",
+    "overflow": "visible",
+    "position": "absolute",
+    "right": "0px",
+    "top": "0px",
+    "z-index": "0"
+   },
+   "Phone": {
+    "order": "0"
+   }
+  },
+  "h8kza7": {
+   "Desktop": {
+    "flex": "none",
+    "height": "100vh",
+    "left": "0px",
+    "overflow": "visible",
+    "position": "absolute",
+    "right": "0px",
+    "top": "0px",
+    "z-index": "0"
+   },
+   "Phone": {
+    "height": "986px",
+    "left": "-32px",
+    "order": "0",
+    "right": "-34px",
+    "top": "-57px"
+   }
+  },
+  "5rffsp": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "min-content",
+    "justify-content": "center",
+    "mix-blend-mode": "hard-light",
+    "overflow": "visible",
+    "padding": "122px 0px 122px 0px",
+    "position": "relative",
+    "width": "100%"
+   },
+   "Phone": {
+    "order": "2",
+    "padding": "63px 0px 63px 0px",
+    "z-index": "10"
+   }
+  },
+  "13pkaef": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "min-content",
+    "justify-content": "center",
+    "mix-blend-mode": "hard-light",
+    "overflow": "visible",
+    "padding": "122px 0px 122px 0px",
+    "position": "relative",
+    "width": "100%"
+   },
+   "Phone": {
+    "order": "1",
+    "padding": "63px 0px 63px 0px",
+    "z-index": "1"
+   }
+  },
+  "1s8hic6-container": {
+   "Desktop": {
+    "flex": "1 0 0px",
+    "height": "auto",
+    "position": "relative",
+    "width": "1px"
+   },
+   "Phone": {
+    "order": "0"
+   }
+  },
+  "brnp7a-container": {
+   "Desktop": {
+    "flex": "1 0 0px",
+    "height": "auto",
+    "position": "relative",
+    "width": "1px"
+   },
+   "Phone": {
+    "order": "0"
+   }
+  },
+  "txexzy": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "min-content",
+    "justify-content": "flex-start",
+    "overflow": "visible",
+    "padding": "0px 0px 14px 0px",
+    "position": "relative",
+    "width": "100%",
+    "z-index": "2"
+   },
+   "Phone": {
+    "order": "7",
+    "z-index": "3"
+   }
+  },
+  "gt29do": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "26px",
+    "justify-content": "center",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "relative",
+    "width": "100%",
+    "z-index": "4"
+   },
+   "Tablet": {
+    "height": "73px",
+    "padding": "130px 0px 0px 0px"
+   },
+   "Phone": {
+    "height": "12px",
+    "z-index": "2"
+   }
+  },
+  "19ofyd4": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "97px",
+    "height": "min-content",
+    "justify-content": "flex-start",
+    "overflow": "visible",
+    "padding": "300px 0px 200px 0px",
+    "position": "relative",
+    "width": "100%",
+    "z-index": "2"
+   },
+   "Tablet": {
+    "padding": "214px 0px 200px 0px"
+   },
+   "Phone": {
+    "padding": "125px 30px 24px 30px"
+   }
+  },
+  "1i31j47": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "57px",
+    "height": "min-content",
+    "justify-content": "center",
+    "overflow": "var(--overflow-clip-fallback, clip)",
+    "padding": "0px 300px 0px 300px",
+    "position": "relative",
+    "width": "100%"
+   },
+   "Tablet": {
+    "padding": "0px 100px 0px 100px"
+   },
+   "Phone": {
+    "gap": "45px",
+    "justify-content": "flex-start",
+    "padding": "0px 30px 0px 30px"
+   }
+  },
+  "17boatl": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "column",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "min-content",
+    "justify-content": "center",
+    "overflow": "var(--overflow-clip-fallback, clip)",
+    "padding": "0px",
+    "position": "relative",
+    "width": "100%"
+   }
+  },
+  "1heazad": {
+   "Desktop": {
+    "--framer-paragraph-spacing": "0px",
+    "flex": "none",
+    "height": "auto",
+    "position": "relative",
+    "white-space": "pre-wrap",
+    "width": "479px",
+    "word-break": "break-word",
+    "word-wrap": "break-word"
+   },
+   "Phone": {
+    "width": "100%"
+   }
+  },
+  "urm81l": {
+   "Desktop": {
+    "--framer-paragraph-spacing": "0px",
+    "flex": "none",
+    "height": "auto",
+    "position": "relative",
+    "white-space": "pre-wrap",
+    "width": "479px",
+    "word-break": "break-word",
+    "word-wrap": "break-word"
+   },
+   "Phone": {
+    "width": "100%"
+   }
+  },
+  "1yabxa0": {
+   "Desktop": {
+    "--framer-paragraph-spacing": "0px",
+    "flex": "none",
+    "height": "auto",
+    "position": "relative",
+    "white-space": "pre-wrap",
+    "width": "479px",
+    "word-break": "break-word",
+    "word-wrap": "break-word"
+   },
+   "Phone": {
+    "flex": "1 0 0px",
+    "width": "1px"
+   }
+  },
+  "cd2ctp": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "wrap",
+    "gap": "10px",
+    "height": "min-content",
+    "justify-content": "center",
+    "overflow": "visible",
+    "padding": "0px",
+    "position": "relative",
+    "width": "100%"
+   },
+   "Phone": {
+    "gap": "0px 0px"
+   }
+  },
+  "d3nnbl-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "400px",
+    "position": "relative",
+    "width": "480px"
+   },
+   "Tablet": {
+    "height": "348px",
+    "width": "322px"
+   },
+   "Phone": {
+    "height": "auto",
+    "width": "577px",
+    "z-index": "2"
+   }
+  },
+  "tp685z-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "400px",
+    "position": "relative",
+    "width": "480px"
+   },
+   "Tablet": {
+    "height": "348px",
+    "width": "322px"
+   },
+   "Phone": {
+    "height": "auto",
+    "width": "577px",
+    "z-index": "2"
+   }
+  },
+  "prxbyc-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "400px",
+    "position": "relative",
+    "width": "480px"
+   },
+   "Tablet": {
+    "height": "348px",
+    "width": "322px"
+   },
+   "Phone": {
+    "height": "auto",
+    "width": "577px",
+    "z-index": "2"
+   }
+  },
+  "19e6kd0-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "400px",
+    "position": "relative",
+    "width": "480px"
+   },
+   "Tablet": {
+    "height": "348px",
+    "width": "322px"
+   },
+   "Phone": {
+    "height": "auto",
+    "width": "577px",
+    "z-index": "2"
+   }
+  },
+  "cvsc7g-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "400px",
+    "position": "relative",
+    "width": "480px"
+   },
+   "Tablet": {
+    "height": "348px",
+    "width": "322px"
+   },
+   "Phone": {
+    "height": "auto",
+    "width": "577px",
+    "z-index": "2"
+   }
+  },
+  "k8qlj7-container": {
+   "Desktop": {
+    "flex": "none",
+    "height": "400px",
+    "position": "relative",
+    "width": "480px"
+   },
+   "Tablet": {
+    "height": "348px",
+    "width": "322px"
+   },
+   "Phone": {
+    "height": "auto",
+    "width": "577px",
+    "z-index": "2"
+   }
+  },
+  "r4o35b": {
+   "Desktop": {
+    "align-content": "center",
+    "align-items": "center",
+    "display": "flex",
+    "flex": "none",
+    "flex-direction": "row",
+    "flex-wrap": "nowrap",
+    "gap": "10px",
+    "height": "min-content",
+    "justify-content": "center",
+    "overflow": "var(--overflow-clip-fallback, clip)",
+    "padding": "164px 0px 164px 0px",
+    "position": "relative",
+    "width": "100%"
+   },
+   "Phone": {
+    "padding": "164px 70px 164px 70px"
+   }
+  },
+  "11krvpj": {
+   "Desktop": {
+    "aspect-ratio": "1.4675694939415538 / 1",
+    "flex": "none",
+    "height": "auto",
+    "left": "50%",
+    "overflow": "visible",
+    "position": "absolute",
+    "top": "310px",
+    "transform": "translateX(-50%)",
+    "width": "1030px",
+    "z-index": "10"
+   },
+   "Tablet": {
+    "top": "400px"
+   },
+   "Phone": {
+    "aspect-ratio": "unset",
+    "height": "423px",
+    "left": "calc(50.00000000000002% - 631px / 2)",
+    "order": "2",
+    "top": "430px",
+    "transform": "unset",
+    "width": "631px",
+    "z-index": "9"
+   }
+  }
+ },
+ "page_css_global": [
+  {
+   "media": null,
+   "selector": "html body",
+   "decls": {
+    "background": "rgb(255, 255, 255)"
+   }
+  },
+  {
+   "media": "@media (max-width: 809.98px)",
+   "selector": "html body",
+   "decls": {
+    "background": "rgb(126, 141, 168)"
+   }
+  }
+ ],
+ "components": {
+  "withoutFramerUI": {
+   "kind": "code",
+   "display_name": "withoutFramerUI",
+   "controls": {},
+   "variant_titles": {},
+   "module": "https://framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js",
+   "import_name": "withoutFramerUI",
+   "source": "../../framer-source/src/Combined/framerusercontent.com/modules/7wXqoERiHTSMxB25xTrE/XPZJvKN07Zfc55wA6jzA/Combined.js"
+  },
+  "withoutFramerUI1": {
+   "kind": "code",
+   "display_name": "withoutFramerUI1",
+   "controls": {},
+   "variant_titles": {},
+   "module": "https://framerusercontent.com/modules/lJ4NLrafDPJeOdNpfgy8/XpGTiKIzIbvx4nNLHgmT/Combined.js",
+   "import_name": "withoutFramerUI1",
+   "source": "../../framer-source/src/fuKaX0xNTpfD20C0tbLCacIHnDkaOiy8nYJMUcwcyJM/framerusercontent.com/modules/lJ4NLrafDPJeOdNpfgy8/XpGTiKIzIbvx4nNLHgmT/Combined.js"
+  },
+  "withoutFramerBadge": {
+   "kind": "code",
+   "display_name": "withoutFramerBadge",
+   "controls": {},
+   "variant_titles": {},
+   "module": "https://framerusercontent.com/modules/VYwjUw0JbT5Xc6oJafh8/AoLWWVDKeyme3FruyPQ5/Badge.js",
+   "import_name": "withoutFramerBadge",
+   "source": "../../framer-source/src/Badge/framerusercontent.com/modules/VYwjUw0JbT5Xc6oJafh8/AoLWWVDKeyme3FruyPQ5/Badge.js"
+  },
+  "Smooth Scroll": {
+   "kind": "code",
+   "display_name": "Smooth Scroll",
+   "controls": {
+    "intensity": {
+     "title": "Intensity",
+     "type": {
+      "$expr": "ControlType.Number"
+     },
+     "defaultValue": 10,
+     "min": 0,
+     "description": "More components at [Framer University](https://frameruni.link/cc)."
+    }
+   },
+   "variant_titles": {},
+   "module": "https://framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js",
+   "import_name": "SmoothScroll",
+   "source": "../../framer-source/src/SmoothScroll_Prod/framerusercontent.com/modules/Yppqt3Cs3Y8TZqvASnXl/PGrowqBrgWCViHduGfsA/SmoothScroll_Prod.js"
+  },
+  "Event Card 2": {
+   "kind": "generated",
+   "display_name": "Event Card 2",
+   "controls": {
+    "variant": {
+     "options": [
+      "i1CWmLJms",
+      "OjjXtS6kj",
+      "vihYCpOTW"
+     ],
+     "optionTitles": [
+      "Event Card - Desktop ",
+      "Event Card - Phone",
+      "Tablet"
+     ],
+     "title": "Variant",
+     "type": {
+      "$expr": "ControlType.Enum"
+     }
+    },
+    "b0Odmcs_Z": {
+     "defaultValue": "Mehendi",
+     "displayTextArea": false,
+     "title": "Event",
+     "type": {
+      "$expr": "ControlType.String"
+     }
+    },
+    "I7wqgbAd_": {
+     "defaultValue": "Thursday, January 25th ",
+     "displayTextArea": true,
+     "title": "Date",
+     "type": {
+      "$expr": "ControlType.String"
+     }
+    },
+    "Oz7wr6hEc": {
+     "defaultValue": "JW Mariott, Mussoorie",
+     "displayTextArea": true,
+     "title": "Venue",
+     "type": {
+      "$expr": "ControlType.String"
+     }
+    },
+    "Ee2cAuq7F": {
+     "defaultValue": "6pm Onwards",
+     "description": "Find more templates on missingpieceinvites.com",
+     "displayTextArea": false,
+     "title": "Time",
+     "type": {
+      "$expr": "ControlType.String"
+     }
+    }
+   },
+   "variant_titles": {
+    "i1CWmLJms": "Event Card - Desktop",
+    "OjjXtS6kj": "Event Card - Phone",
+    "vihYCpOTW": "Tablet"
+   },
+   "hover_css": [],
+   "motion_consts": {
+    "transition1": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 0.4,
+     "type": "spring"
+    },
+    "animation": {
+     "opacity": 1,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 0.4,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "animation1": {
+     "opacity": 0.001,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "transition": {
+     "$ref": "transition",
+     "$expr": "value??config.transition"
+    }
+   },
+   "module": "https://framerusercontent.com/modules/ytkLUi3nX1uleOCG07Nn/rmDnmvLDeZTpwJ6Gj21c/jd8hscT2D.js",
+   "import_name": "EventCard2",
+   "source": "../../framer-source/src/fuKaX0xNTpfD20C0tbLCacIHnDkaOiy8nYJMUcwcyJM/framerusercontent.com/modules/ytkLUi3nX1uleOCG07Nn/rmDnmvLDeZTpwJ6Gj21c/jd8hscT2D.js",
+   "tree": [
+    {
+     "type": "Variants",
+     "class": null,
+     "fx": {
+      "animate": {
+       "$ref": "variants"
+      },
+      "initial": false
+     },
+     "fx_summary": [],
+     "role": "frame",
+     "name": null,
+     "children": [
+      {
+       "type": "withFX",
+       "hocs": [
+        "withOptimizedAppearEffect"
+       ],
+       "class": "fpbor3",
+       "fx": {
+        "__framer__presenceAnimate": {
+         "opacity": 1,
+         "rotate": 0,
+         "rotateX": 0,
+         "rotateY": 0,
+         "scale": 1,
+         "skewX": 0,
+         "skewY": 0,
+         "transition": {
+          "bounce": 0.2,
+          "delay": 0,
+          "duration": 0.4,
+          "type": "spring"
+         },
+         "x": 0,
+         "y": 0
+        },
+        "__framer__presenceInitial": {
+         "opacity": 0.001,
+         "rotate": 0,
+         "rotateX": 0,
+         "rotateY": 0,
+         "scale": 1,
+         "skewX": 0,
+         "skewY": 0,
+         "x": 0,
+         "y": 0
+        },
+        "data-framer-appear-id": "fpbor3",
+        "optimized": true
+       },
+       "fx_summary": [
+        "presence: {opacity:0.001} -> {identity} [type=spring duration=0.4 bounce=0.2 delay=0]"
+       ],
+       "inline_style": {
+        "$spread": [
+         "style"
+        ]
+       },
+       "role": "frame",
+       "name": "Event Card - Desktop ",
+       "children": [
+        {
+         "type": "motion.div",
+         "class": "1fw1djq",
+         "role": "frame",
+         "name": "All elements",
+         "children": [
+          {
+           "type": "motion.div",
+           "class": "hakm1k",
+           "role": "frame",
+           "name": "Event card",
+           "children": [
+            {
+             "type": "motion.div",
+             "class": "vc1en6",
+             "role": "frame",
+             "name": null,
+             "children": [
+              {
+               "type": "motion.div",
+               "class": "zx4gvt",
+               "role": "frame",
+               "name": null,
+               "children": [
+                {
+                 "type": "Image",
+                 "class": "1szi5xs",
+                 "inline_style": {
+                  "filter": "drop-shadow(0px 0px 9px rgba(0, 0, 0, 0.800000011920929))",
+                  "WebkitFilter": "drop-shadow(0px 0px 9px rgba(0, 0, 0, 0.800000011920929))"
+                 },
+                 "role": "image",
+                 "name": "Cane border",
+                 "asset_url": "https://framerusercontent.com/images/u1T2HoRQDrS0X21G20MZiFLSCw.png",
+                 "asset": "assets/images/u1T2HoRQDrS0X21G20MZiFLSCw.png",
+                 "image": {
+                  "fit": "fill",
+                  "pixelWidth": 612,
+                  "pixelHeight": 753
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "type": "motion.div",
+           "class": "1p5b4z3",
+           "role": "frame",
+           "name": null,
+           "children": [
+            {
+             "type": "RichText",
+             "class": "15iiul7",
+             "inline_style": {
+              "--extracted-r6o4lv": "rgb(130, 0, 80)",
+              "--framer-paragraph-spacing": "0px"
+             },
+             "role": "text",
+             "name": "Event name",
+             "text": "Mehendi\nMehendi",
+             "font_styles": [
+              {
+               "--extracted-r6o4lv": "rgb(130, 0, 80)",
+               "--framer-paragraph-spacing": "0px"
+              },
+              {
+               "--font-selector": "R0Y7QWJvcmV0by1yZWd1bGFy",
+               "--framer-font-family": "\"Aboreto\", sans-serif",
+               "--framer-font-size": "28px",
+               "--framer-line-height": "150%",
+               "--framer-text-alignment": "center",
+               "--framer-text-color": "var(--extracted-r6o4lv, rgb(130, 0, 80))"
+              },
+              {
+               "--font-selector": "R0Y7QWJvcmV0by1yZWd1bGFy",
+               "--framer-font-family": "\"Aboreto\", sans-serif",
+               "--framer-font-size": "25px",
+               "--framer-line-height": "150%",
+               "--framer-text-alignment": "center",
+               "--framer-text-color": "var(--extracted-r6o4lv, rgb(130, 0, 80))"
+              }
+             ],
+             "fonts": [
+              "GF;Aboreto-regular"
+             ]
+            },
+            {
+             "type": "motion.div",
+             "class": "s8sawt",
+             "role": "frame",
+             "name": null,
+             "children": [
+              {
+               "type": "motion.div",
+               "class": "2kj71q",
+               "role": "frame",
+               "name": null,
+               "children": [
+                {
+                 "type": "RichText",
+                 "class": "18dq1m1",
+                 "inline_style": {
+                  "--extracted-r6o4lv": "rgb(130, 0, 80)",
+                  "--framer-paragraph-spacing": "0px"
+                 },
+                 "role": "text",
+                 "name": "Date and day",
+                 "text": "Thursday, January 25th \nThursday, January 25th ",
+                 "font_styles": [
+                  {
+                   "--extracted-r6o4lv": "rgb(130, 0, 80)",
+                   "--framer-paragraph-spacing": "0px"
+                  },
+                  {
+                   "--font-selector": "R0Y7Q29ybW9yYW50LXJlZ3VsYXI=",
+                   "--framer-font-family": "\"Cormorant\", \"Cormorant Placeholder\", serif",
+                   "--framer-font-size": "14px",
+                   "--framer-line-height": "100%",
+                   "--framer-text-alignment": "center",
+                   "--framer-text-color": "var(--extracted-r6o4lv, rgb(130, 0, 80))"
+                  },
+                  {
+                   "--font-selector": "R0Y7Q29ybW9yYW50LXJlZ3VsYXI=",
+                   "--framer-font-family": "\"Cormorant\", \"Cormorant Placeholder\", serif",
+                   "--framer-font-size": "17px",
+                   "--framer-line-height": "100%",
+                   "--framer-text-alignment": "center",
+                   "--framer-text-color": "var(--extracted-r6o4lv, rgb(130, 0, 80))"
+                  }
+                 ],
+                 "fonts": [
+                  "GF;Cormorant-regular"
+                 ]
+                },
+                {
+                 "type": "RichText",
+                 "class": "1us27uv",
+                 "inline_style": {
+                  "--extracted-r6o4lv": "rgb(130, 0, 80)",
+                  "--framer-paragraph-spacing": "0px"
+                 },
+                 "role": "text",
+                 "name": "Venue",
+                 "text": "JW Mariott, Mussoorie\nJW Mariott, Mussoorie",
+                 "font_styles": [
+                  {
+                   "--extracted-r6o4lv": "rgb(130, 0, 80)",
+                   "--framer-paragraph-spacing": "0px"
+                  },
+                  {
+                   "--font-selector": "R0Y7Q29ybW9yYW50LXJlZ3VsYXI=",
+                   "--framer-font-family": "\"Cormorant\", \"Cormorant Placeholder\", serif",
+                   "--framer-font-size": "14px",
+                   "--framer-line-height": "100%",
+                   "--framer-text-alignment": "center",
+                   "--framer-text-color": "var(--extracted-r6o4lv, rgb(130, 0, 80))"
+                  },
+                  {
+                   "--font-selector": "R0Y7Q29ybW9yYW50LXJlZ3VsYXI=",
+                   "--framer-font-family": "\"Cormorant\", \"Cormorant Placeholder\", serif",
+                   "--framer-font-size": "17px",
+                   "--framer-line-height": "100%",
+                   "--framer-text-alignment": "center",
+                   "--framer-text-color": "var(--extracted-r6o4lv, rgb(130, 0, 80))"
+                  }
+                 ],
+                 "fonts": [
+                  "GF;Cormorant-regular"
+                 ]
+                },
+                {
+                 "type": "RichText",
+                 "class": "1dckg77",
+                 "inline_style": {
+                  "--extracted-r6o4lv": "rgb(130, 0, 80)",
+                  "--framer-paragraph-spacing": "0px"
+                 },
+                 "role": "text",
+                 "name": "Time",
+                 "text": "6pm Onwards\n6pm Onwards",
+                 "font_styles": [
+                  {
+                   "--extracted-r6o4lv": "rgb(130, 0, 80)",
+                   "--framer-paragraph-spacing": "0px"
+                  },
+                  {
+                   "--font-selector": "R0Y7Q29ybW9yYW50LXJlZ3VsYXI=",
+                   "--framer-font-family": "\"Cormorant\", \"Cormorant Placeholder\", serif",
+                   "--framer-font-size": "14px",
+                   "--framer-line-height": "100%",
+                   "--framer-text-alignment": "center",
+                   "--framer-text-color": "var(--extracted-r6o4lv, rgb(130, 0, 80))"
+                  },
+                  {
+                   "--font-selector": "R0Y7Q29ybW9yYW50LXJlZ3VsYXI=",
+                   "--framer-font-family": "\"Cormorant\", \"Cormorant Placeholder\", serif",
+                   "--framer-font-size": "17px",
+                   "--framer-line-height": "100%",
+                   "--framer-text-alignment": "center",
+                   "--framer-text-color": "var(--extracted-r6o4lv, rgb(130, 0, 80))"
+                  }
+                 ],
+                 "fonts": [
+                  "GF;Cormorant-regular"
+                 ]
+                }
+               ]
+              },
+              {
+               "type": "motion.div",
+               "class": "10dqvfl",
+               "role": "frame",
+               "name": "Location"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "css_by_class": {
+    "1g27411": {
+     "base": {
+      "display": "block"
+     }
+    },
+    "fpbor3": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex-direction": "column",
+      "flex-wrap": "nowrap",
+      "gap": "10px",
+      "height": "min-content",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "relative",
+      "width": "304px"
+     },
+     "base[variant 1u6jafo]": {
+      "gap": "10.7px",
+      "height": "472px",
+      "padding": "46.73px 0px 0px 0px",
+      "width": "335px"
+     },
+     "base[variant 1qriv02]": {
+      "height": "427px",
+      "width": "395px"
+     }
+    },
+    "1fw1djq": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "none",
+      "flex-direction": "column",
+      "flex-wrap": "nowrap",
+      "gap": "0px",
+      "height": "min-content",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "relative",
+      "width": "100%"
+     },
+     "base[variant 1u6jafo]": {
+      "width": "548px"
+     }
+    },
+    "s8sawt": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "none",
+      "flex-direction": "column",
+      "flex-wrap": "nowrap",
+      "gap": "0px",
+      "height": "min-content",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "relative",
+      "width": "100%"
+     }
+    },
+    "hakm1k": {
+     "base": {
+      "flex": "none",
+      "height": "374px",
+      "overflow": "visible",
+      "position": "relative",
+      "width": "480px"
+     },
+     "base[variant 1u6jafo]": {
+      "height": "427px",
+      "order": "0",
+      "width": "549px"
+     },
+     "base[variant 1qriv02]": {
+      "height": "307px",
+      "width": "395px"
+     }
+    },
+    "vc1en6": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "none",
+      "flex-direction": "row",
+      "flex-wrap": "nowrap",
+      "gap": "10px",
+      "height": "min-content",
+      "justify-content": "center",
+      "left": "0px",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "absolute",
+      "top": "0px",
+      "width": "100%"
+     },
+     "base[variant 1u6jafo]": {
+      "gap": "9.35px"
+     }
+    },
+    "zx4gvt": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "none",
+      "flex-direction": "row",
+      "flex-wrap": "nowrap",
+      "gap": "10px",
+      "height": "min-content",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "relative",
+      "width": "100%"
+     },
+     "base[variant 1u6jafo]": {
+      "gap": "11.42px"
+     },
+     "base[variant 1qriv02]": {
+      "gap": "8.22px"
+     }
+    },
+    "1szi5xs": {
+     "base": {
+      "flex": "none",
+      "height": "377px",
+      "position": "relative",
+      "width": "295px"
+     },
+     "base[variant 1u6jafo]": {
+      "height": "431px",
+      "order": "0",
+      "width": "328px"
+     },
+     "base[variant 1qriv02]": {
+      "height": "310px",
+      "width": "240px"
+     }
+    },
+    "1p5b4z3": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "none",
+      "flex-direction": "column",
+      "flex-wrap": "nowrap",
+      "gap": "79px",
+      "height": "min-content",
+      "justify-content": "center",
+      "left": "0px",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "absolute",
+      "right": "0px",
+      "top": "96px",
+      "z-index": "1"
+     },
+     "base[variant 1u6jafo]": {
+      "gap": "84px",
+      "order": "1",
+      "padding": "49.54px 0px 49.54px 0px",
+      "top": "90px"
+     },
+     "base[variant 1qriv02]": {
+      "gap": "35px"
+     }
+    },
+    "15iiul7": {
+     "base": {
+      "flex": "none",
+      "height": "auto",
+      "position": "relative",
+      "white-space": "pre",
+      "width": "auto"
+     }
+    },
+    "2kj71q": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "none",
+      "flex-direction": "column",
+      "flex-wrap": "nowrap",
+      "gap": "5px",
+      "height": "min-content",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "23px 0px 23px 0px",
+      "position": "relative",
+      "width": "100%"
+     },
+     "base[variant 1u6jafo]": {
+      "gap": "0.93px",
+      "padding": "17.76px 0px 17.76px 0px"
+     },
+     "base[variant 1qriv02]": {
+      "padding": "13px 0px 13px 0px"
+     }
+    },
+    "18dq1m1": {
+     "base": {
+      "flex": "none",
+      "height": "auto",
+      "position": "relative",
+      "white-space": "pre-wrap",
+      "width": "142px",
+      "word-break": "break-word",
+      "word-wrap": "break-word"
+     },
+     "base[variant 1u6jafo]": {
+      "width": "100%"
+     }
+    },
+    "1us27uv": {
+     "base": {
+      "flex": "none",
+      "height": "auto",
+      "position": "relative",
+      "white-space": "pre-wrap",
+      "width": "142px",
+      "word-break": "break-word",
+      "word-wrap": "break-word"
+     },
+     "base[variant 1u6jafo]": {
+      "width": "100%"
+     }
+    },
+    "1dckg77": {
+     "base": {
+      "flex": "none",
+      "height": "auto",
+      "position": "relative",
+      "white-space": "pre-wrap",
+      "width": "142px",
+      "word-break": "break-word",
+      "word-wrap": "break-word"
+     },
+     "base[variant 1u6jafo]": {
+      "width": "100%"
+     }
+    },
+    "10dqvfl": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "none",
+      "flex-direction": "column",
+      "flex-wrap": "nowrap",
+      "gap": "10px",
+      "height": "min-content",
+      "justify-content": "center",
+      "min-height": "14px",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "relative",
+      "width": "100%"
+     },
+     "base[variant 1u6jafo]": {
+      "gap": "9.35px",
+      "min-height": "13px"
+     }
+    }
+   },
+   "uses": []
+  },
+  "Watermark": {
+   "kind": "generated",
+   "display_name": "Watermark",
+   "controls": {},
+   "variant_titles": {},
+   "hover_css": [],
+   "motion_consts": {
+    "animation": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 0
+    },
+    "transition1": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1,
+     "type": "spring"
+    },
+    "animation1": {
+     "opacity": 0,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 1,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "transition2": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 0.4,
+     "type": "spring"
+    },
+    "transition": {
+     "$ref": "transition",
+     "$expr": "value??config.transition"
+    }
+   },
+   "module": "#framer/local/canvasComponent/KHQgVYK_f/KHQgVYK_f.js",
+   "import_name": "Watermark",
+   "source": "../../framer-source/src/KHQgVYK_f/framerusercontent.com/modules/9385S7VAUetG1ggUmXL4/hGAkpfybG30whn3MqLVP/KHQgVYK_f.js",
+   "tree": [
+    {
+     "type": "Variants",
+     "class": null,
+     "fx": {
+      "animate": {
+       "$ref": "variants"
+      },
+      "initial": false
+     },
+     "fx_summary": [],
+     "role": "frame",
+     "name": null,
+     "children": [
+      {
+       "type": "motion.div",
+       "hocs": [
+        "withFX"
+       ],
+       "class": "15br9zz",
+       "fx": {
+        "__framer__animate": {
+         "transition": {
+          "bounce": 0.2,
+          "delay": 0,
+          "duration": 1,
+          "type": "spring"
+         }
+        },
+        "__framer__animateOnce": false,
+        "__framer__enter": {
+         "opacity": 0,
+         "rotate": 0,
+         "rotateX": 0,
+         "rotateY": 0,
+         "scale": 1,
+         "skewX": 0,
+         "skewY": 0,
+         "x": 0,
+         "y": 0
+        },
+        "__framer__exit": {
+         "opacity": 0,
+         "rotate": 0,
+         "rotateX": 0,
+         "rotateY": 0,
+         "scale": 1,
+         "skewX": 0,
+         "skewY": 0,
+         "transition": {
+          "bounce": 0.2,
+          "delay": 0,
+          "duration": 1,
+          "type": "spring"
+         },
+         "x": 0,
+         "y": 0
+        },
+        "__framer__styleAppearEffectEnabled": true,
+        "__framer__threshold": 0
+       },
+       "fx_summary": [
+        "in-view: enter {opacity:0} -> visible [type=spring duration=1 bounce=0.2 delay=0]; exit {opacity:0}; once=False threshold=0"
+       ],
+       "inline_style": {
+        "borderBottomLeftRadius": 38.81,
+        "borderBottomRightRadius": 38.81,
+        "borderTopLeftRadius": 38.81,
+        "borderTopRightRadius": 38.81,
+        "$spread": [
+         "style"
+        ]
+       },
+       "role": "frame",
+       "name": "Variant 1",
+       "children": [
+        {
+         "type": "motion.div",
+         "class": "1y7vv0i",
+         "role": "frame",
+         "name": null,
+         "children": [
+          {
+           "type": "Image",
+           "class": "1ecq5nh",
+           "role": "image",
+           "name": "Missing Piece Logo",
+           "asset_url": "https://framerusercontent.com/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png",
+           "asset": "assets/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png",
+           "image": {
+            "fit": "fill",
+            "pixelWidth": 1024,
+            "pixelHeight": 1024
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "css_by_class": {
+    "txbcth": {
+     "base": {
+      "display": "block"
+     }
+    },
+    "15br9zz": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex-direction": "row",
+      "flex-wrap": "nowrap",
+      "gap": "0px",
+      "height": "48px",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "0px 5px 0px 0px",
+      "position": "relative",
+      "width": "215px"
+     }
+    },
+    "1y7vv0i": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "1 0 0px",
+      "flex-direction": "row",
+      "flex-wrap": "nowrap",
+      "gap": "10px",
+      "height": "100%",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "relative",
+      "width": "1px"
+     }
+    },
+    "1ecq5nh": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "aspect-ratio": "5.7924528301886795 / 1",
+      "display": "flex",
+      "flex": "none",
+      "flex-direction": "row",
+      "flex-wrap": "nowrap",
+      "gap": "10px",
+      "height": "100%",
+      "justify-content": "center",
+      "mix-blend-mode": "exclusion",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "relative",
+      "width": "var(--framer-aspect-ratio-supported, 278px)"
+     }
+    }
+   },
+   "uses": []
+  },
+  "Floating button": {
+   "kind": "generated",
+   "display_name": "Floating button",
+   "controls": {
+    "variant": {
+     "options": [
+      "PeCAeFQ05",
+      "L2SppujR3"
+     ],
+     "optionTitles": [
+      "Variant 1",
+      "Buy button - 1999"
+     ],
+     "title": "Variant",
+     "type": {
+      "$expr": "ControlType.Enum"
+     }
+    },
+    "oYsZVBOnc": {
+     "title": "Link",
+     "type": {
+      "$expr": "ControlType.Link"
+     }
+    }
+   },
+   "variant_titles": {
+    "PeCAeFQ05": "Variant 1",
+    "L2SppujR3": "Buy button - 1999"
+   },
+   "hover_css": [],
+   "motion_consts": {
+    "transition1": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 0.4,
+     "type": "spring"
+    },
+    "transition": {
+     "$ref": "transition",
+     "$expr": "value??config.transition"
+    }
+   },
+   "module": "#framer/local/canvasComponent/LpQMHSxlP/LpQMHSxlP.js",
+   "import_name": "FloatingButton",
+   "source": "../../framer-source/src/LpQMHSxlP/framerusercontent.com/modules/EKd50zxPNo2T6wjYZo90/9v2Dq260MavxErwySvDN/LpQMHSxlP.js",
+   "tree": [
+    {
+     "type": "Variants",
+     "class": null,
+     "fx": {
+      "animate": {
+       "$ref": "variants"
+      },
+      "initial": false
+     },
+     "fx_summary": [],
+     "role": "frame",
+     "name": null,
+     "children": [
+      {
+       "type": "motion.a",
+       "class": "149jzij",
+       "href": {
+        "$ref": "oYsZVBOnc",
+        "$expr": "undefined"
+       },
+       "openInNewTab": true,
+       "inline_style": {
+        "--border-bottom-width": "1px",
+        "--border-color": "rgb(34, 34, 34)",
+        "--border-left-width": "1px",
+        "--border-right-width": "1px",
+        "--border-style": "solid",
+        "--border-top-width": "1px",
+        "backdropFilter": "blur(8px)",
+        "backgroundColor": "rgba(255, 255, 255, 0.73)",
+        "borderBottomLeftRadius": 38.81,
+        "borderBottomRightRadius": 38.81,
+        "borderTopLeftRadius": 38.81,
+        "borderTopRightRadius": 38.81,
+        "WebkitBackdropFilter": "blur(8px)",
+        "$spread": [
+         "style"
+        ]
+       },
+       "role": "text-fragment",
+       "name": "Variant 1",
+       "text": "Buy Now \nINR 3999\nINR 1999",
+       "children": [
+        {
+         "type": "motion.div",
+         "class": "1bblg9p",
+         "role": "frame",
+         "name": null,
+         "children": [
+          {
+           "type": "RichText",
+           "class": "z9wsth",
+           "inline_style": {
+            "--framer-paragraph-spacing": "0px"
+           },
+           "role": "text",
+           "name": "₹ 5999",
+           "text": "Buy Now ",
+           "font_styles": [
+            {
+             "--framer-paragraph-spacing": "0px"
+            },
+            {
+             "--font-selector": "R0Y7TWFucm9wZS02MDA=",
+             "--framer-font-family": "\"Manrope\", \"Manrope Placeholder\", sans-serif",
+             "--framer-font-size": "22px",
+             "--framer-font-weight": "600",
+             "--framer-letter-spacing": "-0.02em"
+            }
+           ],
+           "fonts": [
+            "GF;Manrope-600"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "motion.div",
+         "class": "tabn6s",
+         "inline_style": {
+          "backgroundColor": "rgb(0, 0, 0)",
+          "borderBottomLeftRadius": 90,
+          "borderBottomRightRadius": 90,
+          "borderTopLeftRadius": 90,
+          "borderTopRightRadius": 90
+         },
+         "role": "frame",
+         "name": null,
+         "children": [
+          {
+           "type": "RichText",
+           "class": "1uyt5ek",
+           "inline_style": {
+            "--extracted-r6o4lv": "rgb(255, 255, 255)",
+            "--framer-paragraph-spacing": "0px"
+           },
+           "role": "text",
+           "name": "₹ 5999",
+           "text": "INR 3999\nINR 1999",
+           "font_styles": [
+            {
+             "--extracted-r6o4lv": "rgb(255, 255, 255)",
+             "--framer-paragraph-spacing": "0px"
+            },
+            {
+             "--font-selector": "R0Y7TWFucm9wZS02MDA=",
+             "--framer-font-family": "\"Manrope\", \"Manrope Placeholder\", sans-serif",
+             "--framer-font-size": "18px",
+             "--framer-font-weight": "600",
+             "--framer-letter-spacing": "-0.02em",
+             "--framer-text-color": "var(--extracted-r6o4lv, rgb(255, 255, 255))"
+            },
+            {
+             "--font-selector": "R0Y7TWFucm9wZS02MDA=",
+             "--framer-font-family": "\"Manrope\", \"Manrope Placeholder\", sans-serif",
+             "--framer-font-size": "18px",
+             "--framer-font-weight": "600",
+             "--framer-letter-spacing": "-0.02em",
+             "--framer-text-color": "var(--extracted-r6o4lv, rgb(255, 255, 255))"
+            }
+           ],
+           "fonts": [
+            "GF;Manrope-600"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "css_by_class": {
+    "1hoq8tr": {
+     "base": {
+      "display": "block"
+     }
+    },
+    "149jzij": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex-direction": "row",
+      "flex-wrap": "nowrap",
+      "gap": "0px",
+      "height": "48px",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "0px 5px 0px 0px",
+      "position": "relative",
+      "text-decoration": "none",
+      "width": "246px"
+     }
+    },
+    "1bblg9p": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "2 0 0px",
+      "flex-direction": "column",
+      "flex-wrap": "nowrap",
+      "gap": "10px",
+      "height": "min-content",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "0px 0px 0px 12px",
+      "position": "relative",
+      "width": "1px"
+     }
+    },
+    "z9wsth": {
+     "base": {
+      "flex": "none",
+      "height": "auto",
+      "position": "relative",
+      "white-space": "pre",
+      "width": "auto"
+     }
+    },
+    "1uyt5ek": {
+     "base": {
+      "flex": "none",
+      "height": "auto",
+      "position": "relative",
+      "white-space": "pre",
+      "width": "auto"
+     }
+    },
+    "tabn6s": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex": "none",
+      "flex-direction": "column",
+      "flex-wrap": "nowrap",
+      "gap": "10px",
+      "height": "40px",
+      "justify-content": "center",
+      "overflow": "visible",
+      "padding": "0px 10px 0px 10px",
+      "position": "relative",
+      "width": "min-content"
+     },
+     "base[variant 1ws6mst]": {
+      "padding": "0px 15px 0px 15px"
+     }
+    }
+   },
+   "uses": []
+  },
+  "Couple's names 4": {
+   "kind": "generated",
+   "display_name": "Couple's names 4",
+   "controls": {
+    "variant": {
+     "options": [
+      "b9ecAEaSN",
+      "Yb3M1rhUi",
+      "UoHWHohW0"
+     ],
+     "optionTitles": [
+      "Desktop",
+      "Tablet",
+      "Phone"
+     ],
+     "title": "Variant",
+     "type": {
+      "$expr": "ControlType.Enum"
+     }
+    },
+    "q_Mw9gntU": {
+     "defaultValue": "ABHISHEK",
+     "description": "Enter groom or bride's name above. \n\nFind more templates on missingpieceinvites.com",
+     "displayTextArea": true,
+     "title": "Name 1",
+     "type": {
+      "$expr": "ControlType.String"
+     }
+    },
+    "BGQVPX9uc": {
+     "defaultValue": "KANIKA",
+     "description": "Enter groom or bride's name above. \n\nFind more templates on missingpieceinvites.com",
+     "displayTextArea": true,
+     "title": "Name 2",
+     "type": {
+      "$expr": "ControlType.String"
+     }
+    }
+   },
+   "variant_titles": {
+    "b9ecAEaSN": "Desktop",
+    "Yb3M1rhUi": "Tablet",
+    "UoHWHohW0": "Phone"
+   },
+   "hover_css": [],
+   "motion_consts": {
+    "transition1": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1.2,
+     "type": "spring"
+    },
+    "transition2": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 1.4,
+     "type": "spring"
+    },
+    "transition3": {
+     "bounce": 0.2,
+     "delay": 0,
+     "duration": 5.2,
+     "type": "spring"
+    },
+    "animation": {
+     "opacity": 1,
+     "rotate": 0,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "transition": {
+      "bounce": 0.2,
+      "delay": 0,
+      "duration": 5.2,
+      "type": "spring"
+     },
+     "x": 0,
+     "y": 0
+    },
+    "animation1": {
+     "opacity": 1,
+     "rotate": 12,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 400
+    },
+    "animation2": {
+     "opacity": 1,
+     "rotate": 15,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 400
+    },
+    "animation3": {
+     "opacity": 1,
+     "rotate": -10,
+     "rotateX": 0,
+     "rotateY": 0,
+     "scale": 1,
+     "skewX": 0,
+     "skewY": 0,
+     "x": 0,
+     "y": 400
+    },
+    "transition": {
+     "$ref": "transition",
+     "$expr": "value??config.transition"
+    }
+   },
+   "module": "#framer/local/canvasComponent/waLOL4EMC/waLOL4EMC.js",
+   "import_name": "CoupleSNames4",
+   "source": "../../framer-source/src/fuKaX0xNTpfD20C0tbLCacIHnDkaOiy8nYJMUcwcyJM/framerusercontent.com/modules/BMo7OLBKPyUDUpYcvwd8/VRBSI3s6aiBFUNXtcb1J/waLOL4EMC.js",
+   "tree": [
+    {
+     "type": "Variants",
+     "class": null,
+     "fx": {
+      "animate": {
+       "$ref": "variants"
+      },
+      "initial": false
+     },
+     "fx_summary": [],
+     "role": "frame",
+     "name": null,
+     "children": [
+      {
+       "type": "motion.div",
+       "class": "1xhwa4g",
+       "inline_style": {
+        "$spread": [
+         "style"
+        ]
+       },
+       "role": "frame",
+       "name": "Desktop",
+       "children": [
+        {
+         "type": "withFX",
+         "hocs": [
+          "withOptimizedAppearEffect"
+         ],
+         "class": "1a5s6sj",
+         "fx": {
+          "animate": {
+           "opacity": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "scale": 1,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "bounce": 0.2,
+            "delay": 0,
+            "duration": 5.2,
+            "type": "spring"
+           },
+           "x": 0,
+           "y": 0
+          },
+          "data-framer-appear-id": "1a5s6sj",
+          "initial": {
+           "opacity": 1,
+           "rotate": 12,
+           "rotateX": 0,
+           "rotateY": 0,
+           "scale": 1,
+           "skewX": 0,
+           "skewY": 0,
+           "x": 0,
+           "y": 400
+          },
+          "optimized": true
+         },
+         "fx_summary": [
+          "appear(on load, optimized): {rotate:12, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+         ],
+         "inline_style": {
+          "--framer-link-text-color": "rgb(0, 153, 255)",
+          "--framer-link-text-decoration": "underline"
+         },
+         "role": "frame",
+         "name": null,
+         "children": [
+          {
+           "type": "motion.h6",
+           "class": "styles",
+           "role": "frame",
+           "name": null
+          }
+         ]
+        },
+        {
+         "type": "withFX",
+         "hocs": [
+          "withOptimizedAppearEffect"
+         ],
+         "class": "4zwhmh",
+         "fx": {
+          "animate": {
+           "opacity": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "scale": 1,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "bounce": 0.2,
+            "delay": 0,
+            "duration": 5.2,
+            "type": "spring"
+           },
+           "x": 0,
+           "y": 0
+          },
+          "data-framer-appear-id": "4zwhmh",
+          "initial": {
+           "opacity": 1,
+           "rotate": 15,
+           "rotateX": 0,
+           "rotateY": 0,
+           "scale": 1,
+           "skewX": 0,
+           "skewY": 0,
+           "x": 0,
+           "y": 400
+          },
+          "optimized": true
+         },
+         "fx_summary": [
+          "appear(on load, optimized): {rotate:15, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+         ],
+         "inline_style": {
+          "--extracted-1of0zx5": "rgb(243, 236, 186)",
+          "--framer-link-text-color": "rgb(0, 153, 255)",
+          "--framer-link-text-decoration": "underline"
+         },
+         "role": "frame",
+         "name": null,
+         "children": [
+          {
+           "type": "motion.h2",
+           "class": null,
+           "inline_style": {
+            "--font-selector": "R0Y7Q29ybW9yYW50LXJlZ3VsYXI=",
+            "--framer-font-family": "\"Cormorant\", \"Cormorant Placeholder\", serif",
+            "--framer-font-size": "42px",
+            "--framer-letter-spacing": "0.42em",
+            "--framer-line-height": "60px",
+            "--framer-text-alignment": "center",
+            "--framer-text-color": "var(--extracted-1of0zx5, rgb(243, 236, 186))"
+           },
+           "role": "text-fragment",
+           "name": null,
+           "text": "WEDS"
+          },
+          {
+           "type": "motion.h2",
+           "class": null,
+           "inline_style": {
+            "--font-selector": "R0Y7Q29ybW9yYW50LXJlZ3VsYXI=",
+            "--framer-font-family": "\"Cormorant\", \"Cormorant Placeholder\", serif",
+            "--framer-font-size": "25px",
+            "--framer-letter-spacing": "0.42em",
+            "--framer-line-height": "27px",
+            "--framer-text-alignment": "center",
+            "--framer-text-color": "var(--extracted-1of0zx5, rgb(243, 236, 186))"
+           },
+           "role": "text-fragment",
+           "name": null,
+           "text": "WEDS"
+          }
+         ]
+        },
+        {
+         "type": "withFX",
+         "hocs": [
+          "withOptimizedAppearEffect"
+         ],
+         "class": "ymmmce",
+         "fx": {
+          "animate": {
+           "opacity": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "scale": 1,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "bounce": 0.2,
+            "delay": 0,
+            "duration": 5.2,
+            "type": "spring"
+           },
+           "x": 0,
+           "y": 0
+          },
+          "data-framer-appear-id": "ymmmce",
+          "initial": {
+           "opacity": 1,
+           "rotate": -10,
+           "rotateX": 0,
+           "rotateY": 0,
+           "scale": 1,
+           "skewX": 0,
+           "skewY": 0,
+           "x": 0,
+           "y": 400
+          },
+          "optimized": true
+         },
+         "fx_summary": [
+          "appear(on load, optimized): {rotate:-10, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+         ],
+         "inline_style": {
+          "--extracted-a0htzi": "rgb(243, 236, 186)",
+          "--framer-link-text-color": "rgb(0, 153, 255)",
+          "--framer-link-text-decoration": "underline"
+         },
+         "role": "frame",
+         "name": null,
+         "children": [
+          {
+           "type": "motion.h3",
+           "class": null,
+           "inline_style": {
+            "--font-selector": "R0Y7Q29ybW9yYW50LXJlZ3VsYXI=",
+            "--framer-font-family": "\"Cormorant\", \"Cormorant Placeholder\", serif",
+            "--framer-font-size": "100px",
+            "--framer-letter-spacing": "-0.01em",
+            "--framer-line-height": "60px",
+            "--framer-text-alignment": "center",
+            "--framer-text-color": "var(--extracted-a0htzi, rgb(243, 236, 186))",
+            "--framer-text-transform": "uppercase"
+           },
+           "role": "text-fragment",
+           "name": null,
+           "text": "KANIKA"
+          },
+          {
+           "type": "motion.h6",
+           "class": "styles",
+           "role": "frame",
+           "name": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "css_by_class": {
+    "vz4h8g": {
+     "base": {
+      "display": "block"
+     }
+    },
+    "1xhwa4g": {
+     "base": {
+      "align-content": "center",
+      "align-items": "center",
+      "display": "flex",
+      "flex-direction": "column",
+      "flex-wrap": "nowrap",
+      "gap": "10px",
+      "height": "min-content",
+      "justify-content": "flex-start",
+      "overflow": "visible",
+      "padding": "0px",
+      "position": "relative",
+      "width": "393px"
+     },
+     "base[variant cjbx4g]": {
+      "gap": "0px"
+     }
+    },
+    "1a5s6sj": {
+     "base": {
+      "flex": "none",
+      "height": "auto",
+      "position": "relative",
+      "white-space": "pre",
+      "width": "auto"
+     }
+    },
+    "4zwhmh": {
+     "base": {
+      "flex": "none",
+      "height": "auto",
+      "position": "relative",
+      "white-space": "pre",
+      "width": "auto"
+     }
+    },
+    "ymmmce": {
+     "base": {
+      "flex": "none",
+      "height": "auto",
+      "position": "relative",
+      "white-space": "pre",
+      "width": "auto"
+     }
+    }
+   },
+   "uses": [
+    "sharedStyle"
+   ]
+  },
+  "sharedStyle": {
+   "kind": "generated",
+   "display_name": "sharedStyle",
+   "controls": {},
+   "variant_titles": {},
+   "hover_css": [],
+   "motion_consts": {},
+   "module": "https://framerusercontent.com/modules/WrUaTfgYAWEqAQFdKBNZ/CEK9rjbwcuRuDP2sk32G/IV16t0P77.js",
+   "import_name": "sharedStyle",
+   "source": "../../framer-source/src/fuKaX0xNTpfD20C0tbLCacIHnDkaOiy8nYJMUcwcyJM/framerusercontent.com/modules/WrUaTfgYAWEqAQFdKBNZ/CEK9rjbwcuRuDP2sk32G/IV16t0P77.js",
+   "tree": [],
+   "css_by_class": {},
+   "uses": []
+  }
+ },
+ "ssr_breakpoints": [
+  {
+   "hash": "19iovep",
+   "mediaQuery": "(min-width: 1200px)"
+  },
+  {
+   "hash": "4ksu2c",
+   "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+  },
+  {
+   "hash": "jwicln",
+   "mediaQuery": "(max-width: 809.98px)"
+  }
+ ],
+ "appear_animations_ssr": [
+  {
+   "appear_id": "uhwxq9",
+   "class": "uhwxq9",
+   "name": "CAR",
+   "variants": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 2,
+      "skewX": 0,
+      "skewY": 0,
+      "x": -920,
+      "y": 340
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "damping": 53,
+       "delay": 0,
+       "mass": 1.6,
+       "stiffness": 70,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{scale:2, x:-920, y:340} -> {identity} [type=spring delay=0 stiffness=70 damping=53 mass=1.6]"
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1.9,
+      "skewX": 0,
+      "skewY": 0,
+      "x": -660,
+      "y": 250
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "damping": 73,
+       "delay": 0,
+       "mass": 1.6,
+       "stiffness": 70,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{scale:1.9, x:-660, y:250} -> {identity} [type=spring delay=0 stiffness=70 damping=73 mass=1.6]"
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 2,
+      "skewX": 0,
+      "skewY": 0,
+      "x": -920,
+      "y": 340
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "damping": 53,
+       "delay": 0,
+       "mass": 1.6,
+       "stiffness": 70,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{scale:2, x:-920, y:340} -> {identity} [type=spring delay=0 stiffness=70 damping=53 mass=1.6]"
+    }
+   }
+  },
+  {
+   "appear_id": "1a5s6sj",
+   "class": "1a5s6sj",
+   "name": null,
+   "variants": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 12,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 400
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{rotate:12, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 12,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 400
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{rotate:12, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 12,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 400
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{rotate:12, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    }
+   }
+  },
+  {
+   "appear_id": "4zwhmh",
+   "class": "4zwhmh",
+   "name": null,
+   "variants": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 15,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 400
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{rotate:15, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 15,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 400
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{rotate:15, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": 15,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 400
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{rotate:15, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    }
+   }
+  },
+  {
+   "appear_id": "ymmmce",
+   "class": "ymmmce",
+   "name": null,
+   "variants": {
+    "default": {
+     "initial": {
+      "opacity": 1,
+      "rotate": -10,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 400
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{rotate:-10, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 1,
+      "rotate": -10,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 400
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{rotate:-10, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 1,
+      "rotate": -10,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 400
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 5.2,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{rotate:-10, y:400} -> {identity} [type=spring duration=5.2 bounce=0.2 delay=0]"
+    }
+   }
+  },
+  {
+   "appear_id": "fpbor3",
+   "class": "fpbor3",
+   "name": "Event Card - Desktop ",
+   "variants": {
+    "default": {
+     "initial": {
+      "opacity": 0.001,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 0.4,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{opacity:0.001} -> {identity} [type=spring duration=0.4 bounce=0.2 delay=0]"
+    },
+    "Phone": {
+     "initial": {
+      "opacity": 0.001,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 0.4,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{opacity:0.001} -> {identity} [type=spring duration=0.4 bounce=0.2 delay=0]"
+    },
+    "Tablet": {
+     "initial": {
+      "opacity": 0.001,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "x": 0,
+      "y": 0
+     },
+     "animate": {
+      "opacity": 1,
+      "rotate": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "scale": 1,
+      "skewX": 0,
+      "skewY": 0,
+      "transition": {
+       "bounce": 0.2,
+       "delay": 0,
+       "duration": 0.4,
+       "type": "spring"
+      },
+      "x": 0,
+      "y": 0
+     },
+     "summary": "{opacity:0.001} -> {identity} [type=spring duration=0.4 bounce=0.2 delay=0]"
+    }
+   }
+  }
+ ]
+}

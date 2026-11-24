@@ -1,0 +1,13 @@
+/* Extracted from templates/meenaya/raw/demo.html
+ * <style data-framer-html-style>
+ */
+
+html body {
+  background: rgb(255, 255, 255);
+}
+
+@media (max-width: 809.98px) {
+  html body {
+    background: none;
+  }
+}

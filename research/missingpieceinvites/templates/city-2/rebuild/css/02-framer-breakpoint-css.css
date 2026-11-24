@@ -1,0 +1,21 @@
+/* Extracted from templates/city-2/raw/demo.html
+ * <style data-framer-breakpoint-css>
+ */
+
+@media(min-width: 1200px) {
+  .hidden-140rle5 {
+    display: none !important
+  }
+}
+
+@media(min-width: 810px) and (max-width: 1199.98px) {
+  .hidden-17nwvis {
+    display: none !important
+  }
+}
+
+@media(max-width: 809.98px) {
+  .hidden-5yvtkz {
+    display: none !important
+  }
+}

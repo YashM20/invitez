@@ -1,0 +1,291 @@
+{
+  "template": "thalassa",
+  "template_name": "Thalassa",
+  "category": "Christian wedding (product card: \"Perfect for Christian weddings\")",
+  "price_inr": 3999,
+  "checkout_url": "https://rzp.io/rzp/thalassa",
+  "_checkout_note": "Product-card buy buttons link to rzp.io/rzp/thalassa; the demo page's sticky Buy pill links to https://rzp.io/rzp/meenaaya (copy-paste bug from the Meenaaya template).",
+  "language": "en",
+  "couple": {
+    "bride": {
+      "name": "Vanessa",
+      "parents": "Mr. and Mrs. Mirko Rastovic",
+      "grandparents": null
+    },
+    "groom": {
+      "name": "Joshua",
+      "parents": "Mr. and Mrs. Thomas and Mary",
+      "grandparents": null
+    },
+    "display_names": {
+      "hero": {
+        "first": "Joshua",
+        "joiner": "weds",
+        "second": "Vanessa",
+        "_style": "rendered uppercase (JOSHUA / WEDS / VANESSA)"
+      },
+      "invite": {
+        "first": "Joshua",
+        "joiner": "&",
+        "second": "Vanessa"
+      },
+      "closing": {
+        "first": "Joshua",
+        "joiner": "&",
+        "second": "Vanessa",
+        "_note": "Section 4 'Couple's names 3'; layer named 'Bride' holds Joshua and 'Groom' holds Vanessa"
+      }
+    },
+    "hashtag": null
+  },
+  "invocation": {
+    "deity_image": null,
+    "mantra": null,
+    "_note": "No religious invocation block (Christian template). The groom's parents line opens the invite."
+  },
+  "invite_text": {
+    "host_line": "Mr. and Mrs. Thomas and Mary",
+    "request_line": "Request the honor of your presence",
+    "relation_line_groom": "At the marriage of their son",
+    "relation_line_bride": "Daughter of",
+    "bride_parents_line": "Mr. and Mrs. Mirko Rastovic",
+    "events_intro": "On the following events"
+  },
+  "events": [
+    {
+      "name": "Welcome Party",
+      "date": "Monday, 4th Feb 2026",
+      "time": "9pm Onwards",
+      "venue": "Villa Bella Rose, Province of Como, Italy",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/LoSKPEWODa1GunmbO0EegZ6Nz3c.png",
+      "dress_code": "Black-Tie",
+      "_note": "demo weekday is wrong: 4 Feb 2026 is a Wednesday"
+    },
+    {
+      "name": "Opera Night",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Villa Bella Rose, Province of Como, Italy",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/X560LnKi1To2JqXFBCn9fWH5n0.png",
+      "dress_code": "Black-Tie",
+      "_note": "demo weekday is wrong: 9 Mar 2026 is a Monday"
+    },
+    {
+      "name": "Ceremony",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Villa Bella Rose, Province of Como, Italy",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/4fHc4bl78ifelzGvtoSGzYTp28.png",
+      "dress_code": "Black-Tie"
+    },
+    {
+      "name": "Cocktail",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Villa Bella Rose, Province of Como, Italy",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/5suou0FMJMkajEAwbnuSvyUyk8.png",
+      "dress_code": "Black-Tie"
+    },
+    {
+      "name": "Reception",
+      "date": "Friday, March 9th 2026",
+      "time": "6pm Onwards",
+      "venue": "Villa Bella Rose, Province of Como, Italy",
+      "address": null,
+      "map_url": null,
+      "map_link_label": "See the route",
+      "image": "assets/images/Au6Fd8xhKZQHzSYz9pi4y994x0.png",
+      "dress_code": "Black-Tie"
+    }
+  ],
+  "_events_note": "Event image = illustrated couple portrait (1696x2528 PNG) shown in an arched mask inside a gold rattan ring (assets/images/igxDnCEjBozB9NGYPnTUlljFk.png) with gold palm leaves (assets/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc.png). 'See the route' labels are text only in the demo (no per-event href captured). Framer Event component props: event, date, time, venue, location, attire, image.",
+  "location_cta": {
+    "title": "See the route",
+    "subtitle": "Click to open the map",
+    "url": "https://maps.app.goo.gl/KkbUf2f8FMicTXxDA",
+    "art": "assets/images/eJP5CWHTXk7vpBFwgKNnevhWwso.png",
+    "icon": "assets/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY.png",
+    "_note": "real Google Maps short link (demo couple's venue); only the map-pin icon is the link"
+  },
+  "story": {
+    "eyebrow": "MEET THE",
+    "title": "Bride & Groom",
+    "message_title": "A message from the couple",
+    "message": "We are overjoyed that you’ll be joining us as we celebrate our union and the blessing of starting our life together in God’s presence. Your love and support since our engagement has meant more to us than words can say, and we are deeply grateful for your prayers and kindness. We look forward to celebrating this joyful occasion with you at the wedding."
+  },
+  "thank_you": null,
+  "gallery": [
+    {
+      "layer": "Wedding shoot (Do not delete)",
+      "image": "assets/images/SdIUakYEIKxJCq0s01mrWj4BKQo.jpeg"
+    },
+    {
+      "layer": "Wedding shoot (Do not delete)",
+      "image": "assets/images/LENdqLGZfQLT3Zxa1eREfKCcmI.jpeg"
+    },
+    {
+      "layer": "Wedding shoot (Do not delete)",
+      "image": "assets/images/0Kj3SYeVnofFFPYZupnBgL8iF4.jpeg"
+    },
+    {
+      "layer": "Wedding shoot (Do not delete)",
+      "image": "assets/images/C4uVdaa65I6JQXJENtPLtXzAzm4.jpeg"
+    },
+    {
+      "layer": "Wedding shoot (Do not delete)",
+      "image": "assets/images/sFkGSaEvHpEqgVJaIZWEiY0Pg.jpeg"
+    },
+    {
+      "layer": "Wedding shoot (Do not delete)",
+      "image": "assets/images/KlQOCMPl0XkN6S7OIiOgs23Y.jpeg"
+    }
+  ],
+  "gallery_settings": {
+    "type": "SlideShow",
+    "autoplay": true,
+    "interval_s": 3,
+    "direction": "left",
+    "draggable": true,
+    "items_visible": {
+      "phone": 1,
+      "tablet": 2,
+      "desktop": 3
+    },
+    "border_radius": 80,
+    "frame": "none; slides with 80px corner radius on a teal floral-pattern wall",
+    "dots": true,
+    "arrows": true,
+    "transition": {
+      "type": "spring",
+      "stiffness": 200,
+      "damping": 40,
+      "mass": 1
+    }
+  },
+  "rsvp": {
+    "type": "whatsapp",
+    "title": "Looking forward to see you",
+    "subtitle": "Click the link to RSVP",
+    "whatsapp": "91XXXXXXXXXX",
+    "url": "https://wa.me/91XXXXXXXXXX",
+    "art": "assets/images/0OP0chhTYt5XIODuolhFrRLMEXI.png",
+    "icon": "assets/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc.png"
+  },
+  "things_to_know": {
+    "title": "Things to know",
+    "intro": "To help you feel at ease and enjoy every moment of the celebrations, we’ve gathered a few thoughtful details we’d love for you to know before the big day.",
+    "items": [
+      {
+        "title": "Instagram",
+        "text": "We request you tag us when you post on Instagram - @joshua8 & @vannesawilliam",
+        "icon": "assets/images/v9jhccrgysVwRTdG4f3mxuVOOz0.png"
+      },
+      {
+        "title": "Weather",
+        "text": "It will be mostly cloudy with temperature reaching up to 22 degrees at the venue",
+        "icon": "assets/images/9dYO8hkwMMVI342dnInQ8krMc.png"
+      },
+      {
+        "title": "Attire",
+        "text": "Please bring an extra change of clothes for the pool party after the reception.",
+        "icon": "assets/images/bKXt6DkwRZae9s3CQASZkOZGA.png"
+      },
+      {
+        "title": "Parking",
+        "text": "Valet parking for all our guests will be available at the venue",
+        "icon": "assets/images/JMNW65TcFnbnqk7tvvcKTE1FFY.png"
+      }
+    ],
+    "header_icon": null
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/missingpieceinvites/",
+    "title": "Follow the action",
+    "subtitle": "Click to open Instagram",
+    "art": "assets/images/unZZWhOkyxdkg8F1mKw33yJK5pQ.png",
+    "icon": "assets/images/a419J1KdzVtZR9Jh5dZ3Lyu6RU.png",
+    "_note": "demo links to the shop's own Instagram profile"
+  },
+  "countdown": {
+    "title": "The countdown begins",
+    "target_iso": "2026-02-04T00:00:00.000Z",
+    "utc_hour": 0,
+    "format": "DD:HH:MM (labels off, seconds hidden, tabular digits) — renders 00:00:00:00 once past"
+  },
+  "music": {
+    "src": "assets/audio/sKByii4E0DcSBy2zIyyHTxzCEt8.mp3",
+    "autoplay": true,
+    "loop": true,
+    "volume": 100,
+    "toggle_bg": "rgba(253, 58, 153, 0.9)",
+    "_note": "Phone toggle bg rgba(253,58,153,.9) radius 20; desktop/tablet rgba(255,50,153,.9) radius 8. Same mp3 file as the whimsical template."
+  },
+  "closing_text": "Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.",
+  "footer": {
+    "copyright": "© Missing Piece 2026",
+    "credit": "Get your wedding invite from missingpieceinvites.com",
+    "credit_url": "https://www.missingpieceinvites.com/"
+  },
+  "demo_only": {
+    "buy_url": "https://rzp.io/rzp/meenaaya",
+    "watermark": "assets/images/3vpFOuN5tHb2JuYqzoPGPaRcA.png"
+  },
+  "theme": {
+    "fonts": {
+      "display": "Cormorant Upright",
+      "display_alt": "Cormorant Infant",
+      "body": "Cormorant",
+      "ui": "Manrope"
+    },
+    "colors": {
+      "lavender_text": "#e6d2ff",
+      "lavender_text_alt": "#e6d3ff",
+      "white_text": "#ffffff",
+      "purple_on_gold": "#4e3474",
+      "meet_the": "#eeff08",
+      "bride_pink": "#eb3db9",
+      "amp_peach": "#ffc581",
+      "groom_red": "#ff1100",
+      "closing_names": [
+        "#adbaff",
+        "#00eaff",
+        "#3fa9ff"
+      ],
+      "music_toggle": "rgba(253, 58, 153, 0.9)",
+      "slideshow_dots_bg_phone": "rgb(68, 165, 173)",
+      "slideshow_arrow_phone": "rgba(63, 160, 171, 0.43)"
+    },
+    "backgrounds": {
+      "section1_mobile": "assets/images/QxCj6eoHIK02vQBQC80q9Ed7HsI.png",
+      "section1_desktop": "assets/images/025XnvK41fOjF7kG0dgCunVNTcc.png",
+      "lanterns": [
+        "assets/images/6tUL6N8p40INoMoTwAhxIStFQEM.png",
+        "assets/images/ILYwQmiM0BwCQXyWZOmYDs1das.png"
+      ],
+      "window_display_1": {
+        "mobile": "assets/images/mj25duGiUpfC7a6C23F79AWhRQ.png",
+        "desktop": "assets/images/wgilolwZ1fZqJrgAxnJIth4BFNI.png"
+      },
+      "wall": "assets/images/vmiHxRiVTiLBELBYKuhh4QTUn4.png",
+      "wall_pattern": "assets/images/trrcGmnZNE98GqZNMGRxrszIfs.png",
+      "section3": "assets/images/oF4EOl0T8L2z0USZyrooFg4yvUo.png",
+      "window_display_2": {
+        "mobile": "assets/images/BNJySXU2cl7CeaztfJ1nRX8VQ.png",
+        "desktop": "assets/images/2y7rmnnLSdctDsA2mtHKFgfu8.png"
+      },
+      "footer": "assets/images/RttAsgUe3QcIagbPWF96SYxFYE.png"
+    }
+  }
+}

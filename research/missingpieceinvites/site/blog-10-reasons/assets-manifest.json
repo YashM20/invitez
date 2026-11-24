@@ -1,0 +1,2213 @@
+[
+ {
+  "url": "https://fonts.gstatic.com/s/aboreto/v2/5DCXAKLhwDDQ4N8bpK3UAlyu.woff2",
+  "type": "fonts",
+  "bytes": 7784,
+  "content_type": "font/woff2",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Aboreto; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__5DCXAKLhwDDQ4N8bpK3UAlyu.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/aboreto/v2/5DCXAKLhwDDQ4N8bpKPUAg.woff2",
+  "type": "fonts",
+  "bytes": 15324,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Aboreto; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__5DCXAKLhwDDQ4N8bpKPUAg.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6qu7oqOOag.woff2",
+  "type": "fonts",
+  "bytes": 22208,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4cjBXOCl9bbnla_nHIq6qu7oqOOag.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6qu_oqM.woff2",
+  "type": "fonts",
+  "bytes": 38140,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4cjBXOCl9bbnla_nHIq6qu_oqM.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6quwoqOOag.woff2",
+  "type": "fonts",
+  "bytes": 9836,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4cjBXOCl9bbnla_nHIq6quwoqOOag.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6quxoqOOag.woff2",
+  "type": "fonts",
+  "bytes": 31360,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4cjBXOCl9bbnla_nHIq6quxoqOOag.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6quyoqOOag.woff2",
+  "type": "fonts",
+  "bytes": 24876,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4cjBXOCl9bbnla_nHIq6quyoqOOag.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Ju9uqc.woff2",
+  "type": "fonts",
+  "bytes": 9312,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4clBXOCl9bbnla_nHIq4Ju9uqc.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2",
+  "type": "fonts",
+  "bytes": 30344,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4pu9uqc.woff2",
+  "type": "fonts",
+  "bytes": 23100,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4clBXOCl9bbnla_nHIq4pu9uqc.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq65u9uqc.woff2",
+  "type": "fonts",
+  "bytes": 22048,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4clBXOCl9bbnla_nHIq65u9uqc.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2",
+  "type": "fonts",
+  "bytes": 35340,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__H4clBXOCl9bbnla_nHIq75u9.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWQjjhzkQ.woff2",
+  "type": "fonts",
+  "bytes": 10852,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Infant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWQjjhzkQ.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWUjjg.woff2",
+  "type": "fonts",
+  "bytes": 21644,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Infant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWUjjg.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWZjjhzkQ.woff2",
+  "type": "fonts",
+  "bytes": 13896,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Infant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWZjjhzkQ.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWajjhzkQ.woff2",
+  "type": "fonts",
+  "bytes": 18116,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Infant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWajjhzkQ.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWbjjhzkQ.woff2",
+  "type": "fonts",
+  "bytes": 6524,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Infant; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWbjjhzkQ.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vQlMIXxw.woff2",
+  "type": "fonts",
+  "bytes": 10908,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Unicase; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vQlMIXxw.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vUlMI.woff2",
+  "type": "fonts",
+  "bytes": 21112,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Unicase; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vUlMI.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vZlMIXxw.woff2",
+  "type": "fonts",
+  "bytes": 13400,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Unicase; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vZlMIXxw.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9valMIXxw.woff2",
+  "type": "fonts",
+  "bytes": 19740,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Unicase; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HI_QiZUaILtOqhqgDeXoF_n1_fTGX9valMIXxw.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantunicase/v25/HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vblMIXxw.woff2",
+  "type": "fonts",
+  "bytes": 6428,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Unicase; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__HI_QiZUaILtOqhqgDeXoF_n1_fTGX9vblMIXxw.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJrdM3I2Y35poFONtLdafkUCHw1y1vShDU.woff2",
+  "type": "fonts",
+  "bytes": 34700,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Upright; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__VuJrdM3I2Y35poFONtLdafkUCHw1y1vShDU.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJrdM3I2Y35poFONtLdafkUCHw1y1vchDXUeA.woff2",
+  "type": "fonts",
+  "bytes": 26592,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Upright; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__VuJrdM3I2Y35poFONtLdafkUCHw1y1vchDXUeA.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJrdM3I2Y35poFONtLdafkUCHw1y1vdhDXUeA.woff2",
+  "type": "fonts",
+  "bytes": 9416,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Upright; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__VuJrdM3I2Y35poFONtLdafkUCHw1y1vdhDXUeA.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDkWdTKRA.woff2",
+  "type": "fonts",
+  "bytes": 9316,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Upright; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDkWdTKRA.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDlWdTKRA.woff2",
+  "type": "fonts",
+  "bytes": 26748,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Upright; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDlWdTKRA.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/cormorantupright/v19/VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDrWdQ.woff2",
+  "type": "fonts",
+  "bytes": 34736,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Cormorant Upright; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__VuJudM3I2Y35poFONtLdafkUCHw1y1MhpyDrWdQ.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/gotu/v18/o-0FIpksx3QOpHQBi7h6.woff2",
+  "type": "fonts",
+  "bytes": 28208,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Gotu; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__o-0FIpksx3QOpHQBi7h6.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/gotu/v18/o-0FIpksx3QOpHUBi7h6.woff2",
+  "type": "fonts",
+  "bytes": 10728,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Gotu; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__o-0FIpksx3QOpHUBi7h6.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/gotu/v18/o-0FIpksx3QOpHoBiw.woff2",
+  "type": "fonts",
+  "bytes": 33600,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Gotu; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__o-0FIpksx3QOpHoBiw.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/gotu/v18/o-0FIpksx3QOpHsBi7h6.woff2",
+  "type": "fonts",
+  "bytes": 111776,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Gotu; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__o-0FIpksx3QOpHsBi7h6.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_A87jxeN7B.woff2",
+  "type": "fonts",
+  "bytes": 31268,
+  "content_type": "font/woff2",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Manrope; raw-html; network (font)",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_A87jxeN7B.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E-_A87jxeN7B.woff2",
+  "type": "fonts",
+  "bytes": 29784,
+  "content_type": "font/woff2",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Manrope; raw-html; network (font)",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E-_A87jxeN7B.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_A87jxeN7B.woff2",
+  "type": "fonts",
+  "bytes": 30976,
+  "content_type": "font/woff2",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Manrope; raw-html; network (font)",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_A87jxeN7B.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2",
+  "type": "fonts",
+  "bytes": 14352,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Manrope; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__xn7gYHE41ni1AdIRggOxSuXd.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2",
+  "type": "fonts",
+  "bytes": 9268,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Manrope; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__xn7gYHE41ni1AdIRggSxSuXd.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+  "type": "fonts",
+  "bytes": 24532,
+  "content_type": "font/woff2",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Manrope; raw-html; network (font)",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__xn7gYHE41ni1AdIRggexSg.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2",
+  "type": "fonts",
+  "bytes": 8388,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Manrope; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__xn7gYHE41ni1AdIRggixSuXd.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2",
+  "type": "fonts",
+  "bytes": 15160,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Manrope; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__xn7gYHE41ni1AdIRggmxSuXd.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2",
+  "type": "fonts",
+  "bytes": 2588,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Manrope; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__xn7gYHE41ni1AdIRggqxSuXd.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/yaldevi/v17/cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvhZRPyBA.woff2",
+  "type": "fonts",
+  "bytes": 5748,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Yaldevi; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvhZRPyBA.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/yaldevi/v17/cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvvZRM.woff2",
+  "type": "fonts",
+  "bytes": 11876,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Yaldevi; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvvZRM.woff2"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/yaldevi/v17/cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvyZRPyBA.woff2",
+  "type": "fonts",
+  "bytes": 51416,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Yaldevi; raw-html",
+  "local_path": "../_shared/fonts/fonts_gstatic_com__cY9afj6VW0NMrDWtDNzCOwlPMq9SLpdxJwvyZRPyBA.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/05KsVHGDmqXSBXM4yRZ65P8i0s.woff2",
+  "type": "fonts",
+  "bytes": 9444,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/05KsVHGDmqXSBXM4yRZ65P8i0s.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/1K3W8DizY3v4emK8Mb08YHxTbs.woff2",
+  "type": "fonts",
+  "bytes": 4628,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/1K3W8DizY3v4emK8Mb08YHxTbs.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/2A4Xx7CngadFGlVV4xrO06OBHY.woff2",
+  "type": "fonts",
+  "bytes": 4236,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/2A4Xx7CngadFGlVV4xrO06OBHY.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/3ZmXbBKToJifDV9gwcifVd1tEY.woff2",
+  "type": "fonts",
+  "bytes": 7208,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/3ZmXbBKToJifDV9gwcifVd1tEY.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2",
+  "type": "fonts",
+  "bytes": 4960,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2",
+  "type": "fonts",
+  "bytes": 7080,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/5A3Ce6C9YYmCjpQx9M4inSaKU.woff2",
+  "type": "fonts",
+  "bytes": 8956,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/5A3Ce6C9YYmCjpQx9M4inSaKU.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/5HcVoGak8k5agFJSaKa4floXVu0.woff2",
+  "type": "fonts",
+  "bytes": 25276,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/5HcVoGak8k5agFJSaKa4floXVu0.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2",
+  "type": "fonts",
+  "bytes": 8896,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/6mJuEAguuIuMog10gGvH5d3cl8.woff2",
+  "type": "fonts",
+  "bytes": 4644,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/6mJuEAguuIuMog10gGvH5d3cl8.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "type": "images",
+  "bytes": 111456,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html",
+  "local_path": "../_shared/assets/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/867QObYax8ANsfX4TGEVU9YiCM.woff2",
+  "type": "fonts",
+  "bytes": 7408,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/867QObYax8ANsfX4TGEVU9YiCM.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/A0Wcc7NgXMjUuFdquHDrIZpzZw0.woff2",
+  "type": "fonts",
+  "bytes": 4316,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/A0Wcc7NgXMjUuFdquHDrIZpzZw0.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/CfMzU8w2e7tHgF4T4rATMPuWosA.woff2",
+  "type": "fonts",
+  "bytes": 9500,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/CfMzU8w2e7tHgF4T4rATMPuWosA.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/DOfvtmE1UplCq161m6Hj8CSQYg.woff2",
+  "type": "fonts",
+  "bytes": 26696,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/DOfvtmE1UplCq161m6Hj8CSQYg.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/DolVirEGb34pEXEp8t8FQBSK4.woff2",
+  "type": "fonts",
+  "bytes": 4288,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/DolVirEGb34pEXEp8t8FQBSK4.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2",
+  "type": "fonts",
+  "bytes": 8892,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2",
+  "type": "fonts",
+  "bytes": 7116,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/EOr0mi4hNtlgWNn9if640EZzXCo.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/FNfhX3dt4ChuLJq2PwdlxHO7PU.woff2",
+  "type": "fonts",
+  "bytes": 27036,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/FNfhX3dt4ChuLJq2PwdlxHO7PU.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/GIryZETIX4IFypco5pYZONKhJIo.woff2",
+  "type": "fonts",
+  "bytes": 4268,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/GIryZETIX4IFypco5pYZONKhJIo.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+  "type": "fonts",
+  "bytes": 27380,
+  "content_type": "font/woff2",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html; network (font)",
+  "local_path": "../_shared/fonts/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/H89BbHkbHDzlxZzxi8uPzTsp90.woff2",
+  "type": "fonts",
+  "bytes": 9564,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/H89BbHkbHDzlxZzxi8uPzTsp90.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2",
+  "type": "fonts",
+  "bytes": 25348,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/NeGmSOXrPBfEFIy5YZeHq17LEDA.woff2",
+  "type": "fonts",
+  "bytes": 7152,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/NeGmSOXrPBfEFIy5YZeHq17LEDA.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2",
+  "type": "fonts",
+  "bytes": 6652,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2",
+  "type": "fonts",
+  "bytes": 4756,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/P2Bw01CtL0b9wqygO0sSVogWbo.woff2",
+  "type": "fonts",
+  "bytes": 4168,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/P2Bw01CtL0b9wqygO0sSVogWbo.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/Qx95Xyt0Ka3SGhinnbXIGpEIyP4.woff2",
+  "type": "fonts",
+  "bytes": 7176,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/Qx95Xyt0Ka3SGhinnbXIGpEIyP4.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2",
+  "type": "fonts",
+  "bytes": 27996,
+  "content_type": "font/woff2",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html; network (font)",
+  "local_path": "../_shared/fonts/UjlFhCnUjxhNfep4oYBPqnEssyo.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/VgYFWiwsAC5OYxAycRXXvhze58.woff2",
+  "type": "fonts",
+  "bytes": 26076,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/VgYFWiwsAC5OYxAycRXXvhze58.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2",
+  "type": "fonts",
+  "bytes": 27736,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/X5hj6qzcHUYv7h1390c8Rhm6550.woff2",
+  "type": "fonts",
+  "bytes": 6984,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/X5hj6qzcHUYv7h1390c8Rhm6550.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2",
+  "type": "fonts",
+  "bytes": 4504,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2",
+  "type": "fonts",
+  "bytes": 4168,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/b6Y37FthZeALduNqHicBT6FutY.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/cRJyLNuTJR5jbyKzGi33wU9cqIQ.woff2",
+  "type": "fonts",
+  "bytes": 26280,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/cRJyLNuTJR5jbyKzGi33wU9cqIQ.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/cdAe8hgZ1cMyLu9g005pAW3xMo.woff2",
+  "type": "fonts",
+  "bytes": 7228,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/cdAe8hgZ1cMyLu9g005pAW3xMo.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/cugnVhSraaRyANCaUtI5FV17wk.woff2",
+  "type": "fonts",
+  "bytes": 6572,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/cugnVhSraaRyANCaUtI5FV17wk.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/efTfQcBJ53kM2pB1hezSZ3RDUFs.woff2",
+  "type": "fonts",
+  "bytes": 4172,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/efTfQcBJ53kM2pB1hezSZ3RDUFs.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/gQhNpS3tN86g8RcVKYUUaKt2oMQ.woff2",
+  "type": "fonts",
+  "bytes": 4528,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/gQhNpS3tN86g8RcVKYUUaKt2oMQ.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/gcnfba68tfm7qAyrWRCf9r34jg.woff2",
+  "type": "fonts",
+  "bytes": 29692,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/gcnfba68tfm7qAyrWRCf9r34jg.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/hyOgCu0Xnghbimh0pE8QTvtt2AU.woff2",
+  "type": "fonts",
+  "bytes": 8908,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/hyOgCu0Xnghbimh0pE8QTvtt2AU.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/ia3uin3hQWqDrVloC1zEtYHWw.woff2",
+  "type": "fonts",
+  "bytes": 30368,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/ia3uin3hQWqDrVloC1zEtYHWw.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/ky8ovPukK4dJ1Pxq74qGhOqCYI.woff2",
+  "type": "fonts",
+  "bytes": 7376,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/ky8ovPukK4dJ1Pxq74qGhOqCYI.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/lEJLP4R0yuCaMCjSXYHtJw72M.woff2",
+  "type": "fonts",
+  "bytes": 6668,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/lEJLP4R0yuCaMCjSXYHtJw72M.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/mkY5Sgyq51ik0AMrSBwhm9DJg.woff2",
+  "type": "fonts",
+  "bytes": 8716,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/mkY5Sgyq51ik0AMrSBwhm9DJg.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/oYaAX5himiTPYuN8vLWnqBbfD2s.woff2",
+  "type": "fonts",
+  "bytes": 4660,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/oYaAX5himiTPYuN8vLWnqBbfD2s.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/otTaNuNpVK4RbdlT7zDDdKvQBA.woff2",
+  "type": "fonts",
+  "bytes": 26264,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/otTaNuNpVK4RbdlT7zDDdKvQBA.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/pKRFNWFoZl77qYCAIp84lN1h944.woff2",
+  "type": "fonts",
+  "bytes": 29380,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/pKRFNWFoZl77qYCAIp84lN1h944.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/rZ5DdENNqIdFTIyQQiP5isO7M.woff2",
+  "type": "fonts",
+  "bytes": 27436,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/rZ5DdENNqIdFTIyQQiP5isO7M.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2",
+  "type": "fonts",
+  "bytes": 27900,
+  "content_type": "font/woff2",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html; network (font)",
+  "local_path": "../_shared/fonts/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/tKtBcDnBMevsEEJKdNGhhkLzYo.woff2",
+  "type": "fonts",
+  "bytes": 4052,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/tKtBcDnBMevsEEJKdNGhhkLzYo.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2",
+  "type": "fonts",
+  "bytes": 6672,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2",
+  "type": "fonts",
+  "bytes": 7556,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/vvNSqIj42qeQ2bvCRBIWKHscrc.woff2",
+  "type": "fonts",
+  "bytes": 4828,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/vvNSqIj42qeQ2bvCRBIWKHscrc.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2",
+  "type": "fonts",
+  "bytes": 7360,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/xYYWaj7wCU5zSQH0eXvSaS19wo.woff2",
+  "type": "fonts",
+  "bytes": 6676,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html",
+  "local_path": "../_shared/fonts/xYYWaj7wCU5zSQH0eXvSaS19wo.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/assets/yDtI2UI8XcEg1W2je9XPN3Noo.woff2",
+  "type": "fonts",
+  "bytes": 28088,
+  "content_type": "font/woff2",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "font-face: Inter; raw-html; network (font)",
+  "local_path": "../_shared/fonts/yDtI2UI8XcEg1W2je9XPN3Noo.woff2"
+ },
+ {
+  "url": "https://framerusercontent.com/images/QenpdsxekcGblQYXRuoiDLSOABs.png",
+  "type": "images",
+  "bytes": 6503,
+  "content_type": "image/avif",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html; img: Phone Nav Bar > MP Logo > Logo; img: Footer - Phone > MP Logo > Logo; network (image); img: Navigation Bar > MP Logo > Logo",
+  "local_path": "../_shared/assets/images/QenpdsxekcGblQYXRuoiDLSOABs.png"
+ },
+ {
+  "url": "https://framerusercontent.com/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
+  "type": "images",
+  "bytes": 385,
+  "content_type": "image/png",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html",
+  "local_path": "../_shared/assets/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png"
+ },
+ {
+  "url": "https://framerusercontent.com/images/Zkho1ZBitcL8cRrDurkSmMrxx20.png",
+  "type": "images",
+  "bytes": 470,
+  "content_type": "image/avif",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html; img: Get in touch stack > Social > Instagram; network (image)",
+  "local_path": "../_shared/assets/images/Zkho1ZBitcL8cRrDurkSmMrxx20.png"
+ },
+ {
+  "url": "https://framerusercontent.com/images/crQk5UzfRd9W9n54FdrUY2WUTU.png",
+  "type": "images",
+  "bytes": 752,
+  "content_type": "image/png",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html",
+  "local_path": "../_shared/assets/images/crQk5UzfRd9W9n54FdrUY2WUTU.png"
+ },
+ {
+  "url": "https://framerusercontent.com/images/hQ7kq7nwm4rhjd0QsyrxKmHaUk.png",
+  "type": "images",
+  "bytes": 784370,
+  "content_type": "image/avif",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html; img: Footer - Right Side > Phone - Discount Button > Couple ad; network (image)",
+  "local_path": "../_shared/assets/images/hQ7kq7nwm4rhjd0QsyrxKmHaUk.png"
+ },
+ {
+  "url": "https://framerusercontent.com/images/iWobU73DxUodk4WEwzkuzjCsk6s.png",
+  "type": "images",
+  "bytes": 3419,
+  "content_type": "image/avif",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html; network (image); img: NB Part 4 (Menu) > Mp Logo Single > 5 2",
+  "local_path": "../_shared/assets/images/iWobU73DxUodk4WEwzkuzjCsk6s.png"
+ },
+ {
+  "url": "https://framerusercontent.com/images/kzdqYqzZaSzZUeyPdHmxUkIkgE.png",
+  "type": "images",
+  "bytes": 4441094,
+  "content_type": "image/png",
+  "used_on": [
+   "blog-10-reasons"
+  ],
+  "context": "raw-html; img: Main  > Section 1; network (image)",
+  "local_path": "assets/images/kzdqYqzZaSzZUeyPdHmxUkIkgE.png"
+ },
+ {
+  "url": "https://framerusercontent.com/images/mTNpaCYEtvbU38EdLAwWSkz3I.png",
+  "type": "images",
+  "bytes": 457,
+  "content_type": "image/png",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html; img: Get in touch stack > Social > Instagram; network (image)",
+  "local_path": "../_shared/assets/images/mTNpaCYEtvbU38EdLAwWSkz3I.png"
+ },
+ {
+  "url": "https://framerusercontent.com/images/uvtfU55yBafBFhT3feL3T68KJs.png",
+  "type": "images",
+  "bytes": 702012,
+  "content_type": "image/png",
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html; network (image); img: Footer - Right Side > Variant 1 > Couple ad",
+  "local_path": "../_shared/assets/images/uvtfU55yBafBFhT3feL3T68KJs.png"
+ },
+ {
+  "url": "https://framerusercontent.com/images/vqNg8mNroPNlpAOMAK02feK2gc.png",
+  "type": "images",
+  "bytes": 389,
+  "content_type": null,
+  "used_on": [
+   "about-page",
+   "blog",
+   "blog-10-reasons",
+   "blog-why-modern-couples",
+   "contact-us",
+   "home",
+   "privacy-policy",
+   "refund-policy",
+   "templates",
+   "terms"
+  ],
+  "context": "raw-html",
+  "local_path": "../_shared/assets/images/vqNg8mNroPNlpAOMAK02feK2gc.png"
+ }
+]

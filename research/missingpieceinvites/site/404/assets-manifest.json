@@ -1,0 +1,13 @@
+[
+ {
+  "url": "https://app.framerstatic.com/InterVariable.latin-5EYCRJRY.woff2",
+  "type": "fonts",
+  "bytes": 99796,
+  "content_type": "font/woff2",
+  "used_on": [
+   "404"
+  ],
+  "context": "font-face: Inter Variable UI; raw-html; network (font)",
+  "local_path": "../_shared/fonts/app_framerstatic_com__InterVariable.latin-5EYCRJRY.woff2"
+ }
+]

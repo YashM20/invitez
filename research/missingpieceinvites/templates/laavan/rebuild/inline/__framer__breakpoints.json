@@ -1,0 +1,14 @@
+[
+  {
+    "hash": "1c5acqi",
+    "mediaQuery": "(min-width: 1200px)"
+  },
+  {
+    "hash": "11qgj4d",
+    "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+  },
+  {
+    "hash": "1kn64p5",
+    "mediaQuery": "(max-width: 809.98px)"
+  }
+]

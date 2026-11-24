@@ -1,0 +1,515 @@
+{
+ "page": "blog",
+ "url": "https://www.missingpieceinvites.com/blogs/blog",
+ "status": 200,
+ "response_headers": {
+  "Cache-Control": "public, max-age=0, must-revalidate",
+  "Content-Type": "text/html",
+  "Link": "<https://framerusercontent.com>; rel=\"preconnect\", <https://framerusercontent.com>; rel=\"preconnect\"; crossorigin=\"\"",
+  "Server": "Framer/3e471b4",
+  "Server-Timing": "region;desc=\"ap-south-1\", cache;desc=\"cached\", ssg-status;desc=\"optimized\", version;desc=\"3e471b4\", instance;desc=\"09d7ae8\", route;desc=\"id=YCW0Lr1jy&locale=default\", country;desc=\"IN\", ss-only-routes",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "title": "Wedding Invitation Templates – Missing Piece",
+ "html_lang": null,
+ "canonical": "https://www.missingpieceinvites.com/blogs/blog",
+ "favicon": "https://framerusercontent.com/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
+ "apple_touch_icon": "https://framerusercontent.com/images/crQk5UzfRd9W9n54FdrUY2WUTU.png",
+ "meta": {
+  "viewport": "width=device-width",
+  "generator": "Framer 559aa4d",
+  "og:url": "https://www.missingpieceinvites.com/blogs/blog",
+  "description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "framer-search-index": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/searchIndex-ak9BdwkbSkrp.json",
+  "framer-search-index-fallback": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/searchIndex-AYps5bSdUDBP.json",
+  "framer-html-plugin": "disable",
+  "og:type": "website",
+  "og:title": "Wedding Invitation Templates – Missing Piece",
+  "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Wedding Invitation Templates – Missing Piece",
+  "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "robots": "max-image-preview:large"
+ },
+ "json_ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "head_scripts": [
+  "https://t.contentsquare.net/uxa/ce8a8d35ab051.js",
+  "https://www.googletagmanager.com/gtag/js?id=G-VCMPQ02N6E",
+  "https://events.framer.com/script?v=2",
+  "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs"
+ ],
+ "inline_script_snippets": [
+  "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElement(\"link\");n.rel=\"modulepreload\";n.href=\"https://framer.com/edit/init.mjs\";document.head.appendChild(n)}}catch(e){}",
+  "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(arguments);};p[f].l=1*new Date();o=i.createElement(x);w=i.getElementsByTagName(x)[0];o.src=l;o.async=1;p[f].apiKey=\"784f02f4cb0afe3e5aba42e5d5c8670a93b6651937f02c0e6b974f7b7683f9df\";p[f].siteId=\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\";p[f].apiEndpoint=\"https://api.pixelflow.so/",
+  "window.dataLayer = window.dataLayer || [];\n\t  function gtag(){window.dataLayer.push(arguments);}\n\t  gtag('js', new Date());\n\t  gtag('config', 'G-VCMPQ02N6E');",
+  "(function qi(e,t){let n=document.currentScript?.parentElement;n&&n.addEventListener(`submit`,r=>{n.hasAttribute(e)||(r.preventDefault(),n.setAttribute(t,``))})})(\"data-framer-form-hydrated\",\"data-framer-form-pending-submit\")",
+  "(function qi(e,t){let n=document.currentScript?.parentElement;n&&n.addEventListener(`submit`,r=>{n.hasAttribute(e)||(r.preventDefault(),n.setAttribute(t,``))})})(\"data-framer-form-hydrated\",\"data-framer-form-pending-submit\")",
+  "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,document.body.appendChild(r),r.click(),r.remove()}function o(t){if(this.dataset.hydrated){this.removeEventListener(\"click\",o);return}t.preventDefault(),t.stopPropagation();let e=this.getAttribute(\"href\");if(!e)return;if(/Mac|iPod|iPhone|iPad/u.test(navigator.userAgent)?t.metaKey:t.ctrlKey)return n(e,",
+  "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),o=e===-1?\"\":r.substring(e),n=t.indexOf(\"?\"),h=n===-1?t:t.substring(0,n),d=n===-1?\"\":t.substring(n),s=new URLSearchParams(d),m=new URLSearchParams(a);for(let[i,l]of m)s.has(i)||i!==w&&s.append(i,l);let c=s.toString();return c===\"\"?t+o:h+\"?\"+c+o}var g='div#main a[href^=\"#\"],div#main a[href^=\"/\"],div#m",
+  "var animator=(()=>{var Y=(e,t,r)=>r>t?t:r<e?e:r;var H=()=>{};function Z(e){let t;return()=>(t===void 0&&(t=e()),t)}var q=e=>e;var D=e=>e*1e3,P=e=>e/1e3;var U=e=>Array.isArray(e)&&typeof e[0]==\"number\";var F=(e,t,r=10)=>{let n=\"\",o=Math.max(Math.round(t/r),2);for(let i=0;i<o;i++)n+=Math.round(e(i/(o-1))*1e4)/1e4+\", \";return`linear(${n.substring(0,n.length-2)})`};function N(e,t=50,r=2e4,n){let o=0,i",
+  "(()=>{function c(i,o,s){if(window.__framer_disable_appear_effects_optimization__||typeof animator>\"u\")return;let e={detail:{bg:document.hidden}};requestAnimationFrame(()=>{let a=\"framer-appear-start\";performance.mark(a,e),animator.animateAppearEffects(JSON.parse(window.__framer__appearAnimationsContent.text),(m,p,d)=>{let t=document.querySelector(m);if(t)for(let[r,f]of Object.entries(p))animator.s",
+  "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}});"
+ ],
+ "preconnect": [
+  "https://fonts.gstatic.com",
+  "https://fonts.gstatic.com"
+ ],
+ "breakpoints": [
+  {
+   "hash": "1972s5w",
+   "mediaQuery": "(min-width: 2000px)"
+  },
+  {
+   "hash": "193x7xp",
+   "mediaQuery": "(min-width: 1200px) and (max-width: 1999.98px)"
+  },
+  {
+   "hash": "nleab7",
+   "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+  },
+  {
+   "hash": "1f2m938",
+   "mediaQuery": "(max-width: 809.98px)"
+  },
+  {
+   "hash": "1e77eq1",
+   "mediaQuery": "(min-width: 1094px)"
+  },
+  {
+   "hash": "32ruxk",
+   "mediaQuery": "(min-width: 810px) and (max-width: 1093.98px)"
+  },
+  {
+   "hash": "1k1qxhe",
+   "mediaQuery": "(max-width: 809.98px)"
+  }
+ ],
+ "appear_animation_count": 4,
+ "page_height": {
+  "mobile": 4540,
+  "desktop": 3496
+ },
+ "fonts_used": {
+  "mobile": [
+   {
+    "family": "Manrope",
+    "chars": 5826
+   }
+  ],
+  "desktop": [
+   {
+    "family": "Manrope",
+    "chars": 5830
+   }
+  ]
+ },
+ "fonts_loaded": [
+  "Inter 400 normal",
+  "Manrope 400 normal",
+  "Manrope 500 normal",
+  "Manrope 600 normal",
+  "Manrope 700 normal",
+  "Manrope Placeholder normal normal"
+ ],
+ "palette_bg": [
+  {
+   "hex": "#ffffff",
+   "share": 0.993
+  },
+  {
+   "hex": "#000000",
+   "share": 0.007
+  }
+ ],
+ "palette_text": [
+  {
+   "hex": "#000000",
+   "share": 0.954
+  },
+  {
+   "hex": "#5e5e5e",
+   "share": 0.024
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.015
+  },
+  {
+   "hex": "#1c1c1c",
+   "share": 0.007
+  }
+ ],
+ "framer_layer_names_desktop": {
+  "Main Container": 1,
+  "Section 1 (Desktop)": 1,
+  "Navigation Bar": 1,
+  "MP Logo": 2,
+  "Logo": 2,
+  "Content": 2,
+  "Center line": 2,
+  "NB Part 3 (CTA)": 2,
+  "Main CTA": 2,
+  "See Wedding Templates": 4,
+  "NB Menu": 2,
+  "NB Part 4 (Menu)": 2,
+  "Variant 1": 29,
+  "Ellipse 2": 1,
+  "Content: Heading + Ticker": 1,
+  "Hero Content - Phone": 1,
+  "H1+H2+CTA": 1,
+  "Heading": 1,
+  "Subheading": 1,
+  "Product cards": 1,
+  "Stack 2": 1,
+  "Cover": 2,
+  "Section 7": 2,
+  "FAQ": 1,
+  "Closed": 23,
+  "Top": 23,
+  "Answer": 23,
+  "Subscribe section": 1,
+  "Subscribe box": 1,
+  "Default": 1,
+  "Main Footer": 1,
+  "Footer - left side stack": 1,
+  "Get in touch stack": 1,
+  "Need Help? WhatsApp Us": 7,
+  "hello@missingpiecedesign.com": 1,
+  "Social": 1,
+  "Instagram": 2,
+  "Information Stack": 1,
+  "Get in touch": 1,
+  "Footer - Right Side": 1,
+  "Couple ad": 1,
+  "Footer": 1,
+  "Mp Logo Single": 1,
+  "5 2": 1,
+  "®": 1
+ },
+ "sticky_elements": {
+  "mobile": [],
+  "desktop": []
+ },
+ "fixed_elements": {
+  "mobile": [],
+  "desktop": []
+ },
+ "overflow_tracks_marquee_like": {
+  "mobile": [],
+  "desktop": []
+ },
+ "hover_effects_desktop": [
+  {
+   "label": "Why Modern Couples Are Choosing Missing Piece Instead of Tra",
+   "href": "https://www.missingpieceinvites.com/blogs/why-modern-couples-are-choosing-missing-piece-instead-of-traditional-invitations",
+   "chain": [
+    "Product cards",
+    "Stack 2",
+    "Cover",
+    "Variant 1"
+   ],
+   "diffs": [
+    {
+     "node": 2,
+     "name": "",
+     "tag": "div",
+     "changes": {
+      "boxShadow": [
+       "rgba(0, 0, 0, 0.28) 0px 1.00776px 2.21708px -0.46875px, rgba(0, 0, 0, 0.28) 0px 2.38858px 5.25487px -0.9375px, rgba(0, 0, 0, 0.27) 0px 4.35701px 9.58542px -1.40625px, rgba(0, 0, 0, 0.26) 0px 7.24352px 15.9357px -1.875px, rgba(0, 0, 0, 0.25) 0px 11.6977px 25.7349px -2.34375px, rgba(0, 0, 0, 0.22) 0px 19.148px 42.1255px -2.8125px, rgba(0, 0, 0, 0.18) 0px 32.9715px 72.5373px -3.28125px, rgba(0, 0, 0, 0.1) 0px 60px 132px -3.75px",
+       "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "label": "10 Reasons to Choose Missing Piece Over WhatsApp Invites and",
+   "href": "https://www.missingpieceinvites.com/blogs/10-reasons-to-choose-missing-piece-over-whatsapp-invites-and-printed-wedding-cards",
+   "chain": [
+    "Product cards",
+    "Stack 2",
+    "Cover",
+    "Variant 1"
+   ],
+   "diffs": [
+    {
+     "node": 2,
+     "name": "",
+     "tag": "div",
+     "changes": {
+      "boxShadow": [
+       "rgba(0, 0, 0, 0.28) 0px 1.00776px 2.21708px -0.46875px, rgba(0, 0, 0, 0.28) 0px 2.38858px 5.25487px -0.9375px, rgba(0, 0, 0, 0.27) 0px 4.35701px 9.58542px -1.40625px, rgba(0, 0, 0, 0.26) 0px 7.24352px 15.9357px -1.875px, rgba(0, 0, 0, 0.25) 0px 11.6977px 25.7349px -2.34375px, rgba(0, 0, 0, 0.22) 0px 19.148px 42.1255px -2.8125px, rgba(0, 0, 0, 0.18) 0px 32.9715px 72.5373px -3.28125px, rgba(0, 0, 0, 0.1) 0px 60px 132px -3.75px",
+       "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "external_links": [
+  "https://www.instagram.com/missingpieceinvites",
+  "https://www.youtube.com/@MissingPieceInvites",
+  "mailto:hello@missingpiecedesign.com",
+  "mailto:hello@missingpieceinvites.com"
+ ],
+ "forms_inputs": [
+  {
+   "tag": "form",
+   "type": null,
+   "name": "",
+   "placeholder": null,
+   "action": "https://www.missingpieceinvites.com/blogs/blog"
+  },
+  {
+   "tag": "input",
+   "type": "email",
+   "name": "Email",
+   "placeholder": "Email address",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "website",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "company",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "message",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "subject",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "title",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "description",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "feedback",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "notes",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "details",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "remarks",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "comments",
+   "placeholder": "",
+   "action": null
+  }
+ ],
+ "non_get_requests": [
+  {
+   "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=1263&pvt=n&la=en-IN&uc=0&url=https%3A%2F%2Fwww.missingpieceinvites.com%2Fblogs%2Fblog&dr=&dw=390&dh=4503&ww=390&wh=844&sw=390&sh=844&uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&ct=0",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za208zd9230496981xf1&_p=1795492980531&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=391172589.1795492983&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=390x844&uaa=arm&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=1&uap=iOS&uapv=17_5&uaw=0&ul=en-in&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795492983&sct=1&seg=0&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Fblogs%2Fblog&dt=Wedding%20Invitation%20Templates%20%E2%80%93%20Missing%20Piece&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=4320",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=19&mdh=4503&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":0,\"ts\":2,\"x\":390,\"y\":844}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=19&mdh=4503&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":19,\"name\":\"FCP\",\"val\":5128,\"ts\":1193},{\"type\":19,\"name\":\"LCP\",\"val\":5128,\"ts\":1195},{\"type\":19,\"name\":\"CLS\",\"val\":0,\"ts\":1201},{\"type\":10,\"ts\":1459,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>main:eq(0)>section:eq(1)>div:eq(1)>div:eq(0)>div:eq(0)>form:eq(0)>label:eq(0)>div:eq(0)>input:eq(0)\",\"isBlank\":true},{\"type\":10,\"ts\":1674,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>main:eq(0)>section:eq(1)>div:eq(1)>div:eq(0)>div:eq(0)>form:eq(0)>label:eq(0)>div:eq(0)>input:eq(0)\",\"isBlank\":true},{\"type\":19,\"name\":\"LCP\",\"val\":5600,\"ts\":1752}]"
+  },
+  {
+   "url": "https://events.framer.com/anonymous",
+   "method": "POST",
+   "post": "[{\"source\":\"framer.site\",\"timestamp\":1795492984367,\"sentTimestamp\":1795492986276,\"data\":{\"type\":\"track\",\"uuid\":\"2ab889dd-3aee-8305-d6eb-9b5fa48edf79\",\"event\":\"published_site_pageview\",\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"version\":2,\"routePath\":\"/blogs/blog\",\"collectionItemId\":null,\"framerLocale\":\"en-US\",\"webPageId\":\"YCW0Lr1jy\",\"referrer\":null,\"url\":\"https://www.missingpieceinvites.com/blogs/blog\",\"hostname\":\"www.missingpieceinvites.com\",\"pathname\":\"/blogs/blog\",\"hash\":null,\"search\":null,\"timezone\":\"Asia/Calcutta\",\"locale\":\"en-IN\",\"countryCode\":\"IN\",\"context\":{\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"visitTimeOrigin\":1795492979190.5,\"origin\":\"https://www.missingpieceinvites.com\",\"pathname\":\"/blogs/blog\",\"search\":\"\"}}}]"
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za200zd9230496981xf1&_p=1795492980531&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEEAAAQ&ae=a&cid=391172589.1795492983&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=390x844&uaa=arm&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=1&uap=iOS&uapv=17_5&uaw=0&ul=en-in&_s=2&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795492983&sct=1&seg=0&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Fblogs%2Fblog&dt=Wedding%20Invitation%20Templates%20%E2%80%93%20Missing%20Piece&en=form_start&ep.form_id=&ep.form_destination=https%3A%2F%2Fwww.missingpieceinvites.com%2Fblogs%2Fblog&epn.form_length=13&ep.first_field_id=&ep.first_field_name=Email&ep.first_field_type=email&epn.first_field_position=1&_et=1174&tfd=10678",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://events.framer.com/anonymous",
+   "method": "POST",
+   "post": "[{\"source\":\"framer.site\",\"timestamp\":1795492993619,\"sentTimestamp\":1795492993619,\"data\":{\"type\":\"track\",\"uuid\":\"ee6e9a26-1d93-3a07-dfc5-5886e64e5b97\",\"event\":\"published_site_performance_loaf\",\"loafFrames\":[{\"startTimeMs\":2270,\"durationMs\":2888,\"blockingDurationMs\":541,\"renderStartMs\":5122,\"styleAndLayoutStartMs\":5155,\"firstUIEventTimestampMs\":0,\"totalScriptCount\":22,\"scripts\":[{\"sourceURL\":\"https://slrgkgulru.pixelflow.so/pfm.js\",\"sourceCharPosition\":0,\"invokerType\":\"classic-script\",\"sourceFunctionName\":\"\",\"invoker\":\"https://slrgkgulru.pixelflow.so/pfm.js\",\"startTimeMs\":3191,\"executionStartMs\":3191,\"durationMs\":242,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://www.googletagmanager.com/gtag/js?id=G-VCMPQ02N6E\",\"sourceCharPosition\":-1,\"invokerType\":\"user-callback\",\"sourceFunctionName\":\"\",\"invoker\":\"TimerHandler:setTimeout\",\"startTimeMs\":4159,\"executionStartMs\":4159,\"durationMs\":163,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js\",\"sourceCharPosition\":205,\"invokerType\":\"resolve-promise\",\"sourceFunctionName\":\"\",\"invoker\":\"Scheduler.yield.then\",\"startTimeMs\":3751,\"executionStartMs\":3751,\"durationMs\":132,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://www.googletagmanager.com/gtag/js?id=G-VCMPQ02N6E\",\"sourceCharPosition\":0,\"invokerType\":\"classic-script\",\"sourceFunctionName\":\"\",\"invoker\":\"https://www.googletagmanager.com/gtag/js?id=G-VCMPQ02N6E\",\"startTimeMs\":4028,\"executionStartMs\":4028,\"durationMs\":130,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs\",\"sourceCharPosition\":0,\"invokerType\":\"module-script\",\"sourceFunctionName\":\"\",\"invoker\":\"https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs\",\"startTimeMs\":4964,\"executionStartMs\":4964,\"durationMs\":85,\"forcedStyleAndLayoutDurationMs\":0,"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=19&mdh=4503&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":19,\"name\":\"CLS\",\"val\":0.00064817663473705,\"ts\":5437},{\"type\":19,\"name\":\"TTFB\",\"val\":1299.7000000029802,\"ts\":5438},{\"type\":19,\"name\":\"CLS\",\"val\":0.0018366620144937363,\"ts\":5450}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=30&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":16298,\"x\":0,\"y\":506,\"d\":150.29999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=41&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":17049,\"x\":0,\"y\":1012,\"d\":151.79999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=52&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":18599,\"x\":0,\"y\":1518,\"d\":152.79999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=63&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":20012,\"x\":0,\"y\":2024,\"d\":793.7000000029802}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=74&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":30777,\"x\":0,\"y\":2530,\"d\":518.2000000029802}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=85&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":47014,\"x\":0,\"y\":3036,\"d\":285}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=97&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":49654,\"x\":0,\"y\":3542,\"d\":158.20000000298023}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=100&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":50632,\"x\":0,\"y\":3696,\"d\":152.69999998807907}]"
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za200zd9230496981xf1&_p=1795492980531&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=391172589.1795492983&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=390x844&uaa=arm&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=1&uap=iOS&uapv=17_5&uaw=0&ul=en-in&_s=3&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795492983&sct=1&seg=1&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Fblogs%2Fblog&dt=Wedding%20Invitation%20Templates%20%E2%80%93%20Missing%20Piece&en=scroll&epn.percent_scrolled=90&_et=47845&tfd=58533",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=100&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":52947,\"x\":0,\"y\":0,\"d\":152}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=100&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":56043,\"x\":0,\"y\":844,\"d\":162.40000000596046}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=100&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":57323,\"x\":0,\"y\":1688,\"d\":161.79999999701977}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=100&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":58942,\"x\":0,\"y\":2532,\"d\":813.9000000059605}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=642e5622-a40b-a423-b92c-7dcdc30ead60&sn=1&hd=1795492983&v=15.285.0&pid=451732&pn=1&sr=100&mdh=4540&str=15&di=988&dc=8130&fl=8132&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":63296,\"x\":0,\"y\":3376,\"d\":592.5999999940395}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=284&pvt=n&la=en-IN&uc=0&url=https%3A%2F%2Fwww.missingpieceinvites.com%2Fblogs%2Fblog&dr=&dw=1440&dh=3496&ww=1440&wh=900&sw=1440&sh=900&uu=52c33053-e5f6-ae2b-edde-f59a99a32d5a&sn=1&hd=1795493052&v=15.285.0&pid=451732&pn=1&ct=0",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=52c33053-e5f6-ae2b-edde-f59a99a32d5a&sn=1&hd=1795493052&v=15.285.0&pid=451732&pn=1&sr=26&mdh=3496&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":0,\"ts\":2,\"x\":1440,\"y\":900}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=52c33053-e5f6-ae2b-edde-f59a99a32d5a&sn=1&hd=1795493052&v=15.285.0&pid=451732&pn=1&sr=26&mdh=3496&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":10,\"ts\":596,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>main:eq(0)>section:eq(1)>div:eq(1)>div:eq(0)>div:eq(0)>form:eq(0)>label:eq(0)>div:eq(0)>input:eq(0)\",\"isBlank\":true},{\"type\":10,\"ts\":615,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>main:eq(0)>section:eq(1)>div:eq(1)>div:eq(0)>div:eq(0)>form:eq(0)>label:eq(0)>div:eq(0)>input:eq(0)\",\"isBlank\":true}]"
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bi0h2v9230496981za208zd9230496981xf1&_p=1795493050590&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=460042678.1795493053&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-in&_s=1&tag_exp=115616985~115938465~115938468~119793973~119860442~120213116~120385422~120469145~120469153~121246026~121246034~123785233&sid=1795493053&sct=1&seg=0&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Fblogs%2Fblog&dt=Wedding%20Invitation%20Templates%20%E2%80%93%20Missing%20Piece&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2722",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://events.framer.com/anonymous",
+   "method": "POST",
+   "post": "[{\"source\":\"framer.site\",\"timestamp\":1795493053551,\"sentTimestamp\":1795493053582,\"data\":{\"type\":\"track\",\"uuid\":\"d56933fa-f3d9-9509-d0d6-b117373faa17\",\"event\":\"published_site_pageview\",\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"version\":2,\"routePath\":\"/blogs/blog\",\"collectionItemId\":null,\"framerLocale\":\"en-US\",\"webPageId\":\"YCW0Lr1jy\",\"referrer\":null,\"url\":\"https://www.missingpieceinvites.com/blogs/blog\",\"hostname\":\"www.missingpieceinvites.com\",\"pathname\":\"/blogs/blog\",\"hash\":null,\"search\":null,\"timezone\":\"Asia/Calcutta\",\"locale\":\"en-IN\",\"countryCode\":\"IN\",\"context\":{\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"visitTimeOrigin\":1795493050432.2,\"origin\":\"https://www.missingpieceinvites.com\",\"pathname\":\"/blogs/blog\",\"search\":\"\"}}}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=52c33053-e5f6-ae2b-edde-f59a99a32d5a&sn=1&hd=1795493052&v=15.285.0&pid=451732&pn=1&sr=26&mdh=3496&str=14&di=547&dc=2610&fl=2611&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":19,\"name\":\"TTFB\",\"val\":133.20000000298023,\"ts\":1016},{\"type\":19,\"name\":\"FCP\",\"val\":3056,\"ts\":1410},{\"type\":19,\"name\":\"LCP\",\"val\":3056,\"ts\":1411},{\"type\":19,\"name\":\"CLS\",\"val\":0.0007584413128134644,\"ts\":1415}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=52c33053-e5f6-ae2b-edde-f59a99a32d5a&sn=1&hd=1795493052&v=15.285.0&pid=451732&pn=1&sr=41&mdh=3496&str=14&di=547&dc=2610&fl=2611&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":7360,\"x\":0,\"y\":540,\"d\":150.5}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=52c33053-e5f6-ae2b-edde-f59a99a32d5a&sn=1&hd=1795493052&v=15.285.0&pid=451732&pn=1&sr=57&mdh=3496&str=14&di=547&dc=2610&fl=2611&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":7925,\"x\":0,\"y\":1080,\"d\":151.59999999403954}]"
+  }
+ ]
+}

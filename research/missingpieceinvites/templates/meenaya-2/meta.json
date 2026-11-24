@@ -1,0 +1,416 @@
+{
+  "slug": "meenaya-2",
+  "template_name": "Meenaya 2",
+  "demo_url": "https://www.missingpieceinvites.com/demos/meenaya-2",
+  "product_card_url": "https://www.missingpieceinvites.com/product-cards/product-card-meenaya-2",
+  "page_title": {
+    "demo": "Wedding Invitation Templates – Missing Piece",
+    "product_card": "Meenaya 2 - South-Indian Wedding Invitation Website Template"
+  },
+  "meta_description": {
+    "demo": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+    "product_card": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony."
+  },
+  "canonical": {
+    "demo": "https://www.missingpieceinvites.com/demos/meenaya-2",
+    "product_card": "https://www.missingpieceinvites.com/product-cards/product-card-meenaya-2"
+  },
+  "generator": "Framer 559aa4d",
+  "og_tags": {
+    "demo": {
+      "og:url": "https://www.missingpieceinvites.com/demos/meenaya-2",
+      "og:type": "website",
+      "og:title": "Wedding Invitation Templates – Missing Piece",
+      "og:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "og:image": "https://framerusercontent.com/assets/D5ULUO8JsVhrbAWeEfIit1XNbg.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Wedding Invitation Templates – Missing Piece",
+      "twitter:description": "Create a beautiful wedding invite that opens as a website. Choose a template, customise in 10 minutes and share it with your guests.",
+      "twitter:image": "https://framerusercontent.com/assets/D5ULUO8JsVhrbAWeEfIit1XNbg.png"
+    },
+    "product_card": {
+      "og:url": "https://www.missingpieceinvites.com/product-cards/product-card-meenaya-2",
+      "og:type": "website",
+      "og:title": "Meenaya 2 - South-Indian Wedding Invitation Website Template",
+      "og:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Meenaya 2 - South-Indian Wedding Invitation Website Template",
+      "twitter:description": "A modern wedding invite that opens as a website. Customize instantly, add photos, and share with guests on WhatsApp. Perfect for every ceremony.",
+      "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png"
+    }
+  },
+  "price": {
+    "displayed": [
+      "INR 3999"
+    ],
+    "buy_links": [
+      "https://rzp.io/rzp/meenaaya",
+      "https://rzp.io/rzp/meenaya2"
+    ],
+    "note": "Prices parsed from visible text; layer names may contain stale prices (e.g. '₹ 5999')."
+  },
+  "product_card_description": "Perfect for South-Indian weddings, Easy to edit, share, and make uniquely yours.",
+  "religion_category": "Indian / South-Indian weddings",
+  "fonts_used": [
+    {
+      "family": "Yaldevi",
+      "chars": 1900
+    },
+    {
+      "family": "Cormorant Upright",
+      "chars": 928
+    },
+    {
+      "family": "Cormorant",
+      "chars": 826
+    },
+    {
+      "family": "Manrope",
+      "chars": 539
+    },
+    {
+      "family": "Aboreto",
+      "chars": 203
+    },
+    {
+      "family": "Cormorant Infant",
+      "chars": 140
+    },
+    {
+      "family": "Gotu",
+      "chars": 32
+    }
+  ],
+  "font_face_families_declared": [
+    "&quot",
+    "'Aboreto'",
+    "'Cormorant Infant'",
+    "'Cormorant Unicase'",
+    "'Cormorant Upright'",
+    "'Cormorant'",
+    "'Gotu'",
+    "'Manrope'",
+    "'Yaldevi'",
+    "Inter",
+    "Manrope",
+    "sans-serif",
+    "var(--font-family)",
+    "var(--framer-blockquote-font-family-bold,var(--framer-font-family-bold))",
+    "var(--framer-blockquote-font-family-bold-italic,var(--framer-font-family-bold-italic))",
+    "var(--framer-blockquote-font-family-italic,var(--framer-font-family-italic))",
+    "var(--framer-font-family)",
+    "var(--framer-link-current-font-family,var(--framer-link-font-family,var(--framer-font-family)))",
+    "var(--framer-link-font-family,var(--framer-font-family))",
+    "var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family)))"
+  ],
+  "color_palette": {
+    "text_colors_computed": [
+      {
+        "hex": "#ffffff",
+        "weight": 1249
+      },
+      {
+        "hex": "#000000",
+        "weight": 952
+      },
+      {
+        "hex": "#1c1c1c",
+        "weight": 41
+      },
+      {
+        "hex": "#5e5e5e",
+        "weight": 25
+      },
+      {
+        "hex": "#dace9d",
+        "weight": 17
+      }
+    ],
+    "background_colors_computed": [
+      {
+        "hex": "#ffffff",
+        "weight": 5011832
+      },
+      {
+        "hex": "#000000",
+        "weight": 12091
+      },
+      {
+        "hex": "#ff005e",
+        "weight": 1521
+      }
+    ],
+    "dominant_colors_from_screenshots": [
+      {
+        "hex": "#c18a3a",
+        "share": 0.147
+      },
+      {
+        "hex": "#a5712e",
+        "share": 0.14
+      },
+      {
+        "hex": "#624d33",
+        "share": 0.129
+      },
+      {
+        "hex": "#8d5129",
+        "share": 0.115
+      },
+      {
+        "hex": "#9fa199",
+        "share": 0.107
+      },
+      {
+        "hex": "#29201e",
+        "share": 0.091
+      },
+      {
+        "hex": "#908974",
+        "share": 0.082
+      },
+      {
+        "hex": "#fbfbf9",
+        "share": 0.077
+      },
+      {
+        "hex": "#cdc8b8",
+        "share": 0.062
+      },
+      {
+        "hex": "#c6a573",
+        "share": 0.05
+      }
+    ],
+    "note": "Backgrounds are mostly raster illustrations, so the screenshot-quantized palette is the more representative one."
+  },
+  "sections_mobile": [
+    {
+      "name": "Section 1",
+      "top": 10,
+      "height": 8334,
+      "text_start": "Vignesh weds Nithya ॐ श्री गणेशाय नम With the heavenly blessings of Smt. Parvath"
+    },
+    {
+      "name": "Section 2",
+      "top": 8344,
+      "height": 2847,
+      "text_start": "meet the bride and groom We are both so delighted that you will be joining us to"
+    },
+    {
+      "name": "Section 3",
+      "top": 11191,
+      "height": 3363,
+      "text_start": "Things to know To help you feel at ease and enjoy every moment of the celebratio"
+    },
+    {
+      "name": "Footer",
+      "top": 14554,
+      "height": 983,
+      "text_start": "The countdown begins 00:00:00:00 Our families are excited that you are able to j"
+    }
+  ],
+  "sections_desktop": [
+    {
+      "name": "Section 1",
+      "top": 9,
+      "height": 8134
+    },
+    {
+      "name": "Section 2",
+      "top": 8143,
+      "height": 3592
+    },
+    {
+      "name": "Section 3",
+      "top": 11735,
+      "height": 2363
+    },
+    {
+      "name": "Footer",
+      "top": 14098,
+      "height": 1424
+    }
+  ],
+  "sticky_overlays": [
+    "Buy button stack",
+    "Watermark"
+  ],
+  "has_music": true,
+  "music_urls": [
+    "https://framerusercontent.com/assets/cQeuHATI7xbYrbMiTSB0nablWM.mp3",
+    "https://framerusercontent.com/assets/cQeuHATI7xbYrbMiTSB0nablWM.mp3"
+  ],
+  "has_countdown": true,
+  "has_rsvp": true,
+  "has_map": true,
+  "has_gallery": true,
+  "has_video": false,
+  "video_urls": [],
+  "languages_scripts": {
+    "demo": {
+      "Latin": 1850,
+      "Devanagari": 13
+    },
+    "product_card": {
+      "Latin": 5791
+    }
+  },
+  "page_height_px": {
+    "demo_mobile": 16858,
+    "demo_desktop": 16064,
+    "product_card_mobile": 10154,
+    "product_card_desktop": 8118
+  },
+  "framer": {
+    "site_ids": [
+      "3bR6R2YrHoycodLqL6z8ep"
+    ],
+    "code_modules_demo": [
+      "Combined",
+      "DoxxSk_KXwXLIn0smBTp07XIWHaZnJOlSteTAmGMO1c",
+      "Fx74wAGLE",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "OIjZRBmWDcIE2B6qgG1j",
+      "O_RrSeicO",
+      "SlideShow",
+      "framer",
+      "gqfz2vchd",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "rwZOO6yQ4",
+      "script_main",
+      "siteMetadata",
+      "toplevel-deps",
+      "vuXA8JY3c"
+    ],
+    "code_modules_product_card": [
+      "3RQEZFpr8I_SE7mHtwz87UbaHLhwYoYs26SbmpZjwMc",
+      "AnimatedLiquidBackground_Prod",
+      "GsFmABblP",
+      "KHQgVYK_f",
+      "LpQMHSxlP",
+      "S31szeQ8U",
+      "WCpNorLVw",
+      "YbkYfURP1",
+      "ZesZMpwC0",
+      "framer",
+      "lPJHaqiBB",
+      "motion",
+      "react",
+      "rolldown-runtime",
+      "rwZOO6yQ4",
+      "script_main",
+      "toplevel-deps",
+      "uPJGykgEo"
+    ],
+    "component_types_demo": {
+      "RichTextContainer": 84,
+      "SVG": 3
+    },
+    "appear_animation_elements_demo": 6,
+    "appear_animations_on_load_by_breakpoint": {
+      "default (all breakpoints)": {
+        "count": 6,
+        "durations_s": {
+          "8.5": 1,
+          "5.2": 3,
+          "5": 1,
+          "6": 1
+        },
+        "transition_types": {
+          "spring": 6
+        },
+        "animated_from": {
+          "opacity": 1,
+          "rotate": 3,
+          "y": 5,
+          "scale": 1
+        }
+      },
+      "(max-width: 809.98px)": {
+        "count": 6,
+        "durations_s": {
+          "8.5": 1,
+          "5.2": 3,
+          "5": 1,
+          "6": 1
+        },
+        "transition_types": {
+          "spring": 6
+        },
+        "animated_from": {
+          "opacity": 1,
+          "rotate": 3,
+          "y": 5,
+          "scale": 1
+        }
+      },
+      "(min-width: 810px) and (max-width: 1399.98px)": {
+        "count": 6,
+        "durations_s": {
+          "8.5": 1,
+          "5.2": 3,
+          "5": 1,
+          "6": 1
+        },
+        "transition_types": {
+          "spring": 6
+        },
+        "animated_from": {
+          "opacity": 1,
+          "rotate": 3,
+          "y": 5,
+          "scale": 1
+        }
+      }
+    },
+    "dom_media_counts_demo": {
+      "img": 67,
+      "audio": 1,
+      "iframe": 1
+    }
+  },
+  "demo_links": [
+    "https://missingpieceinvites.com/",
+    "https://rzp.io/rzp/meenaaya",
+    "https://wa.me/91XXXXXXXXXX",
+    "https://www.instagram.com/missingpieceinvites",
+    "https://www.missingpieceinvites.com/",
+    "https://www.missingpieceinvites.com/about-page",
+    "https://www.missingpieceinvites.com/blogs/blog",
+    "https://www.missingpieceinvites.com/contact-us",
+    "https://www.missingpieceinvites.com/privacy-policy",
+    "https://www.missingpieceinvites.com/refund-policy",
+    "https://www.missingpieceinvites.com/templates",
+    "https://www.missingpieceinvites.com/terms",
+    "https://www.youtube.com/@MissingPieceInvites",
+    "mailto:hello@missingpieceinvites.com"
+  ],
+  "assets": {
+    "total_count": 191,
+    "total_bytes": 53793819,
+    "by_type": {
+      "image": {
+        "count": 71,
+        "bytes": 43574776
+      },
+      "font": {
+        "count": 100,
+        "bytes": 1669356
+      },
+      "audio": {
+        "count": 1,
+        "bytes": 7454061
+      },
+      "other": {
+        "count": 19,
+        "bytes": 1095626
+      }
+    },
+    "failed": []
+  }
+}

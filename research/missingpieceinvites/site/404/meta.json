@@ -1,0 +1,102 @@
+{
+ "page": "404",
+ "url": "https://www.missingpieceinvites.com/this-page-does-not-exist-404",
+ "status": 404,
+ "response_headers": {
+  "Cache-Control": "public, max-age=0, must-revalidate",
+  "Content-Type": "text/html; charset=utf-8",
+  "Server": "Framer/3e471b4",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "title": "Page Not Found | Framer",
+ "html_lang": "en",
+ "canonical": null,
+ "favicon": null,
+ "apple_touch_icon": null,
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover"
+ },
+ "json_ld": [],
+ "head_scripts": [],
+ "inline_script_snippets": [],
+ "preconnect": [],
+ "breakpoints": null,
+ "appear_animation_count": null,
+ "page_height": {
+  "mobile": 844,
+  "desktop": 900
+ },
+ "fonts_used": {
+  "mobile": [
+   {
+    "family": "Inter Variable UI",
+    "chars": 63
+   }
+  ],
+  "desktop": [
+   {
+    "family": "Inter Variable UI",
+    "chars": 63
+   }
+  ]
+ },
+ "fonts_loaded": [
+  "Inter Variable UI 100 900 normal"
+ ],
+ "palette_bg": [
+  {
+   "hex": "#f3f3f3",
+   "share": 1.0
+  }
+ ],
+ "palette_text": [
+  {
+   "hex": "#666666",
+   "share": 0.507
+  },
+  {
+   "hex": "#222222",
+   "share": 0.329
+  },
+  {
+   "hex": "#333333",
+   "share": 0.164
+  }
+ ],
+ "framer_layer_names_desktop": {},
+ "sticky_elements": {
+  "mobile": [],
+  "desktop": []
+ },
+ "fixed_elements": {
+  "mobile": [],
+  "desktop": []
+ },
+ "overflow_tracks_marquee_like": {
+  "mobile": [],
+  "desktop": []
+ },
+ "hover_effects_desktop": [
+  {
+   "label": "Back to home",
+   "href": "https://www.missingpieceinvites.com/",
+   "chain": [],
+   "diffs": [
+    {
+     "node": 0,
+     "name": "",
+     "tag": "a",
+     "changes": {
+      "backgroundColor": [
+       "rgb(243, 243, 243)",
+       "rgb(238, 238, 238)"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "external_links": [],
+ "forms_inputs": [],
+ "non_get_requests": []
+}

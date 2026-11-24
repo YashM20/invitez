@@ -1,0 +1,584 @@
+{
+ "page": "contact-us",
+ "url": "https://www.missingpieceinvites.com/contact-us",
+ "status": 200,
+ "response_headers": {
+  "Cache-Control": "public, max-age=0, must-revalidate",
+  "Content-Type": "text/html",
+  "Link": "<https://framerusercontent.com>; rel=\"preconnect\", <https://framerusercontent.com>; rel=\"preconnect\"; crossorigin=\"\"",
+  "Server": "Framer/3e471b4",
+  "Server-Timing": "region;desc=\"ap-south-1\", cache;desc=\"not-cached\", ssg-status;desc=\"optimized\", version;desc=\"3e471b4\", instance;desc=\"d59be31\", route;desc=\"id=FEC8Goujq&locale=default\", country;desc=\"IN\", ss-only-routes",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "title": "Contact Missing Piece – Get Support",
+ "html_lang": null,
+ "canonical": "https://www.missingpieceinvites.com/contact-us",
+ "favicon": "https://framerusercontent.com/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
+ "apple_touch_icon": "https://framerusercontent.com/images/crQk5UzfRd9W9n54FdrUY2WUTU.png",
+ "meta": {
+  "viewport": "width=device-width",
+  "generator": "Framer 559aa4d",
+  "og:url": "https://www.missingpieceinvites.com/contact-us",
+  "description": "Need help with your wedding invite? Get quick support, customizations, and answers to any questions. We're here to make everything smooth.",
+  "framer-search-index": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/searchIndex-ak9BdwkbSkrp.json",
+  "framer-search-index-fallback": "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/searchIndex-AYps5bSdUDBP.json",
+  "framer-html-plugin": "disable",
+  "og:type": "website",
+  "og:title": "Contact Missing Piece – Get Support",
+  "og:description": "Need help with your wedding invite? Get quick support, customizations, and answers to any questions. We're here to make everything smooth.",
+  "og:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Contact Missing Piece – Get Support",
+  "twitter:description": "Need help with your wedding invite? Get quick support, customizations, and answers to any questions. We're here to make everything smooth.",
+  "twitter:image": "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
+  "robots": "max-image-preview:large"
+ },
+ "json_ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Missing Piece",
+   "url": "https://www.missingpieceinvites.com",
+   "description": "Website-style wedding invites you can update anytime and share instantly on WhatsApp. Modern, simple, elegant.",
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.missingpieceinvites.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+   }
+  }
+ ],
+ "head_scripts": [
+  "https://t.contentsquare.net/uxa/ce8a8d35ab051.js",
+  "https://www.googletagmanager.com/gtag/js?id=G-VCMPQ02N6E",
+  "https://events.framer.com/script?v=2",
+  "https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs"
+ ],
+ "inline_script_snippets": [
+  "try{if(localStorage.getItem(\"__framer_force_showing_editorbar_since\")){const n=document.createElement(\"link\");n.rel=\"modulepreload\";n.href=\"https://framer.com/edit/init.mjs\";document.head.appendChild(n)}}catch(e){}",
+  "!(function(p,i,x,f,l,o,w){p[\"PixelFlowObject\"]=f;p[f]=p[f]||function(){(p[f].q=p[f].q||[]).push(arguments);};p[f].l=1*new Date();o=i.createElement(x);w=i.getElementsByTagName(x)[0];o.src=l;o.async=1;p[f].apiKey=\"784f02f4cb0afe3e5aba42e5d5c8670a93b6651937f02c0e6b974f7b7683f9df\";p[f].siteId=\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\";p[f].apiEndpoint=\"https://api.pixelflow.so/",
+  "window.dataLayer = window.dataLayer || [];\n\t  function gtag(){window.dataLayer.push(arguments);}\n\t  gtag('js', new Date());\n\t  gtag('config', 'G-VCMPQ02N6E');",
+  "(function qi(e,t){let n=document.currentScript?.parentElement;n&&n.addEventListener(`submit`,r=>{n.hasAttribute(e)||(r.preventDefault(),n.setAttribute(t,``))})})(\"data-framer-form-hydrated\",\"data-framer-form-pending-submit\")",
+  "(function qi(e,t){let n=document.currentScript?.parentElement;n&&n.addEventListener(`submit`,r=>{n.hasAttribute(e)||(r.preventDefault(),n.setAttribute(t,``))})})(\"data-framer-form-hydrated\",\"data-framer-form-pending-submit\")",
+  "(function qi(e,t){let n=document.currentScript?.parentElement;n&&n.addEventListener(`submit`,r=>{n.hasAttribute(e)||(r.preventDefault(),n.setAttribute(t,``))})})(\"data-framer-form-hydrated\",\"data-framer-form-pending-submit\")",
+  "(()=>{function u(){function n(t,e,i){let r=document.createElement(\"a\");r.href=t,r.target=i,r.rel=e,document.body.appendChild(r),r.click(),r.remove()}function o(t){if(this.dataset.hydrated){this.removeEventListener(\"click\",o);return}t.preventDefault(),t.stopPropagation();let e=this.getAttribute(\"href\");if(!e)return;if(/Mac|iPod|iPhone|iPad/u.test(navigator.userAgent)?t.metaKey:t.ctrlKey)return n(e,",
+  "!function(){var w=\"framer_variant\";function u(a,r){let e=r.indexOf(\"#\"),t=e===-1?r:r.substring(0,e),o=e===-1?\"\":r.substring(e),n=t.indexOf(\"?\"),h=n===-1?t:t.substring(0,n),d=n===-1?\"\":t.substring(n),s=new URLSearchParams(d),m=new URLSearchParams(a);for(let[i,l]of m)s.has(i)||i!==w&&s.append(i,l);let c=s.toString();return c===\"\"?t+o:h+\"?\"+c+o}var g='div#main a[href^=\"#\"],div#main a[href^=\"/\"],div#m",
+  "typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}});"
+ ],
+ "preconnect": [
+  "https://fonts.gstatic.com",
+  "https://fonts.gstatic.com"
+ ],
+ "breakpoints": null,
+ "appear_animation_count": null,
+ "page_height": {
+  "mobile": 4077,
+  "desktop": 3112
+ },
+ "fonts_used": {
+  "mobile": [
+   {
+    "family": "Manrope",
+    "chars": 5608
+   },
+   {
+    "family": "Inter",
+    "chars": 22
+   }
+  ],
+  "desktop": [
+   {
+    "family": "Manrope",
+    "chars": 5611
+   },
+   {
+    "family": "Inter",
+    "chars": 22
+   }
+  ]
+ },
+ "fonts_loaded": [
+  "Inter 400 normal",
+  "Inter 500 normal",
+  "Inter 600 normal",
+  "Inter Placeholder normal normal",
+  "Manrope 400 normal",
+  "Manrope 500 normal",
+  "Manrope 600 normal",
+  "Manrope 700 normal",
+  "Manrope Placeholder normal normal"
+ ],
+ "palette_bg": [
+  {
+   "hex": "#ffffff",
+   "share": 0.705
+  },
+  {
+   "hex": "#f0f0f0",
+   "share": 0.286
+  },
+  {
+   "hex": "#000000",
+   "share": 0.009
+  }
+ ],
+ "palette_text": [
+  {
+   "hex": "#000000",
+   "share": 0.951
+  },
+  {
+   "hex": "#3b3b3b",
+   "share": 0.021
+  },
+  {
+   "hex": "#ffffff",
+   "share": 0.013
+  },
+  {
+   "hex": "#1c1c1c",
+   "share": 0.007
+  },
+  {
+   "hex": "#5e5e5e",
+   "share": 0.004
+  },
+  {
+   "hex": "#888888",
+   "share": 0.003
+  }
+ ],
+ "framer_layer_names_desktop": {
+  "Main ": 1,
+  "Navigation Bar": 1,
+  "MP Logo": 2,
+  "Logo": 2,
+  "Content": 2,
+  "Center line": 2,
+  "NB Part 3 (CTA)": 2,
+  "Main CTA": 1,
+  "See Wedding Templates": 3,
+  "NB Menu": 2,
+  "NB Part 4 (Menu)": 2,
+  "Variant 1": 27,
+  "Ellipse 2": 1,
+  "Section 1": 1,
+  "Image stack": 1,
+  "Message": 1,
+  "Default": 2,
+  "Section 7": 2,
+  "FAQ": 1,
+  "Closed": 23,
+  "Top": 23,
+  "Answer": 23,
+  "Subscribe section": 1,
+  "Subscribe box": 1,
+  "Main Footer": 1,
+  "Footer - left side stack": 1,
+  "Get in touch stack": 1,
+  "Need Help? WhatsApp Us": 7,
+  "hello@missingpiecedesign.com": 1,
+  "Social": 1,
+  "Instagram": 2,
+  "Information Stack": 1,
+  "Get in touch": 1,
+  "Footer - Right Side": 1,
+  "Couple ad": 1,
+  "Footer": 1,
+  "Mp Logo Single": 1,
+  "5 2": 1,
+  "®": 1
+ },
+ "sticky_elements": {
+  "mobile": [],
+  "desktop": []
+ },
+ "fixed_elements": {
+  "mobile": [],
+  "desktop": []
+ },
+ "overflow_tracks_marquee_like": {
+  "mobile": [],
+  "desktop": []
+ },
+ "hover_effects_desktop": [
+  {
+   "label": "Submit",
+   "href": null,
+   "chain": [
+    "Main ",
+    "Section 1",
+    "Image stack",
+    "Default"
+   ],
+   "diffs": [
+    {
+     "node": 0,
+     "name": "Default",
+     "tag": "button",
+     "changes": {
+      "backgroundColor": [
+       "rgb(0, 0, 0)",
+       "rgba(0, 0, 0, 0.85)"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "external_links": [
+  "https://www.instagram.com/missingpieceinvites",
+  "https://www.youtube.com/@MissingPieceInvites",
+  "mailto:hello@missingpiecedesign.com",
+  "mailto:hello@missingpieceinvites.com"
+ ],
+ "forms_inputs": [
+  {
+   "tag": "form",
+   "type": null,
+   "name": "",
+   "placeholder": null,
+   "action": "https://www.missingpieceinvites.com/contact-us"
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "Name",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "email",
+   "name": "Email",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "textarea",
+   "type": "textarea",
+   "name": "Email",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "website",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "company",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "message",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "subject",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "title",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "description",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "feedback",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "notes",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "details",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "remarks",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "comments",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "form",
+   "type": null,
+   "name": "",
+   "placeholder": null,
+   "action": "https://www.missingpieceinvites.com/contact-us"
+  },
+  {
+   "tag": "input",
+   "type": "email",
+   "name": "Email",
+   "placeholder": "Email address",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "website",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "company",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "message",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "subject",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "title",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "description",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "feedback",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "notes",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "details",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "remarks",
+   "placeholder": "",
+   "action": null
+  },
+  {
+   "tag": "input",
+   "type": "text",
+   "name": "comments",
+   "placeholder": "",
+   "action": null
+  }
+ ],
+ "non_get_requests": [
+  {
+   "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=151&pvt=n&la=en-IN&uc=0&url=https%3A%2F%2Fwww.missingpieceinvites.com%2Fcontact-us&dr=&dw=390&dh=4039&ww=390&wh=844&sw=390&sh=844&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&ct=0",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492572480&rst=1795492572466&ri=1&ct=2",
+   "method": "POST",
+   "post": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\n�\tw�H���U\u0018��Lմq*6-��3^3��su���s�\b\u0010 \u001b\u0010�\u0004\u0018?���{t\u0003�\u0010R\u0004H\u00016`��2��P,��_����u7��{�r\u0018u0�05͝r<�y�=\u000b�ݰ\u0019����\u001c����\u000b#?�wʈ�b��\u001a�����܇�M�\u0012�ɗw�\u0003?�m�\u001f�\u0017\u0019x'},�x8¿˨�w�mg�\\u#���iy�܊�^����p8���Q�w�=߫y~w��^�[\u000b:�jA7vkq�\u001f�w�n-�\u0007�i���w�����]�ja�n_�����ߗ�7\\����Qy����I���� ���\u000e�z�*�\u0011��)�<�ي�{6�Ɂ�vrK;�ш���׈�����\u0007���(��?'���y�x��<��8�?;�\u001fF�a�o��{䟝2~l4�Sn\u00075�}�v��^�\u001a�G�r׻���ն�m��\u0010�>\u0002�����!��r���\u0015w��r�_m���-��r4�b�s�j������#���쟝2�l��S6��2���+���)[�\u001fxn]�@g�\u0000�?;e��\u0000\u0004z�[�+����S���n�\u001du�;�^ދþ��N�����k��cdH/���nҏ�8���؋�o�Zn\u0018yq�������㡹�f_\u0010��\u0000,�\u0000DzG���u�QYi�nǫ��v�\u000bS�����d\u0004���$ǣ�Zh�s�;�d:��m�t5ĤG�j�ߋS�v�Q�6\u001e\u0004ambV�\u0006^7�v�B���\u0011���_��[����#\u0006^u���ҒN�̹����\u0014��\u000f�d\u001f�^B�c#9�#�\u0001p҇�1���A�%��T*���S\u0007\"�\u0007�O��\u001f���a����\u0010\u0013��&�\u0010Ӭ�u��JS�-���+g_4��}ꂭ�CH�_�S��X>3���u�\u0007�^;�#�#�57��[��(����\u0006c����^��^��x䬞�$W,��u��`\u0018�\u001d��\n�l���\u0019+\u0003<1�ǟEQX\t���F^����/�\t\u0015�b\u001f\u001a3�+���|9�n\b\u0012l�d�a'߈�A�\u000b� R�j\u0002��!��$�Q\b�=�N�J\u0018L$\u0019LD>\"�OK$\u0019�D�nE�\b�����\u001ey�iW�ײ�o\u000bwb픣��ŉ\r�(��˜\u0004�C\u0011�xN\u000fD�=�\u0013�hΚ\u0010h��C2�\u0013a�i��\b��o\u0018��n\u0014����d�ىU\u001a�\u0018:�\u000f���Mp�[�/�gY�\r�\u001f\u001aܒ��^��\u0006S\u001f���\u0003���\n7���a\fZ����s�q�zV\u0014O?+��HD>t��n�\n����\u0000��֛���Ħ�����w�%܉9�w���R:o�?�J0�¶;J�8��)��\n�9^��A�G\u0007ͱ\\���A3\u0007�dtP����X�O*\f��r �\u0019��Ǚäs�j�3G�\u001b��p�Q��G��;�\u001bw�(���0lX2l��D\u0000Os�a$�{���ܰ�v��\u001b'N���ʒ�Ȗ1�X��0�8�cfC��\u000fp[X���.�z\u0006Z�����'�,r,s<e�\u0016�m\u00192ɰ�\u001c-�v!�ˮ9\u001a1\bL\u0017��6�v(\u0018B�&V\u001e��\u0018�8�pIl�ϔ�w&\u001f��˄)xb��\u0012`�P^&t_�����\u0006��A�>oӛ­%�ٔ��ȫ��󨼈�ս\r:�^�`w���6\u0015k�|׀ld��5�86�.gf:U���s\u000fH+{�1s\fH\u000be\u001fBᒳ�\u001eij�\u0018�[զ;_sY�\u0004n�[\"���~|�RGNF�)\u001f[�>�f�vktλ�N�7��Q�ݚ��[��f%s�%\u001ft\n\u001d�\t����\u000b�v\u0000^Ԇ\u0017�Z��\u000fB�^\u0012\n�_[?���<��`�DE�_ͯ�2|\u001b�jA���\u0007���z�\u0012�{=\u0018v+a�\u001b�\u001do���\u001c������U�ư\u0012\u001b\u000f�̻��\"�����W?��,�\\}o\u001f\u001fbϾmG_j?N�oԪ�����θi�\u001at��W����W/�\u001a^\u0018UjA;\b+Q��u��R;���N�D2\u001fX����.�8\u000f\u0006n�ݸĝ�\u0015\u0014ƝоJ��\u0016<\u0000v�\u0001��\u0012w����_\u0007����5�Nf\fK�L�M\u0016\u00058}&�!`'#�Ҳ&\u0010�k�h0���e��қ\u001c��{��\u0001� L<�)����x\u0006\f�b�gV�F7�-/uZG�]\u000e�.���������\u0003�Kx�mPϜ\\\u001c趒XN�b�d��m�l�6��(SΡ>����Rk�v;���yh��W���$��.&Y�:\u0003�mܵ�_r���猜�M7�`\u0006:Ɋh\u0017���[�;�3L?u��qgk�p�W�۷�-�\u000e�\u000e�����Ԇv���\u0002ak�j�vǾUh��௑�][k\u0012��zw��,\u0001���s%*�ֲ�F֠U���\u0012k��rG\"��{ӭ�\u000f\r�Kϴ\u001b\u0004�\u0015\u001e���� \u0019J�|����Jo�5\\�������9�\u0015�Y�\u0014��/\t\u000e����&#ّ�\u0011Ͻ������_5ܣ0s9AF2?8��H�X\u001dܜ5��Y\u0018|>k��?}�o���\u001e7�\u0018�u7�N۪�H�\"'�$w�N�\u0005�"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=21&mdh=4039&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":0,\"ts\":6,\"x\":390,\"y\":844},{\"type\":19,\"name\":\"FCP\",\"val\":556,\"ts\":246},{\"type\":19,\"name\":\"LCP\",\"val\":556,\"ts\":246},{\"type\":19,\"name\":\"CLS\",\"val\":0,\"ts\":300}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492573047&rst=1795492572466&ri=2&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":13,\"args\":[\"https://www.missingpieceinvites.com/contact-us\"],\"date\":1795492572488},{\"type\":20,\"args\":[{\"performanceTiming\":\"requestStart\",\"timestamp\":1795492571443},{\"performanceTiming\":\"domInteractive\",\"timestamp\":1795492571964},{\"performanceTiming\":\"timeOrigin\",\"timestamp\":1795492571369.7}],\"date\":1795492572704},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6quyoqOOag.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6qu7oqOOag.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6quwoqOOag.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6quxoqOOag.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6qu_oqM.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4pu9uqc.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq65u9uqc.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Ju9uqc.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWZjjhzkQ.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWQjjhzkQ.woff2\"]},{\"type\":19,\"date\":1795492572714,\"args\":[\"https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYNWbjjhzkQ.woff2\"]},{\"type\""
+  },
+  {
+   "url": "https://srm.ba.contentsquare.net/exist?v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb",
+   "method": "POST",
+   "post": "{\"projectId\":\"451732\",\"filter\":2,\"hashes\":[\"16c1fd752b963afc8083a7cc0ca1ff79e8d76d792e56ce0fb4f14281fe3a1546\",\"efeced6cfc063633dd5487bbd0f4ffc41722e53ccd876e0fe7094af1c76684e2\",\"06fb6052b35a5c542dd8baf0af5ab529568a52ded323a107dcade78ad99f49af\",\"ef0d76d8f31dfa4f32d6c26754b6692ed343e19816cfdf145cdec9318ef340db\"],\"touch\":true}"
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za208zd9230496981xf1&_p=1795492571494&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=870490522.1795492574&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=390x844&uaa=arm&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=1&uap=iOS&uapv=17_5&uaw=0&ul=en-in&_s=1&tag_exp=115616986~115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795492573&sct=1&seg=0&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Fcontact-us&dt=Contact%20Missing%20Piece%20%E2%80%93%20Get%20Support&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2267",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?let=1795492572480&pid=451732&pn=1&ri=1&rst=1795492572466&rt=5&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&v=15.285.0&ct=2",
+   "method": "POST",
+   "post": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\n�\tw�H���U\u0018��Lմq*6-��3^3��su���s�\b\u0010 \u001b\u0010�\u0004\u0018?���{t\u0003�\u0010R\u0004H\u00016`��2��P,��_����u7��{�r\u0018u0�05͝r<�y�=\u000b�ݰ\u0019����\u001c����\u000b#?�wʈ�b��\u001a�����܇�M�\u0012�ɗw�\u0003?�m�\u001f�\u0017\u0019x'},�x8¿˨�w�mg�\\u#���iy�܊�^����p8���Q�w�=߫y~w��^�[\u000b:�jA7vkq�\u001f�w�n-�\u0007�i���w�����]�ja�n_�����ߗ�7\\����Qy����I���� ���\u000e�z�*�\u0011��)�<�ي�{6�Ɂ�vrK;�ш���׈�����\u0007���(��?'���y�x��<��8�?;�\u001fF�a�o��{䟝2~l4�Sn\u00075�}�v��^�\u001a�G�r׻���ն�m��\u0010�>\u0002�����!��r���\u0015w��r�_m���-��r4�b�s�j������#���쟝2�l��S6��2���+���)[�\u001fxn]�@g�\u0000�?;e��\u0000\u0004z�[�+����S���n�\u001du�;�^ދþ��N�����k��cdH/���nҏ�8���؋�o�Zn\u0018yq�������㡹�f_\u0010��\u0000,�\u0000DzG���u�QYi�nǫ��v�\u000bS�����d\u0004���$ǣ�Zh�s�;�d:��m�t5ĤG�j�ߋS�v�Q�6\u001e\u0004ambV�\u0006^7�v�B���\u0011���_��[����#\u0006^u���ҒN�̹����\u0014��\u000f�d\u001f�^B�c#9�#�\u0001p҇�1���A�%��T*���S\u0007\"�\u0007�O��\u001f���a����\u0010\u0013��&�\u0010Ӭ�u��JS�-���+g_4��}ꂭ�CH�_�S��X>3���u�\u0007�^;�#�#�57��[��(����\u0006c����^��^��x䬞�$W,��u��`\u0018�\u001d��\n�l���\u0019+\u0003<1�ǟEQX\t���F^����/�\t\u0015�b\u001f\u001a3�+���|9�n\b\u0012l�d�a'߈�A�\u000b� R�j\u0002��!��$�Q\b�=�N�J\u0018L$\u0019LD>\"�OK$\u0019�D�nE�\b�����\u001ey�iW�ײ�o\u000bwb픣��ŉ\r�(��˜\u0004�C\u0011�xN\u000fD�=�\u0013�hΚ\u0010h��C2�\u0013a�i��\b��o\u0018��n\u0014����d�ىU\u001a�\u0018:�\u000f���Mp�[�/�gY�\r�\u001f\u001aܒ��^��\u0006S\u001f���\u0003���\n7���a\fZ����s�q�zV\u0014O?+��HD>t��n�\n����\u0000��֛���Ħ�����w�%܉9�w���R:o�?�J0�¶;J�8��)��\n�9^��A�G\u0007ͱ\\���A3\u0007�dtP����X�O*\f��r �\u0019��Ǚäs�j�3G�\u001b��p�Q��G��;�\u001bw�(���0lX2l��D\u0000Os�a$�{���ܰ�v��\u001b'N���ʒ�Ȗ1�X��0�8�cfC��\u000fp[X���.�z\u0006Z�����'�,r,s<e�\u0016�m\u00192ɰ�\u001c-�v!�ˮ9\u001a1\bL\u0017��6�v(\u0018B�&V\u001e��\u0018�8�pIl�ϔ�w&\u001f��˄)xb��\u0012`�P^&t_�����\u0006��A�>oӛ­%�ٔ��ȫ��󨼈�ս\r:�^�`w���6\u0015k�|׀ld��5�86�.gf:U���s\u000fH+{�1s\fH\u000be\u001fBᒳ�\u001eij�\u0018�[զ;_sY�\u0004n�[\"���~|�RGNF�)\u001f[�>�f�vktλ�N�7��Q�ݚ��[��f%s�%\u001ft\n\u001d�\t����\u000b�v\u0000^Ԇ\u0017�Z��\u000fB�^\u0012\n�_[?���<��`�DE�_ͯ�2|\u001b�jA���\u0007���z�\u0012�{=\u0018v+a�\u001b�\u001do���\u001c������U�ư\u0012\u001b\u000f�̻��\"�����W?��,�\\}o\u001f\u001fbϾmG_j?N�oԪ�����θi�\u001at��W����W/�\u001a^\u0018UjA;\b+Q��u��R;���N�D2\u001fX����.�8\u000f\u0006n�ݸĝ�\u0015\u0014ƝоJ��\u0016<\u0000v�\u0001��\u0012w����_\u0007����5�Nf\fK�L�M\u0016\u00058}&�!`'#�Ҳ&\u0010�k�h0���e��қ\u001c��{��\u0001� L<�)����x\u0006\f�b�gV�F7�-/uZG�]\u000e�.���������\u0003�Kx�mPϜ\\\u001c趒XN�b�d��m�l�6��(SΡ>����Rk�v;���yh��W���$��.&Y�:\u0003�mܵ�_r���猜�M7�`\u0006:Ɋh\u0017���[�;�3L?u��qgk�p�W�۷�-�\u000e�\u000e�����Ԇv���\u0002ak�j�vǾUh��௑�][k\u0012��zw��,\u0001���s%*�ֲ�F֠U���\u0012k��rG\"��{ӭ�\u000f\r�Kϴ\u001b\u0004�\u0015\u001e���� \u0019J�|����Jo�5\\�������9�\u0015�Y�\u0014��/\t\u000e����&#ّ�\u0011Ͻ������_5ܣ0s9AF2?8��H�X\u001dܜ5��Y\u0018|>k��?}�o���\u001e7�\u0018�u7�N۪�H�\"'�$w�N�\u0005�"
+  },
+  {
+   "url": "https://events.framer.com/anonymous",
+   "method": "POST",
+   "post": "[{\"source\":\"framer.site\",\"timestamp\":1795492573718,\"sentTimestamp\":1795492575073,\"data\":{\"type\":\"track\",\"uuid\":\"debb3585-00b5-088b-d03b-8a740495b3cf\",\"event\":\"published_site_pageview\",\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"version\":2,\"routePath\":\"/contact-us\",\"collectionItemId\":null,\"framerLocale\":\"en-US\",\"webPageId\":\"FEC8Goujq\",\"referrer\":null,\"url\":\"https://www.missingpieceinvites.com/contact-us\",\"hostname\":\"www.missingpieceinvites.com\",\"pathname\":\"/contact-us\",\"hash\":null,\"search\":null,\"timezone\":\"Asia/Calcutta\",\"locale\":\"en-IN\",\"countryCode\":\"IN\",\"context\":{\"framerSiteId\":\"b59e07eabc4895e072e22a0c6fed670cfb9b89108aaee0defa6398c5d1f028e0\",\"visitTimeOrigin\":1795492571369.7,\"origin\":\"https://www.missingpieceinvites.com\",\"pathname\":\"/contact-us\",\"search\":\"\"}}}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=21&mdh=4039&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":19,\"name\":\"TTFB\",\"val\":88.5,\"ts\":1286},{\"type\":10,\"ts\":1345,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>section:eq(0)>div:eq(0)>div:eq(1)>form:eq(0)>label:eq(0)>div:eq(1)>input:eq(0)\",\"isBlank\":true},{\"type\":10,\"ts\":1403,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>section:eq(0)>div:eq(0)>div:eq(1)>form:eq(0)>label:eq(1)>div:eq(1)>input:eq(0)\",\"isBlank\":true},{\"type\":10,\"ts\":1409,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>section:eq(0)>div:eq(0)>div:eq(1)>form:eq(0)>label:eq(2)>div:eq(1)>textarea:eq(0)\"},{\"type\":10,\"ts\":1417,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>section:eq(1)>div:eq(1)>div:eq(0)>div:eq(0)>form:eq(0)>label:eq(0)>div:eq(0)>input:eq(0)\",\"isBlank\":true},{\"type\":10,\"ts\":1499,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>section:eq(0)>div:eq(0)>div:eq(1)>form:eq(0)>label:eq(0)>div:eq(1)>input:eq(0)\",\"isBlank\":true},{\"type\":10,\"ts\":1501,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>section:eq(0)>div:eq(0)>div:eq(1)>form:eq(0)>label:eq(1)>div:eq(1)>input:eq(0)\",\"isBlank\":true},{\"type\":10,\"ts\":1504,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>section:eq(0)>div:eq(0)>div:eq(1)>form:eq(0)>label:eq(2)>div:eq(1)>textarea:eq(0)\"},{\"type\":10,\"ts\":1508,\"tgt\":\"div#main>div:eq(0)>div:eq(0)>div:eq(0)>section:eq(1)>div:eq(1)>div:eq(0)>div:eq(0)>form:eq(0)>label:eq(0)>div:eq(0)>input:eq(0)\",\"isBlank\":true}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492578410&rst=1795492572466&ri=3&ct=0",
+   "method": "POST",
+   "post": "[{\"date\":1795492573131,\"type\":72,\"args\":[\"page-state\",\"exitPageByNavigate\"]},{\"type\":103,\"date\":1795492573181,\"args\":[{\"6\":{\"attributes\":{\"lang\":\"\"}}}]},{\"type\":103,\"date\":1795492573724,\"args\":[{\"217\":{\"attributes\":{\"style\":\"\"}},\"262\":{\"attributes\":{\"style\":\"\"}},\"266\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"312\":{\"attributes\":{\"style\":\"\"}},\"314\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"362\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"376\":{\"attributes\":{\"style\":\"\"}},\"378\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"410\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"424\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"458\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"475\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"508\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"526\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"556\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"574\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"598\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"616\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"636\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"654\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"667\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"685\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"694\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"712\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"738\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}},\"762\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0);\"}}}]},{\"type\":103,\"date\":1795492574009,\"args"
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za200zd9230496981xf1&_p=1795492571494&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEEAAAQ&ae=a&cid=870490522.1795492574&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=390x844&uaa=arm&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=1&uap=iOS&uapv=17_5&uaw=0&ul=en-in&_s=2&tag_exp=115616986~115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795492573&sct=1&seg=0&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Fcontact-us&dt=Contact%20Missing%20Piece%20%E2%80%93%20Get%20Support&en=form_start&ep.form_id=&ep.form_destination=https%3A%2F%2Fwww.missingpieceinvites.com%2Fcontact-us&epn.form_length=15&ep.first_field_id=&ep.first_field_name=Name&ep.first_field_type=text&epn.first_field_position=1&_et=181&tfd=7494",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://events.framer.com/anonymous",
+   "method": "POST",
+   "post": "[{\"source\":\"framer.site\",\"timestamp\":1795492578876,\"sentTimestamp\":1795492578876,\"data\":{\"type\":\"track\",\"uuid\":\"6ad87dc6-c459-0800-7af7-11df6ce209eb\",\"event\":\"published_site_performance_loaf\",\"loafFrames\":[{\"startTimeMs\":1003,\"durationMs\":921,\"blockingDurationMs\":189,\"renderStartMs\":1919,\"styleAndLayoutStartMs\":1920,\"firstUIEventTimestampMs\":0,\"totalScriptCount\":34,\"scripts\":[{\"sourceURL\":\"https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js\",\"sourceCharPosition\":50773,\"invokerType\":\"resolve-promise\",\"sourceFunctionName\":\"\",\"invoker\":\"Scheduler.yield.then\",\"startTimeMs\":1161,\"executionStartMs\":1161,\"durationMs\":135,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs\",\"sourceCharPosition\":0,\"invokerType\":\"module-script\",\"sourceFunctionName\":\"\",\"invoker\":\"https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/script_main.dJOktoGP.mjs\",\"startTimeMs\":1431,\"executionStartMs\":1431,\"durationMs\":122,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://framerusercontent.com/sites/3bR6R2YrHoycodLqL6z8ep/react.BaQrxSvd.mjs\",\"sourceCharPosition\":11116,\"invokerType\":\"event-listener\",\"sourceFunctionName\":\"Ot\",\"invoker\":\"MessagePort.onmessage\",\"startTimeMs\":1694,\"executionStartMs\":1694,\"durationMs\":61,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js\",\"sourceCharPosition\":50773,\"invokerType\":\"resolve-promise\",\"sourceFunctionName\":\"\",\"invoker\":\"Scheduler.yield.then\",\"startTimeMs\":1031,\"executionStartMs\":1031,\"durationMs\":48,\"forcedStyleAndLayoutDurationMs\":0,\"pauseDurationMs\":0},{\"sourceURL\":\"https://t.contentsquare.net/releases/15.285.0/es2019/1300144-2dd80bff.js\",\"sourceCharPosition\":50773,\"invokerType\":\"resolve-promise\",\"sourceFunctionName\":\"\",\"invoker\":\"Scheduler.yield.then\",\"startTimeMs\":1120,\"executionStartMs\":1120,\"durationMs\":40,\"forc"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=33&mdh=4077&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":6104,\"x\":0,\"y\":506,\"d\":151}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492578992&rst=1795492572466&ri=4&ct=0",
+   "method": "POST",
+   "post": "[{\"date\":1795492578417,\"type\":72,\"args\":[\"page-state\",\"exitPageByNavigate\"]},{\"type\":103,\"date\":1795492578874,\"args\":[{\"1\":{\"state\":{\"scrollY\":506}}}]},{\"type\":6,\"args\":[1,0,1012],\"date\":1795492578992},{\"date\":1795492578993,\"type\":72,\"args\":[\"pending-events\",0]}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=46&mdh=4077&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":6686,\"x\":0,\"y\":1012,\"d\":150.29999999701977}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492579494&rst=1795492572466&ri=5&ct=0",
+   "method": "POST",
+   "post": "[{\"date\":1795492578995,\"type\":72,\"args\":[\"page-state\",\"exitPageByNavigate\"]},{\"type\":6,\"args\":[1,0,1518],\"date\":1795492579494},{\"date\":1795492579495,\"type\":72,\"args\":[\"pending-events\",0]}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=58&mdh=4077&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":7187,\"x\":0,\"y\":1518,\"d\":150.69999999552965}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492580007&rst=1795492572466&ri=6&ct=0",
+   "method": "POST",
+   "post": "[{\"date\":1795492579497,\"type\":72,\"args\":[\"page-state\",\"exitPageByNavigate\"]},{\"type\":103,\"date\":1795492579497,\"args\":[{\"1\":{\"state\":{\"scrollY\":1012}}}]},{\"type\":6,\"args\":[1,0,2024],\"date\":1795492580007},{\"date\":1795492580008,\"type\":72,\"args\":[\"pending-events\",0]}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=70&mdh=4077&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":8338,\"x\":0,\"y\":2024,\"d\":788.1000000014901}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492582085&rst=1795492572466&ri=7&ct=0",
+   "method": "POST",
+   "post": "[{\"date\":1795492580011,\"type\":72,\"args\":[\"page-state\",\"exitPageByNavigate\"]},{\"type\":103,\"date\":1795492580011,\"args\":[{\"1\":{\"state\":{\"scrollY\":1518}}}]},{\"type\":6,\"args\":[1,0,2530],\"date\":1795492582085},{\"date\":1795492582087,\"type\":72,\"args\":[\"pending-events\",0]}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=83&mdh=4077&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":10099,\"x\":0,\"y\":2530,\"d\":470.8999999985099}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492585862&rst=1795492572466&ri=8&ct=0",
+   "method": "POST",
+   "post": "[{\"date\":1795492582319,\"type\":72,\"args\":[\"page-state\",\"exitPageByNavigate\"]},{\"type\":103,\"date\":1795492582556,\"args\":[{\"1\":{\"state\":{\"scrollY\":2024}}}]},{\"type\":6,\"args\":[1,0,3036],\"date\":1795492585862},{\"date\":1795492585863,\"type\":72,\"args\":[\"pending-events\",0]}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=95&mdh=4077&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":13671,\"x\":0,\"y\":3036,\"d\":266.30000000447035}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492587075&rst=1795492572466&ri=9&ct=0",
+   "method": "POST",
+   "post": "[{\"date\":1795492586128,\"type\":72,\"args\":[\"page-state\",\"exitPageByNavigate\"]},{\"type\":103,\"date\":1795492586129,\"args\":[{\"1\":{\"state\":{\"scrollY\":2530}}}]},{\"type\":6,\"args\":[1,0,3233],\"date\":1795492587075},{\"date\":1795492587077,\"type\":72,\"args\":[\"pending-events\",0]}]"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=100&mdh=4077&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":14769,\"x\":0,\"y\":3233,\"d\":151.29999999701977}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492589577&rst=1795492572466&ri=10&ct=0",
+   "method": "POST",
+   "post": "[{\"date\":1795492587079,\"type\":72,\"args\":[\"page-state\",\"exitPageByNavigate\"]},{\"type\":103,\"date\":1795492587079,\"args\":[{\"1\":{\"state\":{\"scrollY\":3036}}}]},{\"type\":6,\"args\":[1,0,0],\"date\":1795492589577},{\"date\":1795492589578,\"type\":72,\"args\":[\"pending-events\",0]}]"
+  },
+  {
+   "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-VCMPQ02N6E&gtm=45je6bh1v9230496981za200zd9230496981xf1&_p=1795492571494&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=870490522.1795492574&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=390x844&uaa=arm&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=1&uap=iOS&uapv=17_5&uaw=0&ul=en-in&_s=3&tag_exp=115616986~115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795492573&sct=1&seg=1&dl=https%3A%2F%2Fwww.missingpieceinvites.com%2Fcontact-us&dt=Contact%20Missing%20Piece%20%E2%80%93%20Get%20Support&en=scroll&epn.percent_scrolled=90&_et=12013&tfd=19519",
+   "method": "POST",
+   "post": ""
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=100&mdh=4077&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":17282,\"x\":0,\"y\":0,\"d\":162.60000000149012}]"
+  },
+  {
+   "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=451732&pn=1&sn=1&uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&let=1795492591977&rst=1795492572466&ri=11&ct=0",
+   "method": "POST",
+   "post": "[{\"date\":1795492589581,\"type\":72,\"args\":[\"page-state\",\"exitPageByNavigate\"]},{\"type\":103,\"date\":1795492589581,\"args\":[{\"1\":{\"state\":{\"scrollY\":3233}}}]},{\"type\":103,\"date\":1795492591733,\"args\":[{\"1\":{\"state\":{\"scrollY\":0}},\"217\":{\"attributes\":{\"style\":\"caret-color: transparent !important;\"}},\"262\":{\"attributes\":{\"style\":\"caret-color: transparent !important;\"}},\"266\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"312\":{\"attributes\":{\"style\":\"caret-color: transparent !important;\"}},\"314\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"362\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"376\":{\"attributes\":{\"style\":\"caret-color: transparent !important;\"}},\"378\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"410\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"424\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"458\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"475\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"508\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"526\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"556\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"574\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"598\":{\"attributes\":{\"style\":\"position: absolute; transform: scale(0); caret-color: transparent !important;\"}},\"616\":{\"attributes\":{\"style\":\"position: absolute; tran"
+  },
+  {
+   "url": "https://c.ba.contentsquare.net/v2/events?uu=8696d9d7-a40b-a409-cca1-5af61cd04eeb&sn=1&hd=1795492572&v=15.285.0&pid=451732&pn=1&sr=100&mdh=4077&str=15&di=520&dc=2286&fl=2288&ct=0",
+   "method": "POST",
+   "post": "[{\"type\":1,\"ts\":19670,\"x\":0,\"y\":844,\"d\":150.89999999850988}]"
+  }
+ ]
+}
