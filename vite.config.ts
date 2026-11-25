@@ -13,6 +13,19 @@ export default defineConfig({
       },
     ],
   },
+  server: {
+    watch: {
+      // Large generated/reference trees: watching them is wasteful, and a file locked mid-write
+      // (e.g. a capture's .webm) makes the watcher throw EBUSY and crash the dev server.
+      ignored: [
+        "**/research/**",
+        "**/verify-reports/**",
+        "**/public/t/**",
+        "**/node_modules/**",
+        "**/.git/**",
+      ],
+    },
+  },
   build: {
     target: "es2022",
     sourcemap: false,
