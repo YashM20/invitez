@@ -18,7 +18,7 @@
     "https://framerusercontent.com/images/64NTAFiZlzU2kGaVG82xflIhbqk.png": {
       "kind": "image",
       "src": "/t/mountain/images/64NTAFiZlzU2kGaVG82xflIhbqk.webp",
-      "avif": "/t/mountain/images/64NTAFiZlzU2kGaVG82xflIhbqk.png",
+      "avif": "/t/mountain/images/64NTAFiZlzU2kGaVG82xflIhbqk.webp",
       "width": 2892,
       "height": 2078,
       "variants": [
@@ -44,7 +44,7 @@
           "width": 2892,
           "scaleDownTo": null,
           "webp": "/t/mountain/images/64NTAFiZlzU2kGaVG82xflIhbqk.webp",
-          "avif": "/t/mountain/images/64NTAFiZlzU2kGaVG82xflIhbqk.png"
+          "avif": "/t/mountain/images/64NTAFiZlzU2kGaVG82xflIhbqk.webp"
         }
       ]
     },

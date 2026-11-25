@@ -193,18 +193,32 @@ async function placeCdnTarget(
   const slot = index.get(t.url);
   if (!slot?.avif?.file || !slot.webp?.file) return null;
   const dir = cdnDir(slug);
-  for (const file of new Set([slot.avif.file, slot.webp.file])) {
+  // For some very large /images/ the CDN answers the AVIF request with the unconverted
+  // original (e.g. meenaya's 25 MB 1168x12275 tower PNG) while the WebP request gets WebP.
+  // The capture-time network log shows the same URL served as AVIF to one capture and PNG
+  // to another, so the PNG is a CDN fallback state, not a stable answer. Use the lossy WebP
+  // for both slots there.
+  const webpRec = slot.webp;
+  const webpFile = slot.webp.file;
+  const avifIsRawOriginal =
+    t.url.includes("/images/") &&
+    slot.avif.file !== webpFile &&
+    (slot.avif.contentType === "image/png" || slot.avif.contentType === "image/jpeg") &&
+    webpRec.contentType === "image/webp";
+  const avifRec = avifIsRawOriginal ? webpRec : slot.avif;
+  const avifFile = avifIsRawOriginal ? webpFile : slot.avif.file;
+  for (const file of new Set([avifFile, webpFile])) {
     const src = path.join(dir, file);
     if (!(await fileExists(src))) return null;
     await copyIfChanged(src, path.join(pubImages, file), force);
   }
   const passthrough =
-    slot.avif.file === slot.webp.file &&
-    slot.avif.contentType !== "image/avif" &&
-    slot.avif.contentType !== "image/webp";
+    avifFile === webpFile &&
+    avifRec.contentType !== "image/avif" &&
+    avifRec.contentType !== "image/webp";
   return {
-    avif: `/t/${slug}/images/${slot.avif.file}`,
-    webp: `/t/${slug}/images/${slot.webp.file}`,
+    avif: `/t/${slug}/images/${avifFile}`,
+    webp: `/t/${slug}/images/${webpFile}`,
     passthrough,
   };
 }

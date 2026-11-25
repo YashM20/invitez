@@ -466,7 +466,7 @@
     "https://framerusercontent.com/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.png": {
       "kind": "image",
       "src": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.webp",
-      "avif": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.png",
+      "avif": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.webp",
       "width": 592,
       "height": 10264,
       "variants": [
@@ -474,7 +474,7 @@
           "width": 592,
           "scaleDownTo": null,
           "webp": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.webp",
-          "avif": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.png"
+          "avif": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.webp"
         }
       ]
     },
