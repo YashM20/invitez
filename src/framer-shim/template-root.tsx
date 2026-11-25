@@ -103,6 +103,13 @@ export function FramerTemplateRoot({
         }
       }
     }
+    // PORT: port.ts baked `<stem>[-<w>w].webp` local paths into Page.js. When the CDN serves
+    // the WebP-slot bytes as JPEG/PNG (assets.ts keeps the real extension), also index each
+    // path under that legacy .webp name so the lookup still finds the entry. Never overrides.
+    for (const [key, entry] of Object.entries(byLocalSrc)) {
+      const legacy = key.replace(/\.(jpe?g|png|gif)$/i, ".webp");
+      if (legacy !== key && !(legacy in byLocalSrc)) byLocalSrc[legacy] = entry;
+    }
     return { slug, byOriginalUrl: assetManifest.assets, byLocalSrc };
   }, [slug, assetManifest]);
 
