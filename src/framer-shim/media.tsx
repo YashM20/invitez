@@ -13,6 +13,7 @@ import React, {
 } from "react";
 import { getMotionTag, mergeRefs } from "./breakpoints";
 import { cx } from "./css";
+import { HERO_PRELOADS } from "../shell/heroPreloads";
 import { useAssetManifest, type AssetManifestEntry } from "./template-root";
 
 // --- getLoadingLazyAtYPosition ---
@@ -182,7 +183,15 @@ export const Image = forwardRef<unknown, FramerImageProps>(function FramerImage(
       );
     } else {
       const { webpSrc, webpSrcSet, avifSrcSet, sizes } = buildPictureSources(background, entry);
-      const isHero = background.loading !== "lazy" && background.fetchPriority !== "low";
+      // PORT: promote only the template's Section 1 hero image to fetchPriority="high"
+      // (12/14 templates omit loading="lazy" on page-level below-the-fold images, so promoting
+      // every non-lazy image would dilute priority).
+      const heroSrc = manifest ? HERO_PRELOADS[manifest.slug]?.heroImageSrc : undefined;
+      const isHeroImage =
+        Boolean(heroSrc) &&
+        background.loading !== "lazy" &&
+        background.fetchPriority !== "low" &&
+        (entry?.src === heroSrc || baseSrc === heroSrc);
       const imgEl = (
         <img
           ref={onImageMount}
@@ -195,7 +204,7 @@ export const Image = forwardRef<unknown, FramerImageProps>(function FramerImage(
           src={webpSrc}
           alt={alt ?? background.alt ?? ""}
           loading={background.loading}
-          fetchPriority={background.fetchPriority ?? (isHero ? undefined : undefined)}
+          fetchPriority={background.fetchPriority ?? (isHeroImage ? "high" : undefined)}
           draggable={draggable}
           style={{
             display: "block",
