@@ -1,9 +1,11 @@
-import { motion } from "motion/react";
+import { animate, inView, motion, stagger, useReducedMotion } from "motion/react";
 import React, {
   createContext,
   forwardRef,
   useContext,
+  useEffect,
   useMemo,
+  useRef,
   type CSSProperties,
   type ReactElement,
   type ReactNode,
@@ -264,14 +266,343 @@ function getMotionOrHtmlTagName(type: unknown): string | null {
   return null;
 }
 
+// PORT: RichText text-effect tokenizer & appear animation matching Framer runtime Wg/Bg/Ug/Kg/Zg (framer.CkRZfaDr.mjs L11340-11710, L20595-20606).
+interface TextEffectValues {
+  opacity?: number;
+  x?: number;
+  y?: number;
+  scale?: number;
+  rotate?: number;
+  rotateX?: number;
+  rotateY?: number;
+  skewX?: number;
+  skewY?: number;
+  filter?: string;
+}
+
+interface RichTextEffect {
+  type?: "appear";
+  trigger?: "onMount" | "onInView" | "onScrollTarget";
+  tokenization?: "character" | "word" | "line" | "element";
+  effect?: TextEffectValues;
+  transition?: Record<string, unknown> & { delay?: number };
+  startDelay?: number;
+  repeat?: boolean;
+  threshold?: number;
+  target?: { ref?: React.RefObject<HTMLElement | null>; offset?: number };
+}
+
+interface TextTokenizer {
+  text: (str: string) => ReactNode;
+  props: (
+    baseStyle?: CSSProperties,
+  ) => { ref: React.RefObject<HTMLElement | null>; style: CSSProperties } | undefined;
+}
+
+const TEXT_EFFECT_DEFAULTS: Record<string, number | string> = {
+  opacity: 1,
+  y: 0,
+  x: 0,
+  scale: 1,
+  rotate: 0,
+  rotateX: 0,
+  rotateY: 0,
+  skewX: 0,
+  skewY: 0,
+  filter: "none",
+};
+
+const GRAPHEME_RE =
+  /\p{Regional_Indicator}{2}|\p{Emoji}\p{Emoji_Modifier}?\p{Variation_Selector}?(?:\u{200d}\p{Emoji}\p{Emoji_Modifier}?\p{Variation_Selector}?)*|./gu;
+
+function buildTextEffectTransform(eff: TextEffectValues): string {
+  const parts: string[] = [];
+  if (typeof eff.x === "number") parts.push(`translateX(${eff.x}px)`);
+  if (typeof eff.y === "number") parts.push(`translateY(${eff.y}px)`);
+  if (typeof eff.scale === "number") parts.push(`scale(${eff.scale})`);
+  if (typeof eff.rotate === "number") parts.push(`rotate(${eff.rotate}deg)`);
+  if (typeof eff.rotateX === "number") parts.push(`rotateX(${eff.rotateX}deg)`);
+  if (typeof eff.rotateY === "number") parts.push(`rotateY(${eff.rotateY}deg)`);
+  if (typeof eff.skewX === "number") parts.push(`skewX(${eff.skewX}deg)`);
+  if (typeof eff.skewY === "number") parts.push(`skewY(${eff.skewY}deg)`);
+  return parts.join(" ");
+}
+
+function getTextEffectInitialStyle(
+  applyInitial: boolean,
+  eff: RichTextEffect | undefined,
+  reducedMotion: boolean,
+): CSSProperties | undefined {
+  if (!eff?.effect) return undefined;
+  const isElement = eff.tokenization === "element";
+  if (!applyInitial) {
+    return isElement ? undefined : { display: "inline-block" };
+  }
+  return {
+    ...(isElement ? {} : { display: "inline-block" }),
+    opacity: eff.effect.opacity,
+    filter: reducedMotion ? undefined : eff.effect.filter,
+    transform: reducedMotion ? undefined : buildTextEffectTransform(eff.effect),
+  };
+}
+
+function buildTextEffectKeyframes(
+  eff: TextEffectValues,
+  reducedMotion: boolean,
+): Record<string, [number | string, number | string]> {
+  const kf: Record<string, [number | string, number | string]> = {};
+  for (const key of Object.keys(eff) as Array<keyof TextEffectValues>) {
+    if (!(key in TEXT_EFFECT_DEFAULTS)) continue;
+    const initVal = eff[key];
+    const targetVal = TEXT_EFFECT_DEFAULTS[key];
+    if (initVal === undefined || targetVal === undefined) continue;
+    if (reducedMotion && key !== "opacity") continue;
+    kf[key] = [initVal, targetVal];
+  }
+  return kf;
+}
+
+function tokenizeTextString(
+  str: string,
+  tokenization: NonNullable<RichTextEffect["tokenization"]>,
+  tokenRefs: Set<React.RefObject<HTMLElement | null>>,
+  reducedMotion: boolean,
+  spanStyle: CSSProperties | undefined,
+): ReactNode {
+  if (reducedMotion) {
+    const r = React.createRef<HTMLElement | null>();
+    tokenRefs.add(r);
+    return (
+      <span ref={r} style={spanStyle}>
+        {str}
+      </span>
+    );
+  }
+  switch (tokenization) {
+    case "character":
+    case "line": {
+      const words = str.split(" ");
+      const last = words.length - 1;
+      return words.map((word, wi) => {
+        const isLast = wi === last;
+        const nowrap = word.length <= 12;
+        const chars = word.match(GRAPHEME_RE) ?? [];
+        return (
+          <React.Fragment key={`${word}${wi}${isLast}`}>
+            <span style={{ whiteSpace: nowrap ? "nowrap" : "unset" }}>
+              {chars.map((ch, ci) => {
+                const r = React.createRef<HTMLElement | null>();
+                tokenRefs.add(r);
+                return (
+                  <span key={`${ch}${ci}`} ref={r} style={spanStyle}>
+                    {ch}
+                  </span>
+                );
+              })}
+            </span>
+            {isLast ? null : " "}
+          </React.Fragment>
+        );
+      });
+    }
+    case "word": {
+      const words = str.split(" ");
+      const last = words.length - 1;
+      return words.map((word, wi) => {
+        const isLast = wi === last;
+        const r = React.createRef<HTMLElement | null>();
+        tokenRefs.add(r);
+        return (
+          <React.Fragment key={`${word}${wi}${isLast}`}>
+            <span ref={r} style={spanStyle}>
+              {word}
+            </span>
+            {isLast ? null : " "}
+          </React.Fragment>
+        );
+      });
+    }
+    default:
+      return str;
+  }
+}
+
+function useRichTextEffect(
+  effect: RichTextEffect | undefined,
+  containerRef: React.RefObject<HTMLElement | null>,
+) {
+  const tokenRefs = useRef<Set<React.RefObject<HTMLElement | null>>>(new Set()).current;
+  const reducedMotion = Boolean(useReducedMotion());
+  const stateRef = useRef({
+    hasMounted: false,
+    hasAnimatedOnce: false,
+    isAnimating: false,
+    effect,
+  });
+  stateRef.current.effect = effect;
+
+  const trigger = effect?.trigger ?? "onMount";
+  const targetRef = effect?.target?.ref;
+  const targetOffset = effect?.target?.offset;
+  const threshold = effect?.threshold;
+
+  useEffect(() => {
+    if (!effect) return;
+    stateRef.current.hasMounted = true;
+    const cleanups: Array<() => void> = [];
+
+    const play = () => {
+      const cur = stateRef.current.effect;
+      if (!cur || !cur.effect) return;
+      if (cur.repeat !== true && stateRef.current.hasAnimatedOnce) return;
+      if (cur.type === "appear" && stateRef.current.isAnimating) return;
+
+      const els: HTMLElement[] = [];
+      for (const r of tokenRefs) {
+        if (r.current) els.push(r.current);
+      }
+      if (els.length === 0) return;
+
+      stateRef.current.hasAnimatedOnce = true;
+      stateRef.current.isAnimating = true;
+
+      const kf = buildTextEffectKeyframes(cur.effect, reducedMotion);
+      const tr = cur.transition ?? {};
+      const startDelay = cur.startDelay ?? 0;
+      const tok = cur.tokenization ?? "character";
+
+      if (tok === "line") {
+        const lines: HTMLElement[][] = [];
+        let curLine: HTMLElement[] = [];
+        let lastTop: number | null = null;
+        for (const el of els) {
+          const top = el.offsetTop;
+          const h = el.offsetHeight;
+          if (!h || lastTop === null || top === lastTop) {
+            curLine.push(el);
+          } else {
+            lines.push(curLine);
+            curLine = [el];
+          }
+          if (h) lastTop = top;
+        }
+        if (curLine.length > 0) lines.push(curLine);
+        const ctrls = lines.map((lineEls, idx) =>
+          animate(
+            lineEls,
+            kf as Record<string, unknown>,
+            {
+              ...tr,
+              restDelta: 0.001,
+              delay: startDelay + idx * (typeof tr.delay === "number" ? tr.delay : 0),
+            } as Parameters<typeof animate>[2],
+          ),
+        );
+        Promise.all(ctrls.map((c) => c.finished)).then(() => {
+          stateRef.current.isAnimating = false;
+        });
+        cleanups.push(() => {
+          for (const c of ctrls) c.stop();
+        });
+      } else {
+        const ctrl = animate(
+          els,
+          kf as Record<string, unknown>,
+          {
+            ...tr,
+            restDelta: 0.001,
+            delay: stagger(typeof tr.delay === "number" ? tr.delay : 0, { startDelay }),
+          } as Parameters<typeof animate>[2],
+        );
+        ctrl.finished.then(() => {
+          stateRef.current.isAnimating = false;
+        });
+        cleanups.push(() => {
+          ctrl.stop();
+          if (stateRef.current.isAnimating) {
+            stateRef.current.isAnimating = false;
+            stateRef.current.hasAnimatedOnce = false;
+          }
+        });
+      }
+    };
+
+    let stopObserver: (() => void) | undefined;
+    if (trigger === "onMount") {
+      play();
+    } else if (trigger === "onInView" && containerRef.current) {
+      stopObserver = inView(
+        containerRef.current,
+        () => {
+          play();
+        },
+        { amount: threshold ?? 0 },
+      );
+    } else if (trigger === "onScrollTarget" && targetRef?.current) {
+      stopObserver = inView(
+        targetRef.current,
+        () => {
+          play();
+        },
+        {
+          amount: threshold ?? 0,
+          margin: targetOffset ? (`${targetOffset}px 0px 0px 0px` as never) : undefined,
+        },
+      );
+    }
+
+    return () => {
+      stopObserver?.();
+      for (const fn of cleanups) fn();
+    };
+  }, [effect, trigger, targetRef, targetOffset, threshold, tokenRefs, reducedMotion, containerRef]);
+
+  const hasEffect = Boolean(effect);
+  const tokenization = effect?.tokenization ?? "character";
+
+  return useMemo(
+    () => ({
+      getTokenizer: (): TextTokenizer | undefined => {
+        tokenRefs.clear();
+        if (!hasEffect) return undefined;
+        const { hasMounted, hasAnimatedOnce, effect: cur } = stateRef.current;
+        const needsInitial = !(
+          (hasMounted && (cur?.trigger ?? "onMount") === "onMount") ||
+          (hasAnimatedOnce &&
+            !cur?.repeat &&
+            (cur?.trigger === "onInView" || cur?.trigger === "onScrollTarget"))
+        );
+        const spanStyle = getTextEffectInitialStyle(needsInitial, cur, reducedMotion);
+        return {
+          text: (str: string) =>
+            tokenizeTextString(str, tokenization, tokenRefs, reducedMotion, spanStyle),
+          props: (baseStyle?: CSSProperties) => {
+            if (cur?.tokenization !== "element") return undefined;
+            const r = React.createRef<HTMLElement | null>();
+            tokenRefs.add(r);
+            return { ref: r, style: { ...baseStyle, ...spanStyle } };
+          },
+        };
+      },
+    }),
+    [hasEffect, tokenization, tokenRefs, reducedMotion],
+  );
+}
+
 function processRichTextNode(
   node: ReactNode,
   presets: Record<string, string> | undefined,
   textOverride: string | undefined,
+  tokenizer: TextTokenizer | undefined,
+  depth = 0,
 ): ReactNode {
   if (!React.isValidElement(node)) {
-    return textOverride !== undefined ? textOverride : node;
+    const val = textOverride !== undefined ? textOverride : node;
+    return typeof val === "string" && tokenizer ? tokenizer.text(val) : val;
   }
+
+  const isFrag = node.type === React.Fragment;
+  const curDepth = depth === 0 && isFrag ? -1 : depth;
 
   const elProps = node.props as Record<string, unknown> & {
     children?: ReactNode;
@@ -286,11 +617,16 @@ function processRichTextNode(
     rawChildren = rawChildren.slice(0, 1);
   }
 
+  let allBr = true;
   const processedChildren = rawChildren.map((child) => {
-    if (React.isValidElement(child)) {
-      return processRichTextNode(child, presets, textOverride);
+    if (!React.isValidElement(child) || child.type !== "br") {
+      allBr = false;
     }
-    return textOverride !== undefined ? textOverride : child;
+    if (React.isValidElement(child)) {
+      return processRichTextNode(child, presets, textOverride, tokenizer, curDepth + 1);
+    }
+    const val = textOverride !== undefined ? textOverride : child;
+    return typeof val === "string" && tokenizer ? tokenizer.text(val) : val;
   });
 
   const { "data-preset-tag": presetTag, ...nextProps } = elProps;
@@ -300,6 +636,10 @@ function processRichTextNode(
     const key = presetTag || tagName;
     const presetClass = presets?.[key];
     nextProps.className = cx("framer-text", elProps.className, presetClass);
+    if (tokenizer && curDepth === 0 && !allBr) {
+      const extra = tokenizer.props(nextProps.style);
+      if (extra) Object.assign(nextProps, extra);
+    }
     if (key === "ol") {
       const start = Number(elProps.start) || 1;
       const count = React.Children.count(elProps.children);
@@ -333,7 +673,7 @@ export interface RichTextProps {
   className?: string;
   __fromCanvasComponent?: boolean;
   anchorLinkOffsetY?: number;
-  effect?: unknown;
+  effect?: RichTextEffect;
   "data-framer-name"?: string;
 }
 
@@ -357,9 +697,13 @@ export const RichText = forwardRef<unknown, RichTextProps>(function FramerRichTe
     className,
     __fromCanvasComponent: _fromCanvas,
     anchorLinkOffsetY: _anchorOffset,
-    effect: _effect,
+    effect,
     ...rest
   } = props;
+
+  const fallbackRef = useRef<HTMLElement | null>(null);
+  const mergedRef = mergeRefs(ref, fallbackRef);
+  const textEffectCtrl = useRichTextEffect(effect, fallbackRef);
 
   if (visible === false) return null;
 
@@ -385,7 +729,7 @@ export const RichText = forwardRef<unknown, RichTextProps>(function FramerRichTe
     const MotionTag = getMotionTag(as);
     return (
       <MotionTag
-        ref={ref}
+        ref={mergedRef}
         data-framer-component-type="RichTextContainer"
         data-framer-name={props["data-framer-name"] ?? name}
         className={className}
@@ -396,18 +740,17 @@ export const RichText = forwardRef<unknown, RichTextProps>(function FramerRichTe
     );
   }
 
-  const processed = useMemo(
-    () =>
-      React.Children.map(children, (child) =>
-        processRichTextNode(child, stylesPresetsClassNames, text),
-      ),
-    [children, stylesPresetsClassNames, text],
-  );
+  const processed = useMemo(() => {
+    const tokenizer = textEffectCtrl.getTokenizer();
+    return React.Children.map(children, (child) =>
+      processRichTextNode(child, stylesPresetsClassNames, text, tokenizer),
+    );
+  }, [children, stylesPresetsClassNames, text, textEffectCtrl]);
 
   if (typeof viewBox === "string") {
     const svgEl = (
       <motion.svg
-        ref={as ? undefined : (ref as React.Ref<SVGSVGElement>)}
+        ref={as ? undefined : (mergedRef as React.Ref<SVGSVGElement>)}
         viewBox={viewBox}
         className={as ? undefined : className}
         style={as ? { width: "100%", height: "100%", overflow: "visible" } : mergedStyle}
@@ -431,7 +774,7 @@ export const RichText = forwardRef<unknown, RichTextProps>(function FramerRichTe
       const MotionTag = getMotionTag(as);
       return (
         <MotionTag
-          ref={ref}
+          ref={mergedRef}
           data-framer-component-type="RichTextContainer"
           data-framer-name={props["data-framer-name"] ?? name}
           className={className}
@@ -448,7 +791,7 @@ export const RichText = forwardRef<unknown, RichTextProps>(function FramerRichTe
   const MotionTag = getMotionTag(as);
   return (
     <MotionTag
-      ref={ref}
+      ref={mergedRef}
       data-framer-component-type="RichTextContainer"
       data-framer-name={props["data-framer-name"] ?? name}
       className={className}
