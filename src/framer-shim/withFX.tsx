@@ -371,42 +371,38 @@ function useStyleTransformFX(
     };
 
     if (trigger === "onScrollTarget") {
+      // PORT: faithful port of the runtime's `mu`/`ou` (framer.CkRZfaDr.mjs). Walk targets
+      // from last to first; each ref'd target i owns the span [top, min(top+height, nextStart-1)]
+      // and lerps target[i-1] -> target[i]. A ref-less first target is the initial state.
       const stop = scroll((_progress: number, info: { y: { current: number } }) => {
-        const containerLen = window.innerHeight;
+        const first = targets[0];
+        if (!first || (first.ref && !first.ref.current)) return;
+        const thresholdPx = vpThreshold * window.innerHeight;
+        const starts: number[] = [];
         const inputRange: number[] = [];
-        const resolvedTargets: TargetObject[] = [];
-
-        // Walk targets and compute start/end doc Y
-        const spans: Array<{ start: number; end: number; target: TargetObject }> = [];
-        for (const item of targets) {
-          const targetEl = item.ref?.current;
-          if (!targetEl) continue;
-          const start =
-            getDocumentOffsetTop(targetEl) - 1 - (item.offset ?? 0) - vpThreshold * containerLen;
-          const end = start + targetEl.clientHeight;
-          spans.push({ start, end, target: item.target });
-        }
-        if (spans.length === 0) return;
-
-        // Clamp monotonically
-        for (let i = 0; i < spans.length; i++) {
-          const s = spans[i];
-          const prevEnd = i > 0 ? inputRange[inputRange.length - 1] : -Infinity;
-          const startClamped = Math.max(s.start, prevEnd);
-          inputRange.push(startClamped);
-          resolvedTargets.push(s.target);
-          if (s.end > startClamped) {
-            inputRange.push(s.end);
-            resolvedTargets.push(s.target);
+        const outputs = {} as Record<ChannelKey, number[]>;
+        for (const key of CHANNEL_KEYS) outputs[key] = [];
+        for (let i = targets.length; i >= 0; i--) {
+          const item = targets[i];
+          const el = item?.ref?.current;
+          if (!el) continue;
+          const start = getDocumentOffsetTop(el) - 1 - (item.offset ?? 0) - thresholdPx;
+          const prevStart = starts[starts.length - 1];
+          const end = Math.max(start + (el.clientHeight ?? 0), 0);
+          starts.push(start);
+          inputRange.unshift(
+            Math.max(start, 0),
+            prevStart === undefined ? end : Math.min(end, Math.max(prevStart - 1, 0)),
+          );
+          const from = targets[i - 1]?.target;
+          const to = item.target;
+          for (const key of CHANNEL_KEYS) {
+            const a = from?.[key];
+            const b = to?.[key];
+            outputs[key].unshift(typeof a === "number" ? a : 0, typeof b === "number" ? b : 0);
           }
         }
-
-        if (inputRange.length < 2) {
-          const norm = normalizeTarget(resolvedTargets[0]);
-          for (const key of CHANNEL_KEYS) values[key].set(norm[key]);
-          return;
-        }
-        const outputs = buildChannelOutputs(resolvedTargets);
+        if (inputRange.length === 0) return;
         applyTargetLerp(info.y.current, inputRange, outputs);
       });
       return () => stop();
