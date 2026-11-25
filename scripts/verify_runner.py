@@ -125,12 +125,67 @@ def resolve_clock_dt(slug, clock_countdown=False):
     return DEFAULT_REF_TIME
 
 
+# WAAPI lockstep for scroll captures. Playwright's page.clock fakes timers, rAF and
+# performance.now(), but NOT the compositor's animation timeline, so WAAPI animations (motion
+# runs some appear transforms that way, e.g. city's "Tomb" 5.56s spring) keep running in real
+# time and get captured mid-flight at a machine-speed-dependent progress. That made identical
+# runs disagree by up to 34% of pixels (sub-pixel shifts of large layers). With this init script
+# every new WAAPI animation starts paused and is stamped with its *virtual* spawn time;
+# WAAPI_SYNC seeks all animations to virtual-now minus spawn and finishes the finite ones that
+# are past their end (so motion's onfinish commits still run). WAAPI_SYNC is a no-op unless the
+# init script ran, so verify_intro's own lockstep is unaffected.
+WAAPI_LOCKSTEP_INIT = """(() => {
+  window.__verifyLockstep = true;
+  const origAnimate = Element.prototype.animate;
+  if (typeof origAnimate !== 'function') return;
+  Element.prototype.animate = function (...args) {
+    const anim = origAnimate.apply(this, args);
+    try {
+      anim.__verifySpawn = performance.now();
+      anim.pause();
+      anim.currentTime = 0;
+    } catch {}
+    return anim;
+  };
+})();"""
+
+WAAPI_SYNC = """() => {
+  if (!window.__verifyLockstep || !document.getAnimations) return 0;
+  const now = performance.now();
+  let n = 0;
+  for (const anim of document.getAnimations()) {
+    try {
+      if (anim.__verifySpawn === undefined) anim.__verifySpawn = now;
+      const t = Math.max(0, now - anim.__verifySpawn);
+      const end = anim.effect ? anim.effect.getComputedTiming().endTime : Infinity;
+      if (Number.isFinite(end) && t >= end) {
+        anim.finish();
+      } else {
+        anim.pause();
+        anim.currentTime = t;
+      }
+      n++;
+    } catch {}
+  }
+  return n;
+}"""
+
+
+def sync_waapi(page):
+    try:
+        return page.evaluate(WAAPI_SYNC)
+    except Exception:
+        return 0
+
+
 def advance_clock(page, total_ms, step_ms=250):
-    """Advance Playwright's controlled clock in small steps so rAF / motion springs tick smoothly."""
+    """Advance Playwright's controlled clock in small steps so rAF / motion springs tick smoothly.
+    Keeps WAAPI animations in lockstep with the virtual clock when WAAPI_LOCKSTEP_INIT is installed."""
     remaining = int(round(total_ms))
     while remaining > 0:
         chunk = min(step_ms, remaining)
         page.clock.run_for(chunk)
+        sync_waapi(page)
         remaining -= chunk
 
 
@@ -543,6 +598,7 @@ def verify_scroll_width(
     mask_petals=True,
     mask_slideshow=True,
     clock_countdown=False,
+    y_range=None,
 ):
     w, h = VIEWPORTS[width]
     ref_scroll_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "scroll", str(width))
@@ -571,6 +627,10 @@ def verify_scroll_width(
                 continue
             offsets.append((y, rf))
 
+    # --y-range START:END keeps only offsets in [START, END] (investigation runs)
+    if y_range is not None:
+        offsets = [(y, rf) for y, rf in offsets if y_range[0] <= y <= y_range[1]]
+
     # Apply stride while always keeping first and last offset
     if stride > 1 and len(offsets) > 2:
         sampled = offsets[::stride]
@@ -583,6 +643,7 @@ def verify_scroll_width(
 
     clock_dt = resolve_clock_dt(slug, clock_countdown=clock_countdown)
     ctx = make_context(browser, w, h, seed=seed)
+    ctx.add_init_script(WAAPI_LOCKSTEP_INIT)
     console_errors = []
     page_errors = []
     failed_requests = []
@@ -684,6 +745,7 @@ def verify_scroll_width(
             if dec.get("timedOut"):
                 decode_timeouts.append({"offset": y, "waitedMs": dec.get("waitedMs")})
             page.clock.run_for(16)
+            sync_waapi(page)
             actual_y = page.evaluate("window.scrollY")
             cand_path = os.path.join(cand_dir, f"{y:05d}_settled.jpg")
             page.screenshot(path=cand_path, type="jpeg", quality=JPEG_QUALITY)
@@ -1228,6 +1290,7 @@ def main():
     ap.add_argument("--no-mask-slideshow", action="store_true")
     ap.add_argument("--clock-countdown", action="store_true")
     ap.add_argument("--out", default=None)
+    ap.add_argument("--y-range", default=None, help="START:END scroll offsets to capture (inclusive)")
     args = ap.parse_args()
 
     widths = [int(x.strip()) for x in args.widths.split(",") if x.strip()]
@@ -1273,6 +1336,7 @@ def main():
                     mask_petals=mask_petals,
                     mask_slideshow=mask_slideshow,
                     clock_countdown=args.clock_countdown,
+                    y_range=tuple(int(v) for v in args.y_range.split(":")) if args.y_range else None,
                 )
             if args.intro:
                 print(f"[verify:{args.slug}] capturing intro timelines...", flush=True)

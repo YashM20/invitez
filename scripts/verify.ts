@@ -32,6 +32,7 @@ Options:
   --preview             Build and serve via \`vite build\` + \`vite preview\` (default when spawning a server)
   --dev                 Start \`bun run dev\` instead of building + previewing when spawning a server
   --no-build            Skip \`bun run build\` before \`vite preview\` (reuse existing dist/)
+  --y-range <a:b>       Only capture scroll offsets in [a, b] (e.g. 0:3000)
   -h, --help            Show this help message and exit
 
 Environment:
@@ -58,6 +59,7 @@ interface VerifyOptions {
   port: number;
   mode: "dev" | "preview";
   noBuild: boolean;
+  yRange?: string;
 }
 
 function parseArgs(argv: string[]): VerifyOptions {
@@ -107,6 +109,8 @@ function parseArgs(argv: string[]): VerifyOptions {
       opts.mode = "dev";
     } else if (arg === "--no-build") {
       opts.noBuild = true;
+    } else if (arg === "--y-range" && argv[i + 1]) {
+      opts.yRange = argv[++i];
     } else if (arg === "--intro") {
       opts.intro = true;
     } else if (arg === "--interactions") {
@@ -255,6 +259,7 @@ async function main(): Promise<void> {
     if (!opts.maskPetals) pyArgs.push("--no-mask-petals");
     if (!opts.maskSlideshow) pyArgs.push("--no-mask-slideshow");
     if (opts.clockCountdown) pyArgs.push("--clock-countdown");
+    if (opts.yRange) pyArgs.push("--y-range", opts.yRange);
 
     const proc = Bun.spawn(pyArgs, {
       cwd: REPO_ROOT,
