@@ -154,6 +154,55 @@ def load_ref_info(slug, width):
     }
 
 
+def await_visible_images(page, timeout_ms=15000):
+    """Wait until all in-viewport <img> elements and CSS background-image layers have decoded."""
+    t0 = time.perf_counter()
+    try:
+        page.evaluate(
+            """() => {
+              window.__smokeImgDone = false;
+              const vh = window.innerHeight;
+              const imgs = Array.from(document.querySelectorAll('img')).filter(img => {
+                const r = img.getBoundingClientRect();
+                return r.bottom > -200 && r.top < vh + 200 && (r.width > 0 || r.height > 0);
+              });
+              const bgUrlSet = new Set();
+              const bgEls = document.querySelectorAll('[data-framer-background-image-wrapper], [data-framer-name]');
+              for (const el of bgEls) {
+                const r = el.getBoundingClientRect();
+                if (r.bottom <= -200 || r.top >= vh + 200) continue;
+                const bg = getComputedStyle(el).backgroundImage;
+                if (!bg || bg === 'none') continue;
+                for (const m of bg.matchAll(/url\\(["']?([^"')]+)["']?\\)/g)) {
+                  if (m[1] && !m[1].startsWith('data:')) bgUrlSet.add(m[1]);
+                }
+              }
+              const waitImg = (img) => {
+                const loadP = img.complete
+                  ? Promise.resolve()
+                  : new Promise(res => {
+                      img.addEventListener('load', res, { once: true });
+                      img.addEventListener('error', res, { once: true });
+                    });
+                return loadP.then(() => (img.naturalWidth > 0 && img.decode ? img.decode().catch(() => {}) : undefined));
+              };
+              const waitBg = (url) => new Promise(res => {
+                const im = new Image();
+                im.onload = () => (im.decode ? im.decode().catch(() => {}).finally(res) : res());
+                im.onerror = () => res();
+                im.src = url;
+              });
+              Promise.all([...imgs.map(waitImg), ...Array.from(bgUrlSet).map(waitBg)]).finally(() => {
+                window.__smokeImgDone = true;
+              });
+            }"""
+        )
+        page.wait_for_function("() => window.__smokeImgDone === true", timeout=timeout_ms)
+        return {"timedOut": False, "waitedMs": round((time.perf_counter() - t0) * 1000)}
+    except Exception:
+        return {"timedOut": True, "waitedMs": round((time.perf_counter() - t0) * 1000)}
+
+
 def smoke_one(browser, base_url, slug, width):
     vp_w, vp_h = VIEWPORTS[width]
     is_mob = width < 810
@@ -197,6 +246,7 @@ def smoke_one(browser, base_url, slug, width):
         except Exception:
             pass
         page.wait_for_timeout(2000)
+        top_decode = await_visible_images(page, timeout_ms=15000)
 
         top_path = os.path.join(tpl_out, "top.png")
         page.screenshot(path=top_path, type="png")
@@ -236,21 +286,7 @@ def smoke_one(browser, base_url, slug, width):
 
         mid_y = max(0, (metrics["scrollHeight"] // 2) - (vp_h // 2))
         page.evaluate(f"window.scrollTo({{top: {mid_y}, behavior: 'instant'}})")
-        try:
-            page.evaluate(
-                """() => {
-                  const imgs = Array.from(document.querySelectorAll('img')).filter(img => {
-                    const r = img.getBoundingClientRect();
-                    return r.bottom > -200 && r.top < window.innerHeight + 200;
-                  });
-                  return Promise.race([
-                    Promise.all(imgs.map(i => i.decode().catch(() => {}))),
-                    new Promise(r => setTimeout(r, 3000)),
-                  ]);
-                }"""
-            )
-        except Exception:
-            pass
+        mid_decode = await_visible_images(page, timeout_ms=15000)
         page.wait_for_timeout(800)
 
         mid_path = os.path.join(tpl_out, "mid.png")
@@ -394,6 +430,9 @@ def smoke_one(browser, base_url, slug, width):
             "canvasCount": metrics["canvasCount"],
             "brokenImgs": after_mid["broken"],
             "remoteImgs": after_mid["remote"],
+            "imageDecodeTimeouts": [
+                k for k, d in (("top", top_decode), ("mid", mid_decode)) if d.get("timedOut")
+            ],
             "reasons": reasons,
             **(
                 {"leakedFooterHeight": ref["leakedFooterHeight"]}

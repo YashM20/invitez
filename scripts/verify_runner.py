@@ -59,9 +59,146 @@ VIEWPORTS = {
 JPEG_QUALITY = 85
 SETTLE_WAIT_S = 1.5
 APPEAR_SETTLE_S = 6.5
+DEFAULT_REF_TIME = datetime(2026, 11, 24, 11, 0, 0, tzinfo=timezone.utc)
 
 
-def make_context(browser, width, height, record_video_dir=None, record_video_size=None):
+def build_seed_random_script(seed):
+    """Deterministic Mulberry32 Math.random override for reproducible candidate runs."""
+    return f"""(() => {{
+      let s = {int(seed) & 0xFFFFFFFF} >>> 0;
+      Math.random = function() {{
+        s = (s + 0x6D2B79F5) >>> 0;
+        let t = Math.imul(s ^ (s >>> 15), 1 | s);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      }};
+    }})();"""
+
+
+def load_ref_manifest(slug):
+    p = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "_manifest.json")
+    if os.path.exists(p):
+        try:
+            return json.load(open(p, encoding="utf-8"))
+        except Exception:
+            pass
+    return {}
+
+
+def load_countdown_fake_dt(slug):
+    """Return capture_reference.py's E5 fake-clock start datetime (target - 10d 5h 31m 25s)."""
+    td_path = os.path.join(TEMPLATES_ROOT, slug, "rebuild", "template-data.json")
+    if not os.path.exists(td_path):
+        return None
+    td = json.load(open(td_path, encoding="utf-8"))
+    cd_meta = td.get("countdown")
+    if not (isinstance(cd_meta, dict) and cd_meta.get("target_iso")):
+        return None
+    target_iso = cd_meta["target_iso"]
+    utc_hour = int(cd_meta.get("utc_hour") or 0)
+    dt = datetime.fromisoformat(target_iso.replace("Z", "+00:00")).astimezone(timezone.utc)
+    target_dt = dt.replace(hour=utc_hour, minute=0, second=0, microsecond=0)
+    fake_sec = target_dt.timestamp() - (10 * 86400 + 5 * 3600 + 31 * 60 + 25)
+    return datetime.fromtimestamp(fake_sec, tz=timezone.utc)
+
+
+def resolve_clock_dt(slug, clock_countdown=False):
+    """Resolve deterministic clock start time.
+
+    - Default (E2 scroll & E4 intro): matches the reference capture timestamp from
+      _manifest.json (2026-11-24) so E2 countdown text matches E2 reference frames
+      while freezing Date, performance.now, rAF, withFX loops and WebGL u_time.
+    - clock_countdown=True (or E5 countdown test): uses capture_reference.py's exact
+      E5 offset (target - 10d 5h 31m 25s) so countdown reads e.g. 10D 05H 31M.
+    """
+    if clock_countdown:
+        cd_dt = load_countdown_fake_dt(slug)
+        if cd_dt is not None:
+            return cd_dt
+    manifest = load_ref_manifest(slug)
+    fin = (manifest.get("summary") or {}).get("finishedAt")
+    if isinstance(fin, str):
+        try:
+            return datetime.fromisoformat(fin.replace("Z", "+00:00")).astimezone(timezone.utc)
+        except Exception:
+            pass
+    return DEFAULT_REF_TIME
+
+
+def advance_clock(page, total_ms, step_ms=250):
+    """Advance Playwright's controlled clock in small steps so rAF / motion springs tick smoothly."""
+    remaining = int(round(total_ms))
+    while remaining > 0:
+        chunk = min(step_ms, remaining)
+        page.clock.run_for(chunk)
+        remaining -= chunk
+
+
+def await_visible_images(page, timeout_ms=15000):
+    """Wait until every in-viewport <img> is complete+decoded and CSS background-image URLs
+    have decoded. Uses Playwright's real-time wait_for_function timeout so it works cleanly
+    even while page.clock is paused. Returns a status dict (including timedOut).
+    """
+    t0 = time.perf_counter()
+    try:
+        info = page.evaluate(
+            """() => {
+              window.__verifyImgDone = false;
+              const vh = window.innerHeight;
+              const imgs = Array.from(document.querySelectorAll('img')).filter(img => {
+                const r = img.getBoundingClientRect();
+                return r.bottom > -200 && r.top < vh + 200 && (r.width > 0 || r.height > 0);
+              });
+              const bgUrlSet = new Set();
+              const bgEls = document.querySelectorAll('[data-framer-background-image-wrapper], [data-framer-name]');
+              for (const el of bgEls) {
+                const r = el.getBoundingClientRect();
+                if (r.bottom <= -200 || r.top >= vh + 200) continue;
+                const bg = getComputedStyle(el).backgroundImage;
+                if (!bg || bg === 'none') continue;
+                const matches = bg.matchAll(/url\\(["']?([^"')]+)["']?\\)/g);
+                for (const m of matches) {
+                  if (m[1] && !m[1].startsWith('data:')) bgUrlSet.add(m[1]);
+                }
+              }
+              const waitImg = (img) => {
+                const loadP = img.complete
+                  ? Promise.resolve()
+                  : new Promise(res => {
+                      img.addEventListener('load', res, { once: true });
+                      img.addEventListener('error', res, { once: true });
+                    });
+                return loadP.then(() => (img.naturalWidth > 0 && img.decode ? img.decode().catch(() => {}) : undefined));
+              };
+              const waitBg = (url) => new Promise(res => {
+                const im = new Image();
+                im.onload = () => (im.decode ? im.decode().catch(() => {}).finally(res) : res());
+                im.onerror = () => res();
+                im.src = url;
+              });
+              const tasks = [
+                ...imgs.map(waitImg),
+                ...Array.from(bgUrlSet).map(waitBg),
+              ];
+              Promise.all(tasks).finally(() => { window.__verifyImgDone = true; });
+              return { imgCount: imgs.length, bgCount: bgUrlSet.size };
+            }"""
+        )
+        page.wait_for_function("() => window.__verifyImgDone === true", timeout=timeout_ms)
+        return {
+            "timedOut": False,
+            "waitedMs": round((time.perf_counter() - t0) * 1000),
+            "imgCount": info.get("imgCount", 0),
+            "bgCount": info.get("bgCount", 0),
+        }
+    except Exception:
+        return {
+            "timedOut": True,
+            "waitedMs": round((time.perf_counter() - t0) * 1000),
+        }
+
+
+def make_context(browser, width, height, record_video_dir=None, record_video_size=None, seed=1337):
     is_mob = width < 810
     kwargs = {
         "viewport": {"width": width, "height": height},
@@ -76,6 +213,8 @@ def make_context(browser, width, height, record_video_dir=None, record_video_siz
         kwargs["record_video_dir"] = record_video_dir
         kwargs["record_video_size"] = record_video_size or {"width": width, "height": height}
     ctx = browser.new_context(**kwargs)
+    if seed is not None:
+        ctx.add_init_script(build_seed_random_script(seed))
 
     def handler(route):
         if any(dom in route.request.url for dom in TRACKER_DOMAINS):
@@ -87,7 +226,16 @@ def make_context(browser, width, height, record_video_dir=None, record_video_siz
     return ctx
 
 
-def load_and_settle(page, url, wait_appear=True, pre_scroll=True):
+def wait_for_template_mount(page, max_steps=60):
+    """Pump virtual clock frames until the lazy template route mounts [data-framer-name]."""
+    for _ in range(max_steps):
+        if page.evaluate("() => document.querySelectorAll('[data-framer-name]').length > 3"):
+            return True
+        page.clock.run_for(50)
+    return False
+
+
+def load_and_settle(page, url, wait_appear=True, pre_scroll=True, controlled_clock=True):
     page.goto(url, wait_until="domcontentloaded", timeout=90000)
     try:
         page.wait_for_load_state("networkidle", timeout=15000)
@@ -97,7 +245,13 @@ def load_and_settle(page, url, wait_appear=True, pre_scroll=True):
         page.evaluate("() => document.fonts ? document.fonts.ready : Promise.resolve()")
     except Exception:
         pass
-    time.sleep(APPEAR_SETTLE_S if wait_appear else 1.5)
+
+    if controlled_clock:
+        wait_for_template_mount(page)
+        advance_clock(page, int((APPEAR_SETTLE_S if wait_appear else 1.5) * 1000), step_ms=250)
+    else:
+        time.sleep(APPEAR_SETTLE_S if wait_appear else 1.5)
+
     if pre_scroll:
         vh = page.evaluate("window.innerHeight")
         h = page.evaluate("document.documentElement.scrollHeight")
@@ -106,7 +260,10 @@ def load_and_settle(page, url, wait_appear=True, pre_scroll=True):
         while y < h and steps < 200:
             y += vh
             page.evaluate(f"window.scrollTo({{top: {y}, behavior: 'instant'}})")
-            time.sleep(0.15)
+            if controlled_clock:
+                advance_clock(page, 150, step_ms=150)
+            else:
+                time.sleep(0.15)
             h = page.evaluate("document.documentElement.scrollHeight")
             steps += 1
         page.evaluate("window.scrollTo({top: document.documentElement.scrollHeight, behavior: 'instant'})")
@@ -114,44 +271,99 @@ def load_and_settle(page, url, wait_appear=True, pre_scroll=True):
             page.wait_for_load_state("networkidle", timeout=10000)
         except Exception:
             pass
-        time.sleep(0.4)
-        page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
-        time.sleep(1.5)
+        if controlled_clock:
+            advance_clock(page, 400, step_ms=200)
+            page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
+            advance_clock(page, 1500, step_ms=250)
+        else:
+            time.sleep(0.4)
+            page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
+            time.sleep(1.5)
 
 
-def extract_demo_masks(slug, width, height):
-    """Extract viewport bounding boxes of deliberately-dropped Watermark & Buy button overlays
-    from reference style-oracle-<width>.json.
+def extract_oracle_masks(slug, width, height, mask_petals=True):
+    """Extract viewport-sticky demo masks (Watermark, Buy button) and document-space masks
+    (meenaya-2 leaked Section 7 marketing footer, unseeded petal canvases) from style-oracle.
     """
     oracle_path = os.path.join(
         TEMPLATES_ROOT, slug, "screenshots", "reference", f"style-oracle-{width}.json"
     )
     if not os.path.exists(oracle_path):
-        return []
+        return {"viewportRects": [], "docRects": [], "leakedFooterTop": None, "leakedFooterHeight": None}
     oracle = json.load(open(oracle_path, encoding="utf-8"))
-    rects = []
+    vp_rects = []
+    doc_rects = []
+    leaked_footer_top = None
+    leaked_footer_h = None
     pad = 6
     for el in oracle.get("elements", []):
         if not el.get("visible"):
             continue
         chain = el.get("chain", [])
         name = el.get("name", "")
-        in_demo = any(c in ("Watermark", "Buy button stack") for c in chain)
-        if not in_demo:
-            continue
-        if name == "Trans":
-            continue
         bb = el.get("bbox")
-        if not bb or bb["width"] <= 2 or bb["height"] <= 2:
+        if not bb:
             continue
-        # Only take visible child boxes (logo / buy pill) inside viewport
+
+        # 1. meenaya-2 leaked marketing-site footer (Section 7)
+        if slug == "meenaya-2" and name == "Section 7":
+            leaked_footer_top = float(bb["y"])
+            leaked_footer_h = float(bb["height"])
+            continue
+
+        # 2. Unseeded falling-petal canvas (ParticlesBackground_1.js in city-3 / meenaya-2 / raabta-2)
+        if mask_petals and name == "DO NOT EDIT | CHANGES IRREVERSIBLE":
+            if bb["width"] > 2 and bb["height"] > 2:
+                doc_rects.append(
+                    (
+                        max(0, int(math.floor(bb["x"]))),
+                        max(0, int(math.floor(bb["y"]))),
+                        min(width, int(math.ceil(bb["x"] + bb["width"]))),
+                        int(math.ceil(bb["y"] + bb["height"])),
+                    )
+                )
+            continue
+
+        # 3. Deliberately-dropped sticky Watermark & Buy button overlays
+        in_demo = any(c in ("Watermark", "Buy button stack") for c in chain) or name in (
+            "Missing Piece Logo",
+            "Buy button - 1999",
+        )
+        if not in_demo or name == "Trans":
+            continue
+        if bb["width"] <= 2 or bb["height"] <= 2:
+            continue
         x0 = max(0, int(math.floor(bb["x"] - pad)))
         y0 = max(0, int(math.floor(bb["y"] - pad)))
         x1 = min(width, int(math.ceil(bb["x"] + bb["width"] + pad)))
         y1 = min(height, int(math.ceil(bb["y"] + bb["height"] + pad)))
         if x1 > x0 and y1 > y0:
-            rects.append((x0, y0, x1, y1))
-    return rects
+            vp_rects.append((x0, y0, x1, y1))
+
+    return {
+        "viewportRects": vp_rects,
+        "docRects": doc_rects,
+        "leakedFooterTop": leaked_footer_top,
+        "leakedFooterHeight": leaked_footer_h,
+    }
+
+
+def build_frame_mask(width, height, mask_spec, scroll_y):
+    """Build per-frame L-mode mask (255 = compare, 0 = ignore) combining sticky demo rects,
+    document-space petal canvas rects, and meenaya-2's leaked Section 7 footer.
+    """
+    rects = list(mask_spec["viewportRects"])
+    for dx0, dy0, dx1, dy1 in mask_spec["docRects"]:
+        ry0 = max(0, dy0 - scroll_y)
+        ry1 = min(height, dy1 - scroll_y)
+        if ry1 > ry0 and dx1 > dx0:
+            rects.append((dx0, ry0, dx1, ry1))
+    footer_top = mask_spec.get("leakedFooterTop")
+    if footer_top is not None and scroll_y + height > footer_top:
+        fy0 = max(0, int(math.floor(footer_top - scroll_y)))
+        if fy0 < height:
+            rects.append((0, fy0, width, height))
+    return build_mask_image(width, height, rects) if rects else None
 
 
 def build_mask_image(width, height, rects):
@@ -255,18 +467,39 @@ def probe_video_duration(path):
     return None
 
 
-def verify_scroll_width(browser, slug, url, width, out_dir, stride, threshold, check_oracle):
+def verify_scroll_width(
+    browser,
+    slug,
+    url,
+    width,
+    out_dir,
+    stride,
+    threshold,
+    check_oracle,
+    seed=1337,
+    mask_petals=True,
+    clock_countdown=False,
+):
     w, h = VIEWPORTS[width]
     ref_scroll_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "scroll", str(width))
     ref_files = sorted(glob.glob(os.path.join(ref_scroll_dir, "*_settled.jpg")))
     if not ref_files:
         return {"width": width, "error": f"No reference scroll frames in {ref_scroll_dir}"}
 
+    mask_spec = extract_oracle_masks(slug, w, h, mask_petals=mask_petals)
+    leaked_footer_top = mask_spec.get("leakedFooterTop")
+    leaked_footer_h = mask_spec.get("leakedFooterHeight")
+
     offsets = []
+    skipped_footer_offsets = 0
     for rf in ref_files:
         m = re.match(r"(\d+)_settled\.jpg$", os.path.basename(rf))
         if m:
-            offsets.append((int(m.group(1)), rf))
+            y = int(m.group(1))
+            if leaked_footer_top is not None and y >= leaked_footer_top:
+                skipped_footer_offsets += 1
+                continue
+            offsets.append((y, rf))
 
     # Apply stride while always keeping first and last offset
     if stride > 1 and len(offsets) > 2:
@@ -275,28 +508,30 @@ def verify_scroll_width(browser, slug, url, width, out_dir, stride, threshold, c
             sampled.append(offsets[-1])
         offsets = sampled
 
-    mask_rects = extract_demo_masks(slug, w, h)
-    mask_img = build_mask_image(w, h, mask_rects) if mask_rects else None
-
     cand_dir = os.path.join(out_dir, f"scroll_{width}")
     os.makedirs(cand_dir, exist_ok=True)
 
-    ctx = make_context(browser, w, h)
+    clock_dt = resolve_clock_dt(slug, clock_countdown=clock_countdown)
+    ctx = make_context(browser, w, h, seed=seed)
     console_errors = []
     page_errors = []
     failed_requests = []
     try:
         page = ctx.new_page()
+        page.clock.pause_at(clock_dt)
         page.on("console", lambda msg: console_errors.append(msg.text) if msg.type == "error" else None)
         page.on("pageerror", lambda err: page_errors.append(str(err)))
         page.on(
             "requestfailed",
             lambda req: failed_requests.append(f"{req.url} ({req.failure})")
-            if not any(d in req.url for d in TRACKER_DOMAINS)
+            if (
+                not any(d in req.url for d in TRACKER_DOMAINS)
+                and "ERR_ABORTED" not in str(req.failure)
+            )
             else None,
         )
 
-        load_and_settle(page, url, wait_appear=True, pre_scroll=True)
+        load_and_settle(page, url, wait_appear=True, pre_scroll=True, controlled_clock=True)
         cand_height = page.evaluate("document.documentElement.scrollHeight")
         html_cls = page.evaluate("document.documentElement.className")
 
@@ -308,6 +543,11 @@ def verify_scroll_width(browser, slug, url, width, out_dir, stride, threshold, c
             if os.path.exists(ref_oracle_path):
                 ref_oracle = json.load(open(ref_oracle_path, encoding="utf-8"))
                 ref_h = ref_oracle.get("scrollHeight")
+                invite_ref_h = (
+                    int(round(ref_h - leaked_footer_h))
+                    if (ref_h is not None and leaked_footer_h is not None)
+                    else ref_h
+                )
                 cand_sections = page.evaluate(
                     """() => {
                       const sy = window.scrollY;
@@ -356,22 +596,28 @@ def verify_scroll_width(browser, slug, url, width, out_dir, stride, threshold, c
                         }
                 oracle_summary = {
                     "refScrollHeight": ref_h,
+                    "inviteRefScrollHeight": invite_ref_h,
+                    "leakedFooterHeight": leaked_footer_h,
                     "candScrollHeight": cand_height,
-                    "heightDelta": cand_height - ref_h if ref_h is not None else None,
+                    "heightDelta": cand_height - invite_ref_h if invite_ref_h is not None else None,
                     "sectionDeltas": diffs,
                 }
 
         frames = []
+        decode_timeouts = []
         for y, ref_path in offsets:
-            page.evaluate(
-                f"() => new Promise(res => {{ window.scrollTo({{top: {y}, behavior: 'instant'}}); requestAnimationFrame(() => res()); }})"
-            )
-            time.sleep(SETTLE_WAIT_S)
+            page.evaluate(f"window.scrollTo({{top: {y}, behavior: 'instant'}})")
+            advance_clock(page, int(SETTLE_WAIT_S * 1000), step_ms=250)
+            dec = await_visible_images(page, timeout_ms=15000)
+            if dec.get("timedOut"):
+                decode_timeouts.append({"offset": y, "waitedMs": dec.get("waitedMs")})
+            page.clock.run_for(16)
             actual_y = page.evaluate("window.scrollY")
             cand_path = os.path.join(cand_dir, f"{y:05d}_settled.jpg")
             page.screenshot(path=cand_path, type="jpeg", quality=JPEG_QUALITY)
 
-            res = compute_image_diff(ref_path, cand_path, threshold, mask_img)
+            frame_mask = build_frame_mask(w, h, mask_spec, y)
+            res = compute_image_diff(ref_path, cand_path, threshold, frame_mask)
             frames.append(
                 {
                     "offset": y,
@@ -381,6 +627,7 @@ def verify_scroll_width(browser, slug, url, width, out_dir, stride, threshold, c
                     "rawDiffPct": res["rawDiffPct"],
                     "maskedDiffPct": res["maskedDiffPct"],
                     "meanAbsDiff": res["meanAbsDiff"],
+                    "decodeTimedOut": bool(dec.get("timedOut")),
                     "_res": res,
                 }
             )
@@ -408,7 +655,10 @@ def verify_scroll_width(browser, slug, url, width, out_dir, stride, threshold, c
         "viewport": {"width": w, "height": h},
         "scrollHeight": cand_height,
         "htmlClassName": html_cls,
-        "maskRectCount": len(mask_rects),
+        "clockStartIso": clock_dt.isoformat(),
+        "maskRectCount": len(mask_spec["viewportRects"]),
+        "docMaskRectCount": len(mask_spec["docRects"]),
+        "skippedFooterOffsets": skipped_footer_offsets,
         "framesChecked": len(frames),
         "framesPassed": pass_count,
         "maxMaskedDiffPct": round(max(masked_vals), 4) if masked_vals else 0.0,
@@ -419,71 +669,65 @@ def verify_scroll_width(browser, slug, url, width, out_dir, stride, threshold, c
         "consoleErrors": console_errors[:20],
         "pageErrors": page_errors[:20],
         "failedRequests": failed_requests[:20],
+        "imageDecodeTimeouts": decode_timeouts,
         "oracle": oracle_summary,
         "frames": frames,
     }
 
 
-def verify_intro(browser, slug, url, out_dir, threshold):
+def verify_intro(
+    browser,
+    slug,
+    url,
+    out_dir,
+    threshold,
+    seed=1337,
+    mask_petals=True,
+    clock_countdown=False,
+):
     results = {}
-    post_dcl_wait = 7.2
     sample_ms = [0, 500, 1000, 1500, 2500, 4000, 6000]
+    clock_dt = resolve_clock_dt(slug, clock_countdown=clock_countdown)
 
     for width in (390, 1440):
         w, h = VIEWPORTS[width]
         ref_intro_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "intro", str(width))
         if not os.path.isdir(ref_intro_dir):
             continue
-        mask_rects = extract_demo_masks(slug, w, h)
-        mask_img = build_mask_image(w, h, mask_rects) if mask_rects else None
+        mask_spec = extract_oracle_masks(slug, w, h, mask_petals=mask_petals)
+        mask_img = build_frame_mask(w, h, mask_spec, 0)
 
         cand_intro_dir = os.path.join(out_dir, f"intro_{width}")
         os.makedirs(cand_intro_dir, exist_ok=True)
-        tmp = tempfile.mkdtemp(prefix=f"verify_intro_{slug}_{width}_")
-        ctx = make_context(browser, w, h, record_video_dir=tmp)
-        vpath = None
+        ctx = make_context(browser, w, h, seed=seed)
+        samples = []
         try:
             page = ctx.new_page()
+            page.clock.pause_at(clock_dt)
             page.goto(url, wait_until="domcontentloaded", timeout=90000)
-            page.wait_for_timeout(int(post_dcl_wait * 1000))
-            vpath = page.video.path()
-        finally:
-            ctx.close()
+            try:
+                page.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:
+                pass
+            try:
+                page.evaluate("() => document.fonts ? document.fonts.ready : Promise.resolve()")
+            except Exception:
+                pass
+            # Pump minimal frames until lazy template mounts, then wait for hero imgs/bg to decode
+            wait_for_template_mount(page)
+            intro_decode = await_visible_images(page, timeout_ms=15000)
 
-        samples = []
-        if vpath and os.path.exists(vpath):
-            vid_dur = probe_video_duration(vpath)
-            dcl_offset = max(0.0, (vid_dur - post_dcl_wait) if vid_dur is not None else 0.0)
-            raw_pat = os.path.join(tmp, "f_%03d.jpg")
-            subprocess.run(
-                [
-                    FFMPEG,
-                    "-loglevel",
-                    "error",
-                    "-y",
-                    "-ss",
-                    f"{dcl_offset:.3f}",
-                    "-i",
-                    vpath,
-                    "-vf",
-                    "fps=10",
-                    "-frames:v",
-                    "61",
-                    "-q:v",
-                    "3",
-                    raw_pat,
-                ],
-                check=False,
-            )
-            extracted = sorted(glob.glob(os.path.join(tmp, "f_*.jpg")))
-            for i, src in enumerate(extracted):
-                ms = i * 100
-                shutil.move(src, os.path.join(cand_intro_dir, f"t{ms:04d}.jpg"))
-
+            prev_ms = 0
             for ms in sample_ms:
-                ref_f = os.path.join(ref_intro_dir, f"t{ms:04d}.jpg")
+                delta = ms - prev_ms
+                if delta > 0:
+                    advance_clock(page, delta, step_ms=50)
+                prev_ms = ms
                 cand_f = os.path.join(cand_intro_dir, f"t{ms:04d}.jpg")
-                if os.path.exists(ref_f) and os.path.exists(cand_f):
+                page.screenshot(path=cand_f, type="jpeg", quality=JPEG_QUALITY)
+
+                ref_f = os.path.join(ref_intro_dir, f"t{ms:04d}.jpg")
+                if os.path.exists(ref_f):
                     res = compute_image_diff(ref_f, cand_f, threshold, mask_img)
                     cmp_path = os.path.join(cand_intro_dir, f"compare_t{ms:04d}.jpg")
                     save_side_by_side(res["refImage"], res["candImage"], res["diffImage"], cmp_path)
@@ -495,19 +739,24 @@ def verify_intro(browser, slug, url, out_dir, threshold):
                             "compareFile": os.path.relpath(cmp_path, out_dir),
                         }
                     )
-        shutil.rmtree(tmp, ignore_errors=True)
-        results[str(width)] = {"samples": samples}
+        finally:
+            ctx.close()
+        results[str(width)] = {
+            "clockStartIso": clock_dt.isoformat(),
+            "heroDecodeTimedOut": bool(intro_decode.get("timedOut")),
+            "samples": samples,
+        }
     return results
 
 
-def verify_interactions(browser, slug, url):
+def verify_interactions(browser, slug, url, seed=1337):
     report = {"music": None, "slideshow": None, "countdown": None}
 
-    # 1. Music toggle + Slideshow on 1440
-    ctx = make_context(browser, 1440, 900)
+    # 1. Music toggle + Slideshow on 1440 (real clock for media audio thread)
+    ctx = make_context(browser, 1440, 900, seed=seed)
     try:
         page = ctx.new_page()
-        load_and_settle(page, url, wait_appear=True, pre_scroll=True)
+        load_and_settle(page, url, wait_appear=True, pre_scroll=True, controlled_clock=False)
 
         read_audio = """() => {
           const aud = document.querySelector('audio');
@@ -583,54 +832,32 @@ def verify_interactions(browser, slug, url):
     finally:
         ctx.close()
 
-    # 2. Countdown with fake Date clock
-    td_path = os.path.join(TEMPLATES_ROOT, slug, "rebuild", "template-data.json")
-    td = json.load(open(td_path, encoding="utf-8")) if os.path.exists(td_path) else {}
-    cd_meta = td.get("countdown")
-    if isinstance(cd_meta, dict) and cd_meta.get("target_iso"):
-        target_iso = cd_meta["target_iso"]
-        utc_hour = int(cd_meta.get("utc_hour") or 0)
-        ctx_c = make_context(browser, 1440, 900)
+    # 2. Countdown with Playwright controlled clock matching capture_reference.py E5 offset
+    cd_fake_dt = load_countdown_fake_dt(slug)
+    if cd_fake_dt is not None:
+        manifest_e5 = (load_ref_manifest(slug).get("completed") or {}).get("E5") or {}
+        ctx_c = make_context(browser, 1440, 900, seed=seed)
         try:
-            ctx_c.add_init_script(
-                f"""(() => {{
-                  const baseTarget = new Date({json.dumps(target_iso)});
-                  const targetMs = baseTarget.setUTCHours({utc_hour});
-                  const fakeStart = targetMs - (10*86400 + 5*3600 + 31*60 + 5) * 1000;
-                  const realStart = Date.now();
-                  const OrigDate = Date;
-                  class FakeDate extends OrigDate {{
-                    constructor(...args) {{
-                      if (args.length === 0) super(fakeStart + (OrigDate.now() - realStart));
-                      else super(...args);
-                    }}
-                    static now() {{ return fakeStart + (OrigDate.now() - realStart); }}
-                  }}
-                  FakeDate.UTC = OrigDate.UTC;
-                  FakeDate.parse = OrigDate.parse;
-                  window.Date = FakeDate;
-                  window.__W3_TARGET_MS__ = targetMs;
-                }})();"""
-            )
             page = ctx_c.new_page()
-            load_and_settle(page, url, wait_appear=False, pre_scroll=False)
-            t0 = page.evaluate(
-                """() => {
-                  const p = Array.from(document.querySelectorAll('p[style*="tabular-nums"]')).find(el => getComputedStyle(el).display !== 'none');
-                  return p ? p.innerText : null;
-                }"""
-            )
-            page.wait_for_timeout(5500)
-            t1 = page.evaluate(
-                """() => {
-                  const p = Array.from(document.querySelectorAll('p[style*="tabular-nums"]')).find(el => getComputedStyle(el).display !== 'none');
-                  return p ? p.innerText : null;
-                }"""
-            )
+            page.clock.pause_at(cd_fake_dt)
+            load_and_settle(page, url, wait_appear=False, pre_scroll=False, controlled_clock=True)
+            read_cd = """() => {
+              const p = Array.from(document.querySelectorAll('p[style*="tabular-nums"]')).find(el => getComputedStyle(el).display !== 'none');
+              return p ? p.innerText : null;
+            }"""
+            t0 = page.evaluate(read_cd)
+            # Advance 30s past the 25s minute boundary to trigger minute rollover
+            page.clock.fast_forward(30000)
+            page.clock.run_for(100)
+            t1 = page.evaluate(read_cd)
             report["countdown"] = {
+                "clockStartIso": cd_fake_dt.isoformat(),
                 "t0": t0,
                 "t1": t1,
+                "refT0": manifest_e5.get("countdownT0"),
+                "refT1": manifest_e5.get("countdownT1"),
                 "ticked": bool(t0 and t1 and t0 != t1),
+                "matchesRefT0": bool(t0 and manifest_e5.get("countdownT0") and t0 == manifest_e5.get("countdownT0")),
             }
         finally:
             ctx_c.close()
@@ -646,6 +873,7 @@ def write_reports(slug, url, out_dir, summary):
         f"- **URL:** `{url}`",
         f"- **Timestamp:** {summary['timestamp']}",
         f"- **RGB threshold:** {summary['threshold']} (per-channel max abs delta)",
+        f"- **Determinism:** Playwright controlled clock (`clockCountdown={summary.get('clockCountdown', False)}`), seeded `Math.random` (`seed={summary.get('seed', 1337)}`), `maskPetals={summary.get('maskPetals', True)}`",
         "",
         "## Scroll Frames Summary (Settled)",
         "",
@@ -658,15 +886,17 @@ def write_reports(slug, url, out_dir, summary):
             continue
         oh = wres.get("oracle") or {}
         h_cell = (
-            f"{wres['scrollHeight']} / {oh.get('refScrollHeight', '?')} (Δ{oh.get('heightDelta', '?')})"
+            f"{wres['scrollHeight']} / {oh.get('inviteRefScrollHeight', oh.get('refScrollHeight', '?'))} (Δ{oh.get('heightDelta', '?')})"
             if oh
             else str(wres["scrollHeight"])
         )
         errs = len(wres["consoleErrors"]) + len(wres["pageErrors"]) + len(wres["failedRequests"])
+        dec_to = len(wres.get("imageDecodeTimeouts") or [])
+        err_cell = f"{errs} (decodeTO={dec_to})" if dec_to else str(errs)
         lines.append(
             f"| {w_str} | {h_cell} | {wres['framesChecked']} | {wres['framesPassed']}/{wres['framesChecked']} "
             f"| {wres['avgMaskedDiffPct']:.3f}% | {wres['maxMaskedDiffPct']:.3f}% "
-            f"| {wres['avgRawDiffPct']:.3f}% | {errs} |"
+            f"| {wres['avgRawDiffPct']:.3f}% | {err_cell} |"
         )
 
     if summary.get("intro"):
@@ -693,7 +923,9 @@ def write_reports(slug, url, out_dir, summary):
             )
         if inter.get("countdown"):
             c = inter["countdown"]
-            lines.append(f"- **Countdown:** ticked={c['ticked']} (`{c['t0']}` → `{c['t1']}`)")
+            lines.append(
+                f"- **Countdown:** ticked={c['ticked']} (`{c['t0']}` → `{c['t1']}`, ref=`{c.get('refT0')}` → `{c.get('refT1')}`)"
+            )
 
     md_path = os.path.join(out_dir, "report.md")
     with open(md_path, "w", encoding="utf-8") as f:
@@ -730,7 +962,7 @@ body {{ font-family: system-ui, sans-serif; background: #141414; color: #eee; ma
 </style></head>
 <body>
 <h1>Verify: {html.escape(slug)}</h1>
-<p>URL: <code>{html.escape(url)}</code> · Threshold: {summary['threshold']}</p>
+<p>URL: <code>{html.escape(url)}</code> · Threshold: {summary['threshold']} · Seed: {summary.get('seed', 1337)}</p>
 {''.join(cards)}
 </body></html>
 """
@@ -748,13 +980,17 @@ def main():
     ap.add_argument("--widths", default="390,1024,1440")
     ap.add_argument("--stride", type=int, default=1)
     ap.add_argument("--threshold", type=int, default=18)
+    ap.add_argument("--seed", type=int, default=1337)
     ap.add_argument("--intro", action="store_true")
     ap.add_argument("--interactions", action="store_true")
     ap.add_argument("--oracle", action="store_true")
+    ap.add_argument("--no-mask-petals", action="store_true")
+    ap.add_argument("--clock-countdown", action="store_true")
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
     widths = [int(x.strip()) for x in args.widths.split(",") if x.strip()]
+    mask_petals = not args.no_mask_petals
     out_dir = args.out or os.path.join(REPORTS_ROOT, args.slug)
     os.makedirs(out_dir, exist_ok=True)
 
@@ -764,12 +1000,16 @@ def main():
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "threshold": args.threshold,
         "stride": args.stride,
+        "seed": args.seed,
+        "maskPetals": mask_petals,
+        "clockCountdown": args.clock_countdown,
         "widths": {},
         "intro": None,
         "interactions": None,
     }
 
     with sync_playwright() as pw:
+        # Matches capture_reference.py line 1362 verbatim (autoplay allowed without user gesture)
         browser = pw.chromium.launch(
             headless=True,
             args=["--autoplay-policy=no-user-gesture-required", "--disable-dev-shm-usage"],
@@ -778,14 +1018,33 @@ def main():
             for w in widths:
                 print(f"[verify:{args.slug}] capturing width={w} (stride={args.stride})...", flush=True)
                 summary["widths"][str(w)] = verify_scroll_width(
-                    browser, args.slug, args.url, w, out_dir, args.stride, args.threshold, args.oracle
+                    browser,
+                    args.slug,
+                    args.url,
+                    w,
+                    out_dir,
+                    args.stride,
+                    args.threshold,
+                    args.oracle,
+                    seed=args.seed,
+                    mask_petals=mask_petals,
+                    clock_countdown=args.clock_countdown,
                 )
             if args.intro:
                 print(f"[verify:{args.slug}] capturing intro timelines...", flush=True)
-                summary["intro"] = verify_intro(browser, args.slug, args.url, out_dir, args.threshold)
+                summary["intro"] = verify_intro(
+                    browser,
+                    args.slug,
+                    args.url,
+                    out_dir,
+                    args.threshold,
+                    seed=args.seed,
+                    mask_petals=mask_petals,
+                    clock_countdown=args.clock_countdown,
+                )
             if args.interactions:
                 print(f"[verify:{args.slug}] testing interactions...", flush=True)
-                summary["interactions"] = verify_interactions(browser, args.slug, args.url)
+                summary["interactions"] = verify_interactions(browser, args.slug, args.url, seed=args.seed)
         finally:
             browser.close()
 
