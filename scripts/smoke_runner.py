@@ -151,7 +151,22 @@ def smoke_one(browser, base_url, slug):
 
         mid_y = max(0, (metrics["scrollHeight"] // 2) - 422)
         page.evaluate(f"window.scrollTo({{top: {mid_y}, behavior: 'instant'}})")
-        page.wait_for_timeout(1200)
+        try:
+            page.evaluate(
+                """() => {
+                  const imgs = Array.from(document.querySelectorAll('img')).filter(img => {
+                    const r = img.getBoundingClientRect();
+                    return r.bottom > -200 && r.top < window.innerHeight + 200;
+                  });
+                  return Promise.race([
+                    Promise.all(imgs.map(i => i.decode().catch(() => {}))),
+                    new Promise(r => setTimeout(r, 3000)),
+                  ]);
+                }"""
+            )
+        except Exception:
+            pass
+        page.wait_for_timeout(800)
 
         mid_path = os.path.join(tpl_out, "mid.png")
         page.screenshot(path=mid_path, type="png")

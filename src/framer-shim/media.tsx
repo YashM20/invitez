@@ -191,7 +191,8 @@ export const Image = forwardRef<unknown, FramerImageProps>(function FramerImage(
           }}
         >
           {avifSrcSet ? (
-            <picture style={{ display: "contents" }}>
+            // PORT: propagate borderRadius through display:contents <picture> so <img borderRadius="inherit"> clips to rounded/oval hosts
+            <picture style={{ display: "contents", borderRadius: "inherit" }}>
               <source type="image/avif" srcSet={avifSrcSet} sizes={sizes} />
               {imgEl}
             </picture>
