@@ -1,5 +1,14 @@
 import { MotionConfig } from "motion/react";
-import { createContext, useContext, useEffect, useMemo, type ReactNode } from "react";
+import {
+  cloneElement,
+  createContext,
+  isValidElement,
+  useContext,
+  useEffect,
+  useMemo,
+  type CSSProperties,
+  type ReactNode,
+} from "react";
 import { useShellStore } from "../shell/store";
 
 export interface AssetManifestVariant {
@@ -119,7 +128,16 @@ export function FramerTemplateRoot({
       <AssetManifestContext.Provider value={indexed}>
         <MotionConfig reducedMotion={reducedMotionProp}>
           <div id="main" style={{ width: "100%", minHeight: "100vh" }}>
-            {children}
+            {isValidElement<{ style?: CSSProperties }>(children)
+              ? // PORT: Framer's router mounts the page root with data-framer-root and an inline
+                // `min-height:100vh;width:auto` (see raw/demo.html). It overrides the fixed
+                // design-canvas widths (390/810/1200px) in the breakpoint CSS, so the page fills
+                // the viewport at 1024 and 1440 instead of leaving a right-hand gutter.
+                cloneElement(children, {
+                  "data-framer-root": "",
+                  style: { minHeight: "100vh", width: "auto", ...children.props.style },
+                } as { style: CSSProperties })
+              : children}
           </div>
         </MotionConfig>
       </AssetManifestContext.Provider>
