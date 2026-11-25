@@ -1,15 +1,18 @@
-"""Shared breadth-first smoke test runner for recreated templates at 390x844.
+"""Shared breadth-first smoke test runner for recreated templates at 390, 1024, or 1440px.
 
 Loads http://127.0.0.1:5199/t/<slug>?chrome=0 sequentially in ONE headless Chromium
-browser and writes for each slug:
-  verify-reports/smoke/<slug>/top.png
-  verify-reports/smoke/<slug>/mid.png
-  verify-reports/smoke/<slug>/result.json
+browser and writes for each slug and width:
+  verify-reports/smoke/<slug>/w<width>/top.png
+  verify-reports/smoke/<slug>/w<width>/mid.png
+  verify-reports/smoke/<slug>/w<width>/result.json
+For width=390, also mirrors the files to verify-reports/smoke/<slug>/ to preserve
+existing 390 paths.
 """
 
 import argparse
 import json
 import os
+import shutil
 import time
 from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
@@ -35,25 +38,99 @@ ALL_SLUGS = [
     "whimsical",
 ]
 
+VIEWPORTS = {
+    390: (390, 844),
+    1024: (1024, 768),
+    1440: (1440, 900),
+}
+
+UA_DESKTOP = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 UA_MOBILE = (
     "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 "
     "(KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1"
 )
 
 
-def load_ref_info(slug):
-    ref_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference")
-    oracle_path = os.path.join(ref_dir, "style-oracle-390.json")
+def _lookup_breakpoints_height(tdir, width):
+    for rel in (
+        os.path.join("screenshots", "reference", "breakpoints", "breakpoints.json"),
+        "breakpoints.json",
+    ):
+        bp_path = os.path.join(tdir, rel)
+        if not os.path.exists(bp_path):
+            continue
+        try:
+            data = json.load(open(bp_path, encoding="utf-8"))
+        except Exception:
+            continue
+        entries = data if isinstance(data, list) else data.get("breakpoints") or data.get("viewports") or []
+        if isinstance(entries, dict):
+            key = str(width)
+            if key in entries and isinstance(entries[key], dict):
+                h = entries[key].get("scrollHeight") or entries[key].get("height")
+                if isinstance(h, (int, float)) and h > 0:
+                    return int(round(h)), rel.replace("\\", "/")
+        elif isinstance(entries, list):
+            best = None
+            for item in entries:
+                if not isinstance(item, dict):
+                    continue
+                w = item.get("width") or (item.get("viewport") or {}).get("width")
+                h = item.get("scrollHeight") or item.get("height")
+                if isinstance(w, (int, float)) and isinstance(h, (int, float)) and h > 0:
+                    diff = abs(w - width)
+                    if best is None or diff < best[0]:
+                        best = (diff, int(round(h)))
+            if best is not None and best[0] <= 120:
+                return best[1], rel.replace("\\", "/")
+    return None, None
+
+
+def load_ref_info(slug, width):
+    tdir = os.path.join(TEMPLATES_ROOT, slug)
+    ref_dir = os.path.join(tdir, "screenshots", "reference")
+    oracle_path = os.path.join(ref_dir, f"style-oracle-{width}.json")
     manifest_path = os.path.join(ref_dir, "_manifest.json")
-    meta_path = os.path.join(TEMPLATES_ROOT, slug, "meta.json")
+    meta_path = os.path.join(tdir, "meta.json")
 
     ref_height = None
+    ref_height_source = None
+    ref_height_fallback = False
+    leaked_footer_height = None
+
     if os.path.exists(oracle_path):
         d = json.load(open(oracle_path, encoding="utf-8"))
         ref_height = d.get("scrollHeight")
-    elif os.path.exists(meta_path):
+        ref_height_source = f"style-oracle-{width}.json"
+        if slug == "meenaya-2":
+            for el in d.get("elements", []):
+                if el.get("name") == "Section 7":
+                    bh = (el.get("bbox") or {}).get("height")
+                    if isinstance(bh, (int, float)) and bh > 0:
+                        leaked_footer_height = round(bh, 2)
+                    break
+
+    if ref_height is None:
+        bp_h, bp_src = _lookup_breakpoints_height(tdir, width)
+        if bp_h is not None:
+            ref_height = bp_h
+            ref_height_source = f"{bp_src} (fallback)"
+            ref_height_fallback = True
+
+    if ref_height is None and os.path.exists(meta_path):
         d = json.load(open(meta_path, encoding="utf-8"))
-        ref_height = d.get("mobileHeight") or d.get("scrollHeight")
+        if width <= 480:
+            ref_height = d.get("mobileHeight") or d.get("scrollHeight")
+        elif width <= 1199:
+            ref_height = d.get("tabletHeight") or d.get("desktopHeight") or d.get("scrollHeight")
+        else:
+            ref_height = d.get("desktopHeight") or d.get("scrollHeight")
+        if ref_height is not None:
+            ref_height_source = "meta.json (fallback)"
+            ref_height_fallback = True
 
     expect_music = True
     expect_slideshow = True
@@ -68,26 +145,34 @@ def load_ref_info(slug):
 
     return {
         "refHeight": ref_height,
+        "refHeightSource": ref_height_source,
+        "refHeightFallback": ref_height_fallback,
+        "leakedFooterHeight": leaked_footer_height,
         "expectMusic": expect_music,
         "expectSlideshow": expect_slideshow,
         "expectCountdown": expect_countdown,
     }
 
 
-def smoke_one(browser, base_url, slug):
-    ref = load_ref_info(slug)
+def smoke_one(browser, base_url, slug, width):
+    vp_w, vp_h = VIEWPORTS[width]
+    is_mob = width < 810
+    ref = load_ref_info(slug, width)
     url = f"{base_url.rstrip('/')}/t/{slug}?chrome=0"
-    tpl_out = os.path.join(OUT_ROOT, slug)
+    slug_root = os.path.join(OUT_ROOT, slug)
+    tpl_out = os.path.join(slug_root, f"w{width}")
     os.makedirs(tpl_out, exist_ok=True)
 
-    ctx = browser.new_context(
-        viewport={"width": 390, "height": 844},
-        device_scale_factor=1,
-        is_mobile=True,
-        has_touch=True,
-        user_agent=UA_MOBILE,
-        locale="en-IN",
-    )
+    ctx_kwargs = {
+        "viewport": {"width": vp_w, "height": vp_h},
+        "device_scale_factor": 1,
+        "user_agent": UA_MOBILE if is_mob else UA_DESKTOP,
+        "locale": "en-IN",
+    }
+    if is_mob:
+        ctx_kwargs["is_mobile"] = True
+        ctx_kwargs["has_touch"] = True
+    ctx = browser.new_context(**ctx_kwargs)
     errors = []
 
     t0 = time.perf_counter()
@@ -149,7 +234,7 @@ def smoke_one(browser, base_url, slug):
             }"""
         )
 
-        mid_y = max(0, (metrics["scrollHeight"] // 2) - 422)
+        mid_y = max(0, (metrics["scrollHeight"] // 2) - (vp_h // 2))
         page.evaluate(f"window.scrollTo({{top: {mid_y}, behavior: 'instant'}})")
         try:
             page.evaluate(
@@ -229,11 +314,15 @@ def smoke_one(browser, base_url, slug):
 
     result = {
         "slug": slug,
+        "width": width,
+        "viewportHeight": vp_h,
         "url": url,
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "errors": errors[:20],
         "pageHeight": page_h,
         "refHeight": ref_h,
+        "refHeightSource": ref["refHeightSource"],
+        "refHeightFallback": ref["refHeightFallback"],
         "heightDeltaPct": height_delta_pct,
         "hasAudio": has_audio,
         "hasSlideshow": has_slideshow,
@@ -257,20 +346,59 @@ def smoke_one(browser, base_url, slug):
             "brokenImgs": after_mid["broken"],
             "remoteImgs": after_mid["remote"],
             "reasons": reasons,
+            **(
+                {"leakedFooterHeight": ref["leakedFooterHeight"]}
+                if ref["leakedFooterHeight"] is not None
+                else {}
+            ),
         },
     }
 
-    with open(os.path.join(tpl_out, "result.json"), "w", encoding="utf-8") as f:
+    result_path = os.path.join(tpl_out, "result.json")
+    with open(result_path, "w", encoding="utf-8") as f:
         json.dump(result, f, indent=2, ensure_ascii=False)
 
+    # Preserve legacy 390 paths at verify-reports/smoke/<slug>/ alongside w390/
+    if width == 390:
+        shutil.copy2(top_path, os.path.join(slug_root, "top.png"))
+        shutil.copy2(mid_path, os.path.join(slug_root, "mid.png"))
+        shutil.copy2(result_path, os.path.join(slug_root, "result.json"))
+
     return result
+
+
+def parse_widths(raw_widths):
+    if not raw_widths:
+        return [390]
+    out = []
+    for item in raw_widths:
+        for part in str(item).split(","):
+            part = part.strip()
+            if not part:
+                continue
+            try:
+                w = int(part)
+            except ValueError:
+                raise SystemExit(f"Invalid --width '{part}'. Allowed: 390, 1024, 1440.")
+            if w not in VIEWPORTS:
+                raise SystemExit(f"Unsupported --width {w}. Allowed: 390, 1024, 1440.")
+            if w not in out:
+                out.append(w)
+    return out or [390]
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base-url", default="http://127.0.0.1:5199")
+    ap.add_argument(
+        "--width",
+        action="append",
+        dest="widths",
+        help="Viewport width: 390, 1024, or 1440 (repeatable or comma-separated; default 390).",
+    )
     ap.add_argument("slugs", nargs="*", default=ALL_SLUGS)
     args = ap.parse_args()
+    widths = parse_widths(args.widths)
     slugs = args.slugs if args.slugs else ALL_SLUGS
 
     os.makedirs(OUT_ROOT, exist_ok=True)
@@ -281,18 +409,19 @@ def main():
             args=["--autoplay-policy=no-user-gesture-required", "--disable-dev-shm-usage"],
         )
         try:
-            for slug in slugs:
-                res = smoke_one(browser, args.base_url, slug)
-                results.append(res)
-                status = "PASS" if res["pass"] else "FAIL"
-                dh = f"{res['heightDeltaPct']:+.1f}%" if res["heightDeltaPct"] is not None else "?"
-                note = "; ".join(res["details"]["reasons"]) if res["details"]["reasons"] else "ok"
-                print(
-                    f"[smoke] {slug:18s} {status}  h={res['pageHeight']}/{res['refHeight']} ({dh})  "
-                    f"A={int(res['hasAudio'])} S={int(res['hasSlideshow'])} C={int(res['hasCountdown'])}  "
-                    f"err={len(res['errors'])}  ({res['details']['elapsedSec']}s)  {note}",
-                    flush=True,
-                )
+            for width in widths:
+                for slug in slugs:
+                    res = smoke_one(browser, args.base_url, slug, width)
+                    results.append(res)
+                    status = "PASS" if res["pass"] else "FAIL"
+                    dh = f"{res['heightDeltaPct']:+.1f}%" if res["heightDeltaPct"] is not None else "?"
+                    note = "; ".join(res["details"]["reasons"]) if res["details"]["reasons"] else "ok"
+                    print(
+                        f"[smoke w={width:4d}] {slug:18s} {status}  h={res['pageHeight']}/{res['refHeight']} ({dh})  "
+                        f"A={int(res['hasAudio'])} S={int(res['hasSlideshow'])} C={int(res['hasCountdown'])}  "
+                        f"err={len(res['errors'])}  ({res['details']['elapsedSec']}s)  {note}",
+                        flush=True,
+                    )
         finally:
             browser.close()
 
