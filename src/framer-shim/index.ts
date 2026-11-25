@@ -36,5 +36,5 @@ export {
 } from "./css";
 
 export { getLoadingLazyAtYPosition, Image, Link, RichText } from "./media";
-export { FramerTemplateRoot, useRouteElementId } from "./template-root";
+export { FramerTemplateRoot, resolveTemplateAssetUrl, useRouteElementId } from "./template-root";
 export { withFX, withOptimizedAppearEffect } from "./withFX";

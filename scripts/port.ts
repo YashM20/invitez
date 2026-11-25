@@ -4,9 +4,21 @@ import path from "node:path";
 const REPO_ROOT = path.resolve(import.meta.dir, "..");
 const RESEARCH_ROOT = path.join(REPO_ROOT, "research", "missingpieceinvites");
 const FRAMER_SRC_ROOT = path.join(RESEARCH_ROOT, "framer-source");
+const FRAMER_SRC_DIR = path.join(FRAMER_SRC_ROOT, "src");
 const TEMPLATES_RESEARCH_ROOT = path.join(RESEARCH_ROOT, "templates");
 
 const DEMO_ONLY_STEMS = new Set(["KHQgVYK_f", "LpQMHSxlP"]);
+
+// Shared modules that consume raw asset URLs outside Framer's <Image> component
+// (e.g. raw <img> arrows in SlideShow, `new Image()` in ParticlesBackground_1, metadata strings).
+// In these modules we rewrite remote framerusercontent.com URLs to runtime
+// `resolveTemplateAssetUrl(...)` calls instead of baking `/t/<slug>/...`.
+const RUNTIME_ASSET_SHARED_FILES = new Set([
+  "SlideShow.js",
+  "ParticlesBackground_1.js",
+  "siteMetadata.js",
+  "AnimatedLiquidBackground_Prod.js",
+]);
 
 interface SourceGraphFile {
   file: string;
@@ -49,7 +61,7 @@ interface RouteEntry {
 }
 
 interface AssetManifestEntry {
-  kind: "image" | "svg" | "audio" | "video" | "other";
+  kind: string;
   src: string;
   avif?: string;
   width?: number;
@@ -112,92 +124,143 @@ function targetPathForFile(slug: string, f: SourceGraphFile): string | null {
   if (f.file.includes("framer.com/m/framer/default-utils")) {
     return path.join(REPO_ROOT, "src", "framer-modules", "framer-m", "default-utils.js");
   }
-  // Fallback: sanitized path under framer-modules/misc
-  const safeName = f.filename.replace(/[^A-Za-z0-9._-]/g, "_");
+  const safeName = f.filename.replace(/[^A-Za-z0-9._@-]/g, "_");
   return path.join(REPO_ROOT, "src", "framer-modules", "misc", f.sha256.slice(0, 10), safeName);
 }
 
 /**
- * Strip `https://framerusercontent.com/(images|assets)/...` URLs using the template asset manifest.
- * For srcSet attributes, rewrites each variant URL to its matching optimized width WebP URL.
+ * Locate a transitive module file under research/missingpieceinvites/framer-source/src/
+ * when it was omitted from a template's source-graph.json (e.g. ayodhya's `warp.js`).
+ */
+async function findModuleInFramerSrc(
+  moduleId: string,
+  version: string,
+  fileName: string,
+): Promise<string | null> {
+  const topDirs = await fs.readdir(FRAMER_SRC_DIR, { withFileTypes: true });
+  for (const dirent of topDirs) {
+    if (!dirent.isDirectory()) continue;
+    const candidate = path.join(
+      FRAMER_SRC_DIR,
+      dirent.name,
+      "framerusercontent.com",
+      "modules",
+      moduleId,
+      version,
+      fileName,
+    );
+    if (await fileExists(candidate)) {
+      return toPosix(path.relative(FRAMER_SRC_ROOT, candidate));
+    }
+  }
+  return null;
+}
+
+/**
+ * Rewrite `https://framerusercontent.com/(images|assets)/...` URLs.
+ * - On template-local Page.js: rewrites directly to `/t/<slug>/...` via asset-manifest.json.
+ * - On shared modules (`src/framer-modules/**`): NEVER bakes `/t/<slug>/...`!
+ *   - Framer `<Image>` components resolve original URLs via `AssetManifestContext` at runtime.
+ *   - Non-`<Image>` shared modules (`SlideShow.js`, `ParticlesBackground_1.js`, `siteMetadata.js`,
+ *     `AnimatedLiquidBackground_Prod.js`) wrap URLs with `resolveTemplateAssetUrl(...)` from `"framer"`.
  */
 function rewriteAssetUrls(
   code: string,
   manifest: AssetManifest,
-  isSharedModule: boolean,
+  isPage: boolean,
+  fileName: string,
 ): { code: string; rewrittenCount: number } {
   let rewrittenCount = 0;
 
-  // For shared modules like SlideShow.js, only rewrite URLs that are present in manifest;
-  // for shared SlideShow arrow SVGs we copy them to /shared/images/ if referenced.
-  const lookup = (fullUrl: string): string | null => {
-    const [baseUrl, query] = fullUrl.split("?");
-    const entry = manifest.assets[baseUrl];
-    if (!entry) return null;
+  if (isPage) {
+    const lookup = (fullUrl: string): string | null => {
+      const [baseUrl, query] = fullUrl.split("?");
+      const entry = manifest.assets[baseUrl];
+      if (!entry) return null;
 
-    if (entry.kind === "image" && entry.variants && query) {
-      const params = new URLSearchParams(query);
-      const scaleDownTo = params.get("scale-down-to");
-      if (scaleDownTo) {
-        const num = Number(scaleDownTo);
-        const match = entry.variants.find((v) => v.scaleDownTo === num);
-        if (match) return match.webp;
+      if (entry.kind === "image" && entry.variants && query) {
+        const params = new URLSearchParams(query);
+        const scaleDownTo = params.get("scale-down-to");
+        if (scaleDownTo) {
+          const num = Number(scaleDownTo);
+          const match = entry.variants.find((v) => v.scaleDownTo === num);
+          if (match) return match.webp;
+        }
       }
-    }
-    return entry.src;
-  };
+      return entry.src;
+    };
 
-  // Rewrite framerusercontent.com/(images|assets)/... inside string literals (preserving quotes & srcSet descriptors)
-  const urlRe =
-    /https:\/\/framerusercontent\.com\/(?:images|assets)\/[A-Za-z0-9._-]+(?:\?[^\s"',`)]*)?/g;
-  const out = code.replace(urlRe, (match) => {
-    // Skip Framer editor-only defaultAssetReference data URIs (won't match https anyway)
-    const mapped = lookup(match);
-    if (!mapped) {
-      if (!isSharedModule) {
-        // Might be demo-only asset or non-manifest reference; leave warning comment? No, keep valid JS.
-      }
-      return match;
-    }
-    rewrittenCount++;
-    return mapped;
-  });
+    const urlRe =
+      /https:\/\/framerusercontent\.com\/(?:images|assets)\/[A-Za-z0-9._-]+(?:\?[^\s"',`)]*)?/g;
+    const out = code.replace(urlRe, (match) => {
+      const mapped = lookup(match);
+      if (!mapped) return match;
+      rewrittenCount++;
+      return mapped;
+    });
+    return { code: out, rewrittenCount };
+  }
 
-  return { code: out, rewrittenCount };
+  // Shared module: only wrap non-<Image> consumers with runtime `resolveTemplateAssetUrl(...)`
+  if (RUNTIME_ASSET_SHARED_FILES.has(fileName)) {
+    const quotedUrlRe =
+      /(["'])(https:\/\/framerusercontent\.com\/(?:images|assets)\/[A-Za-z0-9._-]+(?:\?[^"']*)?)\1/g;
+    let out = code.replace(quotedUrlRe, (_m, quote: string, url: string) => {
+      rewrittenCount++;
+      return `resolveTemplateAssetUrl(${quote}${url}${quote})`;
+    });
+    // Also wrap dynamic `img.src = petalImage?.src || ""` in ParticlesBackground_1.js
+    if (fileName === "ParticlesBackground_1.js") {
+      out = out.replace(
+        /img\.src\s*=\s*petalImage\?\.src\s*\|\|\s*""/g,
+        'img.src=resolveTemplateAssetUrl(petalImage?.src||"")',
+      );
+      out = out.replace(/src:petalImage\?\.src/g, "src:resolveTemplateAssetUrl(petalImage?.src)");
+    }
+    if (rewrittenCount > 0 || fileName === "ParticlesBackground_1.js") {
+      out = `import{resolveTemplateAssetUrl}from"framer";\n` + out;
+    }
+    return { code: out, rewrittenCount };
+  }
+
+  return { code, rewrittenCount: 0 };
 }
 
 /**
- * Strip demo-only imports (Watermark KHQgVYK_f, FloatingButton LpQMHSxlP) and vendor checkout URLs.
+ * Strip demo-only imports (Watermark KHQgVYK_f, FloatingButton LpQMHSxlP) and vendor URLs.
+ * Uses `/* PORT-AUTO: ... *\/` so auto-generated stripping never collides with manual `// PORT:` guards.
  */
 function stripDemoOnlyCode(code: string, isPage: boolean): { code: string; stripped: string[] } {
   const stripped: string[] = [];
   let out = code;
 
   if (isPage) {
-    // Replace Watermark import with null component stub
     out = out.replace(
       /import\s+([A-Za-z0-9_$]+)\s+from\s*["']#framer\/local\/canvasComponent\/KHQgVYK_f\/KHQgVYK_f\.js["'];?/g,
       (_m, ident: string) => {
         stripped.push(`import ${ident} (KHQgVYK_f Watermark)`);
-        return `const ${ident}=()=>null;/* PORT: demo-only Watermark stripped */`;
+        return `const ${ident}=()=>null;/* PORT-AUTO: demo-only Watermark stripped */`;
       },
     );
 
-    // Replace FloatingButton import with null component stub
     out = out.replace(
       /import\s+([A-Za-z0-9_$]+)\s+from\s*["']#framer\/local\/canvasComponent\/LpQMHSxlP\/LpQMHSxlP\.js["'];?/g,
       (_m, ident: string) => {
         stripped.push(`import ${ident} (LpQMHSxlP FloatingButton)`);
-        return `const ${ident}=()=>null;/* PORT: demo-only FloatingButton stripped */`;
+        return `const ${ident}=()=>null;/* PORT-AUTO: demo-only FloatingButton stripped */`;
       },
     );
+  }
 
-    // Strip Razorpay / vendor checkout links passed to FloatingButton or anywhere in rendered props
-    out = out.replace(/https:\/\/rzp\.io\/[^\s"'`)]+/g, (m) => {
-      stripped.push(`vendor link ${m}`);
-      return "";
-    });
-    out = out.replace(/https?:\/\/(?:www\.)?missingpiece(?:in)?vites\.com[^\s"'`)]*/g, (m) => {
+  // Strip vendor URLs across page & component files
+  const vendorPatterns: RegExp[] = [
+    /https?:\/\/rzp\.io\/[^\s"'`)]+/g,
+    /https?:\/\/(?:www\.)?missingpiece(?:in)?vites\.com[^\s"'`)]*/g,
+    /https?:\/\/(?:www\.)?missingpiecedesign\.com[^\s"'`)]*/g,
+    /https?:\/\/(?:www\.)?instagram\.com\/missingpieceinvites[^\s"'`)]*/g,
+  ];
+  for (const re of vendorPatterns) {
+    out = out.replace(re, (m) => {
       stripped.push(`vendor link ${m}`);
       return "";
     });
@@ -208,6 +271,9 @@ function stripDemoOnlyCode(code: string, isPage: boolean): { code: string; strip
 
 /**
  * Rewrite all ES import/export specifiers in a ported Framer source file.
+ * Uses a strict import/export regex so JSX prose containing `"from"` is never touched.
+ * Returns any discovered transitive `framerusercontent.com/modules/...` dependencies
+ * that weren't in source-graph.json so the caller can port them recursively.
  */
 function rewriteImports(
   code: string,
@@ -215,23 +281,20 @@ function rewriteImports(
   destAbs: string,
   fileTargetBySourcePath: Map<string, string>,
   fileByModuleKey: Map<string, string>,
-): string {
+  allFiles: SourceGraphFile[],
+): {
+  code: string;
+  missingModules: Array<{ moduleId: string; version: string; fileName: string }>;
+} {
   const shimDir = path.join(REPO_ROOT, "src", "framer-shim");
+  const missingModules: Array<{ moduleId: string; version: string; fileName: string }> = [];
 
-  // Map resolved imports for this file by stem/basename/module_id for #framer/local/* resolution
   const localByStem = new Map<string, string>();
   for (const resolvedSrc of fileEntry.imports_resolved) {
     const resolvedDest = fileTargetBySourcePath.get(resolvedSrc);
     if (!resolvedDest) continue;
     const base = path.basename(resolvedSrc, path.extname(resolvedSrc));
-    // Distinguish webPageMetadata vs canvasComponent vs css by folder or stem
     localByStem.set(base, resolvedDest);
-    if (resolvedSrc.includes(`/modules/`)) {
-      const m = /\/modules\/([^/]+)\/([^/]+)\/([^/]+)$/.exec(resolvedSrc);
-      if (m) {
-        localByStem.set(`${m[1]}/${m[2]}/${m[3]}`, resolvedDest);
-      }
-    }
   }
 
   const resolveSpecifier = (spec: string): string => {
@@ -261,15 +324,37 @@ function rewriteImports(
       return relativeImport(destAbs, target);
     }
 
+    // Generic https://framer.com/m/<rest> (e.g. ayodhya's index-uMsj.js@PVl4bshKvCOZO36e3vK1)
+    const framerMMatch = /^https:\/\/framer\.com\/m\/(.+)$/.exec(spec);
+    if (framerMMatch) {
+      const suffix = framerMMatch[1];
+      const matchSrc =
+        fileEntry.imports_resolved.find(
+          (p) => p.includes(`framer.com/m/${suffix}`) || p.endsWith(`/${suffix}.js`),
+        ) ??
+        allFiles.find(
+          (f) => f.file.includes(`framer.com/m/${suffix}`) || f.file.endsWith(`/${suffix}.js`),
+        )?.file;
+      if (matchSrc) {
+        const target = fileTargetBySourcePath.get(matchSrc);
+        if (target) return relativeImport(destAbs, target);
+      }
+      throw new Error(`[port] Unresolved framer.com/m specifier "${spec}" in ${fileEntry.file}`);
+    }
+
     // https://framerusercontent.com/modules/<id>/<ver>/<file>
     const modMatch = /^https:\/\/framerusercontent\.com\/modules\/([^/]+)\/([^/]+)\/(.+)$/.exec(
       spec,
     );
     if (modMatch) {
-      const key = `${modMatch[1]}/${modMatch[2]}/${modMatch[3]}`;
-      const target =
-        fileByModuleKey.get(key) ??
-        path.join(REPO_ROOT, "src", "framer-modules", modMatch[1], modMatch[2], modMatch[3]);
+      const [, moduleId, version, fileName] = modMatch;
+      const key = `${moduleId}/${version}/${fileName}`;
+      const existing = fileByModuleKey.get(key);
+      if (existing) {
+        return relativeImport(destAbs, existing);
+      }
+      const target = path.join(REPO_ROOT, "src", "framer-modules", moduleId, version, fileName);
+      missingModules.push({ moduleId, version, fileName });
       return relativeImport(destAbs, target);
     }
 
@@ -278,7 +363,6 @@ function rewriteImports(
     if (localMatch) {
       const kind = localMatch[1];
       const stem = localMatch[2];
-      // Find matching entry in fileEntry.imports_resolved
       const candidates = fileEntry.imports_resolved.filter((p) => {
         const bn = path.basename(p, path.extname(p));
         if (bn !== stem) return false;
@@ -287,37 +371,39 @@ function rewriteImports(
         }
         return true;
       });
-      // Prefer metadata folder for webPageMetadata, non-metadata for canvasComponent
       let chosen: string | undefined;
       if (kind === "webPageMetadata") {
         chosen = candidates.find((c) => c.startsWith(`src/${stem}/`)) ?? candidates[0];
+      } else if (kind === "siteMetadata") {
+        chosen = candidates.find((c) => c.includes("siteMetadata")) ?? candidates[0];
       } else {
         chosen = candidates.find((c) => !c.startsWith(`src/${stem}/`)) ?? candidates[0];
       }
       if (chosen) {
         const target = fileTargetBySourcePath.get(chosen);
-        if (target) {
-          return relativeImport(destAbs, target);
-        }
+        if (target) return relativeImport(destAbs, target);
       }
       const fallback = localByStem.get(stem);
-      if (fallback) {
-        return relativeImport(destAbs, fallback);
-      }
+      if (fallback) return relativeImport(destAbs, fallback);
       throw new Error(`[port] Unresolved #framer/local specifier "${spec}" in ${fileEntry.file}`);
     }
 
     return spec;
   };
 
-  // Match static ES imports and re-exports: `from "..."` / `from '...'`
-  return code.replace(
-    /(\bfrom\s*)(["'])([^"']+)\2/g,
+  // Strict ES import/export `from "..."` regex supporting both minified (`import{...}from"..."`,
+  // `import*as X from"..."`, `export{...}from"..."`) and spaced syntax without matching JSX prose.
+  const importExportRe =
+    /(\b(?:import|export)(?:\s+(?:type\s+)?|(?=[{*]))[^;"'`]+?(?:\s+|(?<=[}]))from\s*)(["'])([^"']+)\2/g;
+  const rewritten = code.replace(
+    importExportRe,
     (_m, prefix: string, quote: string, spec: string) => {
       const next = resolveSpecifier(spec);
       return `${prefix}${quote}${next}${quote}`;
     },
   );
+
+  return { code: rewritten, missingModules };
 }
 
 async function generateTemplateWrapper(
@@ -338,7 +424,7 @@ async function generateTemplateWrapper(
   const bpCss =
     `/* Auto-generated by scripts/port.ts from templates/${slug}/rebuild/css/02-framer-breakpoint-css.css */\n` +
     rawBp +
-    `\n/* PORT: prevent stripped Watermark / Buy button 1px layout spacers from capturing pointer events */\n` +
+    `\n/* PORT-AUTO: prevent stripped Watermark / Buy button 1px layout spacers from capturing pointer events */\n` +
     `[data-framer-name="Watermark"], [data-framer-name="Buy button stack"] { pointer-events: none !important; }\n`;
   await fs.writeFile(bpDst, bpCss, "utf8");
 
@@ -392,7 +478,6 @@ async function portTemplate(slug: string, force: boolean): Promise<void> {
   const routeEntry = routes.find((r) => r.path === sg.route_path || r.route_id === sg.route_id);
   const anchors = routeEntry?.anchors ?? {};
 
-  // Build maps for import resolution
   const fileTargetBySourcePath = new Map<string, string>();
   const fileByModuleKey = new Map<string, string>();
 
@@ -409,10 +494,16 @@ async function portTemplate(slug: string, force: boolean): Promise<void> {
   let preservedCount = 0;
   let skippedDemo = 0;
   let skippedVendor = 0;
+  let transitiveCount = 0;
   let totalAssetRewrites = 0;
   const strippedNotes: string[] = [];
 
-  for (const f of sg.files) {
+  // Process sg.files + any discovered transitive dependencies (e.g. warp.js in ayodhya)
+  const queue: SourceGraphFile[] = [...sg.files];
+  const queuedKeys = new Set<string>(sg.files.map((f) => f.file));
+
+  while (queue.length > 0) {
+    const f = queue.shift()!;
     if (f.demo_only.is_demo_only_file || DEMO_ONLY_STEMS.has(f.stem)) {
       skippedDemo++;
       continue;
@@ -425,10 +516,10 @@ async function portTemplate(slug: string, force: boolean): Promise<void> {
     const destAbs = fileTargetBySourcePath.get(f.file);
     if (!destAbs) continue;
 
-    // Respect manual `// PORT:` edits unless `--force`
+    // Protect ANY file containing a manual `// PORT:` comment unless `--force`
     if (!force && (await fileExists(destAbs))) {
       const existing = await fs.readFile(destAbs, "utf8");
-      if (existing.includes("// PORT:") && !existing.startsWith("// Ported by scripts/port.ts")) {
+      if (existing.includes("// PORT:")) {
         preservedCount++;
         continue;
       }
@@ -440,27 +531,75 @@ async function portTemplate(slug: string, force: boolean): Promise<void> {
     }
 
     let code = await fs.readFile(srcAbs, "utf8");
-
-    // Strip sourcemap trailer comments pointing to missing .map files
     code = code.replace(/\/\/#\s*sourceMappingURL=.*$/gm, "");
 
     const isPage = f.role === "page";
-    const isSharedModule = !isPage;
 
-    // 1. Strip demo-only imports/links
+    // 1. Strip demo-only imports & vendor URLs
     const stripped = stripDemoOnlyCode(code, isPage);
     code = stripped.code;
     strippedNotes.push(...stripped.stripped);
 
-    // 2. Rewrite ES imports
-    code = rewriteImports(code, f, destAbs, fileTargetBySourcePath, fileByModuleKey);
+    // 2. Rewrite ES import/export specifiers & discover transitive modules
+    const impRes = rewriteImports(
+      code,
+      f,
+      destAbs,
+      fileTargetBySourcePath,
+      fileByModuleKey,
+      sg.files,
+    );
+    code = impRes.code;
 
-    // 3. Rewrite asset URLs
-    const assetsRes = rewriteAssetUrls(code, manifest, isSharedModule);
+    for (const miss of impRes.missingModules) {
+      const foundRel = await findModuleInFramerSrc(miss.moduleId, miss.version, miss.fileName);
+      if (!foundRel) {
+        throw new Error(
+          `[port:${slug}] Missing transitive module ${miss.moduleId}/${miss.version}/${miss.fileName} referenced by ${f.file}`,
+        );
+      }
+      if (!queuedKeys.has(foundRel)) {
+        queuedKeys.add(foundRel);
+        const targetAbs = path.join(
+          REPO_ROOT,
+          "src",
+          "framer-modules",
+          miss.moduleId,
+          miss.version,
+          miss.fileName,
+        );
+        fileTargetBySourcePath.set(foundRel, targetAbs);
+        fileByModuleKey.set(`${miss.moduleId}/${miss.version}/${miss.fileName}`, targetAbs);
+        queue.push({
+          file: foundRel,
+          filename: miss.fileName,
+          stem: path.basename(miss.fileName, path.extname(miss.fileName)),
+          display_name: miss.fileName,
+          imported_as: [],
+          role: "util",
+          bytes: 0,
+          sha256: "",
+          module_id: miss.moduleId,
+          version: miss.version,
+          framer_apis: [],
+          imports_resolved: [],
+          demo_only: {
+            is_demo_only_file: false,
+            reasons: [],
+            demo_only_nodes: [],
+            demo_only_links: [],
+          },
+        });
+        transitiveCount++;
+      }
+    }
+
+    // 3. Rewrite asset URLs (direct `/t/<slug>/...` on Page.js; runtime resolver on shared modules)
+    const assetsRes = rewriteAssetUrls(code, manifest, isPage, f.filename);
     code = assetsRes.code;
     totalAssetRewrites += assetsRes.rewrittenCount;
 
-    // 4. For `Page.js`, remove Watermark `Trans` transparent-overlay images (demo-only helper)
+    // 4. Mark Watermark Trans overlays aria-hidden
     if (isPage) {
       code = code.replace(
         /data-framer-name":"Trans"/g,
@@ -468,14 +607,12 @@ async function portTemplate(slug: string, force: boolean): Promise<void> {
       );
     }
 
-    // 5. Add reproducible header
     const header = `// Ported by scripts/port.ts from ${f.file}\n`;
     await ensureDir(path.dirname(destAbs));
     await fs.writeFile(destAbs, header + code, "utf8");
     portedCount++;
   }
 
-  // Copy base.css into src/base.css if missing or forced
   const baseCssSrc = path.join(FRAMER_SRC_ROOT, "runtime", "base.css");
   const baseCssDst = path.join(REPO_ROOT, "src", "base.css");
   if (force || !(await fileExists(baseCssDst))) {
@@ -485,8 +622,8 @@ async function portTemplate(slug: string, force: boolean): Promise<void> {
   await generateTemplateWrapper(slug, anchors, force);
 
   console.log(
-    `[port:${slug}] done — ${portedCount} files ported (${preservedCount} preserved), ` +
-      `${skippedDemo} demo-only skipped, ${skippedVendor} vendor mapped to npm/shim, ` +
+    `[port:${slug}] done — ${portedCount} files ported (+${transitiveCount} transitive, ${preservedCount} preserved), ` +
+      `${skippedDemo} demo-only skipped, ${skippedVendor} vendor mapped, ` +
       `${totalAssetRewrites} asset URLs rewritten, ${strippedNotes.length} demo-only items stripped`,
   );
   if (strippedNotes.length > 0) {

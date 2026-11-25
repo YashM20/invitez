@@ -24,12 +24,38 @@ export interface TemplateAssetManifest {
 }
 
 export interface IndexedAssetManifest {
+  slug: string;
   byOriginalUrl: Record<string, AssetManifestEntry>;
   byLocalSrc: Record<string, AssetManifestEntry>;
 }
 
 const AnchorElementsContext = createContext<Record<string, string>>({});
 const AssetManifestContext = createContext<IndexedAssetManifest | null>(null);
+
+// Module-level active manifest updated synchronously during render so shared
+// non-hook code (e.g. SlideShow default arrows, ParticlesBackground canvas img,
+// siteMetadata) resolves framerusercontent.com URLs to the active template's
+// local /t/<slug>/... path without baking slugs into src/framer-modules/.
+let activeIndexedManifest: IndexedAssetManifest | null = null;
+
+export function resolveTemplateAssetUrl(url: string | undefined | null): string {
+  if (!url) return "";
+  if (!url.startsWith("https://framerusercontent.com/")) return url;
+  const manifest = activeIndexedManifest;
+  if (!manifest) return url;
+  const [baseUrl, query] = url.split("?");
+  const entry = manifest.byOriginalUrl[baseUrl];
+  if (!entry) return url;
+  if (entry.kind === "image" && entry.variants && query) {
+    const scaleDownTo = new URLSearchParams(query).get("scale-down-to");
+    if (scaleDownTo) {
+      const num = Number(scaleDownTo);
+      const match = entry.variants.find((v) => v.scaleDownTo === num);
+      if (match) return match.webp;
+    }
+  }
+  return entry.src;
+}
 
 export function useRouteElementId(elementId: string, _routeId?: string): string {
   const anchors = useContext(AnchorElementsContext);
@@ -47,7 +73,12 @@ export interface FramerTemplateRootProps {
   children: ReactNode;
 }
 
-export function FramerTemplateRoot({ anchors, assetManifest, children }: FramerTemplateRootProps) {
+export function FramerTemplateRoot({
+  slug,
+  anchors,
+  assetManifest,
+  children,
+}: FramerTemplateRootProps) {
   const reducedMotionOverride = useShellStore((s) => s.reducedMotionOverride);
   const muted = useShellStore((s) => s.muted);
 
@@ -63,8 +94,10 @@ export function FramerTemplateRoot({ anchors, assetManifest, children }: FramerT
         }
       }
     }
-    return { byOriginalUrl: assetManifest.assets, byLocalSrc };
-  }, [assetManifest]);
+    return { slug, byOriginalUrl: assetManifest.assets, byLocalSrc };
+  }, [slug, assetManifest]);
+
+  activeIndexedManifest = indexed;
 
   // Sync global shell mute state to any template <audio> elements
   useEffect(() => {

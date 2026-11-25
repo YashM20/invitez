@@ -76,9 +76,9 @@ function buildPictureSources(
 } {
   if (!entry || entry.kind !== "image") {
     return {
-      webpSrc: bg.src ?? "",
-      webpSrcSet: bg.srcSet,
-      sizes: bg.srcSet ? bg.sizes : undefined,
+      webpSrc: entry?.src ?? bg.src ?? "",
+      webpSrcSet: entry ? undefined : bg.srcSet,
+      sizes: !entry && bg.srcSet ? bg.sizes : undefined,
     };
   }
 

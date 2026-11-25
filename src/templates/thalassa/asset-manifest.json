@@ -1,0 +1,809 @@
+{
+  "slug": "thalassa",
+  "assets": {
+    "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.webp",
+      "avif": "/t/thalassa/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.avif",
+      "width": 1200,
+      "height": 630
+    },
+    "https://framerusercontent.com/assets/VRr5oPbK8EC2e8xlsQcVIsS47c.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/VRr5oPbK8EC2e8xlsQcVIsS47c.webp",
+      "avif": "/t/thalassa/images/VRr5oPbK8EC2e8xlsQcVIsS47c.avif",
+      "width": 64,
+      "height": 64
+    },
+    "https://framerusercontent.com/assets/sKByii4E0DcSBy2zIyyHTxzCEt8.mp3": {
+      "kind": "audio",
+      "src": "/t/thalassa/audio/sKByii4E0DcSBy2zIyyHTxzCEt8.mp3"
+    },
+    "https://framerusercontent.com/images/025XnvK41fOjF7kG0dgCunVNTcc.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/025XnvK41fOjF7kG0dgCunVNTcc.webp",
+      "avif": "/t/thalassa/images/025XnvK41fOjF7kG0dgCunVNTcc.avif",
+      "width": 1347,
+      "height": 4645,
+      "variants": [
+        {
+          "width": 593,
+          "scaleDownTo": 2048,
+          "webp": "/t/thalassa/images/025XnvK41fOjF7kG0dgCunVNTcc-593w.webp",
+          "avif": "/t/thalassa/images/025XnvK41fOjF7kG0dgCunVNTcc-593w.avif"
+        },
+        {
+          "width": 1187,
+          "scaleDownTo": 4096,
+          "webp": "/t/thalassa/images/025XnvK41fOjF7kG0dgCunVNTcc-1187w.webp",
+          "avif": "/t/thalassa/images/025XnvK41fOjF7kG0dgCunVNTcc-1187w.avif"
+        },
+        {
+          "width": 1347,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/025XnvK41fOjF7kG0dgCunVNTcc.webp",
+          "avif": "/t/thalassa/images/025XnvK41fOjF7kG0dgCunVNTcc.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/0Kj3SYeVnofFFPYZupnBgL8iF4.jpeg": {
+      "kind": "image",
+      "src": "/t/thalassa/images/0Kj3SYeVnofFFPYZupnBgL8iF4.webp",
+      "avif": "/t/thalassa/images/0Kj3SYeVnofFFPYZupnBgL8iF4.avif",
+      "width": 1080,
+      "height": 1350,
+      "variants": [
+        {
+          "width": 819,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/0Kj3SYeVnofFFPYZupnBgL8iF4-819w.webp",
+          "avif": "/t/thalassa/images/0Kj3SYeVnofFFPYZupnBgL8iF4-819w.avif"
+        },
+        {
+          "width": 1080,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/0Kj3SYeVnofFFPYZupnBgL8iF4.webp",
+          "avif": "/t/thalassa/images/0Kj3SYeVnofFFPYZupnBgL8iF4.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/0OP0chhTYt5XIODuolhFrRLMEXI.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/0OP0chhTYt5XIODuolhFrRLMEXI.webp",
+      "avif": "/t/thalassa/images/0OP0chhTYt5XIODuolhFrRLMEXI.avif",
+      "width": 601,
+      "height": 601,
+      "variants": [
+        {
+          "width": 512,
+          "scaleDownTo": 512,
+          "webp": "/t/thalassa/images/0OP0chhTYt5XIODuolhFrRLMEXI-512w.webp",
+          "avif": "/t/thalassa/images/0OP0chhTYt5XIODuolhFrRLMEXI-512w.avif"
+        },
+        {
+          "width": 601,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/0OP0chhTYt5XIODuolhFrRLMEXI.webp",
+          "avif": "/t/thalassa/images/0OP0chhTYt5XIODuolhFrRLMEXI.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/11KSGbIZoRSg4pjdnUoif6MKHI.svg": {
+      "kind": "svg",
+      "src": "/t/thalassa/images/11KSGbIZoRSg4pjdnUoif6MKHI.svg"
+    },
+    "https://framerusercontent.com/images/2y7rmnnLSdctDsA2mtHKFgfu8.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/2y7rmnnLSdctDsA2mtHKFgfu8.webp",
+      "avif": "/t/thalassa/images/2y7rmnnLSdctDsA2mtHKFgfu8.avif",
+      "width": 1349,
+      "height": 1160,
+      "variants": [
+        {
+          "width": 512,
+          "scaleDownTo": 512,
+          "webp": "/t/thalassa/images/2y7rmnnLSdctDsA2mtHKFgfu8-512w.webp",
+          "avif": "/t/thalassa/images/2y7rmnnLSdctDsA2mtHKFgfu8-512w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/2y7rmnnLSdctDsA2mtHKFgfu8-1024w.webp",
+          "avif": "/t/thalassa/images/2y7rmnnLSdctDsA2mtHKFgfu8-1024w.avif"
+        },
+        {
+          "width": 1349,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/2y7rmnnLSdctDsA2mtHKFgfu8.webp",
+          "avif": "/t/thalassa/images/2y7rmnnLSdctDsA2mtHKFgfu8.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/4fHc4bl78ifelzGvtoSGzYTp28.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/4fHc4bl78ifelzGvtoSGzYTp28.webp",
+      "avif": "/t/thalassa/images/4fHc4bl78ifelzGvtoSGzYTp28.avif",
+      "width": 1696,
+      "height": 2528,
+      "variants": [
+        {
+          "width": 686,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/4fHc4bl78ifelzGvtoSGzYTp28-686w.webp",
+          "avif": "/t/thalassa/images/4fHc4bl78ifelzGvtoSGzYTp28-686w.avif"
+        },
+        {
+          "width": 1373,
+          "scaleDownTo": 2048,
+          "webp": "/t/thalassa/images/4fHc4bl78ifelzGvtoSGzYTp28-1373w.webp",
+          "avif": "/t/thalassa/images/4fHc4bl78ifelzGvtoSGzYTp28-1373w.avif"
+        },
+        {
+          "width": 1696,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/4fHc4bl78ifelzGvtoSGzYTp28.webp",
+          "avif": "/t/thalassa/images/4fHc4bl78ifelzGvtoSGzYTp28.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/5suou0FMJMkajEAwbnuSvyUyk8.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/5suou0FMJMkajEAwbnuSvyUyk8.webp",
+      "avif": "/t/thalassa/images/5suou0FMJMkajEAwbnuSvyUyk8.avif",
+      "width": 1696,
+      "height": 2528,
+      "variants": [
+        {
+          "width": 686,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/5suou0FMJMkajEAwbnuSvyUyk8-686w.webp",
+          "avif": "/t/thalassa/images/5suou0FMJMkajEAwbnuSvyUyk8-686w.avif"
+        },
+        {
+          "width": 1373,
+          "scaleDownTo": 2048,
+          "webp": "/t/thalassa/images/5suou0FMJMkajEAwbnuSvyUyk8-1373w.webp",
+          "avif": "/t/thalassa/images/5suou0FMJMkajEAwbnuSvyUyk8-1373w.avif"
+        },
+        {
+          "width": 1696,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/5suou0FMJMkajEAwbnuSvyUyk8.webp",
+          "avif": "/t/thalassa/images/5suou0FMJMkajEAwbnuSvyUyk8.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/6tTbkXggWgQCAJ4DO2QEdXXmgM.svg": {
+      "kind": "svg",
+      "src": "/t/thalassa/images/6tTbkXggWgQCAJ4DO2QEdXXmgM.svg"
+    },
+    "https://framerusercontent.com/images/6tUL6N8p40INoMoTwAhxIStFQEM.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/6tUL6N8p40INoMoTwAhxIStFQEM.webp",
+      "avif": "/t/thalassa/images/6tUL6N8p40INoMoTwAhxIStFQEM.avif",
+      "width": 1024,
+      "height": 1536,
+      "variants": [
+        {
+          "width": 682,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/6tUL6N8p40INoMoTwAhxIStFQEM-682w.webp",
+          "avif": "/t/thalassa/images/6tUL6N8p40INoMoTwAhxIStFQEM-682w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/6tUL6N8p40INoMoTwAhxIStFQEM.webp",
+          "avif": "/t/thalassa/images/6tUL6N8p40INoMoTwAhxIStFQEM.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/9dYO8hkwMMVI342dnInQ8krMc.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/9dYO8hkwMMVI342dnInQ8krMc.webp",
+      "avif": "/t/thalassa/images/9dYO8hkwMMVI342dnInQ8krMc.avif",
+      "width": 280,
+      "height": 280
+    },
+    "https://framerusercontent.com/images/Au6Fd8xhKZQHzSYz9pi4y994x0.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/Au6Fd8xhKZQHzSYz9pi4y994x0.webp",
+      "avif": "/t/thalassa/images/Au6Fd8xhKZQHzSYz9pi4y994x0.avif",
+      "width": 1696,
+      "height": 2528,
+      "variants": [
+        {
+          "width": 686,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/Au6Fd8xhKZQHzSYz9pi4y994x0-686w.webp",
+          "avif": "/t/thalassa/images/Au6Fd8xhKZQHzSYz9pi4y994x0-686w.avif"
+        },
+        {
+          "width": 1373,
+          "scaleDownTo": 2048,
+          "webp": "/t/thalassa/images/Au6Fd8xhKZQHzSYz9pi4y994x0-1373w.webp",
+          "avif": "/t/thalassa/images/Au6Fd8xhKZQHzSYz9pi4y994x0-1373w.avif"
+        },
+        {
+          "width": 1696,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/Au6Fd8xhKZQHzSYz9pi4y994x0.webp",
+          "avif": "/t/thalassa/images/Au6Fd8xhKZQHzSYz9pi4y994x0.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/BNJySXU2cl7CeaztfJ1nRX8VQ.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/BNJySXU2cl7CeaztfJ1nRX8VQ.webp",
+      "avif": "/t/thalassa/images/BNJySXU2cl7CeaztfJ1nRX8VQ.avif",
+      "width": 693,
+      "height": 1633,
+      "variants": [
+        {
+          "width": 693,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/BNJySXU2cl7CeaztfJ1nRX8VQ.webp",
+          "avif": "/t/thalassa/images/BNJySXU2cl7CeaztfJ1nRX8VQ.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/C4uVdaa65I6JQXJENtPLtXzAzm4.jpeg": {
+      "kind": "image",
+      "src": "/t/thalassa/images/C4uVdaa65I6JQXJENtPLtXzAzm4.webp",
+      "avif": "/t/thalassa/images/C4uVdaa65I6JQXJENtPLtXzAzm4.avif",
+      "width": 1080,
+      "height": 1350,
+      "variants": [
+        {
+          "width": 819,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/C4uVdaa65I6JQXJENtPLtXzAzm4-819w.webp",
+          "avif": "/t/thalassa/images/C4uVdaa65I6JQXJENtPLtXzAzm4-819w.avif"
+        },
+        {
+          "width": 1080,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/C4uVdaa65I6JQXJENtPLtXzAzm4.webp",
+          "avif": "/t/thalassa/images/C4uVdaa65I6JQXJENtPLtXzAzm4.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.webp",
+      "avif": "/t/thalassa/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.avif",
+      "width": 393,
+      "height": 852,
+      "variants": [
+        {
+          "width": 393,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.webp",
+          "avif": "/t/thalassa/images/CrkrJDdeoM65OHFWoOmjt0Jln9Y.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/ILYwQmiM0BwCQXyWZOmYDs1das.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/ILYwQmiM0BwCQXyWZOmYDs1das.webp",
+      "avif": "/t/thalassa/images/ILYwQmiM0BwCQXyWZOmYDs1das.avif",
+      "width": 1059,
+      "height": 1589,
+      "variants": [
+        {
+          "width": 682,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/ILYwQmiM0BwCQXyWZOmYDs1das-682w.webp",
+          "avif": "/t/thalassa/images/ILYwQmiM0BwCQXyWZOmYDs1das-682w.avif"
+        },
+        {
+          "width": 1059,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/ILYwQmiM0BwCQXyWZOmYDs1das.webp",
+          "avif": "/t/thalassa/images/ILYwQmiM0BwCQXyWZOmYDs1das.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/JMNW65TcFnbnqk7tvvcKTE1FFY.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/JMNW65TcFnbnqk7tvvcKTE1FFY.webp",
+      "avif": "/t/thalassa/images/JMNW65TcFnbnqk7tvvcKTE1FFY.avif",
+      "width": 256,
+      "height": 256
+    },
+    "https://framerusercontent.com/images/KlQOCMPl0XkN6S7OIiOgs23Y.jpeg": {
+      "kind": "image",
+      "src": "/t/thalassa/images/KlQOCMPl0XkN6S7OIiOgs23Y.webp",
+      "avif": "/t/thalassa/images/KlQOCMPl0XkN6S7OIiOgs23Y.avif",
+      "width": 1080,
+      "height": 1350,
+      "variants": [
+        {
+          "width": 819,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/KlQOCMPl0XkN6S7OIiOgs23Y-819w.webp",
+          "avif": "/t/thalassa/images/KlQOCMPl0XkN6S7OIiOgs23Y-819w.avif"
+        },
+        {
+          "width": 1080,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/KlQOCMPl0XkN6S7OIiOgs23Y.webp",
+          "avif": "/t/thalassa/images/KlQOCMPl0XkN6S7OIiOgs23Y.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/LENdqLGZfQLT3Zxa1eREfKCcmI.jpeg": {
+      "kind": "image",
+      "src": "/t/thalassa/images/LENdqLGZfQLT3Zxa1eREfKCcmI.webp",
+      "avif": "/t/thalassa/images/LENdqLGZfQLT3Zxa1eREfKCcmI.avif",
+      "width": 1080,
+      "height": 1350,
+      "variants": [
+        {
+          "width": 819,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/LENdqLGZfQLT3Zxa1eREfKCcmI-819w.webp",
+          "avif": "/t/thalassa/images/LENdqLGZfQLT3Zxa1eREfKCcmI-819w.avif"
+        },
+        {
+          "width": 1080,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/LENdqLGZfQLT3Zxa1eREfKCcmI.webp",
+          "avif": "/t/thalassa/images/LENdqLGZfQLT3Zxa1eREfKCcmI.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/LoSKPEWODa1GunmbO0EegZ6Nz3c.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/LoSKPEWODa1GunmbO0EegZ6Nz3c.webp",
+      "avif": "/t/thalassa/images/LoSKPEWODa1GunmbO0EegZ6Nz3c.avif",
+      "width": 1696,
+      "height": 2528,
+      "variants": [
+        {
+          "width": 686,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/LoSKPEWODa1GunmbO0EegZ6Nz3c-686w.webp",
+          "avif": "/t/thalassa/images/LoSKPEWODa1GunmbO0EegZ6Nz3c-686w.avif"
+        },
+        {
+          "width": 1373,
+          "scaleDownTo": 2048,
+          "webp": "/t/thalassa/images/LoSKPEWODa1GunmbO0EegZ6Nz3c-1373w.webp",
+          "avif": "/t/thalassa/images/LoSKPEWODa1GunmbO0EegZ6Nz3c-1373w.avif"
+        },
+        {
+          "width": 1696,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/LoSKPEWODa1GunmbO0EegZ6Nz3c.webp",
+          "avif": "/t/thalassa/images/LoSKPEWODa1GunmbO0EegZ6Nz3c.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/QxCj6eoHIK02vQBQC80q9Ed7HsI.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/QxCj6eoHIK02vQBQC80q9Ed7HsI.webp",
+      "avif": "/t/thalassa/images/QxCj6eoHIK02vQBQC80q9Ed7HsI.avif",
+      "width": 693,
+      "height": 12592,
+      "variants": [
+        {
+          "width": 693,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/QxCj6eoHIK02vQBQC80q9Ed7HsI.webp",
+          "avif": "/t/thalassa/images/QxCj6eoHIK02vQBQC80q9Ed7HsI.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/RttAsgUe3QcIagbPWF96SYxFYE.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/RttAsgUe3QcIagbPWF96SYxFYE.webp",
+      "avif": "/t/thalassa/images/RttAsgUe3QcIagbPWF96SYxFYE.avif",
+      "width": 1336,
+      "height": 624,
+      "variants": [
+        {
+          "width": 512,
+          "scaleDownTo": 512,
+          "webp": "/t/thalassa/images/RttAsgUe3QcIagbPWF96SYxFYE-512w.webp",
+          "avif": "/t/thalassa/images/RttAsgUe3QcIagbPWF96SYxFYE-512w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/RttAsgUe3QcIagbPWF96SYxFYE-1024w.webp",
+          "avif": "/t/thalassa/images/RttAsgUe3QcIagbPWF96SYxFYE-1024w.avif"
+        },
+        {
+          "width": 1336,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/RttAsgUe3QcIagbPWF96SYxFYE.webp",
+          "avif": "/t/thalassa/images/RttAsgUe3QcIagbPWF96SYxFYE.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/SdIUakYEIKxJCq0s01mrWj4BKQo.jpeg": {
+      "kind": "image",
+      "src": "/t/thalassa/images/SdIUakYEIKxJCq0s01mrWj4BKQo.webp",
+      "avif": "/t/thalassa/images/SdIUakYEIKxJCq0s01mrWj4BKQo.avif",
+      "width": 1080,
+      "height": 1350,
+      "variants": [
+        {
+          "width": 819,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/SdIUakYEIKxJCq0s01mrWj4BKQo-819w.webp",
+          "avif": "/t/thalassa/images/SdIUakYEIKxJCq0s01mrWj4BKQo-819w.avif"
+        },
+        {
+          "width": 1080,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/SdIUakYEIKxJCq0s01mrWj4BKQo.webp",
+          "avif": "/t/thalassa/images/SdIUakYEIKxJCq0s01mrWj4BKQo.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.webp",
+      "avif": "/t/thalassa/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.avif",
+      "width": 1024,
+      "height": 1024,
+      "variants": [
+        {
+          "width": 512,
+          "scaleDownTo": 512,
+          "webp": "/t/thalassa/images/WtUtKiZfYvFe6ob7yo3S6KaxT4-512w.webp",
+          "avif": "/t/thalassa/images/WtUtKiZfYvFe6ob7yo3S6KaxT4-512w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.webp",
+          "avif": "/t/thalassa/images/WtUtKiZfYvFe6ob7yo3S6KaxT4.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/X560LnKi1To2JqXFBCn9fWH5n0.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/X560LnKi1To2JqXFBCn9fWH5n0.webp",
+      "avif": "/t/thalassa/images/X560LnKi1To2JqXFBCn9fWH5n0.avif",
+      "width": 1696,
+      "height": 2528,
+      "variants": [
+        {
+          "width": 686,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/X560LnKi1To2JqXFBCn9fWH5n0-686w.webp",
+          "avif": "/t/thalassa/images/X560LnKi1To2JqXFBCn9fWH5n0-686w.avif"
+        },
+        {
+          "width": 1373,
+          "scaleDownTo": 2048,
+          "webp": "/t/thalassa/images/X560LnKi1To2JqXFBCn9fWH5n0-1373w.webp",
+          "avif": "/t/thalassa/images/X560LnKi1To2JqXFBCn9fWH5n0-1373w.avif"
+        },
+        {
+          "width": 1696,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/X560LnKi1To2JqXFBCn9fWH5n0.webp",
+          "avif": "/t/thalassa/images/X560LnKi1To2JqXFBCn9fWH5n0.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/a419J1KdzVtZR9Jh5dZ3Lyu6RU.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/a419J1KdzVtZR9Jh5dZ3Lyu6RU.webp",
+      "avif": "/t/thalassa/images/a419J1KdzVtZR9Jh5dZ3Lyu6RU.avif",
+      "width": 236,
+      "height": 260
+    },
+    "https://framerusercontent.com/images/bKXt6DkwRZae9s3CQASZkOZGA.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/bKXt6DkwRZae9s3CQASZkOZGA.webp",
+      "avif": "/t/thalassa/images/bKXt6DkwRZae9s3CQASZkOZGA.avif",
+      "width": 1024,
+      "height": 1024,
+      "variants": [
+        {
+          "width": 512,
+          "scaleDownTo": 512,
+          "webp": "/t/thalassa/images/bKXt6DkwRZae9s3CQASZkOZGA-512w.webp",
+          "avif": "/t/thalassa/images/bKXt6DkwRZae9s3CQASZkOZGA-512w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/bKXt6DkwRZae9s3CQASZkOZGA.webp",
+          "avif": "/t/thalassa/images/bKXt6DkwRZae9s3CQASZkOZGA.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/eJP5CWHTXk7vpBFwgKNnevhWwso.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/eJP5CWHTXk7vpBFwgKNnevhWwso.webp",
+      "avif": "/t/thalassa/images/eJP5CWHTXk7vpBFwgKNnevhWwso.avif",
+      "width": 1024,
+      "height": 1024,
+      "variants": [
+        {
+          "width": 512,
+          "scaleDownTo": 512,
+          "webp": "/t/thalassa/images/eJP5CWHTXk7vpBFwgKNnevhWwso-512w.webp",
+          "avif": "/t/thalassa/images/eJP5CWHTXk7vpBFwgKNnevhWwso-512w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/eJP5CWHTXk7vpBFwgKNnevhWwso.webp",
+          "avif": "/t/thalassa/images/eJP5CWHTXk7vpBFwgKNnevhWwso.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY.webp",
+      "avif": "/t/thalassa/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY.avif",
+      "width": 1024,
+      "height": 1536,
+      "variants": [
+        {
+          "width": 682,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY-682w.webp",
+          "avif": "/t/thalassa/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY-682w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY.webp",
+          "avif": "/t/thalassa/images/iS3ts4kTWQdx3wHxV4eRWhlM6GY.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/igxDnCEjBozB9NGYPnTUlljFk.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/igxDnCEjBozB9NGYPnTUlljFk.webp",
+      "avif": "/t/thalassa/images/igxDnCEjBozB9NGYPnTUlljFk.avif",
+      "width": 1024,
+      "height": 1536,
+      "variants": [
+        {
+          "width": 682,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/igxDnCEjBozB9NGYPnTUlljFk-682w.webp",
+          "avif": "/t/thalassa/images/igxDnCEjBozB9NGYPnTUlljFk-682w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/igxDnCEjBozB9NGYPnTUlljFk.webp",
+          "avif": "/t/thalassa/images/igxDnCEjBozB9NGYPnTUlljFk.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc.webp",
+      "avif": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc.avif",
+      "width": 2914,
+      "height": 2891,
+      "variants": [
+        {
+          "width": 512,
+          "scaleDownTo": 512,
+          "webp": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc-512w.webp",
+          "avif": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc-512w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc-1024w.webp",
+          "avif": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc-1024w.avif"
+        },
+        {
+          "width": 2048,
+          "scaleDownTo": 2048,
+          "webp": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc-2048w.webp",
+          "avif": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc-2048w.avif"
+        },
+        {
+          "width": 2914,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc.webp",
+          "avif": "/t/thalassa/images/lkjJYEzOGIA7bz1eXTWpMfHpsjc.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/mj25duGiUpfC7a6C23F79AWhRQ.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/mj25duGiUpfC7a6C23F79AWhRQ.webp",
+      "avif": "/t/thalassa/images/mj25duGiUpfC7a6C23F79AWhRQ.avif",
+      "width": 693,
+      "height": 1633,
+      "variants": [
+        {
+          "width": 693,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/mj25duGiUpfC7a6C23F79AWhRQ.webp",
+          "avif": "/t/thalassa/images/mj25duGiUpfC7a6C23F79AWhRQ.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc.webp",
+      "avif": "/t/thalassa/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc.avif",
+      "width": 1024,
+      "height": 1024,
+      "variants": [
+        {
+          "width": 512,
+          "scaleDownTo": 512,
+          "webp": "/t/thalassa/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc-512w.webp",
+          "avif": "/t/thalassa/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc-512w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc.webp",
+          "avif": "/t/thalassa/images/nlWOMLIMhz1MNMSV0qDfTHbCJUc.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/oF4EOl0T8L2z0USZyrooFg4yvUo.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/oF4EOl0T8L2z0USZyrooFg4yvUo.webp",
+      "avif": "/t/thalassa/images/oF4EOl0T8L2z0USZyrooFg4yvUo.avif",
+      "width": 1344,
+      "height": 1784,
+      "variants": [
+        {
+          "width": 771,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/oF4EOl0T8L2z0USZyrooFg4yvUo-771w.webp",
+          "avif": "/t/thalassa/images/oF4EOl0T8L2z0USZyrooFg4yvUo-771w.avif"
+        },
+        {
+          "width": 1344,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/oF4EOl0T8L2z0USZyrooFg4yvUo.webp",
+          "avif": "/t/thalassa/images/oF4EOl0T8L2z0USZyrooFg4yvUo.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/sFkGSaEvHpEqgVJaIZWEiY0Pg.jpeg": {
+      "kind": "image",
+      "src": "/t/thalassa/images/sFkGSaEvHpEqgVJaIZWEiY0Pg.webp",
+      "avif": "/t/thalassa/images/sFkGSaEvHpEqgVJaIZWEiY0Pg.avif",
+      "width": 1080,
+      "height": 1350,
+      "variants": [
+        {
+          "width": 819,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/sFkGSaEvHpEqgVJaIZWEiY0Pg-819w.webp",
+          "avif": "/t/thalassa/images/sFkGSaEvHpEqgVJaIZWEiY0Pg-819w.avif"
+        },
+        {
+          "width": 1080,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/sFkGSaEvHpEqgVJaIZWEiY0Pg.webp",
+          "avif": "/t/thalassa/images/sFkGSaEvHpEqgVJaIZWEiY0Pg.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/trrcGmnZNE98GqZNMGRxrszIfs.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/trrcGmnZNE98GqZNMGRxrszIfs.webp",
+      "avif": "/t/thalassa/images/trrcGmnZNE98GqZNMGRxrszIfs.avif",
+      "width": 1349,
+      "height": 2024,
+      "variants": [
+        {
+          "width": 682,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/trrcGmnZNE98GqZNMGRxrszIfs-682w.webp",
+          "avif": "/t/thalassa/images/trrcGmnZNE98GqZNMGRxrszIfs-682w.avif"
+        },
+        {
+          "width": 1349,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/trrcGmnZNE98GqZNMGRxrszIfs.webp",
+          "avif": "/t/thalassa/images/trrcGmnZNE98GqZNMGRxrszIfs.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/unZZWhOkyxdkg8F1mKw33yJK5pQ.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/unZZWhOkyxdkg8F1mKw33yJK5pQ.webp",
+      "avif": "/t/thalassa/images/unZZWhOkyxdkg8F1mKw33yJK5pQ.avif",
+      "width": 508,
+      "height": 531,
+      "variants": [
+        {
+          "width": 508,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/unZZWhOkyxdkg8F1mKw33yJK5pQ.webp",
+          "avif": "/t/thalassa/images/unZZWhOkyxdkg8F1mKw33yJK5pQ.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/v9jhccrgysVwRTdG4f3mxuVOOz0.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/v9jhccrgysVwRTdG4f3mxuVOOz0.webp",
+      "avif": "/t/thalassa/images/v9jhccrgysVwRTdG4f3mxuVOOz0.avif",
+      "width": 266,
+      "height": 266
+    },
+    "https://framerusercontent.com/images/vmiHxRiVTiLBELBYKuhh4QTUn4.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/vmiHxRiVTiLBELBYKuhh4QTUn4.webp",
+      "avif": "/t/thalassa/images/vmiHxRiVTiLBELBYKuhh4QTUn4.avif",
+      "width": 1349,
+      "height": 2021,
+      "variants": [
+        {
+          "width": 683,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/vmiHxRiVTiLBELBYKuhh4QTUn4-683w.webp",
+          "avif": "/t/thalassa/images/vmiHxRiVTiLBELBYKuhh4QTUn4-683w.avif"
+        },
+        {
+          "width": 1349,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/vmiHxRiVTiLBELBYKuhh4QTUn4.webp",
+          "avif": "/t/thalassa/images/vmiHxRiVTiLBELBYKuhh4QTUn4.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/wgilolwZ1fZqJrgAxnJIth4BFNI.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/wgilolwZ1fZqJrgAxnJIth4BFNI.webp",
+      "avif": "/t/thalassa/images/wgilolwZ1fZqJrgAxnJIth4BFNI.avif",
+      "width": 1349,
+      "height": 1158,
+      "variants": [
+        {
+          "width": 512,
+          "scaleDownTo": 512,
+          "webp": "/t/thalassa/images/wgilolwZ1fZqJrgAxnJIth4BFNI-512w.webp",
+          "avif": "/t/thalassa/images/wgilolwZ1fZqJrgAxnJIth4BFNI-512w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/wgilolwZ1fZqJrgAxnJIth4BFNI-1024w.webp",
+          "avif": "/t/thalassa/images/wgilolwZ1fZqJrgAxnJIth4BFNI-1024w.avif"
+        },
+        {
+          "width": 1349,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/wgilolwZ1fZqJrgAxnJIth4BFNI.webp",
+          "avif": "/t/thalassa/images/wgilolwZ1fZqJrgAxnJIth4BFNI.avif"
+        }
+      ]
+    },
+    "https://framerusercontent.com/images/zUjMeX1Vi81LrP1ei9hBLurabM.png": {
+      "kind": "image",
+      "src": "/t/thalassa/images/zUjMeX1Vi81LrP1ei9hBLurabM.webp",
+      "avif": "/t/thalassa/images/zUjMeX1Vi81LrP1ei9hBLurabM.avif",
+      "width": 1024,
+      "height": 1536,
+      "variants": [
+        {
+          "width": 682,
+          "scaleDownTo": 1024,
+          "webp": "/t/thalassa/images/zUjMeX1Vi81LrP1ei9hBLurabM-682w.webp",
+          "avif": "/t/thalassa/images/zUjMeX1Vi81LrP1ei9hBLurabM-682w.avif"
+        },
+        {
+          "width": 1024,
+          "scaleDownTo": null,
+          "webp": "/t/thalassa/images/zUjMeX1Vi81LrP1ei9hBLurabM.webp",
+          "avif": "/t/thalassa/images/zUjMeX1Vi81LrP1ei9hBLurabM.avif"
+        }
+      ]
+    }
+  }
+}

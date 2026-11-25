@@ -21,7 +21,7 @@ Prep for 13 templates: see 05-prep-report.md
 ## Open pipeline issues (from 05-prep-report.md), fix before phase 3
 
 - [x] `assets.ts` ignored `"type": "image"` (singular) → 226 rasters in meenaya, meenaya-2, raabta, raabta-2, thalassa and whimsical weren't optimised. Fixed by the coordinator; assets re-run with `--force`.
-- [ ] `port.ts`: ayodhya has 2 unresolved imports: `framer.com/m/index-uMsj.js@PVl4bshKvCOZO36e3vK1` (AnimatedLiquidBackground_Prod) and `warp.js`, which is missing from ayodhya's source-graph.
-- [ ] `port.ts`: the `// PORT:` guard still overwrites hand edits unless line 1 is also deleted. Make "file contains `// PORT:`" alone enough to protect it.
-- [ ] `port.ts`: per-template asset rewriting bakes `/t/<slug>/…` into **shared** modules (SlideShow.js differs for 12 of 13 templates; also siteMetadata.js, ClhOBRucY.js, ParticlesBackground_1.js). Shared modules need template-relative asset resolution (e.g. a per-template asset base from context), not hard-coded slugs.
-- [ ] `port.ts`: vendor URLs left unstripped (missingpiecedesign.com on beach; instagram.com/missingpieceinvites on laavan, thalassa and whimsical), and the `from "…"` import regex falsely matches JSX text on 4 templates.
+- [x] `port.ts`: ayodhya has 2 unresolved imports: `framer.com/m/index-uMsj.js@PVl4bshKvCOZO36e3vK1` (AnimatedLiquidBackground_Prod) and `warp.js`, which is missing from ayodhya's source-graph.
+- [x] `port.ts`: the `// PORT:` guard still overwrites hand edits unless line 1 is also deleted. Make "file contains `// PORT:`" alone enough to protect it.
+- [x] `port.ts`: per-template asset rewriting bakes `/t/<slug>/…` into **shared** modules (SlideShow.js differs for 12 of 13 templates; also siteMetadata.js, ClhOBRucY.js, ParticlesBackground_1.js). Shared modules need template-relative asset resolution (e.g. a per-template asset base from context), not hard-coded slugs.
+- [x] `port.ts`: vendor URLs left unstripped (missingpiecedesign.com on beach; instagram.com/missingpieceinvites on laavan, thalassa and whimsical), and the `from "…"` import regex falsely matches JSX text on 4 templates.

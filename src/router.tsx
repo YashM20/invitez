@@ -9,9 +9,26 @@ import {
 import { Gallery } from "./shell/Gallery";
 import { TemplateFrame } from "./shell/TemplateFrame";
 
-const TEMPLATE_LOADERS: Record<string, LazyExoticComponent<ComponentType>> = {
-  city: lazy(() => import("./templates/city")),
+const TEMPLATE_IMPORTERS: Record<string, () => Promise<{ default: ComponentType }>> = {
+  ayodhya: () => import("./templates/ayodhya"),
+  beach: () => import("./templates/beach"),
+  city: () => import("./templates/city"),
+  "city-2": () => import("./templates/city-2"),
+  "city-3": () => import("./templates/city-3"),
+  laavan: () => import("./templates/laavan"),
+  meenaya: () => import("./templates/meenaya"),
+  "meenaya-2": () => import("./templates/meenaya-2"),
+  mountain: () => import("./templates/mountain"),
+  raabta: () => import("./templates/raabta"),
+  "raabta-2": () => import("./templates/raabta-2"),
+  "savethedate-city2": () => import("./templates/savethedate-city2"),
+  thalassa: () => import("./templates/thalassa"),
+  whimsical: () => import("./templates/whimsical"),
 };
+
+const TEMPLATE_LOADERS: Record<string, LazyExoticComponent<ComponentType>> = Object.fromEntries(
+  Object.entries(TEMPLATE_IMPORTERS).map(([slug, loader]) => [slug, lazy(loader)]),
+);
 
 function parseRoute(pathname: string): { kind: "gallery" } | { kind: "template"; slug: string } {
   const clean = pathname.replace(/\/+$/, "") || "/";
@@ -38,6 +55,10 @@ export function AppRouter() {
     window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
   }, []);
 
+  const prefetchTemplate = useCallback((slug: string) => {
+    void TEMPLATE_IMPORTERS[slug]?.();
+  }, []);
+
   const route = parseRoute(pathname);
 
   if (route.kind === "template") {
@@ -50,5 +71,5 @@ export function AppRouter() {
     );
   }
 
-  return <Gallery onNavigate={navigate} />;
+  return <Gallery onNavigate={navigate} onPrefetch={prefetchTemplate} />;
 }
