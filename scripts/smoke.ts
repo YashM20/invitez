@@ -3,20 +3,34 @@ import path from "node:path";
 
 const REPO_ROOT = path.resolve(import.meta.dir, "..");
 const DEFAULT_BASE_URL = "http://127.0.0.1:5199";
-const DEFAULT_PYTHON_VENV =
-  "C:\\Users\\INTEGR~1\\AppData\\Local\\Temp\\claude\\daf0527b5e58a809\\c8e65a8d-cbe7-488a-8b28-de7858673d8c\\scratchpad\\venv\\Scripts\\python.exe";
 
 const ALLOWED_WIDTHS = new Set(["390", "1024", "1440"]);
 
 function resolvePythonCmd(): string[] {
   const envPy = process.env.VERIFY_PYTHON;
   if (envPy && fs.existsSync(envPy)) return [envPy];
-  if (fs.existsSync(DEFAULT_PYTHON_VENV)) return [DEFAULT_PYTHON_VENV];
   return ["uv", "run", "--with", "playwright", "--with", "pillow", "python"];
+}
+
+function printHelp(): void {
+  console.log(`Usage: bun run scripts/smoke.ts [options] [slug ...]
+
+Options:
+  --base-url <url>      Base URL of running Vite server (default: ${DEFAULT_BASE_URL})
+  --width <w[,w...]>    Viewport width(s): 390, 1024, 1440 (repeatable or comma-separated)
+  -h, --help            Show this help message and exit
+
+Environment:
+  VERIFY_PYTHON         Optional path to a Python executable with playwright + pillow
+                        (defaults to: uv run --with playwright --with pillow python)`);
 }
 
 async function main(): Promise<void> {
   const argv = process.argv.slice(2);
+  if (argv.includes("-h") || argv.includes("--help")) {
+    printHelp();
+    return;
+  }
   let baseUrl = DEFAULT_BASE_URL;
   const widths: string[] = [];
   const slugs: string[] = [];

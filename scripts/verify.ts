@@ -3,17 +3,42 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const REPO_ROOT = path.resolve(import.meta.dir, "..");
-const DEFAULT_PYTHON_VENV =
-  "C:\\Users\\INTEGR~1\\AppData\\Local\\Temp\\claude\\daf0527b5e58a809\\c8e65a8d-cbe7-488a-8b28-de7858673d8c\\scratchpad\\venv\\Scripts\\python.exe";
 
 function resolvePythonCmd(): string[] {
   const envPy = process.env.VERIFY_PYTHON;
   if (envPy && fsSync.existsSync(envPy)) return [envPy];
-  if (fsSync.existsSync(DEFAULT_PYTHON_VENV)) return [DEFAULT_PYTHON_VENV];
   return ["uv", "run", "--with", "playwright", "--with", "pillow", "python"];
 }
 
+function printHelp(): void {
+  console.log(`Usage: bun run scripts/verify.ts [slug] [options]
+
+Options:
+  --slug <slug>         Template slug to verify (default: city; also accepted as 1st positional arg)
+  --base-url <url>      Base URL of an already-running Vite server (appends /t/<slug>?chrome=0)
+  --url <url>           Full target URL to verify directly
+  --widths <list>       Comma-separated widths (default: 390,1024,1440)
+  --stride <n>          Sample every Nth reference scroll offset (default: 1)
+  --threshold <n>       Per-channel RGB abs delta threshold (default: 18)
+  --seed <n>            Deterministic Math.random seed (default: 1337)
+  --intro               Capture and diff intro timelines (390, 1440)
+  --interactions        Verify music toggle, slideshow autoplay/dots, and countdown tick
+  --no-oracle           Skip style-oracle height/section comparison
+  --no-mask-petals      Do not mask unseeded falling-petal canvases
+  --no-mask-slideshow   Do not mask wall-clock slideshow viewport regions
+  --clock-countdown     Use E5 countdown clock offset during scroll/intro captures
+  --out <dir>           Output report directory (default: verify-reports/<slug>)
+  --port <n>            Local Vite port if verify starts its own server (default: 4179)
+  --preview             Start \`bun run preview\` instead of \`bun run dev\` when spawning a server
+  -h, --help            Show this help message and exit
+
+Environment:
+  VERIFY_PYTHON         Optional path to a Python executable with playwright + pillow
+                        (defaults to: uv run --with playwright --with pillow python)`);
+}
+
 interface VerifyOptions {
+  help: boolean;
   slug: string;
   url?: string;
   baseUrl?: string;
@@ -34,6 +59,7 @@ interface VerifyOptions {
 
 function parseArgs(argv: string[]): VerifyOptions {
   const opts: VerifyOptions = {
+    help: false,
     slug: "city",
     widths: "390,1024,1440",
     stride: 1,
@@ -51,7 +77,9 @@ function parseArgs(argv: string[]): VerifyOptions {
 
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
-    if (arg === "--slug" && argv[i + 1]) {
+    if (arg === "-h" || arg === "--help") {
+      opts.help = true;
+    } else if (arg === "--slug" && argv[i + 1]) {
       opts.slug = argv[++i];
     } else if (arg === "--url" && argv[i + 1]) {
       opts.url = argv[++i];
@@ -106,10 +134,31 @@ async function waitForServer(url: string, timeoutMs = 20000): Promise<void> {
 
 async function main(): Promise<void> {
   const opts = parseArgs(process.argv.slice(2));
+  if (opts.help) {
+    printHelp();
+    return;
+  }
   const runnerPath = path.join(REPO_ROOT, "scripts", "verify_runner.py");
   const outDir = opts.out ?? path.join(REPO_ROOT, "verify-reports", opts.slug);
 
   let serverProc: ReturnType<typeof Bun.spawn> | null = null;
+  const stopServer = () => {
+    if (serverProc) {
+      try {
+        serverProc.kill();
+      } catch {
+        // ignore if already exited
+      }
+      serverProc = null;
+    }
+  };
+  const onSignal = (sig: NodeJS.Signals) => {
+    stopServer();
+    process.exit(sig === "SIGINT" ? 130 : 143);
+  };
+  process.on("SIGINT", onSignal);
+  process.on("SIGTERM", onSignal);
+
   let targetUrl = opts.url;
 
   try {
@@ -163,16 +212,17 @@ async function main(): Promise<void> {
     });
     const code = await proc.exited;
     if (code !== 0) {
-      process.exit(code);
+      process.exitCode = code;
+      return;
     }
 
     const mdPath = path.join(outDir, "report.md");
     const reportMd = await fs.readFile(mdPath, "utf8");
     console.log("\n" + reportMd);
   } finally {
-    if (serverProc) {
-      serverProc.kill();
-    }
+    process.off("SIGINT", onSignal);
+    process.off("SIGTERM", onSignal);
+    stopServer();
   }
 }
 

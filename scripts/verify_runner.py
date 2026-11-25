@@ -748,6 +748,25 @@ def verify_intro(
         cand_intro_dir = os.path.join(out_dir, f"intro_{width}")
         os.makedirs(cand_intro_dir, exist_ok=True)
         ctx = make_context(browser, w, h, seed=seed)
+        # Lock WAAPI compositor animations (which Playwright's page.clock does not freeze)
+        # so appear animations created on mount start paused at t=0 and seek in lockstep.
+        ctx.add_init_script(
+            """(() => {
+              window.__verifyWaapiMs = 0;
+              const origAnimate = Element.prototype.animate;
+              if (typeof origAnimate === 'function') {
+                Element.prototype.animate = function(...args) {
+                  const anim = origAnimate.apply(this, args);
+                  try {
+                    anim.__verifySpawnMs = window.__verifyWaapiMs || 0;
+                    anim.pause();
+                    anim.currentTime = 0;
+                  } catch {}
+                  return anim;
+                };
+              }
+            })();"""
+        )
         samples = []
         try:
             page = ctx.new_page()
@@ -765,12 +784,25 @@ def verify_intro(
             wait_for_template_mount(page)
             intro_decode = await_visible_images(page, timeout_ms=15000)
 
+            sync_waapi = """(ms) => {
+              window.__verifyWaapiMs = ms;
+              if (!document.getAnimations) return;
+              for (const anim of document.getAnimations()) {
+                try {
+                  if (anim.__verifySpawnMs === undefined) anim.__verifySpawnMs = 0;
+                  anim.pause();
+                  anim.currentTime = Math.max(0, ms - anim.__verifySpawnMs);
+                } catch {}
+              }
+            }"""
+
             prev_ms = 0
             for ms in sample_ms:
                 delta = ms - prev_ms
                 if delta > 0:
                     advance_clock(page, delta, step_ms=50)
                 prev_ms = ms
+                page.evaluate(sync_waapi, ms)
                 cand_f = os.path.join(cand_intro_dir, f"t{ms:04d}.jpg")
                 page.screenshot(path=cand_f, type="jpeg", quality=JPEG_QUALITY)
 
@@ -813,17 +845,44 @@ def verify_interactions(browser, slug, url, seed=1337):
           return {
             src: aud ? (aud.currentSrc || aud.src || aud.getAttribute('src')) : null,
             paused: aud ? aud.paused : null,
+            readyState: aud ? aud.readyState : null,
             loop: aud ? aud.loop : null,
             iconAria: icon ? icon.getAttribute('aria-label') : null,
           };
         }"""
+        # Wait for audio canplay (readyState >= 3) on heavy/large tracks before reading initial state & clicking
+        if page.locator("audio").count() > 0:
+            try:
+                page.wait_for_function(
+                    "() => { const a = document.querySelector('audio'); return !a || a.readyState >= 3; }",
+                    timeout=15000,
+                )
+            except Exception:
+                pass
+            page.wait_for_timeout(300)
         aud0 = page.evaluate(read_audio)
         if aud0 and page.locator(".framer-audio-icon").count() > 0:
-            page.locator(".framer-audio-icon").first.click(force=True, timeout=5000)
-            page.wait_for_timeout(800)
+            page.locator(".framer-audio-icon").first.click(force=True, timeout=10000)
+            try:
+                page.wait_for_function(
+                    "(prev) => { const a = document.querySelector('audio'); return a && a.paused !== prev; }",
+                    arg=aud0["paused"],
+                    timeout=6000,
+                )
+            except Exception:
+                pass
+            page.wait_for_timeout(300)
             aud1 = page.evaluate(read_audio)
-            page.locator(".framer-audio-icon").first.click(force=True, timeout=5000)
-            page.wait_for_timeout(800)
+            page.locator(".framer-audio-icon").first.click(force=True, timeout=10000)
+            try:
+                page.wait_for_function(
+                    "(prev) => { const a = document.querySelector('audio'); return a && a.paused !== prev; }",
+                    arg=aud1["paused"],
+                    timeout=6000,
+                )
+            except Exception:
+                pass
+            page.wait_for_timeout(300)
             aud2 = page.evaluate(read_audio)
             report["music"] = {
                 "initial": aud0,
