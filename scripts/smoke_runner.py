@@ -264,6 +264,44 @@ def smoke_one(browser, base_url, slug, width):
               return { broken: broken.slice(0, 10), remote: remote.slice(0, 10) };
             }"""
         )
+
+        # Verify slideshow is actually visible (not stuck at OPACITY_0 = 0.001)
+        slideshow_check = {"visible": None, "opacity": None, "visibleSlides": 0}
+        if metrics["hasSlideshow"]:
+            page.evaluate(
+                """() => {
+                  const ctrl = document.querySelector('.framer--slideshow-controls');
+                  const sec = ctrl?.closest('section') || ctrl?.parentElement;
+                  if (sec) sec.scrollIntoView({ behavior: 'instant', block: 'center' });
+                }"""
+            )
+            page.wait_for_timeout(400)
+            slideshow_check = page.evaluate(
+                """() => {
+                  const ctrl = document.querySelector('.framer--slideshow-controls');
+                  const sec = ctrl?.closest('section') || ctrl?.parentElement;
+                  if (!sec) return { visible: false, opacity: 0, visibleSlides: 0 };
+                  const op = parseFloat(getComputedStyle(sec).opacity || '0');
+                  const vw = window.innerWidth;
+                  const vh = window.innerHeight;
+                  // Slideshow wraps each slide in <li style="display:contents">, so measure its direct element children
+                  const slideEls = Array.from(sec.querySelectorAll('ul > li > *, ul > :not(li)'));
+                  let visibleSlides = 0;
+                  for (const el of slideEls) {
+                    const cs = getComputedStyle(el);
+                    if (cs.visibility === 'hidden' || parseFloat(cs.opacity || '1') <= 0.01) continue;
+                    const r = el.getBoundingClientRect();
+                    if (r.width > 1 && r.height > 1 && r.bottom > 0 && r.top < vh && r.right > 0 && r.left < vw) {
+                      visibleSlides++;
+                    }
+                  }
+                  return {
+                    visible: op > 0.5 && visibleSlides > 0,
+                    opacity: Number.isFinite(op) ? Math.round(op * 1000) / 1000 : 0,
+                    visibleSlides,
+                  };
+                }"""
+            )
     finally:
         ctx.close()
 
@@ -277,10 +315,13 @@ def smoke_one(browser, base_url, slug, width):
 
     has_audio = metrics["hasAudio"]
     has_slideshow = metrics["hasSlideshow"]
+    slideshow_visible = slideshow_check["visible"]
     has_countdown = metrics["hasCountdown"]
 
     music_ok = (not ref["expectMusic"]) or has_audio
-    slideshow_ok = (not ref["expectSlideshow"]) or has_slideshow
+    slideshow_ok = (not ref["expectSlideshow"]) or (has_slideshow and bool(slideshow_visible))
+    if has_slideshow and slideshow_visible is False:
+        slideshow_ok = False
     countdown_ok = (not ref["expectCountdown"]) or has_countdown
     rendered_ok = metrics["namedCount"] > 5 and page_h > 500 and metrics["textLen"] > 10
     errors_ok = len(errors) == 0
@@ -304,7 +345,12 @@ def smoke_one(browser, base_url, slug, width):
     if not music_ok:
         reasons.append("missing audio")
     if not slideshow_ok:
-        reasons.append("missing slideshow")
+        if not has_slideshow:
+            reasons.append("missing slideshow")
+        else:
+            reasons.append(
+                f"invisible slideshow (opacity={slideshow_check['opacity']}, visibleSlides={slideshow_check['visibleSlides']})"
+            )
     if not countdown_ok:
         reasons.append("missing countdown")
     if after_mid["broken"]:
@@ -326,6 +372,7 @@ def smoke_one(browser, base_url, slug, width):
         "heightDeltaPct": height_delta_pct,
         "hasAudio": has_audio,
         "hasSlideshow": has_slideshow,
+        "slideshowVisible": slideshow_visible,
         "hasCountdown": has_countdown,
         "pass": passed,
         "expect": {
@@ -341,6 +388,8 @@ def smoke_one(browser, base_url, slug, width):
             "loadedImgs": metrics["loadedImgs"],
             "audioSrc": metrics["audioSrc"],
             "slideshowDots": metrics["slideshowDots"],
+            "slideshowOpacity": slideshow_check["opacity"],
+            "visibleSlides": slideshow_check["visibleSlides"],
             "countdownText": metrics["countdownText"],
             "canvasCount": metrics["canvasCount"],
             "brokenImgs": after_mid["broken"],
