@@ -2,7 +2,9 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
-sharp.concurrency(2);
+// Low default concurrency so background --force runs stay polite on shared machines
+const concurrency = Math.max(1, Number(process.env.ASSETS_CONCURRENCY ?? 1) || 1);
+sharp.concurrency(concurrency);
 
 const REPO_ROOT = path.resolve(import.meta.dir, "..");
 const RESEARCH_TEMPLATES = path.join(REPO_ROOT, "research", "missingpieceinvites", "templates");
@@ -105,6 +107,7 @@ async function encodeImagePair(
   srcPath: string,
   webpPath: string,
   avifPath: string,
+  scaleDownTo: number | null,
   resizeWidth: number | null,
   force: boolean,
 ): Promise<void> {
@@ -112,16 +115,29 @@ async function encodeImagePair(
   const needAvif = force || !(await fileExists(avifPath));
   if (!needWebp && !needAvif) return;
 
+  // Match Framer CDN's `?scale-down-to=N` resize math: cap the longest side to N
+  // while preserving the original aspect ratio (Math.round on the short side),
+  // rather than resizing by the floored `srcset` width descriptor.
   const basePipeline = () => {
     const p = sharp(srcPath, { limitInputPixels: false });
+    if (scaleDownTo !== null) {
+      return p.resize({
+        width: scaleDownTo,
+        height: scaleDownTo,
+        fit: "inside",
+        withoutEnlargement: true,
+      });
+    }
     return resizeWidth ? p.resize({ width: resizeWidth, withoutEnlargement: true }) : p;
   };
 
   if (needWebp) {
-    await basePipeline().webp({ quality: 92, alphaQuality: 100 }).toFile(webpPath);
+    await basePipeline().webp({ quality: 85, alphaQuality: 100 }).toFile(webpPath);
   }
   if (needAvif) {
-    await basePipeline().avif({ quality: 82, effort: 1 }).toFile(avifPath);
+    await basePipeline()
+      .avif({ quality: 85, effort: 2, chromaSubsampling: "4:4:4" })
+      .toFile(avifPath);
   }
 }
 
@@ -174,7 +190,7 @@ async function processTemplateAssets(slug: string, force: boolean): Promise<void
       const fullWebpAbs = path.join(pubBase, "images", fullWebpName);
       const fullAvifAbs = path.join(pubBase, "images", fullAvifName);
 
-      await encodeImagePair(srcAbs, fullWebpAbs, fullAvifAbs, null, force);
+      await encodeImagePair(srcAbs, fullWebpAbs, fullAvifAbs, null, null, force);
       rasterCount++;
 
       const variants: ManifestVariant[] = [];
@@ -184,7 +200,11 @@ async function processTemplateAssets(slug: string, force: boolean): Promise<void
         if (!v.width_px || seenWidths.has(v.width_px)) continue;
         seenWidths.add(v.width_px);
 
-        if (v.scale_down_to === null || (dims && v.width_px >= dims.width)) {
+        const fitsOriginal =
+          v.scale_down_to === null ||
+          (dims && Math.max(dims.width, dims.height) <= v.scale_down_to);
+
+        if (fitsOriginal) {
           variants.push({
             width: v.width_px,
             scaleDownTo: v.scale_down_to,
@@ -198,6 +218,7 @@ async function processTemplateAssets(slug: string, force: boolean): Promise<void
             srcAbs,
             path.join(pubBase, "images", vWebpName),
             path.join(pubBase, "images", vAvifName),
+            v.scale_down_to,
             v.width_px,
             force,
           );
