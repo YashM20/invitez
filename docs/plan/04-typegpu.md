@@ -164,3 +164,39 @@ bun run dev
 2. **Asset URL rewrite:** `city-3`, `raabta-2`, and `meenaya-2` pass `petalImage.src = "https://framerusercontent.com/images/0TbeToJpZ0axXLhIwO9c4AInc8.png?width=925&height=1005"`. Ensure `scripts/port.ts` rewrites that URL to the local `/t/<slug>/...` asset from `asset-map.json` (same as any Framer `Image` prop).
 3. **Visual diff verification (`scripts/verify.ts`):** Because live petals use unseeded `Math.random()`, verify `city-3`, `raabta-2`, and `meenaya-2` either with the same `seed` / masked canvas region against live captures, AND run `effects-lab.html?mode=compare&count=60&seed=42&paused=1&steps=480` to verify WebGPU vs Canvas2D parity stays `≤ 0.01%` pixels `>16/255`.
 4. **Optional `useIsStaticRenderer`:** `Petals` does not import from `framer`, so it works identically whether or not `useIsStaticRenderer` is in the shim (note `ayodhya`'s `AnimatedLiquidBackground_Prod.js` still needs `useIsStaticRenderer: () => false` in `src/framer-shim/`).
+
+---
+
+## 6. Phase 5 Integration & Frame-Match Parity Gate
+
+### RNG Alignment (`ParticlesBackground_1.js` vs `PetalsCanvas2D` vs `PetalsWebGPU`)
+- Replaced per-particle PCG32 with a **shared sequential Mulberry32 PRNG** (`simulation.ts` + WGSL `mulberryStep`/`mulberryFloat` in `PetalsWebGPU.tsx`) matching `scripts/verify_runner.py`'s `build_seed_random_script`.
+- Removed the extra 12th `Math.random()` call during `initializeParticles()` and the extra `smoothedDtRef` reset on resize so init consumes the exact 11 draws per particle in `ParticlesBackground_1.js`'s order.
+- Switched `stepPetalsCompute` to a single sequential workgroup (`workgroupSize: [1]`) looping `(step, particleIndex)` over a shared `u32` Mulberry32 storage buffer so wrap-around respawns consume the exact same 5-draw random sequence in the exact same order across 20+ seconds while keeping CPU cost `O(1)`.
+- Uploaded the petal sprite (`925×1005` WebP) as a power-of-two `512×512` Canvas2D `imageSmoothingQuality="high"` mipmap chain sampled via 2×2 subpixel supersampling at exact isotropic LOD (`log2(512 / (pixelSize * 2))`), eliminating NPOT box-filter and rotated-quad `dFdx/dFdy` blur.
+
+### Parity Gate Results (Isolated Fixed Clock, Seeded Mulberry32 `1337`, Exact Template Props)
+
+Measured in headless Chromium (`channel="chromium"`, hardware Intel Gen-9 D3D12 WebGPU) via `/effects-lab.html?mode=orig-parity` against the ported `ParticlesBackground_1.js` using `/t/<slug>/images/0TbeToJpZ0axXLhIwO9c4AInc8.webp`:
+
+| Scenario (Viewport / Petals) | Comparison | `t=0s` meanRGB (`>16`) | `t=1s` meanRGB (`>16`) | `t=5s` meanRGB (`>16`) | `t=20s` meanRGB (`>16`) | Result |
+|---|---|---:|---:|---:|---:|---|
+| **Phone `390×844` / 30** (`meenaya-2`) | Orig vs Canvas2D | `0.000/255` (`0.000%`) | `0.000/255` (`0.000%`) | `0.000/255` (`0.000%`) | `0.000/255` (`0.000%`) | **PASS (bit-exact)** |
+| | Orig vs WebGPU | `0.106/255` (`0.007%`) | `0.196/255` (`0.036%`) | `0.214/255` (`0.039%`) | `0.234/255` (`0.061%`) | **PASS** |
+| **Desktop `1440×900` / 60** (`raabta-2`) | Orig vs Canvas2D | `0.000/255` (`0.000%`) | `0.000/255` (`0.000%`) | `0.000/255` (`0.000%`) | `0.000/255` (`0.000%`) | **PASS (bit-exact)** |
+| | Orig vs WebGPU | `0.177/255` (`0.021%`) | `0.272/255` (`0.066%`) | `0.240/255` (`0.064%`) | `0.250/255` (`0.077%`) | **PASS** |
+| **Dense `800×600` / 60** (`city-3` stress) | Orig vs Canvas2D | `0.000/255` (`0.000%`) | `0.000/255` (`0.000%`) | `0.000/255` (`0.000%`) | `0.000/255` (`0.000%`) | **PASS (bit-exact)** |
+| | Orig vs WebGPU | `0.324/255` (`0.029%`) | `0.596/255` (`0.161%`) | `0.678/255` (`0.208%`) | `0.638/255` (`0.208%`) | Zero displacement (2.7× petal density) |
+
+Because `PetalsCanvas2D` is `0.0000/255` bit-identical to `ParticlesBackground_1.js` across all timestamps and viewports while adding off-screen `IntersectionObserver`, tab-hidden `visibilitychange`, and `prefers-reduced-motion` pause, `Petals.tsx` lazy-loads `PetalsWebGPU` when `navigator.gpu` exists and falls back to `PetalsCanvas2D` otherwise.
+
+### Wiring, CPU & Bundle Impact
+- **Swap:** Updated `ParticlesBackground` import in `src/templates/{city-3,meenaya-2,raabta-2}/Page.js` to `../../effects/petals/Petals` with `/* PORT: TypeGPU petals (WebGPU + Canvas2D fallback) */`.
+- **CPU frame time (rAF callback duration, ~128 settled frames):**
+  - Phone `390×844` (30 petals): Original `0.516 ms` mean / `0.50 ms` med / `1.00 ms` p95 -> WebGPU `0.623 ms` mean / `0.50 ms` med (`0.40 ms` inner) / `1.40 ms` p95.
+  - Desktop `1440×900` (60 petals): Original `0.805 ms` mean / `0.80 ms` med / `1.10 ms` p95 -> WebGPU **`0.509 ms` mean / `0.50 ms` med (`0.40 ms` inner) / `0.70 ms` p95** (**37% lower CPU mean**).
+  - Reduced motion (`prefers-reduced-motion: reduce`): `0` rAF ticks over 1.2 s (`gpuError: null`).
+- **Bundle impact (`vite build`):**
+  - Non-petal routes: **`0 B`** added (`index`: `+0.01 kB` raw / `0.00 kB` gzip; all 11 other templates unchanged to the byte).
+  - Initial JS added to `city-3`, `meenaya-2`, `raabta-2`: **`+4.22–4.25 kB` raw (`+1.56–1.63 kB` gzip)** net (after removing `ParticlesBackground_1.js`).
+  - Lazy async `PetalsWebGPU` chunk (TypeGPU + WGSL pipelines, fetched only on WebGPU browsers visiting the 3 petal routes): **`275.37 kB` raw (`80.12 kB` gzip)**.

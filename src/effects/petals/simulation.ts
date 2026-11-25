@@ -17,53 +17,67 @@ export interface SimConfig {
   density: number;
 }
 
+export interface RngCursor {
+  state: number;
+}
+
 /**
- * PCG-hash-based 32-bit PRNG whose exact arithmetic is mirrored in WGSL
- * (`nextRand` in `PetalsWebGPU.tsx`) so seeded Canvas2D and WebGPU runs
- * evolve identically even across wrap-around respawns.
+ * Mulberry32 PRNG matching `scripts/verify_runner.py` (`build_seed_random_script`)
+ * and mirrored bit-for-bit in WGSL (`mulberryStep` / `mulberryFloat` in
+ * `PetalsWebGPU.tsx`) so ORIGINAL `ParticlesBackground_1.js`, `PetalsCanvas2D`,
+ * and `PetalsWebGPU` consume the exact same random sequence in the exact same
+ * order across initialization and wrap-around respawns.
  */
-export function pcgStep(state: number): number {
-  // LCG step in uint32 matching WGSL `state * 747796405u + 2891336453u`
-  return (Math.imul(state >>> 0, 747796405) + 2891336453) >>> 0;
+export function mulberry32Step(state: number): number {
+  return (state + 0x6d2b79f5) >>> 0;
 }
 
-export function pcgFloat(state: number): number {
+export function mulberry32Float(state: number): number {
   const s = state >>> 0;
-  const shifted = (s >>> ((s >>> 28) + 4)) ^ s;
-  const word = Math.imul(shifted, 277803737) >>> 0;
-  const out = ((word >>> 22) ^ word) >>> 0;
-  return out / 4294967296;
+  let t = Math.imul(s ^ (s >>> 15), 1 | s);
+  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 }
 
-export function createInitRng(seed?: number): () => number {
-  if (seed === undefined) {
-    return () => Math.random();
-  }
-  let state = seed >>> 0 || 0x9e3779b9;
-  return () => {
-    state = pcgStep(state);
-    return pcgFloat(state);
-  };
+/** Advance a Mulberry32 state by `steps` draws without computing floats. */
+export function mulberry32Advance(seed: number, steps: number): number {
+  return ((seed >>> 0) + Math.imul(steps >>> 0, 0x6d2b79f5)) >>> 0;
+}
+
+export interface InitializedParticles {
+  particles: ParticleState[];
+  rngState: number;
 }
 
 /**
- * Exact particle initialization ported from `ParticlesBackground_1.js` line 8.
+ * Exact particle initialization ported from `ParticlesBackground_1.js` line 10.
  * Note: init intentionally uses `44.94 * speed * density`, while wrap-around
  * respawn uses `42 * speed * density` — preserved verbatim from the original.
+ *
+ * Consumes EXACTLY 11 random draws per particle in the exact order of
+ * `ParticlesBackground_1.js` (no extra `Math.random()` calls).
  */
 export function initializeParticles(
   width: number,
   height: number,
   config: SimConfig,
   seed?: number,
-): ParticleState[] {
+): InitializedParticles {
   const { particleCount, particleSize, speed, rotationSpeed, fadeDuration, density } = config;
   const count = Math.max(0, Math.floor(particleCount));
   const particles: ParticleState[] = [];
   const baseRotationSpeed = (rotationSpeed * 2.25 * Math.PI) / 180;
   const speedPx = 44.94 * speed * density;
-  const rand = createInitRng(seed);
   const fadeMax = Math.max(0.001, fadeDuration);
+
+  let state = seed !== undefined ? seed >>> 0 : 0;
+  const rand =
+    seed !== undefined
+      ? () => {
+          state = mulberry32Step(state);
+          return mulberry32Float(state);
+        }
+      : () => Math.random();
 
   for (let i = 0; i < count; i++) {
     const x = rand() * width;
@@ -77,12 +91,6 @@ export function initializeParticles(
     const fade = rand() * fadeMax;
     const windPhase = rand() * TWO_PI;
     const windSpeed = rand() * 0.06 + 0.02;
-
-    // Seed per-particle PRNG stream for wrap-around respawns
-    const rngState =
-      seed !== undefined
-        ? pcgStep(((seed >>> 0) ^ Math.imul(i + 1, 2654435761)) >>> 0)
-        : Math.floor(Math.random() * 0xffffffff) >>> 0 || i + 1;
 
     particles.push({
       x,
@@ -99,17 +107,28 @@ export function initializeParticles(
       fade,
       windPhase,
       windSpeed,
-      rngState,
+      rngState: 0,
     });
   }
 
-  return particles;
+  // When unseeded, derive the GPU wrap-around Mulberry32 seed from the initialized
+  // particle positions without consuming any extra Math.random() calls.
+  const rngState =
+    seed !== undefined
+      ? state
+      : (Math.imul(count + 1, 2654435761) ^
+          Math.floor((particles[0]?.x ?? 1) * 65536) ^
+          Math.floor((particles[0]?.y ?? 1) * 65536)) >>>
+          0 || 1;
+
+  return { particles, rngState };
 }
 
 /**
- * Exact physics step ported from `ParticlesBackground_1.js` lines 9–13.
- * Uses `particle.rngState` (PCG32) when `deterministic` is true so GPU and CPU
- * stay locked after edge wraps; otherwise uses `Math.random()` like the original.
+ * Exact physics step ported from `ParticlesBackground_1.js` lines 11–15.
+ * Uses the shared `rngCursor` (Mulberry32) when provided so GPU and CPU stay
+ * bit-locked with a Mulberry32-seeded `ParticlesBackground_1.js` across wraps;
+ * otherwise calls `Math.random()` like the original.
  */
 export function stepParticles(
   particles: ParticleState[],
@@ -118,7 +137,7 @@ export function stepParticles(
   dt: number,
   speed: number,
   density: number,
-  deterministic: boolean,
+  rngCursor: RngCursor | null,
 ): void {
   const speedPx = 42 * speed * density;
   const gravity = 21.6 * speed * density;
@@ -156,18 +175,18 @@ export function stepParticles(
     }
     if (p.y > height + EDGE_PAD) {
       p.y = -EDGE_PAD;
-      if (deterministic) {
-        let s = pcgStep(p.rngState);
-        p.x = pcgFloat(s) * width;
-        s = pcgStep(s);
-        p.vy = (pcgFloat(s) * 0.6 + 0.4) * speedPx;
-        s = pcgStep(s);
-        p.vyMax = (pcgFloat(s) * 0.35 + 0.85) * speedPx;
-        s = pcgStep(s);
-        p.vx = (pcgFloat(s) - 0.5) * speedPx * 0.08;
-        s = pcgStep(s);
-        p.windPhase = pcgFloat(s) * TWO_PI;
-        p.rngState = s;
+      if (rngCursor !== null) {
+        let s = mulberry32Step(rngCursor.state);
+        p.x = mulberry32Float(s) * width;
+        s = mulberry32Step(s);
+        p.vy = (mulberry32Float(s) * 0.6 + 0.4) * speedPx;
+        s = mulberry32Step(s);
+        p.vyMax = (mulberry32Float(s) * 0.35 + 0.85) * speedPx;
+        s = mulberry32Step(s);
+        p.vx = (mulberry32Float(s) - 0.5) * speedPx * 0.08;
+        s = mulberry32Step(s);
+        p.windPhase = mulberry32Float(s) * TWO_PI;
+        rngCursor.state = s;
       } else {
         p.x = Math.random() * width;
         p.vy = (Math.random() * 0.6 + 0.4) * speedPx;

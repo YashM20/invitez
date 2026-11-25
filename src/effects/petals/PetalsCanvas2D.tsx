@@ -12,6 +12,7 @@ import {
   stepParticles,
   TWO_PI,
 } from "./simulation";
+import type { RngCursor } from "./simulation";
 import { DEFAULT_PETAL_IMAGE, PETALS_DEFAULTS } from "./types";
 import type { ParticleState, PetalsProps } from "./types";
 
@@ -50,6 +51,7 @@ export function PetalsCanvas2D(props: PetalsProps) {
   const { width, height, dpr, isActive } = lifecycle;
 
   const particlesRef = useRef<ParticleState[]>([]);
+  const rngCursorRef = useRef<RngCursor>({ state: 0 });
   const initDimsRef = useRef({ width: 0, height: 0 });
   const initSeedRef = useRef<number | undefined>(undefined);
   const petalImgRef = useRef<HTMLImageElement | null>(null);
@@ -120,7 +122,7 @@ export function PetalsCanvas2D(props: PetalsProps) {
       initSeedRef.current !== seed;
 
     if (shouldReinit) {
-      particlesRef.current = initializeParticles(
+      const init = initializeParticles(
         width,
         height,
         {
@@ -133,20 +135,21 @@ export function PetalsCanvas2D(props: PetalsProps) {
         },
         seed,
       );
+      particlesRef.current = init.particles;
+      rngCursorRef.current.state = init.rngState;
       if (initialSteps > 0) {
-        const det = seed !== undefined;
+        const cursor = seed !== undefined ? rngCursorRef.current : null;
         for (let s = 0; s < initialSteps; s++) {
-          stepParticles(particlesRef.current, width, height, FIXED_DT, speed, density, det);
+          stepParticles(particlesRef.current, width, height, FIXED_DT, speed, density, cursor);
         }
       }
       initDimsRef.current = { width, height };
       initSeedRef.current = seed;
       lastTimeRef.current = 0;
       accumulatorRef.current = 0;
-      smoothedDtRef.current = 1 / 60;
     }
 
-    const deterministic = seed !== undefined;
+    const rngCursor = seed !== undefined ? rngCursorRef.current : null;
 
     const drawFrame = (interp: number) => {
       if (ctx.imageSmoothingEnabled !== true) ctx.imageSmoothingEnabled = true;
@@ -215,7 +218,7 @@ export function PetalsCanvas2D(props: PetalsProps) {
       accumulatorRef.current = Math.min(MAX_ACCUMULATOR, accumulatorRef.current + frameDt);
       let steps = 0;
       while (accumulatorRef.current >= FIXED_DT) {
-        stepParticles(particlesRef.current, width, height, FIXED_DT, speed, density, deterministic);
+        stepParticles(particlesRef.current, width, height, FIXED_DT, speed, density, rngCursor);
         accumulatorRef.current -= FIXED_DT;
         steps++;
       }

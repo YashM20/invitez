@@ -1,5 +1,6 @@
 import { StrictMode, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
+import OriginalParticlesBackground from "../../framer-modules/MnfhkIzEcWbqzF6xebdT/KXrP59bbglegHutOqJNb/ParticlesBackground_1.js";
 import { PetalsCanvas2D, PetalsWebGPU, TEMPLATE_PETALS_PRESET } from "../petals";
 import type { PetalsFrameStats } from "../petals";
 
@@ -73,9 +74,11 @@ declare global {
 
 function parseQueryParams() {
   const q = new URLSearchParams(window.location.search);
-  const mode = (q.get("mode") ?? "compare") as "compare" | "canvas2d" | "webgpu";
+  const mode = (q.get("mode") ?? "compare") as "compare" | "canvas2d" | "webgpu" | "orig-parity";
+  const renderer = (q.get("renderer") ?? "original") as "original" | "canvas2d" | "webgpu";
   const count = Number(q.get("count") ?? TEMPLATE_PETALS_PRESET.particleCount);
-  const seed = Number(q.get("seed") ?? 42);
+  const seedRaw = q.get("seed");
+  const seed = seedRaw !== null ? Number(seedRaw) : 42;
   const fixedDt = q.get("fixedDt") === "1" ? 1 / 60 : undefined;
   const paused = q.get("paused") === "1";
   const initialSteps = Number(q.get("steps") ?? 0);
@@ -84,6 +87,7 @@ function parseQueryParams() {
   const petalUrl = q.get("petal") ?? "";
   return {
     mode,
+    renderer,
     count: Number.isFinite(count) && count > 0 ? count : 60,
     seed: Number.isFinite(seed) ? seed : 42,
     fixedDt,
@@ -95,9 +99,115 @@ function parseQueryParams() {
   };
 }
 
+/**
+ * Isolated single-renderer parity harness used by Playwright fixed-clock tests:
+ * renders ORIGINAL ParticlesBackground_1.js, PetalsCanvas2D, or PetalsWebGPU
+ * with exact template props in an isolated full-size box (no lab chrome).
+ */
+function OrigParityStage({ initial }: { initial: ReturnType<typeof parseQueryParams> }) {
+  const [gpuError, setGpuError] = useState<string | null>(null);
+  const [backend, setBackend] = useState<string>(initial.renderer);
+  const samplesRef = useRef<number[]>([]);
+
+  // Reset the Mulberry32 init script right before mount so Vite/React bootstrap
+  // Math.random() calls don't offset Original's stream relative to `initial.seed`.
+  const didResetRef = useRef(false);
+  if (!didResetRef.current) {
+    didResetRef.current = true;
+    const w = window as unknown as { __resetMulberry?: (s: number) => void };
+    w.__resetMulberry?.(initial.seed);
+  }
+
+  const petalSrc = useMemo(
+    () => initial.petalUrl || "/t/city-3/images/0TbeToJpZ0axXLhIwO9c4AInc8.webp",
+    [initial.petalUrl],
+  );
+  const petalImage = useMemo(
+    () => ({ src: petalSrc, alt: "", pixelWidth: 925, pixelHeight: 1005 }),
+    [petalSrc],
+  );
+
+  const handleStats = useCallback((s: PetalsFrameStats) => {
+    samplesRef.current.push(s.frameCpuMs);
+    if (samplesRef.current.length > 500) samplesRef.current.shift();
+  }, []);
+
+  useEffect(() => {
+    window.__effectsLab = {
+      getStats: () => ({
+        canvas2d: initial.renderer === "canvas2d" ? [...samplesRef.current] : [],
+        webgpu: initial.renderer === "webgpu" ? [...samplesRef.current] : [],
+        gpuAvailable: typeof navigator !== "undefined" && "gpu" in navigator,
+        gpuError,
+      }),
+      measureParity: () => null,
+    };
+    return () => {
+      delete window.__effectsLab;
+    };
+  }, [gpuError, initial.renderer]);
+
+  const templateProps = {
+    particleCount: initial.count,
+    particleSize: TEMPLATE_PETALS_PRESET.particleSize,
+    speed: TEMPLATE_PETALS_PRESET.speed,
+    rotationSpeed: TEMPLATE_PETALS_PRESET.rotationSpeed,
+    fadeDuration: TEMPLATE_PETALS_PRESET.fadeDuration,
+    density: TEMPLATE_PETALS_PRESET.density,
+    backgroundColor: TEMPLATE_PETALS_PRESET.backgroundColor,
+    petalImage,
+    style: { width: "100%", height: "100%" } as const,
+  };
+
+  return (
+    <div
+      id="parity-stage"
+      data-renderer={backend}
+      data-gpu-error={gpuError ?? ""}
+      style={{
+        position: "fixed",
+        top: 0,
+        left: 0,
+        width: initial.width,
+        height: initial.height,
+        background: "linear-gradient(180deg, #274862 0%, #6d5247 100%)",
+        overflow: "hidden",
+      }}
+    >
+      {initial.renderer === "original" && <OriginalParticlesBackground {...templateProps} />}
+      {initial.renderer === "canvas2d" && (
+        <PetalsCanvas2D
+          {...templateProps}
+          seed={initial.seed}
+          onBackendChange={(b) => setBackend(b)}
+          onFrameStats={handleStats}
+        />
+      )}
+      {initial.renderer === "webgpu" && (
+        <PetalsWebGPU
+          {...templateProps}
+          seed={initial.seed}
+          onBackendChange={(b) => setBackend(b)}
+          onFrameStats={handleStats}
+          onFallback={(r) => setGpuError(r)}
+        />
+      )}
+    </div>
+  );
+}
+
 function EffectsLabApp() {
   const initial = useMemo(parseQueryParams, []);
-  const [mode, setMode] = useState<"compare" | "canvas2d" | "webgpu">(initial.mode);
+  if (initial.mode === "orig-parity") {
+    return <OrigParityStage initial={initial} />;
+  }
+  return <EffectsLabInteractive initial={initial} />;
+}
+
+function EffectsLabInteractive({ initial }: { initial: ReturnType<typeof parseQueryParams> }) {
+  const [mode, setMode] = useState<"compare" | "canvas2d" | "webgpu">(
+    initial.mode === "orig-parity" ? "compare" : initial.mode,
+  );
   const [particleCount, setParticleCount] = useState(initial.count);
   const [seed, setSeed] = useState(initial.seed);
   const [paused, setPaused] = useState(initial.paused);
@@ -382,9 +492,14 @@ function EffectsLabApp() {
 
 const rootEl = document.getElementById("root");
 if (rootEl) {
+  const isOrigParity = new URLSearchParams(window.location.search).get("mode") === "orig-parity";
   createRoot(rootEl).render(
-    <StrictMode>
+    isOrigParity ? (
       <EffectsLabApp />
-    </StrictMode>,
+    ) : (
+      <StrictMode>
+        <EffectsLabApp />
+      </StrictMode>
+    ),
   );
 }

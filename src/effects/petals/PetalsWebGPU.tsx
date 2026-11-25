@@ -63,41 +63,51 @@ export const SimUniformsSchema = d.struct({
   particleCount: d.u32,
   steps: d.u32,
   hasPetal: d.u32,
-  _pad: d.u32,
+  dpr: d.f32,
+});
+
+export const RngStateSchema = d.struct({
+  state: d.u32,
 });
 
 const uniformsSlot = tgpu.slot<TgpuUniform<typeof SimUniformsSchema>>();
 const particlesMutSlot = tgpu.slot<TgpuMutable<d.WgslArray<typeof ParticleSchema>>>();
 const particlesRoSlot = tgpu.slot<TgpuReadonly<d.WgslArray<typeof ParticleSchema>>>();
+const rngMutSlot = tgpu.slot<TgpuMutable<typeof RngStateSchema>>();
 const petalTexSlot = tgpu.slot<TgpuTextureView<d.WgslTexture2d<d.F32>>>();
 const petalSamplerSlot = tgpu.slot<TgpuFixedSampler>();
 
-const pcgStepFn = tgpu.fn([d.u32], d.u32)`(state: u32) -> u32 {
-  return state * 747796405u + 2891336453u;
+const mulberryStepFn = tgpu.fn([d.u32], d.u32)`(state: u32) -> u32 {
+  return state + 0x6d2b79f5u;
 }`;
 
-const pcgFloatFn = tgpu.fn([d.u32], d.f32)`(state: u32) -> f32 {
-  let shifted = (state >> ((state >> 28u) + 4u)) ^ state;
-  let word = shifted * 277803737u;
-  let out = (word >> 22u) ^ word;
-  return f32(out) / 4294967296.0;
+const mulberryFloatFn = tgpu.fn([d.u32], d.f32)`(state: u32) -> f32 {
+  var t = (state ^ (state >> 15u)) * (1u | state);
+  t = (t + ((t ^ (t >> 7u)) * (61u | t))) ^ t;
+  return f32(t ^ (t >> 14u)) / 4294967296.0;
 }`;
 
 /**
  * TypeGPU compute shader reproducing `ParticlesBackground_1.js` fixed-240Hz
  * wind + gravity + damping + rotation + wrap-around physics entirely on the GPU.
+ *
+ * Uses a single sequential workgroup looping `(step, particleIndex)` with a shared
+ * Mulberry32 `rng.state` so wrap-around respawns consume the exact same random
+ * sequence in the exact same order as `ParticlesBackground_1.js` while keeping
+ * CPU frame time O(1).
  */
 export const stepPetalsCompute = tgpu.computeFn({
   in: { gid: d.builtin.globalInvocationId },
-  workgroupSize: [64],
+  workgroupSize: [1],
 })`{
-    let idx = in.gid.x;
+    if (in.gid.x != 0u) {
+      return;
+    }
     let u = uniforms;
-    if (idx >= u.particleCount || u.steps == 0u) {
+    if (u.particleCount == 0u || u.steps == 0u) {
       return;
     }
 
-    var p = particles[idx];
     let twoPi: f32 = 6.283185307179586;
     let pad: f32 = 40.0;
     let speedPx: f32 = 42.0 * u.speed * u.density;
@@ -105,58 +115,64 @@ export const stepPetalsCompute = tgpu.computeFn({
     let windStrength: f32 = 3.6 * u.speed * u.density;
     let damping: f32 = 0.995;
     let dt: f32 = u.dt;
+    var rng: u32 = rngBuf.state;
 
     for (var s: u32 = 0u; s < u.steps; s = s + 1u) {
-      p.prevX = p.x;
-      p.prevY = p.y;
-      p.prevRotation = p.rotation;
+      for (var idx: u32 = 0u; idx < u.particleCount; idx = idx + 1u) {
+        var p = particles[idx];
+        p.prevX = p.x;
+        p.prevY = p.y;
+        p.prevRotation = p.rotation;
 
-      let wind = sin(p.windPhase) * windStrength;
-      p.windPhase = p.windPhase + p.windSpeed * dt;
+        let wind = sin(p.windPhase) * windStrength;
+        p.windPhase = p.windPhase + p.windSpeed * dt;
 
-      p.vx = (p.vx + wind * dt) * damping;
-      p.vy = min(p.vy + gravity * dt, p.vyMax);
+        p.vx = (p.vx + wind * dt) * damping;
+        p.vy = min(p.vy + gravity * dt, p.vyMax);
 
-      p.x = p.x + (p.vx + wind * 0.08) * dt;
-      p.y = p.y + p.vy * dt;
-      p.rotation = p.rotation + p.rotationSpeed * dt;
-      if (p.rotation > twoPi) {
-        p.rotation = p.rotation - twoPi;
-      }
+        p.x = p.x + (p.vx + wind * 0.08) * dt;
+        p.y = p.y + p.vy * dt;
+        p.rotation = p.rotation + p.rotationSpeed * dt;
+        if (p.rotation > twoPi) {
+          p.rotation = p.rotation - twoPi;
+        }
 
-      p.fade = p.fade + dt;
+        p.fade = p.fade + dt;
 
-      if (p.x < -pad) {
-        p.x = u.width + pad;
-        p.fade = 0.0;
-      }
-      if (p.x > u.width + pad) {
-        p.x = -pad;
-        p.fade = 0.0;
-      }
-      if (p.y > u.height + pad) {
-        p.y = -pad;
-        var rng = pcgStep(p.rngState);
-        p.x = pcgFloat(rng) * u.width;
-        rng = pcgStep(rng);
-        p.vy = (pcgFloat(rng) * 0.6 + 0.4) * speedPx;
-        rng = pcgStep(rng);
-        p.vyMax = (pcgFloat(rng) * 0.35 + 0.85) * speedPx;
-        rng = pcgStep(rng);
-        p.vx = (pcgFloat(rng) - 0.5) * speedPx * 0.08;
-        rng = pcgStep(rng);
-        p.windPhase = pcgFloat(rng) * twoPi;
-        p.rngState = rng;
-        p.fade = 0.0;
+        if (p.x < -pad) {
+          p.x = u.width + pad;
+          p.fade = 0.0;
+        }
+        if (p.x > u.width + pad) {
+          p.x = -pad;
+          p.fade = 0.0;
+        }
+        if (p.y > u.height + pad) {
+          p.y = -pad;
+          rng = mulberryStep(rng);
+          p.x = mulberryFloat(rng) * u.width;
+          rng = mulberryStep(rng);
+          p.vy = (mulberryFloat(rng) * 0.6 + 0.4) * speedPx;
+          rng = mulberryStep(rng);
+          p.vyMax = (mulberryFloat(rng) * 0.35 + 0.85) * speedPx;
+          rng = mulberryStep(rng);
+          p.vx = (mulberryFloat(rng) - 0.5) * speedPx * 0.08;
+          rng = mulberryStep(rng);
+          p.windPhase = mulberryFloat(rng) * twoPi;
+          p.fade = 0.0;
+        }
+
+        particles[idx] = p;
       }
     }
 
-    particles[idx] = p;
+    rngBuf.state = rng;
   }`.$uses({
   uniforms: uniformsSlot,
   particles: particlesMutSlot,
-  pcgStep: pcgStepFn,
-  pcgFloat: pcgFloatFn,
+  rngBuf: rngMutSlot,
+  mulberryStep: mulberryStepFn,
+  mulberryFloat: mulberryFloatFn,
 });
 
 /**
@@ -172,6 +188,7 @@ export const petalVertex = tgpu.vertexFn({
     pos: d.builtin.position,
     uv: d.vec2f,
     alpha: d.f32,
+    lod: d.f32,
   },
 })`{
     var corners = array<vec2f, 6>(
@@ -221,7 +238,13 @@ export const petalVertex = tgpu.vertexFn({
     }
     let alpha = t * t * (3.0 - 2.0 * t);
 
-    return Out(vec4f(ndcX, ndcY, 0.0, 1.0), uvs[in.vertexIndex], alpha);
+    // Exact isotropic mip level for the rotated square (avoids +0.5 LOD blur from
+    // screen-space dFdx/dFdy on rotated quads). Paired with 2x2 subpixel sampling
+    // in the fragment shader to match Skia's high-quality downscale filter.
+    let pixelSize = max(1.0, quadSize * u.dpr);
+    let lod = max(0.0, log2(512.0 / (pixelSize * 2.0)));
+
+    return Out(vec4f(ndcX, ndcY, 0.0, 1.0), uvs[in.vertexIndex], alpha, lod);
   }`.$uses({
   uniforms: uniformsSlot,
   particles: particlesRoSlot,
@@ -235,11 +258,19 @@ export const petalFragment = tgpu.fragmentFn({
   in: {
     uv: d.vec2f,
     alpha: d.f32,
+    lod: d.f32,
   },
   out: d.vec4f,
 })`{
     let u = uniforms;
-    let texel = textureSample(petalTex, petalSampler, in.uv);
+    let dx = dpdx(in.uv) * 0.25;
+    let dy = dpdy(in.uv) * 0.25;
+    let texel = 0.25 * (
+      textureSampleLevel(petalTex, petalSampler, in.uv - dx - dy, in.lod) +
+      textureSampleLevel(petalTex, petalSampler, in.uv + dx - dy, in.lod) +
+      textureSampleLevel(petalTex, petalSampler, in.uv - dx + dy, in.lod) +
+      textureSampleLevel(petalTex, petalSampler, in.uv + dx + dy, in.lod)
+    );
     if (u.hasPetal != 0u) {
       // Texture is uploaded with premultipliedAlpha: true
       return vec4f(texel.rgb * in.alpha, texel.a * in.alpha);
@@ -259,6 +290,10 @@ function createParticlesBuffer(root: TgpuRoot, capacity: number) {
   return root.createBuffer(d.arrayOf(ParticleSchema, capacity)).$usage("storage");
 }
 
+function createRngBuffer(root: TgpuRoot) {
+  return root.createBuffer(RngStateSchema).$usage("storage");
+}
+
 function createPetalTexture(root: TgpuRoot, width: number, height: number, mipLevelCount: number) {
   return root
     .createTexture({
@@ -270,6 +305,7 @@ function createPetalTexture(root: TgpuRoot, width: number, height: number, mipLe
 }
 
 type ParticleBuffer = ReturnType<typeof createParticlesBuffer>;
+type RngBuffer = ReturnType<typeof createRngBuffer>;
 type PetalTexture = ReturnType<typeof createPetalTexture>;
 
 interface WebGpuState {
@@ -283,6 +319,8 @@ interface WebGpuState {
   particlesBuffer: ParticleBuffer;
   particlesMut: TgpuMutable<d.WgslArray<typeof ParticleSchema>>;
   particlesRo: TgpuReadonly<d.WgslArray<typeof ParticleSchema>>;
+  rngBuffer: RngBuffer;
+  rngMut: TgpuMutable<typeof RngStateSchema>;
   placeholderTex: PetalTexture;
   petalTex: PetalTexture | null;
   sampler: TgpuFixedSampler;
@@ -296,10 +334,12 @@ function buildComputePipeline(
   root: TgpuRoot,
   uniforms: TgpuUniform<typeof SimUniformsSchema>,
   particlesMut: TgpuMutable<d.WgslArray<typeof ParticleSchema>>,
+  rngMut: TgpuMutable<typeof RngStateSchema>,
 ): TgpuComputePipeline {
   return root
     .with(uniformsSlot, uniforms)
     .with(particlesMutSlot, particlesMut)
+    .with(rngMutSlot, rngMut)
     .createComputePipeline({
       compute: stepPetalsCompute,
     });
@@ -383,6 +423,8 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
   const { width, height, dpr, isActive } = lifecycle;
 
   const gpuRef = useRef<WebGpuState | null>(null);
+  const pendingImgRef = useRef<HTMLImageElement | null>(null);
+  const attachImgRef = useRef<((state: WebGpuState, img: HTMLImageElement) => void) | null>(null);
   const initMetaRef = useRef({
     width: 0,
     height: 0,
@@ -467,7 +509,12 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
       state.particlesMut = nextMut;
       state.particlesRo = nextRo;
       state.capacity = nextCap;
-      state.computePipeline = buildComputePipeline(state.root, state.uniforms, nextMut);
+      state.computePipeline = buildComputePipeline(
+        state.root,
+        state.uniforms,
+        nextMut,
+        state.rngMut,
+      );
       const activeTex = state.petalTex ?? state.placeholderTex;
       state.renderPipeline = buildRenderPipeline(
         state.root,
@@ -479,7 +526,7 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
       );
     }
 
-    const list = initializeParticles(
+    const { particles: list, rngState } = initializeParticles(
       p.width,
       p.height,
       {
@@ -518,6 +565,11 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
     }
 
     state.root.device.queue.writeBuffer(state.root.unwrap(state.particlesBuffer), 0, raw);
+    state.root.device.queue.writeBuffer(
+      state.root.unwrap(state.rngBuffer),
+      0,
+      new Uint32Array([rngState >>> 0]),
+    );
 
     initMetaRef.current = {
       width: p.width,
@@ -532,7 +584,6 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
     };
     lastTimeRef.current = 0;
     accumulatorRef.current = 0;
-    smoothedDtRef.current = 1 / 60;
     return true;
   };
 
@@ -562,7 +613,7 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
     u32[8] = count;
     u32[9] = steps;
     u32[10] = state.hasPetal ? 1 : 0;
-    u32[11] = 0;
+    f32[11] = p.dpr;
 
     state.root.device.queue.writeBuffer(
       state.root.unwrap(state.uniforms.buffer),
@@ -572,8 +623,7 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
 
     const encoder = state.root.createCommandEncoder();
     if (steps > 0 && count > 0) {
-      const workgroups = Math.ceil(count / 64);
-      state.computePipeline.with(encoder).dispatchWorkgroups(workgroups);
+      state.computePipeline.with(encoder).dispatchWorkgroups(1);
     }
 
     const pass = encoder.beginRenderPass({
@@ -625,6 +675,8 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
         const particlesBuffer = createParticlesBuffer(root, initialCap);
         const particlesMut = particlesBuffer.as("mutable");
         const particlesRo = particlesBuffer.as("readonly");
+        const rngBuffer = createRngBuffer(root);
+        const rngMut = rngBuffer.as("mutable");
 
         const placeholderTex = createPetalTexture(root, 1, 1, 1);
         placeholderTex.write(new Uint8Array([255, 255, 255, 255]));
@@ -637,7 +689,7 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
           addressModeV: "clamp-to-edge",
         });
 
-        const computePipeline = buildComputePipeline(root, uniforms, particlesMut);
+        const computePipeline = buildComputePipeline(root, uniforms, particlesMut, rngMut);
         const renderPipeline = buildRenderPipeline(
           root,
           format,
@@ -659,6 +711,8 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
           particlesBuffer,
           particlesMut,
           particlesRo,
+          rngBuffer,
+          rngMut,
           placeholderTex,
           petalTex: null,
           sampler,
@@ -676,6 +730,12 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
 
         localState = state;
         gpuRef.current = state;
+
+        if (pendingImgRef.current && attachImgRef.current) {
+          const pending = pendingImgRef.current;
+          pendingImgRef.current = null;
+          attachImgRef.current(state, pending);
+        }
 
         const didInit = syncParticlesBuffer(state);
         renderOnce(state, didInit ? propsRef.current.initialSteps : 0, 0);
@@ -703,13 +763,16 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
         localState.petalTex?.destroy();
         localState.placeholderTex.destroy();
         localState.particlesBuffer.destroy();
+        localState.rngBuffer.destroy();
         localState.uniforms.buffer.destroy();
         localState.root.destroy();
       }
     };
   }, []);
 
-  // Load & upload petal texture with premultiplied alpha + mipmaps
+  // Load & upload petal texture as a power-of-two mipmap chain downscaled with
+  // Canvas2D imageSmoothingQuality="high" so WebGPU sprite filtering matches
+  // Canvas2D drawImage() without NPOT box-filter drift.
   useEffect(() => {
     const src = petalImage?.src || "";
     if (!src) {
@@ -721,66 +784,75 @@ export function PetalsWebGPU(props: PetalsWebGPUProps) {
     }
 
     let cancelled = false;
-    let pollId = 0;
 
-    const uploadBitmap = (bitmap: ImageBitmap) => {
-      const tryAttach = () => {
-        if (cancelled) {
-          bitmap.close();
-          return;
+    const attachImage = (state: WebGpuState, loadedImg: HTMLImageElement) => {
+      const mipSize = 512;
+      const mipLevelCount = 10; // 512 -> 1
+      const nextTex = createPetalTexture(state.root, mipSize, mipSize, mipLevelCount);
+      const gpuTex = state.root.unwrap(nextTex);
+      const off = document.createElement("canvas");
+      for (let level = 0; level < mipLevelCount; level++) {
+        const s = Math.max(1, mipSize >> level);
+        off.width = s;
+        off.height = s;
+        const ctx2d = off.getContext("2d");
+        if (ctx2d) {
+          ctx2d.imageSmoothingEnabled = true;
+          ctx2d.imageSmoothingQuality = "high";
+          ctx2d.clearRect(0, 0, s, s);
+          ctx2d.drawImage(loadedImg, 0, 0, s, s);
+          state.root.device.queue.copyExternalImageToTexture(
+            { source: off },
+            { texture: gpuTex, mipLevel: level, premultipliedAlpha: true },
+            [s, s],
+          );
         }
-        const state = gpuRef.current;
-        if (!state) {
-          pollId = requestAnimationFrame(tryAttach);
-          return;
-        }
+      }
 
-        const mipLevelCount = Math.floor(Math.log2(Math.max(bitmap.width, bitmap.height))) + 1;
-        const nextTex = createPetalTexture(state.root, bitmap.width, bitmap.height, mipLevelCount);
-        nextTex.write(bitmap, { premultipliedAlpha: true });
-        if (mipLevelCount > 1) {
-          nextTex.generateMipmaps();
-        }
-        bitmap.close();
+      state.petalTex?.destroy();
+      state.petalTex = nextTex;
+      state.hasPetal = true;
+      state.renderPipeline = buildRenderPipeline(
+        state.root,
+        state.format,
+        state.uniforms,
+        state.particlesRo,
+        nextTex.createView(d.texture2d(d.f32)),
+        state.sampler,
+      );
 
-        state.petalTex?.destroy();
-        state.petalTex = nextTex;
-        state.hasPetal = true;
-        state.renderPipeline = buildRenderPipeline(
-          state.root,
-          state.format,
-          state.uniforms,
-          state.particlesRo,
-          nextTex.createView(d.texture2d(d.f32)),
-          state.sampler,
-        );
-
-        if (!propsRef.current.isActive) {
-          renderOnce(state, 0, accumulatorRef.current / FIXED_DT);
-        }
-      };
-
-      tryAttach();
+      renderOnce(state, 0, accumulatorRef.current / FIXED_DT);
+      containerRef.current?.setAttribute("data-petals-ready", "true");
     };
+    attachImgRef.current = attachImage;
 
     const img = new Image();
     img.crossOrigin = "anonymous";
-    img.src = src;
-    img.onload = () => {
-      if (cancelled) return;
-      void createImageBitmap(img)
-        .then(uploadBitmap)
-        .catch(() => {
-          if (gpuRef.current) gpuRef.current.hasPetal = false;
-        });
+    let started = false;
+    const handleLoaded = () => {
+      if (cancelled || started) return;
+      started = true;
+      const state = gpuRef.current;
+      if (!state) {
+        pendingImgRef.current = img;
+        return;
+      }
+      attachImage(state, img);
     };
+    img.onload = handleLoaded;
     img.onerror = () => {
       if (gpuRef.current) gpuRef.current.hasPetal = false;
     };
+    img.src = src;
+    if (img.complete && img.naturalWidth > 0) {
+      handleLoaded();
+    }
 
     return () => {
       cancelled = true;
-      if (pollId) cancelAnimationFrame(pollId);
+      if (pendingImgRef.current === img) {
+        pendingImgRef.current = null;
+      }
     };
   }, [petalImage?.src]);
 
