@@ -1,13 +1,15 @@
 import {
   lazy,
+  Suspense,
   useCallback,
   useEffect,
   useState,
   type ComponentType,
   type LazyExoticComponent,
 } from "react";
-import { Gallery } from "./shell/Gallery";
 import { TemplateFrame } from "./shell/TemplateFrame";
+
+const Gallery = lazy(() => import("./shell/Gallery").then((m) => ({ default: m.Gallery })));
 
 const TEMPLATE_IMPORTERS: Record<string, () => Promise<{ default: ComponentType }>> = {
   ayodhya: () => import("./templates/ayodhya"),
@@ -71,5 +73,9 @@ export function AppRouter() {
     );
   }
 
-  return <Gallery onNavigate={navigate} onPrefetch={prefetchTemplate} />;
+  return (
+    <Suspense fallback={<div className="shell-root" />}>
+      <Gallery onNavigate={navigate} onPrefetch={prefetchTemplate} />
+    </Suspense>
+  );
 }

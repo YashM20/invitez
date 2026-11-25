@@ -38,5 +38,24 @@ export default defineConfig({
   build: {
     target: "es2022",
     sourcemap: false,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          const norm = id.replace(/\\/g, "/");
+          if (
+            norm.includes("/node_modules/react/") ||
+            norm.includes("/node_modules/react-dom/") ||
+            norm.includes("/node_modules/scheduler/") ||
+            norm.includes("vite/preload-helper")
+          ) {
+            return "vendor-react";
+          }
+          if (norm.includes("/node_modules/@ui-sdk/")) {
+            return "vendor-ui-sdk";
+          }
+          return undefined;
+        },
+      },
+    },
   },
 });

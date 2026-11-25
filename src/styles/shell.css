@@ -278,8 +278,25 @@
   background-color: var(--color-shell-border);
 }
 
+/* Gallery -> template 200ms ease-out-expo entrance without loading motion/react into the shell entry chunk */
+@keyframes shell-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.shell-template-enter {
+  animation: shell-fade-in 200ms var(--ease-shell-expo) both;
+}
+
 /* Reduced motion: respect both OS preference and shell override */
 @media (prefers-reduced-motion: reduce) {
+  .shell-template-enter {
+    animation: none !important;
+  }
   .shell-root .shell-card,
   .shell-root .shell-card-img,
   .shell-root [data-slot="toggle"],
