@@ -3,15 +3,13 @@
   "assets": {
     "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png": {
       "kind": "image",
-      "src": "/t/whimsical/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.webp",
-      "avif": "/t/whimsical/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.avif",
+      "src": "/t/whimsical/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
       "width": 1200,
       "height": 630
     },
     "https://framerusercontent.com/assets/VRr5oPbK8EC2e8xlsQcVIsS47c.png": {
       "kind": "image",
-      "src": "/t/whimsical/images/VRr5oPbK8EC2e8xlsQcVIsS47c.webp",
-      "avif": "/t/whimsical/images/VRr5oPbK8EC2e8xlsQcVIsS47c.avif",
+      "src": "/t/whimsical/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
       "width": 64,
       "height": 64
     },
@@ -47,7 +45,7 @@
     "https://framerusercontent.com/images/5suou0FMJMkajEAwbnuSvyUyk8.png": {
       "kind": "image",
       "src": "/t/whimsical/images/5suou0FMJMkajEAwbnuSvyUyk8.webp",
-      "avif": "/t/whimsical/images/5suou0FMJMkajEAwbnuSvyUyk8.avif",
+      "avif": "/t/whimsical/images/5suou0FMJMkajEAwbnuSvyUyk8.webp",
       "width": 1696,
       "height": 2528,
       "variants": [
@@ -67,14 +65,14 @@
           "width": 1696,
           "scaleDownTo": null,
           "webp": "/t/whimsical/images/5suou0FMJMkajEAwbnuSvyUyk8.webp",
-          "avif": "/t/whimsical/images/5suou0FMJMkajEAwbnuSvyUyk8.avif"
+          "avif": "/t/whimsical/images/5suou0FMJMkajEAwbnuSvyUyk8.webp"
         }
       ]
     },
     "https://framerusercontent.com/images/64NTAFiZlzU2kGaVG82xflIhbqk.png": {
       "kind": "image",
       "src": "/t/whimsical/images/64NTAFiZlzU2kGaVG82xflIhbqk.webp",
-      "avif": "/t/whimsical/images/64NTAFiZlzU2kGaVG82xflIhbqk.avif",
+      "avif": "/t/whimsical/images/64NTAFiZlzU2kGaVG82xflIhbqk.png",
       "width": 2892,
       "height": 2078,
       "variants": [
@@ -100,7 +98,7 @@
           "width": 2892,
           "scaleDownTo": null,
           "webp": "/t/whimsical/images/64NTAFiZlzU2kGaVG82xflIhbqk.webp",
-          "avif": "/t/whimsical/images/64NTAFiZlzU2kGaVG82xflIhbqk.avif"
+          "avif": "/t/whimsical/images/64NTAFiZlzU2kGaVG82xflIhbqk.png"
         }
       ]
     },
@@ -153,7 +151,7 @@
     "https://framerusercontent.com/images/Au6Fd8xhKZQHzSYz9pi4y994x0.png": {
       "kind": "image",
       "src": "/t/whimsical/images/Au6Fd8xhKZQHzSYz9pi4y994x0.webp",
-      "avif": "/t/whimsical/images/Au6Fd8xhKZQHzSYz9pi4y994x0.avif",
+      "avif": "/t/whimsical/images/Au6Fd8xhKZQHzSYz9pi4y994x0.webp",
       "width": 1696,
       "height": 2528,
       "variants": [
@@ -173,7 +171,7 @@
           "width": 1696,
           "scaleDownTo": null,
           "webp": "/t/whimsical/images/Au6Fd8xhKZQHzSYz9pi4y994x0.webp",
-          "avif": "/t/whimsical/images/Au6Fd8xhKZQHzSYz9pi4y994x0.avif"
+          "avif": "/t/whimsical/images/Au6Fd8xhKZQHzSYz9pi4y994x0.webp"
         }
       ]
     },
@@ -449,7 +447,7 @@
     },
     "https://framerusercontent.com/images/LQC5ElMk4rqJ4rtBP5vF6B4.png": {
       "kind": "image",
-      "src": "/t/whimsical/images/LQC5ElMk4rqJ4rtBP5vF6B4.webp",
+      "src": "/t/whimsical/images/LQC5ElMk4rqJ4rtBP5vF6B4.png",
       "avif": "/t/whimsical/images/LQC5ElMk4rqJ4rtBP5vF6B4.avif",
       "width": 2842,
       "height": 2846,
@@ -469,7 +467,7 @@
         {
           "width": 2842,
           "scaleDownTo": null,
-          "webp": "/t/whimsical/images/LQC5ElMk4rqJ4rtBP5vF6B4.webp",
+          "webp": "/t/whimsical/images/LQC5ElMk4rqJ4rtBP5vF6B4.png",
           "avif": "/t/whimsical/images/LQC5ElMk4rqJ4rtBP5vF6B4.avif"
         }
       ]
@@ -518,7 +516,7 @@
     },
     "https://framerusercontent.com/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8.png": {
       "kind": "image",
-      "src": "/t/whimsical/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8.webp",
+      "src": "/t/whimsical/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8.png",
       "avif": "/t/whimsical/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8.avif",
       "width": 3208,
       "height": 4242,
@@ -538,13 +536,13 @@
         {
           "width": 3097,
           "scaleDownTo": 4096,
-          "webp": "/t/whimsical/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8-3097w.webp",
+          "webp": "/t/whimsical/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8-3097w.png",
           "avif": "/t/whimsical/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8-3097w.avif"
         },
         {
           "width": 3208,
           "scaleDownTo": null,
-          "webp": "/t/whimsical/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8.webp",
+          "webp": "/t/whimsical/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8.png",
           "avif": "/t/whimsical/images/NCJNcvJZC0xrKHOBNNDyEtVQ8a8.avif"
         }
       ]
@@ -635,7 +633,7 @@
     "https://framerusercontent.com/images/X560LnKi1To2JqXFBCn9fWH5n0.png": {
       "kind": "image",
       "src": "/t/whimsical/images/X560LnKi1To2JqXFBCn9fWH5n0.webp",
-      "avif": "/t/whimsical/images/X560LnKi1To2JqXFBCn9fWH5n0.avif",
+      "avif": "/t/whimsical/images/X560LnKi1To2JqXFBCn9fWH5n0.webp",
       "width": 1696,
       "height": 2528,
       "variants": [
@@ -655,7 +653,7 @@
           "width": 1696,
           "scaleDownTo": null,
           "webp": "/t/whimsical/images/X560LnKi1To2JqXFBCn9fWH5n0.webp",
-          "avif": "/t/whimsical/images/X560LnKi1To2JqXFBCn9fWH5n0.avif"
+          "avif": "/t/whimsical/images/X560LnKi1To2JqXFBCn9fWH5n0.webp"
         }
       ]
     },
@@ -752,7 +750,7 @@
     "https://framerusercontent.com/images/b6Th31NYMOJQv2Qdn9zyD7lSRE.png": {
       "kind": "image",
       "src": "/t/whimsical/images/b6Th31NYMOJQv2Qdn9zyD7lSRE.webp",
-      "avif": "/t/whimsical/images/b6Th31NYMOJQv2Qdn9zyD7lSRE.avif",
+      "avif": "/t/whimsical/images/b6Th31NYMOJQv2Qdn9zyD7lSRE.webp",
       "width": 1696,
       "height": 2528,
       "variants": [
@@ -772,7 +770,7 @@
           "width": 1696,
           "scaleDownTo": null,
           "webp": "/t/whimsical/images/b6Th31NYMOJQv2Qdn9zyD7lSRE.webp",
-          "avif": "/t/whimsical/images/b6Th31NYMOJQv2Qdn9zyD7lSRE.avif"
+          "avif": "/t/whimsical/images/b6Th31NYMOJQv2Qdn9zyD7lSRE.webp"
         }
       ]
     },
@@ -1108,7 +1106,7 @@
     },
     "https://framerusercontent.com/images/rEehKhdtkygCYWwZsEWl6rkOY.png": {
       "kind": "image",
-      "src": "/t/whimsical/images/rEehKhdtkygCYWwZsEWl6rkOY.webp",
+      "src": "/t/whimsical/images/rEehKhdtkygCYWwZsEWl6rkOY.png",
       "avif": "/t/whimsical/images/rEehKhdtkygCYWwZsEWl6rkOY.avif",
       "width": 1661,
       "height": 2410,
@@ -1128,7 +1126,7 @@
         {
           "width": 1661,
           "scaleDownTo": null,
-          "webp": "/t/whimsical/images/rEehKhdtkygCYWwZsEWl6rkOY.webp",
+          "webp": "/t/whimsical/images/rEehKhdtkygCYWwZsEWl6rkOY.png",
           "avif": "/t/whimsical/images/rEehKhdtkygCYWwZsEWl6rkOY.avif"
         }
       ]

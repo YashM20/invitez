@@ -3,15 +3,13 @@
   "assets": {
     "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png": {
       "kind": "image",
-      "src": "/t/city-2/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.webp",
-      "avif": "/t/city-2/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.avif",
+      "src": "/t/city-2/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
       "width": 1200,
       "height": 630
     },
     "https://framerusercontent.com/assets/VRr5oPbK8EC2e8xlsQcVIsS47c.png": {
       "kind": "image",
-      "src": "/t/city-2/images/VRr5oPbK8EC2e8xlsQcVIsS47c.webp",
-      "avif": "/t/city-2/images/VRr5oPbK8EC2e8xlsQcVIsS47c.avif",
+      "src": "/t/city-2/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
       "width": 64,
       "height": 64
     },
@@ -30,7 +28,7 @@
           "width": 512,
           "scaleDownTo": 512,
           "webp": "/t/city-2/images/0VfGPTieZBqRnGtOTVKFd5d6t0-512w.webp",
-          "avif": "/t/city-2/images/0VfGPTieZBqRnGtOTVKFd5d6t0-512w.avif"
+          "avif": "/t/city-2/images/0VfGPTieZBqRnGtOTVKFd5d6t0-512w.webp"
         },
         {
           "width": 1024,
@@ -240,7 +238,7 @@
           "width": 512,
           "scaleDownTo": 512,
           "webp": "/t/city-2/images/SSy3qmt0CmquDCHvdD4yQabgeMI-512w.webp",
-          "avif": "/t/city-2/images/SSy3qmt0CmquDCHvdD4yQabgeMI-512w.avif"
+          "avif": "/t/city-2/images/SSy3qmt0CmquDCHvdD4yQabgeMI-512w.webp"
         },
         {
           "width": 1024,
@@ -328,7 +326,7 @@
     },
     "https://framerusercontent.com/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.jpeg": {
       "kind": "image",
-      "src": "/t/city-2/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.webp",
+      "src": "/t/city-2/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.jpg",
       "avif": "/t/city-2/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.avif",
       "width": 1080,
       "height": 1347,
@@ -342,7 +340,7 @@
         {
           "width": 1080,
           "scaleDownTo": null,
-          "webp": "/t/city-2/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.webp",
+          "webp": "/t/city-2/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.jpg",
           "avif": "/t/city-2/images/cY7IQeXj6h7Fgv6BdqdJep0Wog.avif"
         }
       ]
@@ -370,7 +368,7 @@
     },
     "https://framerusercontent.com/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpeg": {
       "kind": "image",
-      "src": "/t/city-2/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.webp",
+      "src": "/t/city-2/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpg",
       "avif": "/t/city-2/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.avif",
       "width": 1080,
       "height": 1349,
@@ -384,7 +382,7 @@
         {
           "width": 1080,
           "scaleDownTo": null,
-          "webp": "/t/city-2/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.webp",
+          "webp": "/t/city-2/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.jpg",
           "avif": "/t/city-2/images/fKFg2vQEmI70QHKfOSr54pE7KQ4.avif"
         }
       ]
@@ -468,7 +466,7 @@
     "https://framerusercontent.com/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.png": {
       "kind": "image",
       "src": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.webp",
-      "avif": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.avif",
+      "avif": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.png",
       "width": 592,
       "height": 10264,
       "variants": [
@@ -476,7 +474,7 @@
           "width": 592,
           "scaleDownTo": null,
           "webp": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.webp",
-          "avif": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.avif"
+          "avif": "/t/city-2/images/p8UYYGyKIPKGwfvDjudrzjnB3Hw.png"
         }
       ]
     },
@@ -503,7 +501,7 @@
     },
     "https://framerusercontent.com/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.jpeg": {
       "kind": "image",
-      "src": "/t/city-2/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.webp",
+      "src": "/t/city-2/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.jpg",
       "avif": "/t/city-2/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.avif",
       "width": 1080,
       "height": 1349,
@@ -517,7 +515,7 @@
         {
           "width": 1080,
           "scaleDownTo": null,
-          "webp": "/t/city-2/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.webp",
+          "webp": "/t/city-2/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.jpg",
           "avif": "/t/city-2/images/tIzCBFSDpiJ9EVtGLkT7djLQPSA.avif"
         }
       ]
@@ -531,7 +529,7 @@
     },
     "https://framerusercontent.com/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpeg": {
       "kind": "image",
-      "src": "/t/city-2/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.webp",
+      "src": "/t/city-2/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpg",
       "avif": "/t/city-2/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.avif",
       "width": 1080,
       "height": 1349,
@@ -545,14 +543,14 @@
         {
           "width": 1080,
           "scaleDownTo": null,
-          "webp": "/t/city-2/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.webp",
+          "webp": "/t/city-2/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.jpg",
           "avif": "/t/city-2/images/vXYo7Ef7EIsZJPtxuKuBSurXF4.avif"
         }
       ]
     },
     "https://framerusercontent.com/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.jpeg": {
       "kind": "image",
-      "src": "/t/city-2/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.webp",
+      "src": "/t/city-2/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.jpg",
       "avif": "/t/city-2/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.avif",
       "width": 1080,
       "height": 1347,
@@ -566,7 +564,7 @@
         {
           "width": 1080,
           "scaleDownTo": null,
-          "webp": "/t/city-2/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.webp",
+          "webp": "/t/city-2/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.jpg",
           "avif": "/t/city-2/images/xXnKBz7zAAIjiwGmmUlYMqoQkg.avif"
         }
       ]

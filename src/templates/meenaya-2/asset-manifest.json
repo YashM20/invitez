@@ -3,22 +3,19 @@
   "assets": {
     "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png": {
       "kind": "image",
-      "src": "/t/meenaya-2/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.webp",
-      "avif": "/t/meenaya-2/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.avif",
+      "src": "/t/meenaya-2/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
       "width": 1200,
       "height": 630
     },
     "https://framerusercontent.com/assets/D5ULUO8JsVhrbAWeEfIit1XNbg.png": {
       "kind": "image",
-      "src": "/t/meenaya-2/images/D5ULUO8JsVhrbAWeEfIit1XNbg.webp",
-      "avif": "/t/meenaya-2/images/D5ULUO8JsVhrbAWeEfIit1XNbg.avif",
+      "src": "/t/meenaya-2/images/D5ULUO8JsVhrbAWeEfIit1XNbg.png",
       "width": 1200,
       "height": 630
     },
     "https://framerusercontent.com/assets/VRr5oPbK8EC2e8xlsQcVIsS47c.png": {
       "kind": "image",
-      "src": "/t/meenaya-2/images/VRr5oPbK8EC2e8xlsQcVIsS47c.webp",
-      "avif": "/t/meenaya-2/images/VRr5oPbK8EC2e8xlsQcVIsS47c.avif",
+      "src": "/t/meenaya-2/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
       "width": 64,
       "height": 64
     },
@@ -96,7 +93,7 @@
     "https://framerusercontent.com/images/4t1aa7PACXoKhBZnZQ7i0Sc2aLo.png": {
       "kind": "image",
       "src": "/t/meenaya-2/images/4t1aa7PACXoKhBZnZQ7i0Sc2aLo.webp",
-      "avif": "/t/meenaya-2/images/4t1aa7PACXoKhBZnZQ7i0Sc2aLo.avif",
+      "avif": "/t/meenaya-2/images/4t1aa7PACXoKhBZnZQ7i0Sc2aLo.webp",
       "width": 1024,
       "height": 1536,
       "variants": [
@@ -110,7 +107,7 @@
           "width": 1024,
           "scaleDownTo": null,
           "webp": "/t/meenaya-2/images/4t1aa7PACXoKhBZnZQ7i0Sc2aLo.webp",
-          "avif": "/t/meenaya-2/images/4t1aa7PACXoKhBZnZQ7i0Sc2aLo.avif"
+          "avif": "/t/meenaya-2/images/4t1aa7PACXoKhBZnZQ7i0Sc2aLo.webp"
         }
       ]
     },
@@ -163,7 +160,7 @@
     "https://framerusercontent.com/images/BGhiW7ukYAmosRooefPOMhxFF8.png": {
       "kind": "image",
       "src": "/t/meenaya-2/images/BGhiW7ukYAmosRooefPOMhxFF8.webp",
-      "avif": "/t/meenaya-2/images/BGhiW7ukYAmosRooefPOMhxFF8.avif",
+      "avif": "/t/meenaya-2/images/BGhiW7ukYAmosRooefPOMhxFF8.png",
       "width": 2063,
       "height": 4059,
       "variants": [
@@ -183,7 +180,7 @@
           "width": 2063,
           "scaleDownTo": null,
           "webp": "/t/meenaya-2/images/BGhiW7ukYAmosRooefPOMhxFF8.webp",
-          "avif": "/t/meenaya-2/images/BGhiW7ukYAmosRooefPOMhxFF8.avif"
+          "avif": "/t/meenaya-2/images/BGhiW7ukYAmosRooefPOMhxFF8.png"
         }
       ]
     },
@@ -422,7 +419,7 @@
     "https://framerusercontent.com/images/TnJ60ySg1EuEaU2hwWvaj9Yyg.png": {
       "kind": "image",
       "src": "/t/meenaya-2/images/TnJ60ySg1EuEaU2hwWvaj9Yyg.webp",
-      "avif": "/t/meenaya-2/images/TnJ60ySg1EuEaU2hwWvaj9Yyg.avif",
+      "avif": "/t/meenaya-2/images/TnJ60ySg1EuEaU2hwWvaj9Yyg.png",
       "width": 2063,
       "height": 4059,
       "variants": [
@@ -442,7 +439,7 @@
           "width": 2063,
           "scaleDownTo": null,
           "webp": "/t/meenaya-2/images/TnJ60ySg1EuEaU2hwWvaj9Yyg.webp",
-          "avif": "/t/meenaya-2/images/TnJ60ySg1EuEaU2hwWvaj9Yyg.avif"
+          "avif": "/t/meenaya-2/images/TnJ60ySg1EuEaU2hwWvaj9Yyg.png"
         }
       ]
     },
@@ -641,7 +638,7 @@
     "https://framerusercontent.com/images/iOVJURPvq6iKJsMidYeq6YUYB8Q.png": {
       "kind": "image",
       "src": "/t/meenaya-2/images/iOVJURPvq6iKJsMidYeq6YUYB8Q.webp",
-      "avif": "/t/meenaya-2/images/iOVJURPvq6iKJsMidYeq6YUYB8Q.avif",
+      "avif": "/t/meenaya-2/images/iOVJURPvq6iKJsMidYeq6YUYB8Q.webp",
       "width": 1024,
       "height": 1536,
       "variants": [
@@ -655,7 +652,7 @@
           "width": 1024,
           "scaleDownTo": null,
           "webp": "/t/meenaya-2/images/iOVJURPvq6iKJsMidYeq6YUYB8Q.webp",
-          "avif": "/t/meenaya-2/images/iOVJURPvq6iKJsMidYeq6YUYB8Q.avif"
+          "avif": "/t/meenaya-2/images/iOVJURPvq6iKJsMidYeq6YUYB8Q.webp"
         }
       ]
     },
@@ -724,7 +721,7 @@
           "width": 682,
           "scaleDownTo": 1024,
           "webp": "/t/meenaya-2/images/sGHqwQkhigAeUfsA2LlVMrxjE48-682w.webp",
-          "avif": "/t/meenaya-2/images/sGHqwQkhigAeUfsA2LlVMrxjE48-682w.avif"
+          "avif": "/t/meenaya-2/images/sGHqwQkhigAeUfsA2LlVMrxjE48-682w.webp"
         },
         {
           "width": 1024,

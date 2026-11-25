@@ -3,22 +3,19 @@
   "assets": {
     "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png": {
       "kind": "image",
-      "src": "/t/ayodhya/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.webp",
-      "avif": "/t/ayodhya/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.avif",
+      "src": "/t/ayodhya/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
       "width": 1200,
       "height": 630
     },
     "https://framerusercontent.com/assets/D5ULUO8JsVhrbAWeEfIit1XNbg.png": {
       "kind": "image",
-      "src": "/t/ayodhya/images/D5ULUO8JsVhrbAWeEfIit1XNbg.webp",
-      "avif": "/t/ayodhya/images/D5ULUO8JsVhrbAWeEfIit1XNbg.avif",
+      "src": "/t/ayodhya/images/D5ULUO8JsVhrbAWeEfIit1XNbg.png",
       "width": 1200,
       "height": 630
     },
     "https://framerusercontent.com/assets/VRr5oPbK8EC2e8xlsQcVIsS47c.png": {
       "kind": "image",
-      "src": "/t/ayodhya/images/VRr5oPbK8EC2e8xlsQcVIsS47c.webp",
-      "avif": "/t/ayodhya/images/VRr5oPbK8EC2e8xlsQcVIsS47c.avif",
+      "src": "/t/ayodhya/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
       "width": 64,
       "height": 64
     },
@@ -710,7 +707,7 @@
     },
     "https://framerusercontent.com/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg": {
       "kind": "image",
-      "src": "/t/ayodhya/images/nVT2xvaG4DMjbK14BNg9TQxawV4.webp",
+      "src": "/t/ayodhya/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg",
       "avif": "/t/ayodhya/images/nVT2xvaG4DMjbK14BNg9TQxawV4.avif",
       "width": 1179,
       "height": 1469,
@@ -724,7 +721,7 @@
         {
           "width": 1179,
           "scaleDownTo": null,
-          "webp": "/t/ayodhya/images/nVT2xvaG4DMjbK14BNg9TQxawV4.webp",
+          "webp": "/t/ayodhya/images/nVT2xvaG4DMjbK14BNg9TQxawV4.jpg",
           "avif": "/t/ayodhya/images/nVT2xvaG4DMjbK14BNg9TQxawV4.avif"
         }
       ]
@@ -774,7 +771,7 @@
     "https://framerusercontent.com/images/sJqR6OVqniA4os9dxzynmhlLp8.png": {
       "kind": "image",
       "src": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.webp",
-      "avif": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.avif",
+      "avif": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.png",
       "width": 1165,
       "height": 14867,
       "variants": [
@@ -782,7 +779,7 @@
           "width": 1165,
           "scaleDownTo": null,
           "webp": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.webp",
-          "avif": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.avif"
+          "avif": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.png"
         }
       ]
     },

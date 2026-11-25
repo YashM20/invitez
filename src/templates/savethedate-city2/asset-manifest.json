@@ -3,15 +3,13 @@
   "assets": {
     "https://framerusercontent.com/assets/7LPUQldg1w5B1Zrz0pCfh0AeQw.png": {
       "kind": "image",
-      "src": "/t/savethedate-city2/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.webp",
-      "avif": "/t/savethedate-city2/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.avif",
+      "src": "/t/savethedate-city2/images/7LPUQldg1w5B1Zrz0pCfh0AeQw.png",
       "width": 1200,
       "height": 630
     },
     "https://framerusercontent.com/assets/VRr5oPbK8EC2e8xlsQcVIsS47c.png": {
       "kind": "image",
-      "src": "/t/savethedate-city2/images/VRr5oPbK8EC2e8xlsQcVIsS47c.webp",
-      "avif": "/t/savethedate-city2/images/VRr5oPbK8EC2e8xlsQcVIsS47c.avif",
+      "src": "/t/savethedate-city2/images/VRr5oPbK8EC2e8xlsQcVIsS47c.png",
       "width": 64,
       "height": 64
     },
@@ -26,7 +24,7 @@
           "width": 512,
           "scaleDownTo": 512,
           "webp": "/t/savethedate-city2/images/0VfGPTieZBqRnGtOTVKFd5d6t0-512w.webp",
-          "avif": "/t/savethedate-city2/images/0VfGPTieZBqRnGtOTVKFd5d6t0-512w.avif"
+          "avif": "/t/savethedate-city2/images/0VfGPTieZBqRnGtOTVKFd5d6t0-512w.webp"
         },
         {
           "width": 1024,
@@ -119,7 +117,7 @@
     },
     "https://framerusercontent.com/images/TajraSxYcTw8FipKFOzmutOmmfQ.jpg": {
       "kind": "image",
-      "src": "/t/savethedate-city2/images/TajraSxYcTw8FipKFOzmutOmmfQ.webp",
+      "src": "/t/savethedate-city2/images/TajraSxYcTw8FipKFOzmutOmmfQ.jpg",
       "avif": "/t/savethedate-city2/images/TajraSxYcTw8FipKFOzmutOmmfQ.avif",
       "width": 1696,
       "height": 2528,
@@ -133,13 +131,13 @@
         {
           "width": 1373,
           "scaleDownTo": 2048,
-          "webp": "/t/savethedate-city2/images/TajraSxYcTw8FipKFOzmutOmmfQ-1373w.webp",
+          "webp": "/t/savethedate-city2/images/TajraSxYcTw8FipKFOzmutOmmfQ-1373w.jpg",
           "avif": "/t/savethedate-city2/images/TajraSxYcTw8FipKFOzmutOmmfQ-1373w.avif"
         },
         {
           "width": 1696,
           "scaleDownTo": null,
-          "webp": "/t/savethedate-city2/images/TajraSxYcTw8FipKFOzmutOmmfQ.webp",
+          "webp": "/t/savethedate-city2/images/TajraSxYcTw8FipKFOzmutOmmfQ.jpg",
           "avif": "/t/savethedate-city2/images/TajraSxYcTw8FipKFOzmutOmmfQ.avif"
         }
       ]
@@ -176,7 +174,7 @@
           "width": 512,
           "scaleDownTo": 512,
           "webp": "/t/savethedate-city2/images/clLMX5bth1i8qD0b5VCyPsk9Y-512w.webp",
-          "avif": "/t/savethedate-city2/images/clLMX5bth1i8qD0b5VCyPsk9Y-512w.avif"
+          "avif": "/t/savethedate-city2/images/clLMX5bth1i8qD0b5VCyPsk9Y-512w.webp"
         },
         {
           "width": 1024,
