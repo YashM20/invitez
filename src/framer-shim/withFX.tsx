@@ -399,7 +399,10 @@ function useStyleTransformFX(
           for (const key of CHANNEL_KEYS) {
             const a = from?.[key];
             const b = to?.[key];
-            outputs[key].unshift(typeof a === "number" ? a : 0, typeof b === "number" ? b : 0);
+            outputs[key].unshift(
+              typeof a === "number" ? a : CHANNEL_DEFAULTS[key],
+              typeof b === "number" ? b : CHANNEL_DEFAULTS[key],
+            );
           }
         }
         if (inputRange.length === 0) return;
