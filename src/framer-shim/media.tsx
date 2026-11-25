@@ -2,6 +2,7 @@ import { animate, inView, motion, stagger, useReducedMotion } from "motion/react
 import React, {
   createContext,
   forwardRef,
+  useCallback,
   useContext,
   useEffect,
   useMemo,
@@ -102,6 +103,30 @@ function buildPictureSources(
   };
 }
 
+// PORT: faithful port of the runtime's image decoding hook (`Jo` in framer.CkRZfaDr.mjs):
+// images start with decoding="async" (or "auto" when avoidAsyncDecoding) and switch to
+// decoding="auto" once loaded, on load or on mount if already complete. The original's rendered
+// markup is therefore almost all decoding="auto". Staying "async" forever let Chromium paint a
+// frame before an already-loaded image's decode landed, intermittently leaving images blank.
+function useFramerImageDecoding(avoidAsyncDecoding = false) {
+  const decoding = useRef<"auto" | "async">(avoidAsyncDecoding ? "auto" : "async");
+  const markAuto = useCallback((img: HTMLImageElement) => {
+    decoding.current = "auto";
+    img.decoding = "auto";
+  }, []);
+  const onImageLoad = useCallback(
+    (e: React.SyntheticEvent<HTMLImageElement>) => markAuto(e.currentTarget),
+    [markAuto],
+  );
+  const onImageMount = useCallback(
+    (img: HTMLImageElement | null) => {
+      if (img?.complete) markAuto(img);
+    },
+    [markAuto],
+  );
+  return { decoding: decoding.current, onImageLoad, onImageMount };
+}
+
 export const Image = forwardRef<unknown, FramerImageProps>(function FramerImage(props, ref) {
   const {
     as,
@@ -117,6 +142,7 @@ export const Image = forwardRef<unknown, FramerImageProps>(function FramerImage(
 
   const manifest = useAssetManifest();
   const MotionTag = getMotionTag(as);
+  const { decoding, onImageLoad, onImageMount } = useFramerImageDecoding(); // PORT: see hook
 
   const outerStyle: CSSProperties = { ...style };
   if (background) {
@@ -159,7 +185,9 @@ export const Image = forwardRef<unknown, FramerImageProps>(function FramerImage(
       const isHero = background.loading !== "lazy" && background.fetchPriority !== "low";
       const imgEl = (
         <img
-          decoding="async"
+          ref={onImageMount}
+          decoding={decoding}
+          onLoad={onImageLoad}
           width={background.pixelWidth ?? entry?.width}
           height={background.pixelHeight ?? entry?.height}
           sizes={sizes}
