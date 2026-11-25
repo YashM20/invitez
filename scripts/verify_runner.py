@@ -523,8 +523,11 @@ def verify_scroll_width(
     w, h = VIEWPORTS[width]
     ref_scroll_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "scroll", str(width))
     ref_files = sorted(glob.glob(os.path.join(ref_scroll_dir, "*_settled.jpg")))
+    ref_source = "scroll"
     if not ref_files:
-        return {"width": width, "error": f"No reference scroll frames in {ref_scroll_dir}"}
+        bp_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "breakpoints", f"{w}x{h}")
+        ref_files = sorted(glob.glob(os.path.join(bp_dir, "seg_*_y*.jpg")))
+        ref_source = "breakpoints" if ref_files else "oracle-only"
 
     mask_spec = extract_oracle_masks(slug, w, h, mask_petals=mask_petals)
     leaked_footer_top = mask_spec.get("leakedFooterTop")
@@ -533,7 +536,8 @@ def verify_scroll_width(
     offsets = []
     skipped_footer_offsets = 0
     for rf in ref_files:
-        m = re.match(r"(\d+)_settled\.jpg$", os.path.basename(rf))
+        bn = os.path.basename(rf)
+        m = re.match(r"(\d+)_settled\.jpg$", bn) or re.match(r"seg_\d+_y(\d+)\.jpg$", bn)
         if m:
             y = int(m.group(1))
             if leaked_footer_top is not None and y >= leaked_footer_top:
@@ -695,6 +699,7 @@ def verify_scroll_width(
     return {
         "width": width,
         "viewport": {"width": w, "height": h},
+        "refSource": ref_source,
         "scrollHeight": cand_height,
         "htmlClassName": html_cls,
         "clockStartIso": clock_dt.isoformat(),
@@ -967,8 +972,14 @@ def write_reports(slug, url, out_dir, summary):
         errs = len(wres["consoleErrors"]) + len(wres["pageErrors"]) + len(wres["failedRequests"])
         dec_to = len(wres.get("imageDecodeTimeouts") or [])
         err_cell = f"{errs} (decodeTO={dec_to})" if dec_to else str(errs)
+        if wres["framesChecked"] == 0:
+            lines.append(
+                f"| {w_str} | {h_cell} | 0 (no ref scroll) | — | — | — | — | {err_cell} |"
+            )
+            continue
+        src_note = " (E1 bp)" if wres.get("refSource") == "breakpoints" else ""
         lines.append(
-            f"| {w_str} | {h_cell} | {wres['framesChecked']} | {wres['framesPassed']}/{wres['framesChecked']} "
+            f"| {w_str} | {h_cell} | {wres['framesChecked']}{src_note} | {wres['framesPassed']}/{wres['framesChecked']} "
             f"| {wres['avgMaskedDiffPct']:.3f}% | {wres['maxMaskedDiffPct']:.3f}% "
             f"| {wres['avgRawDiffPct']:.3f}% | {err_cell} |"
         )
