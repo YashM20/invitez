@@ -3,6 +3,7 @@
 There are two surfaces, and they follow different rules.
 
 ## 1. Templates (the 14 invites): copy, never design
+
 - **The source of truth, in priority order:**
   1. The live site's reference captures: `research/missingpieceinvites/templates/<slug>/screenshots/reference/` (breakpoint shots, scroll frames, intro timeline every 100 ms, interaction states, style oracle).
   2. The recovered Framer source (`research/missingpieceinvites/framer-source/`), plus each template's `rebuild/source-graph`, `asset-map`, `css/` and `inline/`.
@@ -14,6 +15,7 @@ There are two surfaces, and they follow different rules.
 - **Allowed differences:** only invisible ones, such as image formats (AVIF/WebP at identical rendered size), font subsetting and code splitting. GPU effects (TypeGPU) may replace a Canvas2D or DOM effect only if the frames match.
 
 ## 2. App shell (the gallery and the frame around a template): ours, minimal
+
 - **Gallery `/`:** a quiet grid of the 14 templates showing cover art, name and category. Opening one goes to `/t/<slug>`, which is the full template with no chrome on top.
 - **Look:** near-monochrome, so the templates carry the colour. Dark ink on warm off-white, with one accent at most. Hairline borders, no drop shadows on resting surfaces, and nothing rounder than 12px except pills.
 - **Type:** one UI sans (system stack or Inter variable). Tabular numbers. Headings weight 560 with -0.02em tracking.
