@@ -744,6 +744,12 @@ def verify_scroll_width(
             dec = await_visible_images(page, timeout_ms=15000)
             if dec.get("timedOut"):
                 decode_timeouts.append({"offset": y, "waitedMs": dec.get("waitedMs")})
+            # Headless raster race: with decoding="async" a frame can be rasterised before an
+            # already-loaded image's decode lands, so the screenshot intermittently shows it blank
+            # (savethedate-city2 1024 y=1500: all 6 event cards missing in 1 of 3 runs; same class
+            # as earlier ayodhya paper-card / Mehendi blanks). Force sync decoding for the capture
+            # frame so every loaded image is in it.
+            page.evaluate("() => { for (const i of document.images) i.decoding = 'sync'; }")
             page.clock.run_for(16)
             sync_waapi(page)
             actual_y = page.evaluate("window.scrollY")
