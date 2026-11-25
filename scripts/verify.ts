@@ -29,7 +29,9 @@ Options:
   --clock-countdown     Use E5 countdown clock offset during scroll/intro captures
   --out <dir>           Output report directory (default: verify-reports/<slug>)
   --port <n>            Local Vite port if verify starts its own server (default: 4179)
-  --preview             Start \`bun run preview\` instead of \`bun run dev\` when spawning a server
+  --preview             Build and serve via \`vite build\` + \`vite preview\` (default when spawning a server)
+  --dev                 Start \`bun run dev\` instead of building + previewing when spawning a server
+  --no-build            Skip \`bun run build\` before \`vite preview\` (reuse existing dist/)
   -h, --help            Show this help message and exit
 
 Environment:
@@ -55,6 +57,7 @@ interface VerifyOptions {
   out?: string;
   port: number;
   mode: "dev" | "preview";
+  noBuild: boolean;
 }
 
 function parseArgs(argv: string[]): VerifyOptions {
@@ -72,7 +75,8 @@ function parseArgs(argv: string[]): VerifyOptions {
     maskSlideshow: true,
     clockCountdown: false,
     port: 4179,
-    mode: "dev",
+    mode: "preview",
+    noBuild: false,
   };
 
   for (let i = 0; i < argv.length; i++) {
@@ -99,6 +103,10 @@ function parseArgs(argv: string[]): VerifyOptions {
       opts.port = Number(argv[++i]);
     } else if (arg === "--preview") {
       opts.mode = "preview";
+    } else if (arg === "--dev") {
+      opts.mode = "dev";
+    } else if (arg === "--no-build") {
+      opts.noBuild = true;
     } else if (arg === "--intro") {
       opts.intro = true;
     } else if (arg === "--interactions") {
@@ -144,6 +152,17 @@ async function main(): Promise<void> {
   let serverProc: ReturnType<typeof Bun.spawn> | null = null;
   const stopServer = () => {
     if (serverProc) {
+      const pid = serverProc.pid;
+      if (process.platform === "win32" && pid) {
+        try {
+          Bun.spawnSync(["taskkill", "/PID", String(pid), "/T", "/F"], {
+            stdout: "ignore",
+            stderr: "ignore",
+          });
+        } catch {
+          // ignore if already exited
+        }
+      }
       try {
         serverProc.kill();
       } catch {
@@ -166,10 +185,42 @@ async function main(): Promise<void> {
       targetUrl = `${opts.baseUrl.replace(/\/$/, "")}/t/${opts.slug}?chrome=0`;
     } else if (!targetUrl) {
       const baseUrl = `http://127.0.0.1:${opts.port}`;
+      if (opts.mode === "preview" && !opts.noBuild) {
+        console.log("[verify] building production bundle (`bun run build`)...");
+        const buildProc = Bun.spawn(["bun", "run", "build"], {
+          cwd: REPO_ROOT,
+          stdout: "inherit",
+          stderr: "inherit",
+        });
+        const buildCode = await buildProc.exited;
+        if (buildCode !== 0) {
+          throw new Error(`vite build failed with exit code ${buildCode}`);
+        }
+      }
       const cmd =
         opts.mode === "preview"
-          ? ["bun", "run", "preview", "--", "--host", "127.0.0.1", "--port", String(opts.port)]
-          : ["bun", "run", "dev", "--", "--host", "127.0.0.1", "--port", String(opts.port)];
+          ? [
+              "bun",
+              "run",
+              "preview",
+              "--",
+              "--host",
+              "127.0.0.1",
+              "--port",
+              String(opts.port),
+              "--strictPort",
+            ]
+          : [
+              "bun",
+              "run",
+              "dev",
+              "--",
+              "--host",
+              "127.0.0.1",
+              "--port",
+              String(opts.port),
+              "--strictPort",
+            ];
       console.log(`[verify] starting local Vite (${opts.mode}) on ${baseUrl}...`);
       serverProc = Bun.spawn(cmd, {
         cwd: REPO_ROOT,

@@ -162,7 +162,20 @@ def await_visible_images(page, timeout_ms=15000):
                 }
               }
               const waitImg = (img) => {
-                const loadP = img.complete
+                // Under a paused Playwright clock + instant scrollTo, below-the-fold lazy images
+                // can remain unstarted (complete === true && naturalWidth === 0). Promote visible
+                // lazy images to eager so Chromium fetches and decodes them before capture.
+                const hasSrc = Boolean(
+                  img.getAttribute('src') ||
+                  img.getAttribute('srcset') ||
+                  img.parentElement?.querySelector('source[srcset]')
+                );
+                let forcedEager = false;
+                if (img.loading === 'lazy' && img.naturalWidth === 0 && hasSrc) {
+                  img.loading = 'eager';
+                  forcedEager = true;
+                }
+                const loadP = (img.complete && (!forcedEager || img.naturalWidth > 0))
                   ? Promise.resolve()
                   : new Promise(res => {
                       img.addEventListener('load', res, { once: true });
@@ -217,8 +230,19 @@ def make_context(browser, width, height, record_video_dir=None, record_video_siz
         ctx.add_init_script(build_seed_random_script(seed))
 
     def handler(route):
-        if any(dom in route.request.url for dom in TRACKER_DOMAINS):
+        url = route.request.url
+        if any(dom in url for dom in TRACKER_DOMAINS):
             route.abort()
+        elif "/@vite/client" in url:
+            # Neutralize Vite dev HMR reconnect location.reload() under Playwright's
+            # advanced fake clock while preserving updateStyle/createHotContext for CSS.
+            try:
+                resp = route.fetch()
+                body = resp.text().replace("location.reload()", "void 0")
+                headers = {k: v for k, v in resp.headers.items() if k.lower() != "content-length"}
+                route.fulfill(status=resp.status, headers=headers, body=body)
+            except Exception:
+                route.continue_()
         else:
             route.continue_()
 
@@ -540,7 +564,9 @@ def verify_scroll_width(
         m = re.match(r"(\d+)_settled\.jpg$", bn) or re.match(r"seg_\d+_y(\d+)\.jpg$", bn)
         if m:
             y = int(m.group(1))
-            if leaked_footer_top is not None and y >= leaked_footer_top:
+            # Skip any offset beyond the candidate's max scrollable position (invite_ref_h - viewport_h),
+            # otherwise the candidate clamps at the bottom while the reference scrolls into the stripped footer.
+            if leaked_footer_top is not None and y > leaked_footer_top - h:
                 skipped_footer_offsets += 1
                 continue
             offsets.append((y, rf))
@@ -862,7 +888,73 @@ def verify_interactions(browser, slug, url, seed=1337):
             page.wait_for_timeout(300)
         aud0 = page.evaluate(read_audio)
         if aud0 and page.locator(".framer-audio-icon").count() > 0:
-            page.locator(".framer-audio-icon").first.click(force=True, timeout=10000)
+            def click_audio_icon():
+                # At 1440 on some templates (e.g. meenaya-2), .framer-audio-icon sits inside a
+                # 1px sticky wrapper with a continuous scale-pulse loop (causing Playwright's
+                # locator.click() actionability/scroll checks to time out) or is clipped/occluded.
+                # Compute its effective visible rect and hit-test center: if directly hit-testable
+                # in the viewport, fire a real page.mouse.click(cx, cy); otherwise dispatch a
+                # bubbling MouseEvent('click') on the SVG icon (SVGElement has no .click()).
+                hit_info = page.evaluate(
+                    """() => {
+                      const el = document.querySelector('.framer-audio-icon');
+                      if (!el) return null;
+                      const r = el.getBoundingClientRect();
+                      let left = r.left, top = r.top, right = r.right, bottom = r.bottom;
+                      let p = el.parentElement;
+                      let clippedBy = null;
+                      while (p && p !== document.documentElement) {
+                        const cs = getComputedStyle(p);
+                        if (/(hidden|clip|scroll|auto)/.test(cs.overflow + ' ' + cs.overflowX + ' ' + cs.overflowY)) {
+                          const pr = p.getBoundingClientRect();
+                          left = Math.max(left, pr.left);
+                          top = Math.max(top, pr.top);
+                          right = Math.min(right, pr.right);
+                          bottom = Math.min(bottom, pr.bottom);
+                          if ((right - left) <= 2 || (bottom - top) <= 2) {
+                            clippedBy = p.dataset?.framerName || p.className || p.tagName;
+                            break;
+                          }
+                        }
+                        p = p.parentElement;
+                      }
+                      left = Math.max(0, left);
+                      top = Math.max(0, top);
+                      right = Math.min(window.innerWidth, right);
+                      bottom = Math.min(window.innerHeight, bottom);
+                      const visW = Math.max(0, right - left);
+                      const visH = Math.max(0, bottom - top);
+                      if (visW <= 2 || visH <= 2) {
+                        return { occluded: true, occludedBy: clippedBy || 'clipped-rect', cx: 0, cy: 0 };
+                      }
+                      const cx = left + visW / 2;
+                      const cy = top + visH / 2;
+                      const hit = document.elementFromPoint(cx, cy);
+                      const occluded = Boolean(!hit || (hit !== el && !el.contains(hit)));
+                      return {
+                        occluded,
+                        occludedBy: occluded
+                          ? (hit?.dataset?.framerName || hit?.closest?.('[data-framer-name]')?.dataset?.framerName || hit?.tagName || 'outside-viewport')
+                          : null,
+                        cx,
+                        cy,
+                      };
+                    }"""
+                )
+                occluded = bool(not hit_info or hit_info.get("occluded"))
+                occluded_by = hit_info.get("occludedBy") if hit_info else "missing-icon"
+                if not occluded:
+                    page.mouse.click(hit_info["cx"], hit_info["cy"])
+                    return False, None
+                page.evaluate(
+                    """() => {
+                      const el = document.querySelector('.framer-audio-icon');
+                      if (el) el.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, view: window }));
+                    }"""
+                )
+                return occluded, occluded_by
+
+            occ1, occ_by1 = click_audio_icon()
             try:
                 page.wait_for_function(
                     "(prev) => { const a = document.querySelector('audio'); return a && a.paused !== prev; }",
@@ -873,7 +965,7 @@ def verify_interactions(browser, slug, url, seed=1337):
                 pass
             page.wait_for_timeout(300)
             aud1 = page.evaluate(read_audio)
-            page.locator(".framer-audio-icon").first.click(force=True, timeout=10000)
+            occ2, occ_by2 = click_audio_icon()
             try:
                 page.wait_for_function(
                     "(prev) => { const a = document.querySelector('audio'); return a && a.paused !== prev; }",
@@ -891,6 +983,8 @@ def verify_interactions(browser, slug, url, seed=1337):
                 "toggled": bool(
                     aud1 and aud2 and aud0["paused"] != aud1["paused"] and aud1["paused"] != aud2["paused"]
                 ),
+                "pointerOccluded": bool(occ1 or occ2),
+                "occludedBy": occ_by1 or occ_by2,
             }
 
         # Slideshow test
@@ -1057,8 +1151,9 @@ def write_reports(slug, url, out_dir, summary):
         lines.extend(["", "## Interactions", ""])
         if inter.get("music"):
             m = inter["music"]
+            occ = f", pointerOccluded={m.get('pointerOccluded')} ({m.get('occludedBy')})" if m.get("pointerOccluded") else ""
             lines.append(
-                f"- **Music:** toggled={m['toggled']} (paused: {m['initial']['paused']} → {m['afterClick1']['paused']} → {m['afterClick2']['paused']}, src=`{m['initial']['src']}`)"
+                f"- **Music:** toggled={m['toggled']} (paused: {m['initial']['paused']} → {m['afterClick1']['paused']} → {m['afterClick2']['paused']}{occ}, src=`{m['initial']['src']}`)"
             )
         if inter.get("slideshow"):
             s = inter["slideshow"]
