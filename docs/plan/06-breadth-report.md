@@ -46,13 +46,13 @@ Every template's height matches the reference **exactly** at all three widths. T
 
 Cross-cutting (fix once, re-verify all):
 
-1. **A ~12px strip at the top of the hero** (city, meenaya, raabta): the stripped watermark and Buy-pill wrappers (1px `position: sticky`) still sit in the flow and push the hero down. Compare with the reference to decide whether the wrappers go or keep their original layout.
+1. ~~**A ~12px strip at the top of the hero**~~ **Not a bug** (worker-opus, Q1). The live original keeps the 1px sticky wrappers in flow too, and the style oracle puts Section 1 at y=13 (city) and y=6–7 (meenaya, raabta), the same as ours on all 14 templates × 3 widths. The strip seen in smoke `top.png` is timing: the shot is taken before the hero AVIF paints. `verify.ts` must wait for the hero image to decode.
 2. **Determinism for pixel diffs:** the countdown reads `00:00:00:00` because the demo dates are past; ayodhya's WebGL `u_time`, the petals' RNG and the withFX idle loops all run on the wall clock. `verify.ts` needs the frozen clock it was designed with, and the petals need seeding or masking.
 3. **Audio icon:** headless Chromium allows autoplay, so we show "pause" where the reference shows "play". Match the reference's autoplay policy in `verify.ts` rather than changing the template.
 4. **`onScrollTarget` timing sensitivity:** the "See the route" CTA lands 40–50px off at mid-page in beach and laavan, and the cluster B CTA is sensitive to scroll speed. Confirm with matched scroll offsets.
 5. **Intro timelines** haven't been compared yet (the smoke test only captures the settled state).
 
-Per template: the 3D window-display rooms (beach, laavan, thalassa, ayodhya) and the medallion rotations and papercraft loop phases (mountain, whimsical) haven't been compared frame by frame. The 499px text breakpoint (laavan, thalassa) hasn't been exercised. Once, ayodhya's paper-card images failed to paint in headless.
+Per template: raabta-2 at 1440 has Section 1 22.5px taller than the original (Section 2 at 8002.6 vs 7980.1). The 3D window-display rooms (beach, laavan, thalassa, ayodhya) and the medallion rotations and papercraft loop phases (mountain, whimsical) haven't been compared frame by frame. The 499px text breakpoint (laavan, thalassa) hasn't been exercised. Once, ayodhya's paper-card images failed to paint in headless.
 
 Not a bug: several original illustrations have "Missingpiece" **baked into the raster** (city's arch lintel and car plate, city-2's palace wall, the savethedate-city2 car). These are the original assets, used as-is.
 
