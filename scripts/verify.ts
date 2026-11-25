@@ -25,6 +25,7 @@ interface VerifyOptions {
   interactions: boolean;
   oracle: boolean;
   maskPetals: boolean;
+  maskSlideshow: boolean;
   clockCountdown: boolean;
   out?: string;
   port: number;
@@ -42,6 +43,7 @@ function parseArgs(argv: string[]): VerifyOptions {
     interactions: false,
     oracle: true,
     maskPetals: true,
+    maskSlideshow: true,
     clockCountdown: false,
     port: 4179,
     mode: "dev",
@@ -77,6 +79,8 @@ function parseArgs(argv: string[]): VerifyOptions {
       opts.oracle = false;
     } else if (arg === "--no-mask-petals") {
       opts.maskPetals = false;
+    } else if (arg === "--no-mask-slideshow") {
+      opts.maskSlideshow = false;
     } else if (arg === "--clock-countdown") {
       opts.clockCountdown = true;
     } else if (!arg.startsWith("--") && i === 0) {
@@ -149,6 +153,7 @@ async function main(): Promise<void> {
     if (opts.interactions) pyArgs.push("--interactions");
     if (opts.oracle) pyArgs.push("--oracle");
     if (!opts.maskPetals) pyArgs.push("--no-mask-petals");
+    if (!opts.maskSlideshow) pyArgs.push("--no-mask-slideshow");
     if (opts.clockCountdown) pyArgs.push("--clock-countdown");
 
     const proc = Bun.spawn(pyArgs, {

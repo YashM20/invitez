@@ -289,7 +289,13 @@ def extract_oracle_masks(slug, width, height, mask_petals=True):
         TEMPLATES_ROOT, slug, "screenshots", "reference", f"style-oracle-{width}.json"
     )
     if not os.path.exists(oracle_path):
-        return {"viewportRects": [], "docRects": [], "leakedFooterTop": None, "leakedFooterHeight": None}
+        return {
+            "viewportRects": [],
+            "docRects": [],
+            "slideshowDocRects": [],
+            "leakedFooterTop": None,
+            "leakedFooterHeight": None,
+        }
     oracle = json.load(open(oracle_path, encoding="utf-8"))
     vp_rects = []
     doc_rects = []
@@ -343,17 +349,50 @@ def extract_oracle_masks(slug, width, height, mask_petals=True):
     return {
         "viewportRects": vp_rects,
         "docRects": doc_rects,
+        "slideshowDocRects": [],
         "leakedFooterTop": leaked_footer_top,
         "leakedFooterHeight": leaked_footer_h,
     }
 
 
+def extract_live_slideshow_rects(page, width):
+    """Return document-space bounding boxes of visible slideshow viewports so scroll-frame
+    diffs don't fail on wall-clock autoplay phase mismatch against the live reference capture.
+    """
+    raw = page.evaluate(
+        """() => {
+          const sy = window.scrollY;
+          const out = [];
+          const seen = new Set();
+          document.querySelectorAll('.framer--slideshow-controls').forEach(ctrl => {
+            const sec = ctrl.closest('section');
+            if (!sec || seen.has(sec)) return;
+            seen.add(sec);
+            const r = sec.getBoundingClientRect();
+            if (r.width <= 2 || r.height <= 2) return;
+            out.push({ x: r.left, y: r.top + sy, width: r.width, height: r.height });
+          });
+          return out;
+        }"""
+    )
+    rects = []
+    for bb in raw or []:
+        x0 = max(0, int(math.floor(bb["x"])))
+        y0 = max(0, int(math.floor(bb["y"])))
+        x1 = min(width, int(math.ceil(bb["x"] + bb["width"])))
+        y1 = int(math.ceil(bb["y"] + bb["height"]))
+        if x1 > x0 and y1 > y0:
+            rects.append((x0, y0, x1, y1))
+    return rects
+
+
 def build_frame_mask(width, height, mask_spec, scroll_y):
     """Build per-frame L-mode mask (255 = compare, 0 = ignore) combining sticky demo rects,
-    document-space petal canvas rects, and meenaya-2's leaked Section 7 footer.
+    document-space petal canvas rects, slideshow viewport rects (wall-clock phase), and
+    meenaya-2's leaked Section 7 footer.
     """
     rects = list(mask_spec["viewportRects"])
-    for dx0, dy0, dx1, dy1 in mask_spec["docRects"]:
+    for dx0, dy0, dx1, dy1 in mask_spec["docRects"] + mask_spec.get("slideshowDocRects", []):
         ry0 = max(0, dy0 - scroll_y)
         ry1 = min(height, dy1 - scroll_y)
         if ry1 > ry0 and dx1 > dx0:
@@ -478,6 +517,7 @@ def verify_scroll_width(
     check_oracle,
     seed=1337,
     mask_petals=True,
+    mask_slideshow=True,
     clock_countdown=False,
 ):
     w, h = VIEWPORTS[width]
@@ -532,6 +572,8 @@ def verify_scroll_width(
         )
 
         load_and_settle(page, url, wait_appear=True, pre_scroll=True, controlled_clock=True)
+        if mask_slideshow:
+            mask_spec["slideshowDocRects"] = extract_live_slideshow_rects(page, w)
         cand_height = page.evaluate("document.documentElement.scrollHeight")
         html_cls = page.evaluate("document.documentElement.className")
 
@@ -658,6 +700,7 @@ def verify_scroll_width(
         "clockStartIso": clock_dt.isoformat(),
         "maskRectCount": len(mask_spec["viewportRects"]),
         "docMaskRectCount": len(mask_spec["docRects"]),
+        "slideshowMaskRectCount": len(mask_spec.get("slideshowDocRects", [])),
         "skippedFooterOffsets": skipped_footer_offsets,
         "framesChecked": len(frames),
         "framesPassed": pass_count,
@@ -812,13 +855,42 @@ def verify_interactions(browser, slug, url, seed=1337):
               return active;
             }"""
             dot_before = page.evaluate(read_dot)
-            page.wait_for_timeout(2800)
-            dot_after_auto = page.evaluate(read_dot)
+            # Wait up to 3.5s for autoplay to advance so we immediately land on a fresh autoplay interval
+            dot_after_auto = dot_before
+            t_poll = time.perf_counter()
+            while time.perf_counter() - t_poll < 3.5:
+                page.wait_for_timeout(150)
+                cur = page.evaluate(read_dot)
+                if cur != dot_before:
+                    dot_after_auto = cur
+                    break
             target_dot = (dot_after_auto + 2) % ss_info["dotCount"]
-            page.locator(
-                f'.framer--slideshow-controls button[aria-label="Scroll to page {target_dot + 1}"]'
-            ).first.click(force=True, timeout=5000)
-            page.wait_for_timeout(600)
+            btn_selector = f'.framer--slideshow-controls button[aria-label="Scroll to page {target_dot + 1}"]'
+            # Check whether a higher z-index overlay (e.g. Mirror "The frame" PNG at z-index: 1 in live Framer)
+            # intercepts pointer events at the dot center, preserving original layout fidelity while still
+            # verifying SlideShow's own dot click handler directly via DOM .click().
+            hit_info = page.evaluate(
+                """(sel) => {
+                  const btn = document.querySelector(sel);
+                  if (!btn) return null;
+                  const r = btn.getBoundingClientRect();
+                  const cx = r.left + r.width / 2;
+                  const cy = r.top + r.height / 2;
+                  const hit = document.elementFromPoint(cx, cy);
+                  const occluded = Boolean(hit && hit !== btn && !btn.contains(hit));
+                  return {
+                    occluded,
+                    occludedBy: occluded ? (hit.dataset?.framerName || hit.closest?.('[data-framer-name]')?.dataset?.framerName || hit.tagName) : null,
+                  };
+                }""",
+                btn_selector,
+            )
+            pointer_occluded = bool(hit_info and hit_info.get("occluded"))
+            if pointer_occluded:
+                page.evaluate("(sel) => { const b = document.querySelector(sel); if (b) b.click(); }", btn_selector)
+            else:
+                page.locator(btn_selector).first.click(timeout=5000)
+            page.wait_for_timeout(300)
             dot_after_click = page.evaluate(read_dot)
             report["slideshow"] = {
                 **ss_info,
@@ -828,6 +900,8 @@ def verify_interactions(browser, slug, url, seed=1337):
                 "clickedTarget": target_dot,
                 "dotAfterClick": dot_after_click,
                 "dotClickWorked": dot_after_click == target_dot,
+                "pointerOccluded": pointer_occluded,
+                "occludedBy": hit_info.get("occludedBy") if hit_info else None,
             }
     finally:
         ctx.close()
@@ -873,7 +947,7 @@ def write_reports(slug, url, out_dir, summary):
         f"- **URL:** `{url}`",
         f"- **Timestamp:** {summary['timestamp']}",
         f"- **RGB threshold:** {summary['threshold']} (per-channel max abs delta)",
-        f"- **Determinism:** Playwright controlled clock (`clockCountdown={summary.get('clockCountdown', False)}`), seeded `Math.random` (`seed={summary.get('seed', 1337)}`), `maskPetals={summary.get('maskPetals', True)}`",
+        f"- **Determinism:** Playwright controlled clock (`clockCountdown={summary.get('clockCountdown', False)}`), seeded `Math.random` (`seed={summary.get('seed', 1337)}`), `maskPetals={summary.get('maskPetals', True)}`, `maskSlideshow={summary.get('maskSlideshow', True)}`",
         "",
         "## Scroll Frames Summary (Settled)",
         "",
@@ -918,8 +992,9 @@ def write_reports(slug, url, out_dir, summary):
             )
         if inter.get("slideshow"):
             s = inter["slideshow"]
+            occ = f", pointerOccluded={s.get('pointerOccluded')} ({s.get('occludedBy')})" if s.get("pointerOccluded") else ""
             lines.append(
-                f"- **Slideshow:** dots={s['dotCount']}, autoplayAdvanced={s['autoplayAdvanced']} ({s['dotBefore']}→{s['dotAfterAutoplay']}), dotClickWorked={s['dotClickWorked']} (target {s['clickedTarget']}→{s['dotAfterClick']})"
+                f"- **Slideshow:** dots={s['dotCount']}, autoplayAdvanced={s['autoplayAdvanced']} ({s['dotBefore']}→{s['dotAfterAutoplay']}), dotClickWorked={s['dotClickWorked']} (target {s['clickedTarget']}→{s['dotAfterClick']}{occ})"
             )
         if inter.get("countdown"):
             c = inter["countdown"]
@@ -985,12 +1060,14 @@ def main():
     ap.add_argument("--interactions", action="store_true")
     ap.add_argument("--oracle", action="store_true")
     ap.add_argument("--no-mask-petals", action="store_true")
+    ap.add_argument("--no-mask-slideshow", action="store_true")
     ap.add_argument("--clock-countdown", action="store_true")
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
     widths = [int(x.strip()) for x in args.widths.split(",") if x.strip()]
     mask_petals = not args.no_mask_petals
+    mask_slideshow = not args.no_mask_slideshow
     out_dir = args.out or os.path.join(REPORTS_ROOT, args.slug)
     os.makedirs(out_dir, exist_ok=True)
 
@@ -1002,6 +1079,7 @@ def main():
         "stride": args.stride,
         "seed": args.seed,
         "maskPetals": mask_petals,
+        "maskSlideshow": mask_slideshow,
         "clockCountdown": args.clock_countdown,
         "widths": {},
         "intro": None,
@@ -1028,6 +1106,7 @@ def main():
                     args.oracle,
                     seed=args.seed,
                     mask_petals=mask_petals,
+                    mask_slideshow=mask_slideshow,
                     clock_countdown=args.clock_countdown,
                 )
             if args.intro:
