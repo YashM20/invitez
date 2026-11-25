@@ -1,4 +1,5 @@
 // Framer runtime shim implementing all 37 template-used APIs from API.md
+import "./motion-config"; // PORT: global motion config (WillChange) as in the Framer runtime
 export { animate, MotionValue, motionValue } from "motion/react";
 
 export {

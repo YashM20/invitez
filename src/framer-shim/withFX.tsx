@@ -818,7 +818,13 @@ function usePresenceFX(
     values,
   ]);
 
-  return { values, hasPageAppear };
+  // PORT: runtime `iu` returns `style: inSmartComponent && (presenceAnimate ?? animate) ? YS : XS`
+  // where YS = { willChange: "transform" } (framer.CkRZfaDr.mjs). It is merged last in withFX.
+  const presenceAnimate = cfg.presenceAnimate ?? animateProp;
+  const presenceStyle: CSSProperties | undefined =
+    smartComponentFX && presenceAnimate ? { willChange: "transform" } : undefined;
+
+  return { values, hasPageAppear, style: presenceStyle };
 }
 
 // --- withFX HOC ---
@@ -1006,6 +1012,7 @@ export function withFX<T extends object>(Component: React.ComponentType<T>) {
         ...styleTransformFX.style,
         ...loopFX.style,
         ...styleAppearFX.style,
+        ...presenceFX.style, // PORT: presence style merged last, as in the runtime
         ...composedChannels,
       },
       ref: mergedRef,
