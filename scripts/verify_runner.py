@@ -1443,6 +1443,12 @@ def verify_interactions(browser, slug, url, seed=1337):
                 if cur != dot_before:
                     dot_after_auto = cur
                     break
+            # Let the autoplay page change commit before clicking. SlideShow's setPage computes the
+            # jump from the currentItem captured at the dot's last render; clicking within ~150ms of
+            # an autoplay advance (a startTransition update) used a stale value and the page didn't
+            # move (raabta: target 3 -> stayed 1). Same original code, so this is harness timing.
+            page.wait_for_timeout(700)
+            dot_after_auto = page.evaluate(read_dot)
             target_dot = (dot_after_auto + 2) % ss_info["dotCount"]
             btn_selector = f'.framer--slideshow-controls button[aria-label="Scroll to page {target_dot + 1}"]'
             # Check whether a higher z-index overlay (e.g. Mirror "The frame" PNG at z-index: 1 in live Framer)
@@ -1469,7 +1475,9 @@ def verify_interactions(browser, slug, url, seed=1337):
                 page.evaluate("(sel) => { const b = document.querySelector(sel); if (b) b.click(); }", btn_selector)
             else:
                 page.locator(btn_selector).first.click(timeout=5000)
-            page.wait_for_timeout(300)
+            # Read after the 0.3s dot opacity transition has finished (autoplay restarts its 2s timer
+            # on the page change, so 800ms is clear of the next advance).
+            page.wait_for_timeout(800)
             dot_after_click = page.evaluate(read_dot)
             report["slideshow"] = {
                 **ss_info,
