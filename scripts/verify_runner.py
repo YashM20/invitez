@@ -178,6 +178,42 @@ def sync_waapi(page):
         return 0
 
 
+# Flush Chromium's native BeginMainFrame / IntersectionObserver delivery pipeline without
+# advancing Playwright's virtual clock. Under page.clock.pause_at(), window.scrollTo() queues
+# a native scroll event for the next real BeginMainFrame, and IntersectionObserver callbacks
+# (used by withFX __framer__loopPauseOffscreen and styleAppear) only fire on real rendering
+# updates. Flushing before and after a single 16ms virtual tick makes scroll-driven transforms
+# and offscreen-paused loops start at the exact same virtual timestamp on every run.
+FLUSH_IO_JS = """() => new Promise(resolve => {
+  const io = new IntersectionObserver(() => {
+    io.disconnect();
+    const io2 = new IntersectionObserver(() => {
+      io2.disconnect();
+      resolve();
+    });
+    io2.observe(document.documentElement);
+  });
+  io.observe(document.documentElement);
+})"""
+
+
+def flush_io(page):
+    try:
+        page.evaluate(FLUSH_IO_JS)
+    except Exception:
+        pass
+
+
+def scroll_and_flush(page, target_y_expr, controlled_clock=True):
+    """Scroll to target_y_expr (int or JS expression), flush native scroll -> virtual rAF -> IO."""
+    page.evaluate(f"window.scrollTo({{top: {target_y_expr}, behavior: 'instant'}})")
+    if controlled_clock:
+        flush_io(page)
+        page.clock.run_for(16)
+        sync_waapi(page)
+        flush_io(page)
+
+
 def advance_clock(page, total_ms, step_ms=250):
     """Advance Playwright's controlled clock in small steps so rAF / motion springs tick smoothly.
     Keeps WAAPI animations in lockstep with the virtual clock when WAAPI_LOCKSTEP_INIT is installed."""
@@ -314,7 +350,14 @@ def wait_for_template_mount(page, max_steps=60):
     return False
 
 
-def load_and_settle(page, url, wait_appear=True, pre_scroll=True, controlled_clock=True):
+def load_and_settle(
+    page,
+    url,
+    wait_appear=True,
+    pre_scroll=True,
+    controlled_clock=True,
+    max_pre_scroll_y=None,
+):
     page.goto(url, wait_until="domcontentloaded", timeout=90000)
     try:
         page.wait_for_load_state("networkidle", timeout=15000)
@@ -327,6 +370,7 @@ def load_and_settle(page, url, wait_appear=True, pre_scroll=True, controlled_clo
 
     if controlled_clock:
         wait_for_template_mount(page)
+        flush_io(page)
         advance_clock(page, int((APPEAR_SETTLE_S if wait_appear else 1.5) * 1000), step_ms=250)
     else:
         time.sleep(APPEAR_SETTLE_S if wait_appear else 1.5)
@@ -334,26 +378,35 @@ def load_and_settle(page, url, wait_appear=True, pre_scroll=True, controlled_clo
     if pre_scroll:
         vh = page.evaluate("window.innerHeight")
         h = page.evaluate("document.documentElement.scrollHeight")
+        if max_pre_scroll_y is not None:
+            h = min(h, int(math.floor(max_pre_scroll_y)))
         y = 0
         steps = 0
         while y < h and steps < 200:
             y += vh
-            page.evaluate(f"window.scrollTo({{top: {y}, behavior: 'instant'}})")
+            scroll_and_flush(page, y, controlled_clock=controlled_clock)
             if controlled_clock:
-                advance_clock(page, 150, step_ms=150)
+                advance_clock(page, 134, step_ms=134)
             else:
                 time.sleep(0.15)
             h = page.evaluate("document.documentElement.scrollHeight")
+            if max_pre_scroll_y is not None:
+                h = min(h, int(math.floor(max_pre_scroll_y)))
             steps += 1
-        page.evaluate("window.scrollTo({top: document.documentElement.scrollHeight, behavior: 'instant'})")
+        bottom_expr = (
+            str(int(math.floor(max_pre_scroll_y)))
+            if max_pre_scroll_y is not None
+            else "document.documentElement.scrollHeight"
+        )
+        scroll_and_flush(page, bottom_expr, controlled_clock=controlled_clock)
         try:
             page.wait_for_load_state("networkidle", timeout=10000)
         except Exception:
             pass
         if controlled_clock:
-            advance_clock(page, 400, step_ms=200)
-            page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
-            advance_clock(page, 1500, step_ms=250)
+            advance_clock(page, 384, step_ms=200)
+            scroll_and_flush(page, 0, controlled_clock=True)
+            advance_clock(page, 1484, step_ms=250)
         else:
             time.sleep(0.4)
             page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
@@ -662,7 +715,14 @@ def verify_scroll_width(
             else None,
         )
 
-        load_and_settle(page, url, wait_appear=True, pre_scroll=True, controlled_clock=True)
+        load_and_settle(
+            page,
+            url,
+            wait_appear=True,
+            pre_scroll=True,
+            controlled_clock=True,
+            max_pre_scroll_y=leaked_footer_top,
+        )
         if mask_slideshow:
             mask_spec["slideshowDocRects"] = extract_live_slideshow_rects(page, w)
         cand_height = page.evaluate("document.documentElement.scrollHeight")
@@ -739,8 +799,8 @@ def verify_scroll_width(
         frames = []
         decode_timeouts = []
         for y, ref_path in offsets:
-            page.evaluate(f"window.scrollTo({{top: {y}, behavior: 'instant'}})")
-            advance_clock(page, int(SETTLE_WAIT_S * 1000), step_ms=250)
+            scroll_and_flush(page, y, controlled_clock=True)
+            advance_clock(page, int(SETTLE_WAIT_S * 1000) - 16, step_ms=250)
             dec = await_visible_images(page, timeout_ms=15000)
             if dec.get("timedOut"):
                 decode_timeouts.append({"offset": y, "waitedMs": dec.get("waitedMs")})
