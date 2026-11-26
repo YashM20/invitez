@@ -157,6 +157,39 @@ thalassa's y=9284 (4.5%) is the slideshow band (wall-clock slideshow phase, unma
 
 **`--ref-cadence` (a3e729f, opt-in):** replays the reference capture's real frame cadence (settled-file mtimes, ~1.8–2.4 s per frame instead of 1.5 s). city 390 (stride 2) 0.415 → 0.391% (19 → 20 of 30); city-2 390 1.116 → 1.097%; savethedate-city2 1440 2.685 → 2.583%. Kept opt-in until it's been checked across all 14.
 
+## Det-ref authoritative scores (Q5), batch 1, 2026-11-26
+
+Scored against `screenshots/reference-det/`: the live original captured under the same virtual clock, WAAPI lockstep, scroll/IO flush and seeded `Math.random` (the seed script is installed on the browser context, so it applies to the live page too). Build of ad6027c, stride 2; intro and interactions included. The intro is compared with the det-ref intro: early samples differ while the live page is still loading, so t6000 is the meaningful one. Live repeatability (two captures, worst frame): mountain 0.049%, whimsical 0.050%, ayodhya 0.078% (aurora aligned).
+
+| template          |     width | avg % | max % | ≤0.5% | height | intro t6000 % | interactions                      |
+| ----------------- | --------: | ----: | ----: | ----: | ------ | ------------: | --------------------------------- |
+| ayodhya           |       390 | 0.233 |  1.53 | 29/31 | Δ0     |          0.26 | music ✓, slideshow ✓, countdown ✓ |
+|                   |      1024 | 0.031 |  0.04 | 23/23 | Δ0     |               |                                   |
+|                   |      1440 | 0.000 |  0.00 | 23/23 | Δ0     |          0.00 |                                   |
+| beach             |       390 | 0.062 |  0.34 | 30/30 | Δ0     |          0.02 | music ✓, slideshow ✓, countdown ✓ |
+|                   |      1024 | 0.026 |  0.07 | 23/23 | Δ0     |               |                                   |
+|                   |      1440 | 0.013 |  0.04 | 23/23 | Δ0     |          0.01 |                                   |
+| city              |       390 | 0.015 |  0.22 | 30/30 | Δ0     |          0.10 | music ✓, slideshow ✓, countdown ✓ |
+|                   |      1024 | 0.000 |  0.00 | 27/27 | Δ0     |               |                                   |
+|                   |      1440 | 0.000 |  0.00 | 26/26 | Δ0     |          0.00 |                                   |
+| city-2            |       390 | 0.147 |  2.17 | 24/26 | Δ0     |          0.68 | music ✓, slideshow ✓, countdown ✓ |
+|                   |      1024 | 0.900 | 14.64 | 20/22 | Δ0     |               |                                   |
+|                   |      1440 | 1.400 | 27.27 | 20/22 | Δ0     |          0.01 |                                   |
+| city-3            |       390 | 0.146 |  0.50 | 30/30 | Δ0     |          0.12 | music ✓, slideshow ✓, countdown ✓ |
+|                   |      1024 | 0.033 |  0.12 | 30/30 | Δ0     |               |                                   |
+|                   |      1440 | 0.017 |  0.10 | 30/30 | Δ0     |          0.21 |                                   |
+| laavan            | (missing) |
+| meenaya           | (missing) |
+| meenaya-2         | (missing) |
+| mountain          | (missing) |
+| raabta            | (missing) |
+| raabta-2          | (missing) |
+| savethedate-city2 | (missing) |
+| thalassa          | (missing) |
+| whimsical         | (missing) |
+
+Frames > 0.5% in batch 1: 8, of which 6 are city-2's footer car (1440 y=10388 27.3%, 1024 y=10164 14.6%, 1024/1440 y=10000 5.1/3.5%, 390 y=12139/12000 2.2/1.6%). The other two are ayodhya 390 y=13500/14978 (1.5/0.7%). ayodhya 1024 was first captured during a live CDN stall (12 offsets timed out); 4fb6a8b now rejects such captures, and the re-capture scores 0.031%.
+
 ## Nondeterministic by design
 
 Per 07-quality-pass.md, these aren't port bugs: idle-loop phase (ships, papercraft borders, Button rings, the closet), WebGL aurora phase, slideshow phase (masked), and reference intro captures that were recorded mid-load.
