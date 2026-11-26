@@ -667,6 +667,7 @@ function useStyleAppearFX(
     valuesRef.current = createChannelValues(cfg.enter ? normalizeTarget(cfg.enter) : undefined);
   }
   const hasAnimatedRef = useRef(false);
+  const pendingRef = useRef<Promise<unknown> | undefined>(undefined);
 
   useEffect(() => {
     const values = valuesRef.current;
@@ -747,7 +748,52 @@ function useStyleAppearFX(
     }
 
     // Mode 2: scroll targets (batched read-before-write via shared scroll coordinator)
+    // PORT: Framer runtime `fu` (`framer.CkRZfaDr.mjs`) serializes Mode 2 scroll-target
+    // state transitions through a pending-promise ref (`await c.current`) rather than
+    // stopping the in-flight animation immediately, and maps scrollY via `lu`/`ou` +
+    // `transform`. This keeps slow springs (e.g. city-2 / savethedate-city2 footer CAR:
+    // mass 14.1, stiffness 34, damping 103) completing before any queued reverse/exit runs.
     if (targets?.length) {
+      let cancelled = false;
+      const stateTargets: Record<"initial" | "animate" | "exit", TargetObject | undefined> = {
+        initial: curCfg.enter ?? enterNorm,
+        animate: animateTarget,
+        exit: curCfg.exit ? { ...CHANNEL_DEFAULTS, ...curCfg.exit } : undefined,
+      };
+      const playQueued = async (targetObj: TargetObject) => {
+        const transition = targetObj.transition ?? curCfg.animate?.transition;
+        await pendingRef.current;
+        if (cancelled) return;
+        const norm = normalizeTarget(targetObj);
+        const runControls: Array<{ stop: () => void }> = [];
+        const done = Promise.all(
+          CHANNEL_KEYS.map(
+            (key) =>
+              new Promise<void>((resolve) => {
+                const nextVal = norm[key];
+                if (reducedMotion && key !== "opacity") {
+                  if (values[key].get() !== nextVal) {
+                    values[key].set(nextVal);
+                  }
+                  resolve();
+                } else {
+                  const ctrl = animate(values[key], nextVal, {
+                    ...(key === "scale" ? { restDelta: 0.001 } : {}),
+                    ...(transition as Record<string, unknown>),
+                    onComplete: () => resolve(),
+                  });
+                  runControls.push(ctrl);
+                }
+              }),
+          ),
+        );
+        pendingRef.current = done;
+        activeControls = runControls;
+      };
+
+      const playedStates: Partial<Record<"initial" | "animate" | "exit", boolean>> = {
+        initial: true,
+      };
       let state: "initial" | "animate" | "exit" = "initial";
       const unsub = subscribeBatchedScroll({
         getTargetElements: () => {
@@ -759,55 +805,53 @@ function useStyleAppearFX(
           return els;
         },
         onFrame: (sy, vh, metrics) => {
-          const y = sy + threshold * vh;
-          let nextState: "initial" | "animate" | "exit" = "initial";
-          for (let i = 0; i < targets.length; i++) {
-            const t = targets[i];
-            const tEl = t.ref?.current;
+          if (!targets[0] || (targets[0].ref && !targets[0].ref.current)) return;
+          const thresholdPx = threshold * vh;
+          const starts: number[] = [];
+          const inputRange: number[] = [];
+          for (let i = targets.length - 1; i >= 0; i--) {
+            const item = targets[i];
+            const tEl = item?.ref?.current;
             if (!tEl) continue;
             const m = metrics.get(tEl);
             if (!m) continue;
-            const top = m.top - (t.offset ?? 0);
-            const bottom = top + m.height;
-            if (y >= top && y <= bottom) {
-              nextState = "animate";
-              break;
-            } else if (y > bottom) {
-              nextState = exitTarget ? "exit" : "animate";
-            }
+            const start = m.top - 1 - (item.offset ?? 0) - thresholdPx;
+            const prevStart = starts[starts.length - 1];
+            const end = Math.max(start + m.height, 0);
+            starts.push(start);
+            inputRange.unshift(
+              Math.max(start, 0),
+              prevStart === undefined ? end : Math.min(end, Math.max(prevStart - 1, 0)),
+            );
           }
-          if (nextState !== state) {
-            if (animateOnce && state === "animate") return;
-            state = nextState;
-            stopAll();
-            if (state === "animate") {
-              activeControls = animateChannels(
-                values,
-                animateTarget,
-                curCfg.animate?.transition,
-                reducedMotion,
-              );
-            } else if (state === "exit" && exitTarget) {
-              activeControls = animateChannels(
-                values,
-                exitTarget,
-                curCfg.exit?.transition ?? curCfg.animate?.transition,
-                reducedMotion,
-              );
-            } else {
-              activeControls = animateChannels(
-                values,
-                enterNorm,
-                curCfg.animate?.transition,
-                reducedMotion,
-              );
-            }
+          const first = inputRange[0];
+          if (typeof first !== "number") return;
+          const outputRange: Array<"initial" | "animate" | "exit"> = ["animate", "animate"];
+          if (first > 1) {
+            inputRange.unshift(0, first - 1);
+            outputRange.unshift("initial", "initial");
           }
+          if (stateTargets.exit) {
+            const last = inputRange[inputRange.length - 1];
+            if (typeof last !== "number") return;
+            inputRange.push(last + 1);
+            outputRange.push("exit");
+          }
+          if (inputRange.length === 0 || inputRange.length !== outputRange.length) return;
+          const nextState = transform(sy, inputRange, outputRange);
+          if (animateOnce && playedStates[nextState]) return;
+          playedStates[nextState] = true;
+          if (nextState === state) return;
+          state = nextState;
+          const targetObj = stateTargets[state];
+          if (targetObj) void playQueued(targetObj);
         },
       });
       return () => {
+        cancelled = true;
         unsub();
         stopAll();
+        pendingRef.current = undefined;
       };
     }
 
