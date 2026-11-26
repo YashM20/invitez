@@ -113,6 +113,27 @@ Controls are unchanged (stride 2): city 0.415, beach 0.102, ayodhya 2.436.
 
 So most of mountain's and whimsical's gap was loop phase against a wall-clock reference. Their remaining worst frames vs det-ref are small fringes on the papercraft leaf tips, the rotating medallion and scalloped edges (mountain y=0/6500; whimsical y=10500/0/8500).
 
+## Intro timelines (Q4, cluster C/E, 2026-11-26)
+
+Our intro was captured every 100 ms from 0–8 s with verify's WAAPI-lockstep intro harness and compared with all 61 reference intro frames per width (t0–t6000, 10 fps, DOMContentLoaded-anchored WebM). Masked % at the same timestamp:
+
+| template | width | t0 / 1000 / 2000 / 3000 / 4000 / 5000 / 6000 |
+|---|---:|---|
+| beach | 390 | 56.6 / 42.8 / 42.2 / 42.8 / 4.3 / 1.4 / 0.6 |
+| beach | 1440 | 98.6 / 98.5 / 98.7 / 98.8 / 98.8 / 84.3 / 84.3 |
+| laavan | 390 | 98.4 / 97.1 / 88.8 / 0.9 / 2.6 / 0.3 / 0.2 |
+| laavan | 1440 | 98.9 / 98.9 / 99.1 / 99.0 / 22.1 / 22.0 / 0.1 |
+| thalassa | 390 | 18.7 / 38.4 / 33.7 / 13.1 / 10.2 / 1.4 / 0.8 |
+| thalassa | 1440 | 98.7 / 98.7 / 98.7 / 1.6 / 1.9 / 0.3 / 0.1 |
+| ayodhya | 390 | 75.3 / 63.6 / 48.1 / 24.0 / 22.2 / 19.8 / 22.8 |
+| ayodhya | 1440 | 78.5 / 73.3 / 54.8 / 30.3 / 16.0 / 14.7 / 15.1 |
+
+Findings:
+- **The 1440 reference intros are mostly loading screens.** beach, laavan and thalassa are ~98% different until 2.5–5 s because the live page was still blank. beach never loads its hero (84% at t6000). Those stretches can't validate timing.
+- **Once the reference has content, ours tracks it at a constant anchor offset:** laavan 390 +200…+300 ms (0.14–0.3% at the best offset from t3000), thalassa 1440 +500 ms (0.06–0.11%), ayodhya 390 −1700 ms (residual is the aurora). Anchors differ because the reference's t0 is DOMContentLoaded and Framer's inline appear script starts optimized-appear animations during HTML parsing, before that. Ours start at React mount.
+- **thalassa 390 drifts** +600 → +1200 ms during t500–2000. Our timing is consistent with itself (the lantern transform under lockstep matches real time within sampling latency), and the spring resolution is identical to Framer's bundled motion (`getSpringOptions`/`findSpring`). So the drift comes from element groups starting at different times in the SSR original (appear script vs hydration), not from wrong durations. Not fixable faithfully in a CSR recreation; no change.
+- **ayodhya 1440:** no hero zoom at desktop in either version. The reference's names are already mid-entrance at t0 (appear script), and its aurora isn't running yet within the recorded window.
+
 ## Nondeterministic by design
 
 Per 07-quality-pass.md, these aren't port bugs: idle-loop phase (ships, papercraft borders, Button rings, the closet), WebGL aurora phase, slideshow phase (masked), and reference intro captures that were recorded mid-load.
