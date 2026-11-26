@@ -102,6 +102,17 @@ Stride-1 verify, before → after (the reference was captured at stride 1; strid
 
 Controls are unchanged (stride 2): city 0.415, beach 0.102, ayodhya 2.436.
 
+## Deterministic live reference (det-ref) pilot, 2026-11-26
+
+`--det-ref` captures the live original under the same virtual clock, WAAPI lockstep and scroll/IO flush as our candidate, so loop phase is aligned and becomes measurable. Captures go to `screenshots/reference-det/` (gitignored, never touches `reference/`). Pilot at 390, stride 2, against the build of ad6027c:
+
+| template | live repeatability (2 captures, worst frame) | vs wall-clock reference | vs det-ref | frames ≤0.5% |
+|---|---|---|---|---|
+| mountain | 0.049% | 3.596% | **0.423%** (max 2.46) | 10 → 17 of 25 |
+| whimsical | 0.050% | 4.893% | **0.584%** (max 2.90) | 9 → 13 of 24 |
+
+So most of mountain's and whimsical's gap was loop phase against a wall-clock reference. Their remaining worst frames vs det-ref are small fringes on the papercraft leaf tips, the rotating medallion and scalloped edges (mountain y=0/6500; whimsical y=10500/0/8500).
+
 ## Nondeterministic by design
 
 Per 07-quality-pass.md, these aren't port bugs: idle-loop phase (ships, papercraft borders, Button rings, the closet), WebGL aurora phase, slideshow phase (masked), and reference intro captures that were recorded mid-load.
