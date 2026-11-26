@@ -134,6 +134,17 @@ Findings:
 - **thalassa 390 drifts** +600 → +1200 ms during t500–2000. Our timing is consistent with itself (the lantern transform under lockstep matches real time within sampling latency), and the spring resolution is identical to Framer's bundled motion (`getSpringOptions`/`findSpring`). So the drift comes from element groups starting at different times in the SSR original (appear script vs hydration), not from wrong durations. Not fixable faithfully in a CSR recreation; no change.
 - **ayodhya 1440:** no hero zoom at desktop in either version. The reference's names are already mid-entrance at t0 (appear script), and its aurora isn't running yet within the recorded window.
 
+## 499px text breakpoint (laavan, thalassa) at 480, 2026-11-26
+
+Neither verify nor smoke supports 480, so this was a one-off. It uses verify's deterministic `capture_scroll_sequence` at the E1 `breakpoints/480x844` offsets and diffs against those segments. Masks come from the 390 oracle's viewport rects shifted +45 px: the watermarks and Buy pill are horizontally centred with sticky tops, so this is an approximation. There's no slideshow mask.
+
+| template | page height (ours / ref) | errors | names font-size (≤499 band: 51px) | masked avg / max | frames ≤0.5% |
+|---|---|---:|---|---|---:|
+| laavan | 14729 / 14729 | 0 | 51px | 0.146% / 0.46% | 18/18 |
+| thalassa | 14448 / 14448 | 0 | 51px | 0.424% / 4.50% | 17/18 |
+
+thalassa's y=9284 (4.5%) is the slideshow band (wall-clock slideshow phase, unmasked here). The computed preset sizes also hold at the boundaries: 51px at 499, 69px at 500 and 1199, 80px (laavan) / 100px (thalassa) at 1200, exactly the `pFbPMbKug.js` @media rules.
+
 ## Nondeterministic by design
 
 Per 07-quality-pass.md, these aren't port bugs: idle-loop phase (ships, papercraft borders, Button rings, the closet), WebGL aurora phase, slideshow phase (masked), and reference intro captures that were recorded mid-load.
