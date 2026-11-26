@@ -918,6 +918,8 @@ def ensure_det_ref_scroll(
                 and meta.get("seed") == seed
                 and meta.get("clockStartIso") == clock_iso
                 and all(os.path.exists(os.path.join(det_dir, f"{y:05d}_settled.jpg")) for y in offsets_y)
+                # A capture whose images never decoded (live CDN stall) is not a valid reference.
+                and not meta.get("imageDecodeTimeouts")
             ):
                 print(
                     f"[verify:{slug}] reusing cached det-ref scroll width={width} ({len(offsets_y)} frames) from {det_dir}",
@@ -932,20 +934,36 @@ def ensure_det_ref_scroll(
         f"[verify:{slug}] capturing LIVE original det-ref scroll width={width} ({len(offsets_y)} frames) from {live_url}...",
         flush=True,
     )
-    cap = capture_scroll_sequence(
-        browser,
-        slug,
-        live_url,
-        width,
-        offsets_y,
-        det_dir,
-        clock_dt,
-        seed=seed,
-        leaked_footer_top=leaked_footer_top,
-        check_oracle=False,
-        mask_slideshow=False,
-        decode_timeout_ms=25000,
-    )
+    # Retry once if live images fail to decode (CDN stall), then fail loud rather than diff
+    # against reference frames with missing images (ayodhya 1024: 12 offsets timed out at 25s and
+    # scored 33% against otherwise-identical candidates).
+    for attempt in (1, 2):
+        cap = capture_scroll_sequence(
+            browser,
+            slug,
+            live_url,
+            width,
+            offsets_y,
+            det_dir,
+            clock_dt,
+            seed=seed,
+            leaked_footer_top=leaked_footer_top,
+            check_oracle=False,
+            mask_slideshow=False,
+            decode_timeout_ms=25000,
+        )
+        if not cap["imageDecodeTimeouts"]:
+            break
+        print(
+            f"[verify:{slug}] det-ref width={width} attempt {attempt}: image decode timed out at "
+            f"{[t['offset'] for t in cap['imageDecodeTimeouts']]}",
+            flush=True,
+        )
+    if cap["imageDecodeTimeouts"]:
+        raise RuntimeError(
+            f"det-ref capture for {slug} width={width} has image decode timeouts after retry; "
+            "not usable as a reference"
+        )
     meta = {
         "slug": slug,
         "url": live_url,
