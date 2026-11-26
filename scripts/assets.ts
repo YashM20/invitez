@@ -195,18 +195,14 @@ async function placeCdnTarget(
   const dir = cdnDir(slug);
   // For some very large /images/ the CDN answers the AVIF request with the unconverted
   // original (e.g. meenaya's 25 MB 1168x12275 tower PNG) while the WebP request gets WebP.
-  // The capture-time network log shows the same URL served as AVIF to one capture and PNG
-  // to another, so the PNG is a CDN fallback state, not a stable answer. Use the lossy WebP
-  // for both slots there.
-  const webpRec = slot.webp;
+  // We serve exactly what the AVIF request returned. (8d34321 briefly swapped in the WebP;
+  // that call was based on verify runs distorted by the WAAPI/decode capture flaws fixed in
+  // f3514f6/f351eee. With deterministic verify the PNG is closer to the reference:
+  // meenaya 390 y=0 1.96% -> 0.81%, y=500 2.18% -> 0.16%, 1440 unchanged; ayodhya damask
+  // equal or slightly better.)
   const webpFile = slot.webp.file;
-  const avifIsRawOriginal =
-    t.url.includes("/images/") &&
-    slot.avif.file !== webpFile &&
-    (slot.avif.contentType === "image/png" || slot.avif.contentType === "image/jpeg") &&
-    webpRec.contentType === "image/webp";
-  const avifRec = avifIsRawOriginal ? webpRec : slot.avif;
-  const avifFile = avifIsRawOriginal ? webpFile : slot.avif.file;
+  const avifRec = slot.avif;
+  const avifFile = slot.avif.file;
   for (const file of new Set([avifFile, webpFile])) {
     const src = path.join(dir, file);
     if (!(await fileExists(src))) return null;

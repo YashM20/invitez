@@ -771,7 +771,7 @@
     "https://framerusercontent.com/images/sJqR6OVqniA4os9dxzynmhlLp8.png": {
       "kind": "image",
       "src": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.webp",
-      "avif": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.webp",
+      "avif": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.png",
       "width": 1165,
       "height": 14867,
       "variants": [
@@ -779,7 +779,7 @@
           "width": 1165,
           "scaleDownTo": null,
           "webp": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.webp",
-          "avif": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.webp"
+          "avif": "/t/ayodhya/images/sJqR6OVqniA4os9dxzynmhlLp8.png"
         }
       ]
     },
