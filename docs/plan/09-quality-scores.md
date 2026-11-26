@@ -145,6 +145,16 @@ Neither verify nor smoke supports 480, so this was a one-off. It uses verify's d
 
 thalassa's y=9284 (4.5%) is the slideshow band (wall-clock slideshow phase, unmasked here). The computed preset sizes also hold at the boundaries: 51px at 499, 69px at 500 and 1199, 80px (laavan) / 100px (thalassa) at 1200, exactly the `pFbPMbKug.js` @media rules.
 
+## Cluster A residuals (city, city-2, meenaya, raabta, savethedate-city2), 2026-11-26
+
+- **city:** all 390 frames >0.5% are Button-ring and lantern loop phase (see above). The frame-over-dots slideshow occlusion is faithful, and the dot click passes (9ff080f).
+- **city-2:** the footer CAR (`framer-1l5dmgg`, a scroll-target appear with a slow spring) follows the reference curve but slightly behind: scale 0.642/0.788/0.875 vs 0.653/0.814/0.908 at y=11750/12000/12139. On a near-full-frame car that's 12.5% and 22.6% at y=12000/12139 (390, stride 1). It's not the ad6027c queue (unchanged before/after) and not mainly frame cadence (`--ref-cadence` only moves it 22.76 → 22.59%). Open: a small start-time offset of the trigger.
+- **meenaya:** hero fixed by 4a90574; the rest is loop phase and footer-temple texture (see above).
+- **raabta:** 0.112% mean; the dot click passes (9ff080f); "The frame" occluding the dots is faithful.
+- **savethedate-city2:** 390 0.058% and 1024 0.427% after ad6027c (stride 1). The 1440 bottom frame (27.4%) is a capture-history residual: the 1440 reference never ran the queued shrink.
+
+**`--ref-cadence` (a3e729f, opt-in):** replays the reference capture's real frame cadence (settled-file mtimes, ~1.8–2.4 s per frame instead of 1.5 s). city 390 (stride 2) 0.415 → 0.391% (19 → 20 of 30); city-2 390 1.116 → 1.097%; savethedate-city2 1440 2.685 → 2.583%. Kept opt-in until it's been checked across all 14.
+
 ## Nondeterministic by design
 
 Per 07-quality-pass.md, these aren't port bugs: idle-loop phase (ships, papercraft borders, Button rings, the closet), WebGL aurora phase, slideshow phase (masked), and reference intro captures that were recorded mid-load.
