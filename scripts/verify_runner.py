@@ -85,6 +85,23 @@ def load_ref_manifest(slug):
     return {}
 
 
+def load_live_demo_url(slug):
+    meta_path = os.path.join(TEMPLATES_ROOT, slug, "meta.json")
+    if not os.path.exists(meta_path):
+        raise FileNotFoundError(f"Missing template meta.json for slug '{slug}': {meta_path}")
+    meta = json.load(open(meta_path, encoding="utf-8"))
+    demo_url = meta.get("demo_url")
+    if not demo_url:
+        raise ValueError(f"No demo_url in {meta_path}")
+    return demo_url
+
+
+def resolve_det_ref_root(slug, det_ref_dir=None):
+    if det_ref_dir:
+        return os.path.abspath(det_ref_dir)
+    return os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference-det")
+
+
 def load_countdown_fake_dt(slug):
     """Return capture_reference.py's E5 fake-clock start datetime (target - 10d 5h 31m 25s)."""
     td_path = os.path.join(TEMPLATES_ROOT, slug, "rebuild", "template-data.json")
@@ -638,21 +655,7 @@ def probe_video_duration(path):
     return None
 
 
-def verify_scroll_width(
-    browser,
-    slug,
-    url,
-    width,
-    out_dir,
-    stride,
-    threshold,
-    check_oracle,
-    seed=1337,
-    mask_petals=True,
-    mask_slideshow=True,
-    clock_countdown=False,
-    y_range=None,
-):
+def resolve_scroll_offsets(slug, width, stride, leaked_footer_top, y_range=None):
     w, h = VIEWPORTS[width]
     ref_scroll_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "scroll", str(width))
     ref_files = sorted(glob.glob(os.path.join(ref_scroll_dir, "*_settled.jpg")))
@@ -661,10 +664,6 @@ def verify_scroll_width(
         bp_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "breakpoints", f"{w}x{h}")
         ref_files = sorted(glob.glob(os.path.join(bp_dir, "seg_*_y*.jpg")))
         ref_source = "breakpoints" if ref_files else "oracle-only"
-
-    mask_spec = extract_oracle_masks(slug, w, h, mask_petals=mask_petals)
-    leaked_footer_top = mask_spec.get("leakedFooterTop")
-    leaked_footer_h = mask_spec.get("leakedFooterHeight")
 
     offsets = []
     skipped_footer_offsets = 0
@@ -691,15 +690,41 @@ def verify_scroll_width(
             sampled.append(offsets[-1])
         offsets = sampled
 
-    cand_dir = os.path.join(out_dir, f"scroll_{width}")
-    os.makedirs(cand_dir, exist_ok=True)
+    return offsets, ref_source, skipped_footer_offsets
 
-    clock_dt = resolve_clock_dt(slug, clock_countdown=clock_countdown)
+
+def capture_scroll_sequence(
+    browser,
+    slug,
+    url,
+    width,
+    offsets_y,
+    out_img_dir,
+    clock_dt,
+    seed=1337,
+    leaked_footer_top=None,
+    leaked_footer_h=None,
+    check_oracle=False,
+    mask_slideshow=False,
+    decode_timeout_ms=15000,
+):
+    """Capture settled scroll frames under the deterministic virtual-clock + WAAPI-lockstep
+    + IO-flush harness. Shared identically by candidate verification and --det-ref live capture.
+    """
+    w, h = VIEWPORTS[width]
+    os.makedirs(out_img_dir, exist_ok=True)
     ctx = make_context(browser, w, h, seed=seed)
     ctx.add_init_script(WAAPI_LOCKSTEP_INIT)
     console_errors = []
     page_errors = []
     failed_requests = []
+    slideshow_rects = []
+    oracle_summary = None
+    captured = []
+    decode_timeouts = []
+    scroll_height = 0
+    html_cls = ""
+
     try:
         page = ctx.new_page()
         page.clock.pause_at(clock_dt)
@@ -724,11 +749,10 @@ def verify_scroll_width(
             max_pre_scroll_y=leaked_footer_top,
         )
         if mask_slideshow:
-            mask_spec["slideshowDocRects"] = extract_live_slideshow_rects(page, w)
-        cand_height = page.evaluate("document.documentElement.scrollHeight")
+            slideshow_rects = extract_live_slideshow_rects(page, w)
+        scroll_height = page.evaluate("document.documentElement.scrollHeight")
         html_cls = page.evaluate("document.documentElement.className")
 
-        oracle_summary = None
         if check_oracle:
             ref_oracle_path = os.path.join(
                 TEMPLATES_ROOT, slug, "screenshots", "reference", f"style-oracle-{width}.json"
@@ -791,48 +815,213 @@ def verify_scroll_width(
                     "refScrollHeight": ref_h,
                     "inviteRefScrollHeight": invite_ref_h,
                     "leakedFooterHeight": leaked_footer_h,
-                    "candScrollHeight": cand_height,
-                    "heightDelta": cand_height - invite_ref_h if invite_ref_h is not None else None,
+                    "candScrollHeight": scroll_height,
+                    "heightDelta": scroll_height - invite_ref_h if invite_ref_h is not None else None,
                     "sectionDeltas": diffs,
                 }
 
-        frames = []
-        decode_timeouts = []
-        for y, ref_path in offsets:
+        for y in offsets_y:
             scroll_and_flush(page, y, controlled_clock=True)
             advance_clock(page, int(SETTLE_WAIT_S * 1000) - 16, step_ms=250)
-            dec = await_visible_images(page, timeout_ms=15000)
+            dec = await_visible_images(page, timeout_ms=decode_timeout_ms)
             if dec.get("timedOut"):
                 decode_timeouts.append({"offset": y, "waitedMs": dec.get("waitedMs")})
             # Headless raster race: with decoding="async" a frame can be rasterised before an
-            # already-loaded image's decode lands, so the screenshot intermittently shows it blank
-            # (savethedate-city2 1024 y=1500: all 6 event cards missing in 1 of 3 runs; same class
-            # as earlier ayodhya paper-card / Mehendi blanks). Force sync decoding for the capture
-            # frame so every loaded image is in it.
+            # already-loaded image's decode lands, so the screenshot intermittently shows it blank.
+            # Force sync decoding for the capture frame so every loaded image is in it.
             page.evaluate("() => { for (const i of document.images) i.decoding = 'sync'; }")
             page.clock.run_for(16)
             sync_waapi(page)
             actual_y = page.evaluate("window.scrollY")
-            cand_path = os.path.join(cand_dir, f"{y:05d}_settled.jpg")
-            page.screenshot(path=cand_path, type="jpeg", quality=JPEG_QUALITY)
-
-            frame_mask = build_frame_mask(w, h, mask_spec, y)
-            res = compute_image_diff(ref_path, cand_path, threshold, frame_mask)
-            frames.append(
+            img_path = os.path.join(out_img_dir, f"{y:05d}_settled.jpg")
+            page.screenshot(path=img_path, type="jpeg", quality=JPEG_QUALITY)
+            captured.append(
                 {
                     "offset": y,
                     "actualScrollY": actual_y,
-                    "refFile": ref_path,
-                    "candFile": cand_path,
-                    "rawDiffPct": res["rawDiffPct"],
-                    "maskedDiffPct": res["maskedDiffPct"],
-                    "meanAbsDiff": res["meanAbsDiff"],
+                    "imgPath": img_path,
                     "decodeTimedOut": bool(dec.get("timedOut")),
-                    "_res": res,
                 }
             )
     finally:
         ctx.close()
+
+    return {
+        "scrollHeight": scroll_height,
+        "htmlClassName": html_cls,
+        "slideshowDocRects": slideshow_rects,
+        "oracle": oracle_summary,
+        "consoleErrors": console_errors[:20],
+        "pageErrors": page_errors[:20],
+        "failedRequests": failed_requests[:20],
+        "imageDecodeTimeouts": decode_timeouts,
+        "captured": captured,
+    }
+
+
+def ensure_det_ref_scroll(
+    browser,
+    slug,
+    width,
+    offsets_y,
+    clock_dt,
+    seed=1337,
+    leaked_footer_top=None,
+    det_ref_root=None,
+    recapture=False,
+):
+    """Ensure deterministic live-original scroll captures exist in reference-det/scroll/<width>/
+    matching the exact (offsets, seed, clockStartIso) schedule. Never modifies reference/.
+    """
+    root = det_ref_root or resolve_det_ref_root(slug)
+    det_dir = os.path.join(root, "scroll", str(width))
+    meta_path = os.path.join(det_dir, "_meta.json")
+    clock_iso = clock_dt.isoformat()
+
+    if not recapture and os.path.exists(meta_path):
+        try:
+            meta = json.load(open(meta_path, encoding="utf-8"))
+            if (
+                meta.get("offsets") == list(offsets_y)
+                and meta.get("seed") == seed
+                and meta.get("clockStartIso") == clock_iso
+                and all(os.path.exists(os.path.join(det_dir, f"{y:05d}_settled.jpg")) for y in offsets_y)
+            ):
+                print(
+                    f"[verify:{slug}] reusing cached det-ref scroll width={width} ({len(offsets_y)} frames) from {det_dir}",
+                    flush=True,
+                )
+                return det_dir, meta
+        except Exception:
+            pass
+
+    live_url = load_live_demo_url(slug)
+    print(
+        f"[verify:{slug}] capturing LIVE original det-ref scroll width={width} ({len(offsets_y)} frames) from {live_url}...",
+        flush=True,
+    )
+    cap = capture_scroll_sequence(
+        browser,
+        slug,
+        live_url,
+        width,
+        offsets_y,
+        det_dir,
+        clock_dt,
+        seed=seed,
+        leaked_footer_top=leaked_footer_top,
+        check_oracle=False,
+        mask_slideshow=False,
+        decode_timeout_ms=25000,
+    )
+    meta = {
+        "slug": slug,
+        "url": live_url,
+        "width": width,
+        "viewport": {"width": VIEWPORTS[width][0], "height": VIEWPORTS[width][1]},
+        "seed": seed,
+        "clockStartIso": clock_iso,
+        "offsets": list(offsets_y),
+        "scrollHeight": cap["scrollHeight"],
+        "htmlClassName": cap["htmlClassName"],
+        "capturedAt": datetime.now(timezone.utc).isoformat(),
+        "consoleErrors": cap["consoleErrors"],
+        "pageErrors": cap["pageErrors"],
+        "failedRequests": cap["failedRequests"],
+        "imageDecodeTimeouts": cap["imageDecodeTimeouts"],
+    }
+    with open(meta_path, "w", encoding="utf-8") as f:
+        json.dump(meta, f, indent=2, ensure_ascii=False)
+    print(
+        f"[verify:{slug}] saved det-ref scroll width={width} (h={cap['scrollHeight']}, decodeTO={len(cap['imageDecodeTimeouts'])}) -> {det_dir}",
+        flush=True,
+    )
+    return det_dir, meta
+
+
+def verify_scroll_width(
+    browser,
+    slug,
+    url,
+    width,
+    out_dir,
+    stride,
+    threshold,
+    check_oracle,
+    seed=1337,
+    mask_petals=True,
+    mask_slideshow=True,
+    clock_countdown=False,
+    y_range=None,
+    det_ref=False,
+    recapture_det_ref=False,
+    det_ref_root=None,
+):
+    w, h = VIEWPORTS[width]
+    mask_spec = extract_oracle_masks(slug, w, h, mask_petals=mask_petals)
+    leaked_footer_top = mask_spec.get("leakedFooterTop")
+    leaked_footer_h = mask_spec.get("leakedFooterHeight")
+
+    offsets, ref_source, skipped_footer_offsets = resolve_scroll_offsets(
+        slug, width, stride, leaked_footer_top, y_range=y_range
+    )
+    offsets_y = [y for y, _ in offsets]
+    clock_dt = resolve_clock_dt(slug, clock_countdown=clock_countdown)
+
+    if det_ref:
+        det_dir, _ = ensure_det_ref_scroll(
+            browser,
+            slug,
+            width,
+            offsets_y,
+            clock_dt,
+            seed=seed,
+            leaked_footer_top=leaked_footer_top,
+            det_ref_root=det_ref_root,
+            recapture=recapture_det_ref,
+        )
+        offsets = [(y, os.path.join(det_dir, f"{y:05d}_settled.jpg")) for y in offsets_y]
+        ref_source = "det-ref"
+
+    cand_dir = os.path.join(out_dir, f"scroll_{width}")
+    cap = capture_scroll_sequence(
+        browser,
+        slug,
+        url,
+        width,
+        offsets_y,
+        cand_dir,
+        clock_dt,
+        seed=seed,
+        leaked_footer_top=leaked_footer_top,
+        leaked_footer_h=leaked_footer_h,
+        check_oracle=check_oracle,
+        mask_slideshow=mask_slideshow,
+    )
+    if mask_slideshow:
+        mask_spec["slideshowDocRects"] = cap["slideshowDocRects"]
+
+    ref_by_y = dict(offsets)
+    frames = []
+    for item in cap["captured"]:
+        y = item["offset"]
+        ref_path = ref_by_y[y]
+        cand_path = item["imgPath"]
+        frame_mask = build_frame_mask(w, h, mask_spec, y)
+        res = compute_image_diff(ref_path, cand_path, threshold, frame_mask)
+        frames.append(
+            {
+                "offset": y,
+                "actualScrollY": item["actualScrollY"],
+                "refFile": ref_path,
+                "candFile": cand_path,
+                "rawDiffPct": res["rawDiffPct"],
+                "maskedDiffPct": res["maskedDiffPct"],
+                "meanAbsDiff": res["meanAbsDiff"],
+                "decodeTimedOut": item["decodeTimedOut"],
+                "_res": res,
+            }
+        )
 
     # Save side-by-side comparisons for all frames > 0.5% or top 6 worst frames
     ranked = sorted(frames, key=lambda f: f["maskedDiffPct"], reverse=True)
@@ -854,8 +1043,8 @@ def verify_scroll_width(
         "width": width,
         "viewport": {"width": w, "height": h},
         "refSource": ref_source,
-        "scrollHeight": cand_height,
-        "htmlClassName": html_cls,
+        "scrollHeight": cap["scrollHeight"],
+        "htmlClassName": cap["htmlClassName"],
         "clockStartIso": clock_dt.isoformat(),
         "maskRectCount": len(mask_spec["viewportRects"]),
         "docMaskRectCount": len(mask_spec["docRects"]),
@@ -868,13 +1057,151 @@ def verify_scroll_width(
         "medianMaskedDiffPct": round(sorted(masked_vals)[len(masked_vals) // 2], 4) if masked_vals else 0.0,
         "maxRawDiffPct": round(max(raw_vals), 4) if raw_vals else 0.0,
         "avgRawDiffPct": round(sum(raw_vals) / len(raw_vals), 4) if raw_vals else 0.0,
-        "consoleErrors": console_errors[:20],
-        "pageErrors": page_errors[:20],
-        "failedRequests": failed_requests[:20],
-        "imageDecodeTimeouts": decode_timeouts,
-        "oracle": oracle_summary,
+        "consoleErrors": cap["consoleErrors"],
+        "pageErrors": cap["pageErrors"],
+        "failedRequests": cap["failedRequests"],
+        "imageDecodeTimeouts": cap["imageDecodeTimeouts"],
+        "oracle": cap["oracle"],
         "frames": frames,
     }
+
+
+def capture_intro_sequence(
+    browser,
+    url,
+    width,
+    sample_ms,
+    out_img_dir,
+    clock_dt,
+    seed=1337,
+    decode_timeout_ms=15000,
+):
+    w, h = VIEWPORTS[width]
+    os.makedirs(out_img_dir, exist_ok=True)
+    ctx = make_context(browser, w, h, seed=seed)
+    # Lock WAAPI compositor animations (which Playwright's page.clock does not freeze)
+    # so appear animations created on mount start paused at t=0 and seek in lockstep.
+    ctx.add_init_script(
+        """(() => {
+          window.__verifyWaapiMs = 0;
+          const origAnimate = Element.prototype.animate;
+          if (typeof origAnimate === 'function') {
+            Element.prototype.animate = function(...args) {
+              const anim = origAnimate.apply(this, args);
+              try {
+                anim.__verifySpawnMs = window.__verifyWaapiMs || 0;
+                anim.pause();
+                anim.currentTime = 0;
+              } catch {}
+              return anim;
+            };
+          }
+        })();"""
+    )
+    intro_decode = {}
+    try:
+        page = ctx.new_page()
+        page.clock.pause_at(clock_dt)
+        page.goto(url, wait_until="domcontentloaded", timeout=90000)
+        try:
+            page.wait_for_load_state("networkidle", timeout=15000)
+        except Exception:
+            pass
+        try:
+            page.evaluate("() => document.fonts ? document.fonts.ready : Promise.resolve()")
+        except Exception:
+            pass
+        # Pump minimal frames until lazy template mounts, then wait for hero imgs/bg to decode
+        wait_for_template_mount(page)
+        flush_io(page)
+        intro_decode = await_visible_images(page, timeout_ms=decode_timeout_ms)
+
+        sync_waapi_intro = """(ms) => {
+          window.__verifyWaapiMs = ms;
+          if (!document.getAnimations) return;
+          for (const anim of document.getAnimations()) {
+            try {
+              if (anim.__verifySpawnMs === undefined) anim.__verifySpawnMs = 0;
+              anim.pause();
+              anim.currentTime = Math.max(0, ms - anim.__verifySpawnMs);
+            } catch {}
+          }
+        }"""
+
+        prev_ms = 0
+        for ms in sample_ms:
+            delta = ms - prev_ms
+            if delta > 0:
+                advance_clock(page, delta, step_ms=50)
+            prev_ms = ms
+            page.evaluate(sync_waapi_intro, ms)
+            page.evaluate("() => { for (const i of document.images) i.decoding = 'sync'; }")
+            out_f = os.path.join(out_img_dir, f"t{ms:04d}.jpg")
+            page.screenshot(path=out_f, type="jpeg", quality=JPEG_QUALITY)
+    finally:
+        ctx.close()
+    return intro_decode
+
+
+def ensure_det_ref_intro(
+    browser,
+    slug,
+    width,
+    sample_ms,
+    clock_dt,
+    seed=1337,
+    det_ref_root=None,
+    recapture=False,
+):
+    root = det_ref_root or resolve_det_ref_root(slug)
+    det_dir = os.path.join(root, "intro", str(width))
+    meta_path = os.path.join(det_dir, "_meta.json")
+    clock_iso = clock_dt.isoformat()
+    if not recapture and os.path.exists(meta_path):
+        try:
+            meta = json.load(open(meta_path, encoding="utf-8"))
+            if (
+                meta.get("sampleMs") == list(sample_ms)
+                and meta.get("seed") == seed
+                and meta.get("clockStartIso") == clock_iso
+                and all(os.path.exists(os.path.join(det_dir, f"t{ms:04d}.jpg")) for ms in sample_ms)
+            ):
+                print(
+                    f"[verify:{slug}] reusing cached det-ref intro width={width} from {det_dir}",
+                    flush=True,
+                )
+                return det_dir
+        except Exception:
+            pass
+
+    live_url = load_live_demo_url(slug)
+    print(
+        f"[verify:{slug}] capturing LIVE original det-ref intro width={width} from {live_url}...",
+        flush=True,
+    )
+    dec = capture_intro_sequence(
+        browser,
+        live_url,
+        width,
+        sample_ms,
+        det_dir,
+        clock_dt,
+        seed=seed,
+        decode_timeout_ms=25000,
+    )
+    meta = {
+        "slug": slug,
+        "url": live_url,
+        "width": width,
+        "seed": seed,
+        "clockStartIso": clock_iso,
+        "sampleMs": list(sample_ms),
+        "heroDecodeTimedOut": bool(dec.get("timedOut")),
+        "capturedAt": datetime.now(timezone.utc).isoformat(),
+    }
+    with open(meta_path, "w", encoding="utf-8") as f:
+        json.dump(meta, f, indent=2, ensure_ascii=False)
+    return det_dir
 
 
 def verify_intro(
@@ -886,6 +1213,9 @@ def verify_intro(
     seed=1337,
     mask_petals=True,
     clock_countdown=False,
+    det_ref=False,
+    recapture_det_ref=False,
+    det_ref_root=None,
 ):
     results = {}
     sample_ms = [0, 500, 1000, 1500, 2500, 4000, 6000]
@@ -893,90 +1223,53 @@ def verify_intro(
 
     for width in (390, 1440):
         w, h = VIEWPORTS[width]
-        ref_intro_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "intro", str(width))
-        if not os.path.isdir(ref_intro_dir):
-            continue
+        if det_ref:
+            ref_intro_dir = ensure_det_ref_intro(
+                browser,
+                slug,
+                width,
+                sample_ms,
+                clock_dt,
+                seed=seed,
+                det_ref_root=det_ref_root,
+                recapture=recapture_det_ref,
+            )
+        else:
+            ref_intro_dir = os.path.join(TEMPLATES_ROOT, slug, "screenshots", "reference", "intro", str(width))
+            if not os.path.isdir(ref_intro_dir):
+                continue
         mask_spec = extract_oracle_masks(slug, w, h, mask_petals=mask_petals)
         mask_img = build_frame_mask(w, h, mask_spec, 0)
 
         cand_intro_dir = os.path.join(out_dir, f"intro_{width}")
-        os.makedirs(cand_intro_dir, exist_ok=True)
-        ctx = make_context(browser, w, h, seed=seed)
-        # Lock WAAPI compositor animations (which Playwright's page.clock does not freeze)
-        # so appear animations created on mount start paused at t=0 and seek in lockstep.
-        ctx.add_init_script(
-            """(() => {
-              window.__verifyWaapiMs = 0;
-              const origAnimate = Element.prototype.animate;
-              if (typeof origAnimate === 'function') {
-                Element.prototype.animate = function(...args) {
-                  const anim = origAnimate.apply(this, args);
-                  try {
-                    anim.__verifySpawnMs = window.__verifyWaapiMs || 0;
-                    anim.pause();
-                    anim.currentTime = 0;
-                  } catch {}
-                  return anim;
-                };
-              }
-            })();"""
+        intro_decode = capture_intro_sequence(
+            browser,
+            url,
+            width,
+            sample_ms,
+            cand_intro_dir,
+            clock_dt,
+            seed=seed,
         )
         samples = []
-        try:
-            page = ctx.new_page()
-            page.clock.pause_at(clock_dt)
-            page.goto(url, wait_until="domcontentloaded", timeout=90000)
-            try:
-                page.wait_for_load_state("networkidle", timeout=15000)
-            except Exception:
-                pass
-            try:
-                page.evaluate("() => document.fonts ? document.fonts.ready : Promise.resolve()")
-            except Exception:
-                pass
-            # Pump minimal frames until lazy template mounts, then wait for hero imgs/bg to decode
-            wait_for_template_mount(page)
-            intro_decode = await_visible_images(page, timeout_ms=15000)
-
-            sync_waapi = """(ms) => {
-              window.__verifyWaapiMs = ms;
-              if (!document.getAnimations) return;
-              for (const anim of document.getAnimations()) {
-                try {
-                  if (anim.__verifySpawnMs === undefined) anim.__verifySpawnMs = 0;
-                  anim.pause();
-                  anim.currentTime = Math.max(0, ms - anim.__verifySpawnMs);
-                } catch {}
-              }
-            }"""
-
-            prev_ms = 0
-            for ms in sample_ms:
-                delta = ms - prev_ms
-                if delta > 0:
-                    advance_clock(page, delta, step_ms=50)
-                prev_ms = ms
-                page.evaluate(sync_waapi, ms)
-                cand_f = os.path.join(cand_intro_dir, f"t{ms:04d}.jpg")
-                page.screenshot(path=cand_f, type="jpeg", quality=JPEG_QUALITY)
-
-                ref_f = os.path.join(ref_intro_dir, f"t{ms:04d}.jpg")
-                if os.path.exists(ref_f):
-                    res = compute_image_diff(ref_f, cand_f, threshold, mask_img)
-                    cmp_path = os.path.join(cand_intro_dir, f"compare_t{ms:04d}.jpg")
-                    save_side_by_side(res["refImage"], res["candImage"], res["diffImage"], cmp_path)
-                    samples.append(
-                        {
-                            "tMs": ms,
-                            "rawDiffPct": res["rawDiffPct"],
-                            "maskedDiffPct": res["maskedDiffPct"],
-                            "compareFile": os.path.relpath(cmp_path, out_dir),
-                        }
-                    )
-        finally:
-            ctx.close()
+        for ms in sample_ms:
+            cand_f = os.path.join(cand_intro_dir, f"t{ms:04d}.jpg")
+            ref_f = os.path.join(ref_intro_dir, f"t{ms:04d}.jpg")
+            if os.path.exists(ref_f):
+                res = compute_image_diff(ref_f, cand_f, threshold, mask_img)
+                cmp_path = os.path.join(cand_intro_dir, f"compare_t{ms:04d}.jpg")
+                save_side_by_side(res["refImage"], res["candImage"], res["diffImage"], cmp_path)
+                samples.append(
+                    {
+                        "tMs": ms,
+                        "rawDiffPct": res["rawDiffPct"],
+                        "maskedDiffPct": res["maskedDiffPct"],
+                        "compareFile": os.path.relpath(cmp_path, out_dir),
+                    }
+                )
         results[str(width)] = {
             "clockStartIso": clock_dt.isoformat(),
+            "refSource": "det-ref" if det_ref else "reference",
             "heroDecodeTimedOut": bool(intro_decode.get("timedOut")),
             "samples": samples,
         }
@@ -1231,6 +1524,8 @@ def write_reports(slug, url, out_dir, summary):
         f"# Verification Report — `{slug}`",
         "",
         f"- **URL:** `{url}`",
+        f"- **Reference:** `{summary.get('refMode', 'reference')}`"
+        + (f" (`{summary['detRefRoot']}`)" if summary.get("detRefRoot") else ""),
         f"- **Timestamp:** {summary['timestamp']}",
         f"- **RGB threshold:** {summary['threshold']} (per-channel max abs delta)",
         f"- **Determinism:** Playwright controlled clock (`clockCountdown={summary.get('clockCountdown', False)}`), seeded `Math.random` (`seed={summary.get('seed', 1337)}`), `maskPetals={summary.get('maskPetals', True)}`, `maskSlideshow={summary.get('maskSlideshow', True)}`",
@@ -1357,17 +1652,28 @@ def main():
     ap.add_argument("--clock-countdown", action="store_true")
     ap.add_argument("--out", default=None)
     ap.add_argument("--y-range", default=None, help="START:END scroll offsets to capture (inclusive)")
+    ap.add_argument("--det-ref", action="store_true", help="Diff against deterministic live-original captures in screenshots/reference-det/")
+    ap.add_argument("--recapture-det-ref", action="store_true", help="Force fresh recapture of screenshots/reference-det/ from live original")
+    ap.add_argument("--det-ref-only", action="store_true", help="Only capture screenshots/reference-det/ from live original (no candidate diff)")
+    ap.add_argument("--det-ref-dir", default=None, help="Optional custom output directory for deterministic reference captures")
     args = ap.parse_args()
 
     widths = [int(x.strip()) for x in args.widths.split(",") if x.strip()]
     mask_petals = not args.no_mask_petals
     mask_slideshow = not args.no_mask_slideshow
     out_dir = args.out or os.path.join(REPORTS_ROOT, args.slug)
-    os.makedirs(out_dir, exist_ok=True)
+    det_ref = args.det_ref or args.recapture_det_ref or args.det_ref_only
+    det_ref_root = resolve_det_ref_root(args.slug, args.det_ref_dir) if det_ref else None
+    y_range = tuple(int(v) for v in args.y_range.split(":")) if args.y_range else None
+
+    if not args.det_ref_only:
+        os.makedirs(out_dir, exist_ok=True)
 
     summary = {
         "slug": args.slug,
         "url": args.url,
+        "refMode": "det-ref" if det_ref else "reference",
+        "detRefRoot": det_ref_root,
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "threshold": args.threshold,
         "stride": args.stride,
@@ -1387,6 +1693,42 @@ def main():
             args=["--autoplay-policy=no-user-gesture-required", "--disable-dev-shm-usage"],
         )
         try:
+            if args.det_ref_only:
+                clock_dt = resolve_clock_dt(args.slug, clock_countdown=args.clock_countdown)
+                for w in widths:
+                    vp_w, vp_h = VIEWPORTS[w]
+                    mask_spec = extract_oracle_masks(args.slug, vp_w, vp_h, mask_petals=mask_petals)
+                    leaked_footer_top = mask_spec.get("leakedFooterTop")
+                    offsets, _, _ = resolve_scroll_offsets(
+                        args.slug, w, args.stride, leaked_footer_top, y_range=y_range
+                    )
+                    offsets_y = [y for y, _ in offsets]
+                    ensure_det_ref_scroll(
+                        browser,
+                        args.slug,
+                        w,
+                        offsets_y,
+                        clock_dt,
+                        seed=args.seed,
+                        leaked_footer_top=leaked_footer_top,
+                        det_ref_root=det_ref_root,
+                        recapture=True,
+                    )
+                if args.intro:
+                    sample_ms = [0, 500, 1000, 1500, 2500, 4000, 6000]
+                    for w in (390, 1440):
+                        ensure_det_ref_intro(
+                            browser,
+                            args.slug,
+                            w,
+                            sample_ms,
+                            clock_dt,
+                            seed=args.seed,
+                            det_ref_root=det_ref_root,
+                            recapture=True,
+                        )
+                return
+
             for w in widths:
                 print(f"[verify:{args.slug}] capturing width={w} (stride={args.stride})...", flush=True)
                 summary["widths"][str(w)] = verify_scroll_width(
@@ -1402,7 +1744,10 @@ def main():
                     mask_petals=mask_petals,
                     mask_slideshow=mask_slideshow,
                     clock_countdown=args.clock_countdown,
-                    y_range=tuple(int(v) for v in args.y_range.split(":")) if args.y_range else None,
+                    y_range=y_range,
+                    det_ref=det_ref,
+                    recapture_det_ref=args.recapture_det_ref,
+                    det_ref_root=det_ref_root,
                 )
             if args.intro:
                 print(f"[verify:{args.slug}] capturing intro timelines...", flush=True)
@@ -1415,6 +1760,9 @@ def main():
                     seed=args.seed,
                     mask_petals=mask_petals,
                     clock_countdown=args.clock_countdown,
+                    det_ref=det_ref,
+                    recapture_det_ref=args.recapture_det_ref,
+                    det_ref_root=det_ref_root,
                 )
             if args.interactions:
                 print(f"[verify:{args.slug}] testing interactions...", flush=True)
