@@ -33,6 +33,11 @@ Options:
   --dev                 Start \`bun run dev\` instead of building + previewing when spawning a server
   --no-build            Skip \`bun run build\` before \`vite preview\` (reuse existing dist/)
   --y-range <a:b>       Only capture scroll offsets in [a, b] (e.g. 0:3000)
+  --det-ref             Diff against deterministic live-original captures in screenshots/reference-det/
+                        (auto-captures from the live original URL if missing or stride/seed changed)
+  --recapture-det-ref   With --det-ref, force fresh recapture of screenshots/reference-det/ from live original
+  --det-ref-only        Only capture screenshots/reference-det/ from live original (skip local server & diff)
+  --det-ref-dir <dir>   Optional custom directory for deterministic reference captures (default: reference-det/)
   -h, --help            Show this help message and exit
 
 Environment:
@@ -60,6 +65,10 @@ interface VerifyOptions {
   mode: "dev" | "preview";
   noBuild: boolean;
   yRange?: string;
+  detRef: boolean;
+  recaptureDetRef: boolean;
+  detRefOnly: boolean;
+  detRefDir?: string;
 }
 
 function parseArgs(argv: string[]): VerifyOptions {
@@ -79,6 +88,9 @@ function parseArgs(argv: string[]): VerifyOptions {
     port: 4179,
     mode: "preview",
     noBuild: false,
+    detRef: false,
+    recaptureDetRef: false,
+    detRefOnly: false,
   };
 
   for (let i = 0; i < argv.length; i++) {
@@ -123,6 +135,16 @@ function parseArgs(argv: string[]): VerifyOptions {
       opts.maskSlideshow = false;
     } else if (arg === "--clock-countdown") {
       opts.clockCountdown = true;
+    } else if (arg === "--det-ref") {
+      opts.detRef = true;
+    } else if (arg === "--recapture-det-ref") {
+      opts.detRef = true;
+      opts.recaptureDetRef = true;
+    } else if (arg === "--det-ref-only") {
+      opts.detRef = true;
+      opts.detRefOnly = true;
+    } else if (arg === "--det-ref-dir" && argv[i + 1]) {
+      opts.detRefDir = argv[++i];
     } else if (!arg.startsWith("--") && i === 0) {
       opts.slug = arg;
     }
@@ -185,7 +207,9 @@ async function main(): Promise<void> {
   let targetUrl = opts.url;
 
   try {
-    if (!targetUrl && opts.baseUrl) {
+    if (opts.detRefOnly) {
+      targetUrl = targetUrl ?? "";
+    } else if (!targetUrl && opts.baseUrl) {
       targetUrl = `${opts.baseUrl.replace(/\/$/, "")}/t/${opts.slug}?chrome=0`;
     } else if (!targetUrl) {
       const baseUrl = `http://127.0.0.1:${opts.port}`;
@@ -260,6 +284,10 @@ async function main(): Promise<void> {
     if (!opts.maskSlideshow) pyArgs.push("--no-mask-slideshow");
     if (opts.clockCountdown) pyArgs.push("--clock-countdown");
     if (opts.yRange) pyArgs.push("--y-range", opts.yRange);
+    if (opts.detRef) pyArgs.push("--det-ref");
+    if (opts.recaptureDetRef) pyArgs.push("--recapture-det-ref");
+    if (opts.detRefOnly) pyArgs.push("--det-ref-only");
+    if (opts.detRefDir) pyArgs.push("--det-ref-dir", opts.detRefDir);
 
     const proc = Bun.spawn(pyArgs, {
       cwd: REPO_ROOT,
@@ -272,9 +300,11 @@ async function main(): Promise<void> {
       return;
     }
 
-    const mdPath = path.join(outDir, "report.md");
-    const reportMd = await fs.readFile(mdPath, "utf8");
-    console.log("\n" + reportMd);
+    if (!opts.detRefOnly) {
+      const mdPath = path.join(outDir, "report.md");
+      const reportMd = await fs.readFile(mdPath, "utf8");
+      console.log("\n" + reportMd);
+    }
   } finally {
     process.off("SIGINT", onSignal);
     process.off("SIGTERM", onSignal);
