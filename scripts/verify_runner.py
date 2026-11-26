@@ -698,6 +698,31 @@ def resolve_scroll_offsets(slug, width, stride, leaked_footer_top, y_range=None)
     return offsets, ref_source, skipped_footer_offsets
 
 
+def reference_cadence_ms(offsets):
+    """Per-offset settle times (ms) reproducing the wall-clock cadence of the reference capture.
+
+    capture_reference.py took an immediate screenshot, slept SETTLE_WAIT_S, took the settled
+    screenshot and sampled transforms, so real time between settled frames was ~1.8-2.4s, not the
+    1.5s verify advances. Slow time-based effects (e.g. city-2's footer CAR spring, triggered
+    near the bottom) therefore lagged the reference. The settled files' mtimes record the
+    reference's real elapsed time between frames; with a stride, gaps between selected offsets
+    sum naturally. The first offset keeps the default. Returns {y: ms} or None.
+    """
+    if len(offsets) < 2:
+        return None
+    try:
+        mt = [(y, os.path.getmtime(rf)) for y, rf in offsets]
+    except OSError:
+        return None
+    out = {}
+    for (_, t0), (y, t1) in zip(mt, mt[1:]):
+        ms = (t1 - t0) * 1000.0
+        if not (500.0 <= ms <= 10000.0):
+            return None
+        out[y] = int(round(ms))
+    return out
+
+
 def capture_scroll_sequence(
     browser,
     slug,
@@ -712,6 +737,7 @@ def capture_scroll_sequence(
     check_oracle=False,
     mask_slideshow=False,
     decode_timeout_ms=15000,
+    settle_ms_by_y=None,
 ):
     """Capture settled scroll frames under the deterministic virtual-clock + WAAPI-lockstep
     + IO-flush harness. Shared identically by candidate verification and --det-ref live capture.
@@ -827,7 +853,8 @@ def capture_scroll_sequence(
 
         for y in offsets_y:
             scroll_and_flush(page, y, controlled_clock=True)
-            advance_clock(page, int(SETTLE_WAIT_S * 1000) - 16, step_ms=250)
+            settle_ms = (settle_ms_by_y or {}).get(y, int(SETTLE_WAIT_S * 1000))
+            advance_clock(page, settle_ms - 16, step_ms=250)
             dec = await_visible_images(page, timeout_ms=decode_timeout_ms)
             if dec.get("timedOut"):
                 decode_timeouts.append({"offset": y, "waitedMs": dec.get("waitedMs")})
@@ -961,6 +988,7 @@ def verify_scroll_width(
     det_ref=False,
     recapture_det_ref=False,
     det_ref_root=None,
+    ref_cadence=False,
 ):
     w, h = VIEWPORTS[width]
     mask_spec = extract_oracle_masks(slug, w, h, mask_petals=mask_petals)
@@ -1002,6 +1030,9 @@ def verify_scroll_width(
         leaked_footer_h=leaked_footer_h,
         check_oracle=check_oracle,
         mask_slideshow=mask_slideshow,
+        # --ref-cadence only applies to wall-clock reference/scroll frames (det-ref and E1 segments
+        # keep the fixed settle so both sides of those comparisons stay identical).
+        settle_ms_by_y=reference_cadence_ms(offsets) if (ref_cadence and ref_source == "scroll") else None,
     )
     if mask_slideshow:
         mask_spec["slideshowDocRects"] = cap["slideshowDocRects"]
@@ -1665,6 +1696,7 @@ def main():
     ap.add_argument("--clock-countdown", action="store_true")
     ap.add_argument("--out", default=None)
     ap.add_argument("--y-range", default=None, help="START:END scroll offsets to capture (inclusive)")
+    ap.add_argument("--ref-cadence", action="store_true", help="Advance the virtual clock per frame by the reference capture's real cadence (settled-file mtimes)")
     ap.add_argument("--det-ref", action="store_true", help="Diff against deterministic live-original captures in screenshots/reference-det/")
     ap.add_argument("--recapture-det-ref", action="store_true", help="Force fresh recapture of screenshots/reference-det/ from live original")
     ap.add_argument("--det-ref-only", action="store_true", help="Only capture screenshots/reference-det/ from live original (no candidate diff)")
@@ -1761,6 +1793,7 @@ def main():
                     det_ref=det_ref,
                     recapture_det_ref=args.recapture_det_ref,
                     det_ref_root=det_ref_root,
+                    ref_cadence=args.ref_cadence,
                 )
             if args.intro:
                 print(f"[verify:{args.slug}] capturing intro timelines...", flush=True)

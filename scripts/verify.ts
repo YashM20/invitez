@@ -33,6 +33,7 @@ Options:
   --dev                 Start \`bun run dev\` instead of building + previewing when spawning a server
   --no-build            Skip \`bun run build\` before \`vite preview\` (reuse existing dist/)
   --y-range <a:b>       Only capture scroll offsets in [a, b] (e.g. 0:3000)
+  --ref-cadence         Advance the virtual clock per frame by the reference capture's real cadence
   --det-ref             Diff against deterministic live-original captures in screenshots/reference-det/
                         (auto-captures from the live original URL if missing or stride/seed changed)
   --recapture-det-ref   With --det-ref, force fresh recapture of screenshots/reference-det/ from live original
@@ -65,6 +66,7 @@ interface VerifyOptions {
   mode: "dev" | "preview";
   noBuild: boolean;
   yRange?: string;
+  refCadence?: boolean;
   detRef: boolean;
   recaptureDetRef: boolean;
   detRefOnly: boolean;
@@ -121,6 +123,8 @@ function parseArgs(argv: string[]): VerifyOptions {
       opts.mode = "dev";
     } else if (arg === "--no-build") {
       opts.noBuild = true;
+    } else if (arg === "--ref-cadence") {
+      opts.refCadence = true;
     } else if (arg === "--y-range" && argv[i + 1]) {
       opts.yRange = argv[++i];
     } else if (arg === "--intro") {
@@ -284,6 +288,7 @@ async function main(): Promise<void> {
     if (!opts.maskSlideshow) pyArgs.push("--no-mask-slideshow");
     if (opts.clockCountdown) pyArgs.push("--clock-countdown");
     if (opts.yRange) pyArgs.push("--y-range", opts.yRange);
+    if (opts.refCadence) pyArgs.push("--ref-cadence");
     if (opts.detRef) pyArgs.push("--det-ref");
     if (opts.recaptureDetRef) pyArgs.push("--recapture-det-ref");
     if (opts.detRefOnly) pyArgs.push("--det-ref-only");
