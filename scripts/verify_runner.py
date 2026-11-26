@@ -57,6 +57,7 @@ VIEWPORTS = {
     1440: (1440, 900),
 }
 JPEG_QUALITY = 85
+BUY_PILL_BLUR_PX = 8  # FloatingButton pill: backdrop-filter blur(8px)
 SETTLE_WAIT_S = 1.5
 APPEAR_SETTLE_S = 6.5
 DEFAULT_REF_TIME = datetime(2026, 11, 24, 11, 0, 0, tzinfo=timezone.utc)
@@ -488,10 +489,14 @@ def extract_oracle_masks(slug, width, height, mask_petals=True):
             continue
         if bb["width"] <= 2 or bb["height"] <= 2:
             continue
-        x0 = max(0, int(math.floor(bb["x"] - pad)))
-        y0 = max(0, int(math.floor(bb["y"] - pad)))
-        x1 = min(width, int(math.ceil(bb["x"] + bb["width"] + pad)))
-        y1 = min(height, int(math.ceil(bb["y"] + bb["height"] + pad)))
+        # The Buy pill (FloatingButton LpQMHSxlP) is frosted: backdrop-filter blur(8px), no
+        # box-shadow (original CSS). Pad its rects by the blur radius so its antialiased rounded
+        # edge is covered; watermarks keep the default pad.
+        p = BUY_PILL_BLUR_PX if "Buy button stack" in chain or name == "Buy button - 1999" else pad
+        x0 = max(0, int(math.floor(bb["x"] - p)))
+        y0 = max(0, int(math.floor(bb["y"] - p)))
+        x1 = min(width, int(math.ceil(bb["x"] + bb["width"] + p)))
+        y1 = min(height, int(math.ceil(bb["y"] + bb["height"] + p)))
         if x1 > x0 and y1 > y0:
             vp_rects.append((x0, y0, x1, y1))
 
