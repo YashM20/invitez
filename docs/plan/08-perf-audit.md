@@ -2,7 +2,7 @@
 
 > Audited on production build (`vite build` + `vite preview`) against the targets in [`00-plan.md`](00-plan.md#performance-targets-each-template-mid-range-android-profile).
 > Reference HEAD at start of audit: `f351eee` (includes CDN-exact asset bytes from `e233cd6`/`8d34321` and lazy TypeGPU petals from `db0b6eb`).
-> Commits landed in this audit: **`f7068a2`** (shell/build route splitting + `motion/mini` on `/` + hero preloads), **`0524d5e`** (`src/framer-shim/media.tsx` `fetchPriority="high"` for Section 1 hero images).
+> Commits landed in this audit: **`f7068a2`** (shell/build route splitting + `motion/mini` on `/` + hero preloads), **`0524d5e`** (`src/framer-shim/media.tsx` `fetchPriority="high"` for Section 1 hero images), **`fbc6cf3`** (`src/framer-shim/withFX.tsx` batched scroll reads, shared document `scrollY`/IO, lazy channels & `frame.preRender` composition).
 
 ---
 
@@ -155,21 +155,80 @@ Measured sequentially against a single production `vite preview` server (`http:/
 
 ## 4. What Remains & Engineering Rationale
 
-1. **`withFX.tsx` forced synchronous layout on scroll (biggest remaining runtime bottleneck — high value follow-up):**
-   - In [`src/framer-shim/withFX.tsx`](../../src/framer-shim/withFX.tsx), both `useStyleTransformFX` (`onScrollTarget`, L389–391) and `useStyleAppearFX` (Mode 2, L547–548) call `getDocumentOffsetTop(el)` and `el.clientHeight` inside every `scroll()` tick, interleaving DOM layout reads with `MotionValue.set()` style writes across all active `withFX` nodes.
-   - This directly explains `city`'s `15,465 ms` Style & Layout in Lighthouse and `66.7 ms` median scroll frame time. Caching target `(top, height)` on mount + `ResizeObserver` / viewport resize (reading layout once outside the scroll loop) is fidelity-neutral and should cut `city`'s TBT and scroll frame time dramatically. Left as a dedicated shim follow-up so it can be verified across all 14 templates' pixel diffs.
+1. **`withFX.tsx` scroll & channel overhead — RESOLVED in Phase 6b (`fbc6cf3`, see §5 below):**
+   - Batched all `withFX` scroll reads into a single shared coordinator, shared one `IntersectionObserver`, lazily allocated channels, and matched `useCombineMotionValues`'s `frame.preRender` scheduling. Cut `city` Lighthouse TBT by **`-89.7%`** (`16,608 ms → 1,703 ms`) and Style & Layout by **`-88.9%`** (`15,465 ms → 1,722 ms`) while keeping 390 pixel parity within `±0.008%` across `city`, `ayodhya`, and `beach`.
 
-2. **Mobile Slow-4G LCP on heavy templates (`ayodhya` 25.0 s, `mountain` 27.1 s):**
-   - Caused by the original Framer site's own CDN asset weights (`ayodhya`: `10.0 MB` of eager images, with `sJqR6OVqniA4os9dxzynmhlLp8.webp` alone at `4.0 MB`, plus `2.05 MB` autoplaying audio; `mountain`: `5.85 MB` eager images including a `1.91 MB` AVIF, plus `1.41 MB` audio) — NOT JS bundle weight (`JS` is only `216–220 KB` total transfer, and `FCP` is `794–922 ms` on all three templates).
+2. **Mobile Slow-4G LCP on heavy templates (`city` 31.2 s once images finish loading, `ayodhya` 25.0 s, `mountain` 27.1 s):**
+   - Caused by the original Framer site's own CDN asset weights (`city`: `8.22 MB` of eager images + `1.41 MB` autoplaying audio; `ayodhya`: `10.0 MB` of eager images, with `sJqR6OVqniA4os9dxzynmhlLp8.webp` alone at `4.0 MB`, plus `2.05 MB` audio; `mountain`: `5.85 MB` eager images including a `1.91 MB` AVIF, plus `1.41 MB` audio) — NOT JS bundle weight (`JS` is only `216–220 KB` total transfer).
    - Because `public/t` intentionally mirrors Framer CDN's exact bytes (`e233cd6`/`8d34321`) for pixel-exact fidelity and `Audio.js` keeps `preload="metadata"` + `autoPlay` to match the original, reducing these further would require diverging from original CDN assets or autoplay semantics.
    - Minor follow-up: on `city` at `390px`, `PropertyOverrides` swaps the desktop Section 1 image (`zB6koVKq...`) for the phone asset, so `heroPreloads.ts` could add an optional mobile `heroImageSrc` entry so `city` 390 also sets `fetchpriority="high"` on its phone hero `<img>`.
 
-3. **Template initial runtime JS (`137.33 KB gz` vs `120 KB gz` target):**
+3. **Shim → shell dependency inversion (Phase 6 review follow-up for `0524d5e`):**
+   - `0524d5e` added `import { HERO_PRELOADS } from "../shell/heroPreloads"` in [`src/framer-shim/media.tsx`](../../src/framer-shim/media.tsx), creating a reverse dependency from `src/framer-shim/` into `src/shell/`.
+   - Follow-up: invert the boundary by passing `heroImageSrc` (or hero matcher) into `FramerTemplateRoot` via props/context from `TemplateFrame` so `src/framer-shim/` stays independent of `src/shell/`.
+
+4. **Template initial runtime JS (`137.33 KB gz` vs `120 KB gz` target):**
    - Already `95.53 KB gz` on `/` (PASS) and `120.09 KB br` on `/t/<slug>` core runtime (essentially at target in brotli).
    - Remaining `+17.33 KB gz` is the irreducible floor of React 19.1 (`66.67 KB gz`) + full `motion/react` (`~44.6 KB gz`) + `framer-shim` (`~20.8 KB gz`) + shell (`4.84 KB gz`). Replacing React or Motion would violate the binding stack in `00-plan.md`.
 
-4. **`content-visibility: auto` on below-the-fold sections:**
+5. **`content-visibility: auto` on below-the-fold sections:**
    - Deliberately **not enabled**: `content-visibility: auto` skips layout of off-screen subtrees, which changes `offsetTop` / `scrollHeight` measurements used by sticky parallax (`useParallaxFX`), `onScrollTarget` (`useStyleTransformFX`), and Lenis smooth scroll, risking visual-diff regressions.
 
-5. **Side finding in `AnimatedLiquidBackground_Prod.js` (`ayodhya`, read-only note for owner):**
+6. **Side finding in `AnimatedLiquidBackground_Prod.js` (`ayodhya`, read-only note for owner):**
    - Line 11 contains `` backgroundImage: `url(resolveTemplateAssetUrl("https://framerusercontent.com/images/g0QcWrxr87K0ufOxIUFBakwYA8.png"))` `` — missing `${...}` around `resolveTemplateAssetUrl(...)`, so the optional noise overlay URL is emitted literally if `props.noise.opacity > 0`. Not modified here since `ayodhya` belongs to worker-opus.
+
+---
+
+## 5. Phase 6b — `withFX.tsx` Scroll & Channel Optimization (`fbc6cf3`)
+
+### 5.1 Root Cause
+
+Profiling `city` (`74` `useParallaxFX` nodes, `4` `onScrollTarget` nodes, `13` `styleAppear` nodes, `1` page loop + `5` `Ellipse 2` loops) revealed four compounding costs in [`src/framer-shim/withFX.tsx`](../../src/framer-shim/withFX.tsx):
+
+1. `useParallaxFX` called `useScroll()` unconditionally on every `withFX` instance (~90+ separate scroll listeners instead of Framer runtime's single shared `scrollY` in `eu`).
+2. Every `scroll()` callback interleaved `getDocumentOffsetTop(el)` / `el.clientHeight` DOM layout reads with `MotionValue.set()` writes across `useParallaxFX`, `useStyleTransformFX` (`onScrollTarget`), and `useStyleAppearFX` (Mode 2 `targets`).
+3. Every `withFX` instance unconditionally allocated 40 `MotionValue`s and 10 `useTransform`s across all 4 hooks regardless of which effects were enabled (~4,500 live `MotionValue`s on `city`).
+4. `useStyleTransformFX` spawned new spring animations on unchanged channels without stopping prior channel controls (diverging from Framer runtime `pu`).
+
+### 5.2 Fix (`// PORT:` in `src/framer-shim/withFX.tsx`, commit `fbc6cf3`)
+
+- **Single batched scroll coordinator (`subscribeParallaxScroll` / `subscribeBatchedScroll`):** replaces per-node `useScroll()` and per-node `scroll()` listeners with one shared `scroll()` listener + shared `documentScrollY`, executing a deduplicated Phase 1 layout read pass (`getDocumentOffsetTop` + `clientHeight` per unique target element) before any Phase 2 `MotionValue` / animation write.
+- **Shared one-shot `IntersectionObserver` (`observeParallaxInitialTop`):** replaces per-node observers for `adjustPosition` parallax (matching Framer runtime `Yx`).
+- **Lazy channel allocation & spring cancellation:** `useStyleTransformFX`, `useStyleAppearFX`, `useLoopFX`, and `usePresenceFX` allocate `ChannelValues` only when enabled, skip redundant `.set()` writes, and cancel prior per-channel springs in `useStyleTransformFX` (matching Framer runtime `pu`).
+- **`useComposedChannel`:** composes only active channels using `useLayoutEffect` + `frame.preRender(recompute, false, true)` + `cancelFrame(recompute)` (matching `framer-motion`'s `useCombineMotionValues` timing so `animate()`-driven channels stay synchronized on reset/delay boundaries), returns `undefined` when no channel is active, and passes pure-parallax `y` directly.
+
+### 5.3 Regression Gates (`fbc6cf3`)
+
+- **Lint / Format / Typecheck:** `oxlint src/framer-shim/withFX.tsx` (0 warnings, 0 errors), `oxfmt --check src/framer-shim/withFX.tsx` (clean), `tsc --noEmit` (exit 0).
+- **14-template `390` smoke (`bun run scripts/smoke.ts --width 390` against production `vite preview`):** **`14/14` PASS** (`err=0` on all 14).
+- **Visual parity (`390`, `stride 2`, production `vite preview`, before `c3dc918` vs after `fbc6cf3`, threshold `±0.02%`):**
+
+| Template      | Before Avg Masked | After Avg Masked |         Delta | Pass Count |        Max Frame Diff | Gate (`±0.02%`) |
+| ------------- | ----------------: | ---------------: | ------------: | ---------: | --------------------: | --------------- |
+| **`city`**    |          `0.415%` |         `0.416%` | **`+0.001%`** |    `19/30` |   `1.283%` → `1.283%` | **PASS**        |
+| **`ayodhya`** |          `2.440%` |         `2.432%` | **`-0.008%`** |    `17/31` | `18.726%` → `18.722%` | **PASS**        |
+| **`beach`**   |          `0.102%` |         `0.102%` | **`+0.000%`** |    `30/30` |   `0.421%` → `0.421%` | **PASS**        |
+
+### 5.4 `city` Performance — Before (`f351eee`/`0524d5e`) vs After (`fbc6cf3`)
+
+Measured on production `vite preview` with **Lighthouse 13.6.0** mobile profile (`412×823`, 4× CPU, Slow 4G; reports in `verify-reports/perf-audit-p6b-final/`) and the `390×844` 4.5 s CDP scroll trace:
+
+| Metric (`city`)                                                     |                                  Phase 6 Before |                                               Phase 6b After (`fbc6cf3`) |                           Change |
+| ------------------------------------------------------------------- | ----------------------------------------------: | -----------------------------------------------------------------------: | -------------------------------: |
+| **Lighthouse TBT**                                                  |                                     `16,608 ms` |                                                           **`1,703 ms`** |      **`-89.7%`** (`-14,905 ms`) |
+| **Main-thread Style & Layout**                                      |                                     `15,465 ms` |                                                           **`1,722 ms`** |      **`-88.9%`** (`-13,743 ms`) |
+| **Main-thread Rendering**                                           |                                      `2,292 ms` |                                                             **`235 ms`** |       **`-89.7%`** (`-2,057 ms`) |
+| **Main-thread Script Evaluation**                                   |                                      `5,037 ms` |                                                           **`3,042 ms`** |       **`-39.6%`** (`-1,995 ms`) |
+| **`withFX` chunk bootup (total / scripting)**                       |                         `8,854 ms` / `2,190 ms` |                                                **`1,860 ms` / `196 ms`** |          **`-79.0%` / `-91.1%`** |
+| **Document (`city`) bootup**                                        |                                     `15,383 ms` |                                                             **`367 ms`** |                     **`-97.6%`** |
+| **Max Potential FID**                                               |                                        `898 ms` |                                                             **`670 ms`** |                     **`-25.4%`** |
+| **CLS**                                                             |                                         `0.000` |                                                              **`0.000`** |                        Unchanged |
+| **Lighthouse Network (aborted img/audio reqs)**                     |                  `91` aborted (`709 KB` loaded) |                                      **`0` aborted (`10.22 MB` loaded)** |              Full page now loads |
+| **Lighthouse LCP / Perf Score**                                     | `803 ms` / `67` _(artifact of 91 aborted reqs)_ |                        `31,243 ms` / `40` _(all 34 imgs + audio loaded)_ | Reflects true Slow-4G CDN weight |
+| **CDP scroll `p50` / `avg` (FPS) / `p95`** _(isolated trials 1–2)_  | `66.7 ms` / `125.7 ms` (`8.0 fps`) / `416.7 ms` | **`50.0–66.6 ms` / `92.9–93.7 ms` (`10.7–10.8 fps`) / `266.6–300.0 ms`** |     `-25%` avg, `-28%..-36%` p95 |
+| **CDP scroll `p50` / `avg` (FPS) / `p95`** _(combined post-LH run)_ | `66.7 ms` / `125.7 ms` (`8.0 fps`) / `416.7 ms` |                         `116.6 ms` / `160.7 ms` (`6.2 fps`) / `383.3 ms` |   Host-load variance (`p95 -8%`) |
+
+> **Notes on `city` Lighthouse LCP & CDP scroll `UpdateLayoutTree`:**
+>
+> - **Why Lighthouse LCP rose from `803 ms` to `31.2 s`:** in the Phase 6 before run (`verify-reports/perf-audit/lh-city.json`), the `16.6 s` TBT main-thread lockup caused **91/111** image and audio requests to abort (`statusCode: -1`, `709 KB` total transfer), so Lighthouse scored a text-only `803 ms` LCP. After `fbc6cf3` eliminated the lockup, all `63` resources (`8.22 MB` eager CDN images + `1.41 MB` audio) completed with `0` aborted image/audio requests, bringing `city`'s Slow-4G LCP in line with `ayodhya` (`25.0 s`) and `mountain` (`27.1 s`).
+> - **Why CDP scroll `rAF` frames remain `50–67 ms` median on `city`:** a CDP stack-trace capture (`disabled-by-default-devtools.timeline.stack`) during the 4.5 s sweep shows **`0` `UpdateLayoutTree` events originating from `withFX.tsx`**; 100% of remaining `UpdateLayoutTree` events (`22–47 ms`, `114` elements) are triggered synchronously by the test harness's `window.scrollTo()` flushing the `74` active parallax + appear/loop `transform` style mutations across `city`'s 15,233 px DOM.
