@@ -80,3 +80,73 @@ Reviewed all 8 Round 1 screenshots in `originals/plan/shots/departures/`:
   (`BOM → PNQ / IXC → UDR`), full **Events flights list** (with baggage allowance/dress code, `.ics`,
   map link), **Countdown** (before/day-of/after), **Passport-stamp Gallery**, **Check-in RSVP +
   personalised boarding-pass confirmation**, **Footer**, and **`prefers-reduced-motion`** state.
+
+---
+
+## Round 2 (Full-Page Review · `2026-11-27`)
+
+Reviewed all 20 updated 390px and 1440px full-page screenshots (`gate`, `hero`, `story`, `flights`,
+`countdown`, `travel`, `gallery`, `rsvp`, `rsvp-confirmed`, `footer`).
+
+### Resolved Since Round 1 (Huge Step Forward!)
+
+- **Every Round 1 P0 & P1 hero/gate item landed cleanly:** `BOM` replaces `ALL`, `19-21 FEB 2027`
+  fits one line, `K&S AIRWAYS · CHARTER` has zero ellipsis, the speaker SVG icon replaced `...`,
+  rivets sit cleanly inside the dark board bezel, mobile hero rows switched to a crisp 2-line layout
+  with zero truncation, and `WED 715 · BARAAT & WEDDING · FINAL CALL` now headlines the hero board.
+- **Standout new sections:** The **Flights Itinerary** cards (`BAGGAGE ALLOWANCE · SUNLIT PASTELS`,
+  `.ics`, Google Cal, Gate Map, Check In), the **Departure Clock** split-flap countdown (`085 03 31
+  52`), the **METAR weather block** (`METAR VAUD 190730Z 27006KT CAVOK 26/09 Q1015`), and the
+  transparent **Credits & Licences** footer all feel authentically crafted.
+
+---
+
+### Ranked Improvements (For Final Round 3 Polish)
+
+#### P0 — Must Fix (Visual Bugs)
+
+1. **Desktop gate tear-off notch collision & missing vertical perforation (`1440-gate.jpg`):**
+   - Between `DESTINATION UDR` and `FLIGHT KS 2027` at the top of the cream card, two black
+     semicircular notches overlap side-by-side (`●●`) like a smudge, and there is no vertical dashed
+     tear line separating the main ticket from the stub.
+   - **Fix:** On `≥ 768px`, place one notch at the **top** and one at the **bottom** of the seam
+     between main pass and stub, connected by a `2px dashed` vertical perforation line. Also keep
+     `CHECK IN & BOARD ✈` on one line inside the stub CTA button (tighten font-size 1px or widen the
+     stub slightly).
+2. **RSVP confirmation boarding pass not captured / scrolled past (`390-rsvp-confirmed.jpg`, `1440-rsvp-confirmed.jpg`):**
+   - Both `*-rsvp-confirmed.jpg` shots landed on the **Footer**, showing only `"Demo mode: check-in
+     saved locally on this device."` at the very top edge — the personalised confirmation boarding
+     pass (with Save PNG / PDF417) is out of frame.
+   - **Fix:** On RSVP submit, call `scrollIntoView({ behavior: "smooth", block: "center" })` on the
+     confirmed boarding pass card (fixes real mobile UX when the form collapses shorter) and capture
+     the actual confirmed boarding pass in Round 3.
+
+#### P1 — High-Impact Visual Polish
+
+3. **Passport stamps look like opaque stickers over faces (`390-gallery.jpg`, `1440-gallery.jpg`):**
+   - On `PG 01` (_First coffee in Bandra_), the solid pale-blue `BOM · 22` disc sits heavily across
+     the groom's cheek like a sticker; `PG 03` also shows a stray blue focus outline around the
+     card in `1440-gallery.jpg`.
+   - **Fix:** Render stamps as **translucent ink** (transparent or `rgba(..., 0.12)` fill, crisp
+     double border + ink text) and anchor each stamp **straddling the bottom-right corner of the
+     photo onto the cream passport margin** — authentic immigration-stamp overlap that never blocks
+     faces. Clear any residual focus ring during screenshot capture.
+4. **Route map label collides with `PNQ · IXC` pill border (`390-story.jpg`, `1440-story.jpg`):**
+   - `2024 · 30.73°N` sits right on top of the upper stroke of the `PNQ · IXC` box. Move it `8px`
+     higher (or below the node, matching `BOM` and `UDR`).
+5. **RSVP flight rows have `<fieldset>` border cuts & wide empty boxes (`1440-rsvp.jpg`, `390-rsvp.jpg`):**
+   - Each yellow flight pill (`MEH 101`, `SNG 204`…) punches through the card's top border, leaving
+     a tall empty dark strip beside `ON BOARD | REGRETS` on desktop.
+   - **Fix:** Use a clean flex row inside the card (flight badge + title + date on the left; `ON
+     BOARD | REGRETS` right-aligned on desktop) — cuts form height cleanly in half and removes the
+     broken top border.
+6. **Tighten hero mobile vertical rhythm & tiny countdown flap alignment (`390-hero.jpg`, `390-countdown.jpg`):**
+   - On `390-hero.jpg`, `PROCEED TO FLIGHT PATH` is clipped right at the bottom edge of the 844px
+     fold; trimming ~18px of vertical padding inside the board brings the CTA cleanly into view.
+   - On `390-countdown.jpg`, `085` / `28` still show slight mid-seam pinching on small mobile flap
+     cells (desktop `1440-countdown.jpg` looks much crisper).
+
+#### P2 — Round 3 Verification
+
+- Re-capture updated `390-gate-guest-hi.jpg` and `390-hero-guest-hi.jpg` (still from Round 1),
+  verify the confirmed RSVP boarding pass (`390` + `1440`), and confirm `prefers-reduced-motion`.
