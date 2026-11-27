@@ -112,6 +112,28 @@ the guest-link generator UI). Those come in stage 4, after the templates.
   [`../research/assets/licensed-sources.md`](../research/assets/licensed-sources.md).
 - **Cultural accuracy:** Rann's art gets a review by someone who knows Kutchi embroidery before launch.
 
+### Art-source decision (shoot-out, 2026-11-27)
+
+Results are in [`../research/assets/shootout/`](../research/assets/shootout/).
+
+- **AI images from agy (Gemini) are the art source for Rann and the Opening Credits demo photos.**
+  - On agy_plus, all 7 shoot-out prompts worked in 8 calls (2m48s) with no quota wall.
+  - The panorama, toran and garba ring read as real Kutchi embroidery.
+  - The couple stays consistent across images when the earlier image is passed as a reference (4 → 7).
+  - The rooftop photo is convincing as film-look demo material.
+- **Code-drawn art is rejected** (the user rated it 0.5/10). CSS is kept only for effects layered on real
+  art, such as mirror glints.
+- **Codex:** unavailable. This ChatGPT account allows only `gpt-6-luna`, which has no image tool.
+- **Accounts:**
+  - **agy_plus**: primary;
+  - **agy_work**: secondary, about 11 images per 5 h;
+  - **agy_yash**: HTTP 500 on every image call, so retry later before relying on it.
+- **Fixes for the real batch:**
+  - prompt Kutchi dress explicitly (a chaniya choli for her, a pleated kediyu for him);
+  - ask for exact counts and accept small deviations;
+  - use exact `#FF00FF` or plain white for keying;
+  - pick the best of 2–3 rolls for faces.
+
 ## 6. Phases and estimates (agent working time)
 
 | #   | phase                                                                                                                                                               | output                                            | estimate                    |
