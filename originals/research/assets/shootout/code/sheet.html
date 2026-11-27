@@ -1,28 +1,81 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="robots" content="noindex">
-<title>Rann code-drawn elements: contact sheet</title>
-<style>
-*{box-sizing:border-box;margin:0}
-body{background:#1B2140;color:#F2EEE4;font:13px/1.4 system-ui,sans-serif;padding:20px;display:grid;gap:18px;
-  grid-template-columns:repeat(3,1fr);width:1440px}
-figure{background:#141935;border-radius:6px;padding:12px;display:grid;gap:8px;align-content:start}
-figure img{width:100%;display:block}
-.wide{grid-column:span 3}
-.two{grid-column:span 2}
-.tile{height:240px;background:url(salt-tile.svg) 0 0/140px 120px}
-.mag{background:#FF00FF}
-</style>
-</head>
-<body>
-  <figure><img src="moon.svg" alt=""><figcaption>1 · moon.svg (prompt 1)</figcaption></figure>
-  <figure><img class="mag" src="moon.svg" alt=""><figcaption>1 · moon.svg on #FF00FF (as the AI prompt)</figcaption></figure>
-  <figure><img src="corner.svg" alt="" style="width:70%"><figcaption>5 · corner.svg</figcaption></figure>
-  <figure class="wide"><img src="toran.svg" alt=""><figcaption>2 · toran.svg, 21 mirror sockets (prompt 3)</figcaption></figure>
-  <figure class="wide"><img src="horizon.svg" alt=""><figcaption>3 · horizon.svg with bhungas (prompt 2)</figcaption></figure>
-  <figure class="two"><div class="tile"></div><figcaption>3 · salt-tile.svg repeated 2D at 140×120 (seam check)</figcaption></figure>
-  <figure><img src="names.svg" alt=""><figcaption>4 · names.svg (stitches on when opened)</figcaption></figure>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Rann code-drawn elements: contact sheet</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      body {
+        background: #1b2140;
+        color: #f2eee4;
+        font:
+          13px/1.4 system-ui,
+          sans-serif;
+        padding: 20px;
+        display: grid;
+        gap: 18px;
+        grid-template-columns: repeat(3, 1fr);
+        width: 1440px;
+      }
+      figure {
+        background: #141935;
+        border-radius: 6px;
+        padding: 12px;
+        display: grid;
+        gap: 8px;
+        align-content: start;
+      }
+      figure img {
+        width: 100%;
+        display: block;
+      }
+      .wide {
+        grid-column: span 3;
+      }
+      .two {
+        grid-column: span 2;
+      }
+      .tile {
+        height: 240px;
+        background: url(salt-tile.svg) 0 0/140px 120px;
+      }
+      .mag {
+        background: #ff00ff;
+      }
+    </style>
+  </head>
+  <body>
+    <figure>
+      <img src="moon.svg" alt="" />
+      <figcaption>1 · moon.svg (prompt 1)</figcaption>
+    </figure>
+    <figure>
+      <img class="mag" src="moon.svg" alt="" />
+      <figcaption>1 · moon.svg on #FF00FF (as the AI prompt)</figcaption>
+    </figure>
+    <figure>
+      <img src="corner.svg" alt="" style="width: 70%" />
+      <figcaption>5 · corner.svg</figcaption>
+    </figure>
+    <figure class="wide">
+      <img src="toran.svg" alt="" />
+      <figcaption>2 · toran.svg, 21 mirror sockets (prompt 3)</figcaption>
+    </figure>
+    <figure class="wide">
+      <img src="horizon.svg" alt="" />
+      <figcaption>3 · horizon.svg with bhungas (prompt 2)</figcaption>
+    </figure>
+    <figure class="two">
+      <div class="tile"></div>
+      <figcaption>3 · salt-tile.svg repeated 2D at 140×120 (seam check)</figcaption>
+    </figure>
+    <figure>
+      <img src="names.svg" alt="" />
+      <figcaption>4 · names.svg (stitches on when opened)</figcaption>
+    </figure>
+  </body>
 </html>
