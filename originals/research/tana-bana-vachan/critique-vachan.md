@@ -1,0 +1,74 @@
+# Critique — Vachan
+
+_Judged against `originals/research/new-concepts/concepts-b.md` (Concept 5 · Vachan), `originals/plan/04-tana-bana-vachan-brief.md` (sincere, dignified, premium, zero gimmicks), and our benchmark `src/originals/opening-credits/`._
+
+---
+
+## Round 1 — Gate & Hero (`2026-11-27`)
+
+**Reviewed shots:** `originals/plan/shots/vachan/`: `390-gate.jpg`, `1440-gate.jpg`, `390-hero.jpg`, `1440-hero.jpg`, `390-hi-hero.jpg`.
+
+### What Is Already Working Well
+
+- **Material colour & tone:** The deep Banarasi emerald-obsidian (`#0C1816`) and diagonal satin silk sheen on the Gate look genuinely luxurious and auspicious—zero generic dark-mode feel.
+- **Typography & Marathi fix:** Swapping out `Laila`/`Amita` for `Playfair Display` + `Noto Serif Devanagari` paid off immediately. `Kavya & Siddharth` (especially the italic `&`) and the Hindi vow (`“मैं वचन देती हूँ कि हमारा घर सदैव स्नेह, धैर्य और विश्वास से भरा रहे।”`) render razor-sharp with zero Devanagari _matra_ clipping.
+- **Acoustic filament restraint:** The horizontal gold wave inside the Hero vow card looks like a resonant spun-gold thread rather than a loud equaliser gimmick.
+- **Equal-dignity audio gate:** `"Hear Their Promise"` and `"Enter Quietly"` immediately communicate respect for muted elders.
+
+### Ranked Improvements (Fix Before Round 2)
+
+#### 1. [P0 · Layout Bug] Horizontal gold filament overflows the right border of the vow card on 390 px
+
+- **Where:** `390-hero.jpg`, `390-hi-hero.jpg` (fine on `1440-hero.jpg`).
+- **What's wrong:** The left glowing knot sits inset inside the card, but the right glowing knot sits directly _on top of_ the card's right hairline border (`SVG` min-width/width exceeds the inner card width on mobile).
+- **Fix:** Give the filament `<svg>` `width: 100%; max-width: 100%; height: auto; display: block;` and keep the left/right endpoint knots symmetric inside the `viewBox` (e.g., `x = 12` to `viewBoxWidth - 12`).
+
+#### 2. [P0 · Emotional Core] Couple portrait is too veiled and names sit across the bride's face
+
+- **Where:** `1440-hero.jpg`, `390-hero.jpg`, `390-hi-hero.jpg`.
+- **What's wrong:** You chose a genuinely warm, intimate Indian couple portrait—which is why _Opening Credits_ won the user's heart—but right now it is buried under a heavy murky-green veil (~20–25% visibility), and `Kavya & Siddharth` sits directly over Kavya's eyes and smile.
+- **Fix:**
+  - Lift the portrait's visibility in the upper/mid viewport (~0.50–0.62 effective brightness with warm golden skin tones preserved, vignette dark around the edges into `#0C1816`).
+  - Use a bottom-weighted velvet scrim behind the lower text + vow card, and shift the names/vow stack slightly downward (or frame the portrait higher via `object-position: 50% 20%`) so the couple's eyes and expressions shine clearly above the gold title.
+  - On the **Gate** (`390-gate.jpg`, `1440-gate.jpg`), let a whisper-soft (10–14%) veiled hint of the portrait breathe behind the silk so the Gate feels like a sanctuary opening onto two people, not a blank modal.
+
+#### 3. [P0 · Line Collision] Vertical gold spine thread slices through header controls, titles, and bottom scroll text
+
+- **Where:** `390-hero.jpg`, `1440-hero.jpg`, `390-hi-hero.jpg`.
+- **What's wrong:** The `1px` centre vertical gold line runs straight behind `EN`/`हि` at the top, straight behind `Kavya & Siddharth`, and directly through the middle of `FOLLOW THE GOLDEN THREAD` / `स्वर्ण सूत्र के साथ नीचे चलें` at the bottom (piercing the letter `D` in `GOLDEN` on `1440-hero.jpg`). Compare with `opening-credits/390-hero.jpg`, where the hairline scroll cue starts cleanly _below_ `SCROLL`.
+- **Fix:** Mask or segment the vertical thread cleanly around typography and header chrome—e.g. a short top thread stopping _above_ the invocation, resuming _below_ the vow card and _below_ `FOLLOW THE GOLDEN THREAD` (never passing through readable text).
+
+#### 4. [P1 · Header Chrome] Top control pills crowd the 390 px Hero
+
+- **Where:** `390-hero.jpg`, `390-hi-hero.jpg`.
+- **What's wrong:** Four thick circular/pill buttons (`EN`, `हि`, `Elder view` / `सुगम पठन`, audio icon) span almost the entire top width on 390 px, colliding visually with the vertical thread and squeezing `॥ श्री गणेशाय नमः ॥` right beneath them.
+- **Fix:** Trim pill height/padding (~36–40 px visual height with 44 px hit area), soften border opacity (`rgba(217, 178, 98, 0.22)`), compact `Elder view` to `Aa` (with full `aria-label="Elder view"`) or keep only `EN | हि` + compact audio toggle at top-right and move `Elder view` to a calm bar/corner—matching _Opening Credits_' whisper-quiet top-right controls (`opening-credits/390-hero.jpg`).
+
+#### 5. [P1 · Couture Restraint] Replace SaaS-style status pill and wordy Gate disclaimer with quiet stationery typography
+
+- **Where:** `390-hero.jpg`, `1440-hero.jpg`, `390-hi-hero.jpg`, `390-gate.jpg`.
+- **What's wrong:**
+  - Inside the vow card, the bordered pill `Demo voice · AI preview · captions always on` looks like a software badge rather than an heirloom invitation.
+  - On the Gate, `Includes a 19-second spoken vow (demo voice) with live gold captions — works with sound off too.` reads like onboarding UI copy; the parenthetical `(demo voice)` breaks the ceremonial spell right on the cover.
+- **Fix:**
+  - Inside the vow card: remove the pill border; set `Demo voice · Captions` (or `डेमो स्वर · शब्द साथ में`) in quiet `11px` muted sage `#A3B2AB` beside the speaker name.
+  - On the Gate: tighten to one poised, understated line: `19 s spoken vow · captions included · works quietly` (keep full synthetic/demo voice attribution transparently in the vow player caption and footer `CREDITS.md`).
+  - Also clean up the faint stray partial horizontal bar floating under the left side of the filament inside the vow card—if it's a progress track, align it full-width cleanly across the filament span, or remove it and let the 4 cue dots carry progress.
+
+#### 6. [P1 · Bilingual & Line-Wrap Polish] Fix Hindi Hero hierarchy, dangling em-dash, ASCII pipes, and orphaned city
+
+- **Where:** `390-hi-hero.jpg`, `390-gate.jpg`, `390-hero.jpg`.
+- **What's wrong:**
+  1. In `390-hi-hero.jpg`, English `Kavya & Siddharth` still dominates at display scale while `काव्या और सिद्धार्थ` stays small underneath. When `lang === "hi"`, promote `काव्या और सिद्धार्थ` to the primary monumental display size (with Latin smaller underneath or secondary) so Hindi elders get a first-class Hindi invitation.
+  2. On `390-gate.jpg`, `WITNESSES TO OUR PROMISE —` leaves a dangling em-dash at the end of line 1 before wrapping `Dear Sharma Family` to line 2. Drop the dash when stacked (or stack as two centered lines without `—`).
+  3. Replace ASCII `|| SHRI GANESHAYA NAMAH ||` with authentic double danda `॥` (as `390-hi-hero.jpg` already does cleanly with `॥ श्री गणेशाय नमः ॥`) or flanking hairline rules.
+  4. `19 – 21 FEBRUARY 2027 · UDAIPUR, RAJASTHAN` orphans `RAJASTHAN` alone on line 2 at 390 px. Wrap the city as `<span style="white-space: nowrap">UDAIPUR, RAJASTHAN</span>` (or break cleanly between date and city on mobile).
+
+#### 7. [P2 · Materiality] Add subtle Banarasi jacquard micro-texture
+
+- **Where:** Gate & Hero silk ground.
+- **What's wrong:** The diagonal satin sheen is lovely, but adding a whisper-quiet (6–8% opacity) monochrome jacquard/brocade tile (`floral_jacquard` from Poly Haven, CC0, ≤ 12 KB AVIF) will turn smooth dark satin into unmistakable tactile Banarasi silk—matching the tactile materiality _Opening Credits_ gets from its 256 px film grain.
+
+---
+
+_Waiting for Round 2 shots (updated Gate/Hero + below-the-fold sections: Vows, Elders' Witness, Celebrations, Gallery, RSVP & Keepsake Witness Card, Footer)._
