@@ -11,6 +11,7 @@ import {
 } from "../fonts/langFonts";
 import { fontFaceCss, parseGoogleCss } from "../fonts/selfhost";
 import { langAttrs } from "../i18n";
+import { clampVolume, fadeVolume } from "../sections/AudioGate";
 import { decodeGuestToken, encodeGuestToken, resolveGuest, visibleEvents } from "../guest";
 import { mapLinks } from "../maps";
 import { inviteMetaTags } from "../meta";
@@ -416,5 +417,16 @@ describe("languages and per-language fonts", () => {
     expect(() => assertMarathiStacks({ en: {}, mr: { body: "Hind, sans-serif" } })).toThrow("Hind");
     expect(() => assertMarathiStacks(stacks)).not.toThrow();
     expect(stackFamilies(' "Baloo 2" , sans-serif')).toEqual(["Baloo 2", "sans-serif"]);
+  });
+});
+
+describe("audio fade", () => {
+  test("volume stays in [0, 1] even when rAF time precedes the start", () => {
+    expect(fadeVolume(-16, 1500, 0.6)).toBe(0);
+    expect(fadeVolume(750, 1500, 0.6)).toBeCloseTo(0.3);
+    expect(fadeVolume(5000, 1500, 0.6)).toBe(0.6);
+    expect(fadeVolume(100, 0, 0.6)).toBe(0.6);
+    expect(fadeVolume(5000, 1500, 1.4)).toBe(1);
+    expect(clampVolume(Number.NaN)).toBe(0);
   });
 });

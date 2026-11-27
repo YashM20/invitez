@@ -48,6 +48,17 @@ export interface AudioGateProps {
 
 const muteKey = (slug: string) => `oc-muted:${slug}`;
 
+/** `HTMLMediaElement.volume` throws outside [0, 1]. */
+export function clampVolume(v: number): number {
+  return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 0;
+}
+
+/** Linear fade-in: the volume `elapsedMs` into a `fadeMs` ramp towards `target`, always in [0, 1]. */
+export function fadeVolume(elapsedMs: number, fadeMs: number, target: number): number {
+  const k = fadeMs <= 0 ? 1 : Math.min(1, Math.max(0, elapsedMs / fadeMs));
+  return clampVolume(target * k);
+}
+
 /**
  * Tap-to-open gate that unlocks audio (unmuted autoplay is impossible on a first visit). Music is
  * created with `preload="none"` and started inside the tap handler, fading in to `music.volume`.
@@ -79,11 +90,13 @@ export function AudioGate({ children, gate, muteButton, onOpen, className }: Aud
       const fadeMs = music.fadeMs ?? 1500;
       audio.play().then(
         () => {
+          // rAF timestamps are frame-start times and can be earlier than t0, so clamp: a
+          // negative or > 1 volume throws IndexSizeError.
           const t0 = performance.now();
           const step = (now: number) => {
-            const k = Math.min(1, (now - t0) / fadeMs);
-            audio.volume = target * k;
-            if (k < 1) fadeRef.current = requestAnimationFrame(step);
+            const v = fadeVolume(now - t0, fadeMs, target);
+            audio.volume = v;
+            if (v < clampVolume(target)) fadeRef.current = requestAnimationFrame(step);
           };
           fadeRef.current = requestAnimationFrame(step);
         },
@@ -106,7 +119,7 @@ export function AudioGate({ children, gate, muteButton, onOpen, className }: Aud
       if (audio) {
         audio.muted = next;
         if (!next && audio.paused) {
-          audio.volume = music?.volume ?? 0.6;
+          audio.volume = clampVolume(music?.volume ?? 0.6);
           void audio
             .play()
             .catch((err: unknown) => console.error("[originals] music play failed", err));
