@@ -47,13 +47,13 @@ From communities.md, wording conventions and seller pages:
 
 ## 3. Saturated vs open
 
-| Saturated (seen everywhere, down to ₹299)                       | Open (not seen in any Marathi seller read)                                                                  |
-| --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Caricature couple in nauvari + pheta (CraftyArt, many studios)  | A **ritual as the page structure**: the antarpat dropping at the Mangalashtak, the kalash at the threshold  |
-| Ganesha centred on maroon/gold, Paithani peacock border in gold | **Morning-light** palette (cream, marigold, parrot green) instead of maroon night                           |
-| Video slideshow of pre-wedding photos with a Marathi film song  | **Correct Marathi typography** (Tiro Devanagari Marathi / Mukta with `lang="mr"`), Devanagari digits option |
-| Static "aagrahache nimantran" e-card                            | **Per-event RSVP and family links** in Marathi; muhurat countdown; `.ics`                                   |
-| Warli figure borders (very common on DIY templates)             | Konkan laterite and wada architecture as settings; Marathi print culture (Diwali-ank) as a graphic language |
+| Saturated (seen everywhere, down to ₹299)                           | Open (not seen in any Marathi seller read)                                                                  |
+| ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Caricature couple in nauvari + pheta (CraftyArt, many studios)      | A **ritual as the page structure**: the antarpat dropping at the Mangalashtak, the kalash at the threshold  |
+| Ganesha centred on maroon/gold, Paithani peacock border in gold     | **Morning-light** palette (cream, marigold, parrot green) instead of maroon night                           |
+| Video slideshow of pre-wedding photos with a Marathi film song      | **Correct Marathi typography** (Tiro Devanagari Marathi / Mukta with `lang="mr"`), Devanagari digits option |
+| Static "aagrahache nimantran" e-card                                | **Per-event RSVP and family links** in Marathi; muhurat countdown; `.ics`                                   |
+| Warli figure borders (assumed common on DIY templates; not counted) | Konkan laterite and wada architecture as settings; Marathi print culture (Diwali-ank) as a graphic language |
 
 ## 4. Pricing implication
 
