@@ -2,7 +2,7 @@
  * T2 · Opening Credits: the wedding as a film's title sequence; the guests are the cast.
  * Mounted at /o/opening-credits. Content: `config.ts` (core's demo couple + this template's casting).
  */
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 import {
   AudioGate,
   LANG_NAMES,
@@ -13,12 +13,22 @@ import {
   usePreloadFonts,
   type Lang,
 } from "../core";
+import { GRAIN_URL } from "./assets";
 import { demo, type OpeningCreditsConfig } from "./config";
 import { OC } from "./copy";
 import { Gate } from "./Gate";
+import { CallSheet } from "./CallSheet";
+import { ContactSheet } from "./ContactSheet";
+import { EndCredits } from "./EndCredits";
 import { Hero } from "./Hero";
+import { Locations } from "./Locations";
+import { Premiere } from "./Premiere";
+import { Scenes } from "./Scenes";
+import { Starring } from "./Starring";
+import { Story } from "./Story";
 import "./fonts.css";
 import "./oc.css";
+import "./sections.css";
 
 /** Only the hero title's faces are preloaded; everything else loads lazily by unicode-range. */
 const HERO_FONTS = [
@@ -83,8 +93,20 @@ function Film({ cfg }: { cfg: OpeningCreditsConfig }) {
       muteButton={null}
       onOpen={() => setRolling(true)}
     >
-      <div className="oc-film" data-rolling={rolling ? "" : undefined}>
+      <div
+        className="oc-film"
+        data-rolling={rolling ? "" : undefined}
+        style={{ "--oc-grain-url": `url(${GRAIN_URL})` } as CSSProperties}
+      >
         <Hero photo={cfg.hero} />
+        <Starring a={cfg.starring.partnerA} b={cfg.starring.partnerB} />
+        <Story frames={cfg.story} />
+        <Scenes scenes={cfg.scenes} />
+        <Premiere />
+        <Locations photo={cfg.location} />
+        <ContactSheet frames={cfg.gallery} />
+        <CallSheet />
+        <EndCredits />
       </div>
       <Controls />
     </AudioGate>
