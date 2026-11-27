@@ -113,4 +113,58 @@ _Judged against `originals/research/new-concepts/concepts-b.md` (Concept 5 · Va
 
 ---
 
-_Waiting for Round 3 shots: full below-the-fold sections (`390` + `1440` + `hi` + Elder View): Vows Chapter, Elders' Witness (audio + transcript), Celebrations, Gallery, Hospitality, Smart RSVP & Keepsake Witness Card, Closing Countdown & Footer._
+## Round 3 — Full-Page & Below-the-Fold Review (`2026-11-27`, `14:39–14:45`)
+
+**Reviewed shots:** `390` + `1440` + `hi` across `vows`, `elders`, `events`, `gallery`, `rsvp`, `keepsake`, `countdown`, `footer` (`originals/plan/shots/vachan/`).
+
+### What Shines Across the Full Experience
+
+- **The Spoken Promise (`390-vows`, `1440-vows`, `390-hi-vows`):** The vertical golden spine with glowing active-line knots beside each vow card feels deeply sincere, serene, and completely free of gimmicks in both English and Hindi.
+- **The Elders' Witness (`390-elders`, `1440-elders`):** Honoring both living elders and `"IN ETERNAL MEMORY"` alongside `"Hear Elders' Blessing"`, the gold filament, and the native `"Read full elders' blessing transcript +"` toggle is a genuine 10/10 for parent-forwarding emotion and muted-elder accessibility.
+- **The Celebrations, Countdown & Keepsake Card (`1440-events`, `390-countdown`, `1440-keepsake`):** Crisp candlelit photography, dignified mandala hairline behind tabular countdown numerals, and a bespoke double-ruled emerald-and-gold Witness Keepsake Card.
+
+### Ranked Improvements (Final Polish Pass)
+
+#### 1. [P0 · Broken Mobile Gallery] All 6 tiles render as empty black boxes in `390-gallery.jpg`
+
+- **Where:** `390-gallery.jpg` (whereas `1440-gallery.jpg` renders all photos).
+- **What's wrong:** Every gallery frame on 390 px shows only a dark black box with caption text and zero visible photo.
+- **Fix:** Check both CSS (`aspect-ratio` / `img { width: 100%; height: 100%; object-fit: cover; }` inside mobile 2-column grid cells) and `loading="lazy"` + `content-visibility: auto` decode timing so mobile guests (and `390-gallery.jpg`) always see crisp portraits immediately upon scrolling into view.
+
+#### 2. [P0 · Stale Licence Credits] Footer still credits `Laila` and `Amita` instead of `Noto Serif Devanagari`
+
+- **Where:** `390-footer.jpg` (`CREDITS & LICENCES`).
+- **What's wrong:** Footer reads `Fonts: Playfair Display, Laila, Amita, Plus Jakarta Sans, Noto Sans Devanagari`, even though `fonts.css` correctly replaced `Laila` and `Amita` with **`Noto Serif Devanagari`**.
+- **Fix:** Update footer credits copy (and `public/o/vachan/CREDITS.md` if needed) to **`Playfair Display, Noto Serif Devanagari, Plus Jakarta Sans, Noto Sans Devanagari (SIL OFL 1.1)`**.
+
+#### 3. [P1 · WCAG Contrast Fail] Bottom `Pause` / `रोकें` button in Vows Chapter is near-invisible
+
+- **Where:** `390-vows.jpg`, `1440-vows.jpg`, `390-hi-vows.jpg` (centred pill beneath the 4 vow cards).
+- **What's wrong:** Dark muted text on dark emerald (~2.2:1 contrast) looks disabled/broken compared to the crisp `Pause` button inside the Hero card.
+- **Fix:** Match the Hero `Pause` pill contrast (`#F4EDE1` text, `rgba(217, 178, 98, 0.35)` border, `min-height: 44px`).
+
+#### 4. [P1 · Photo Grading & Crop Consistency] Bright flash/magenta gallery shot clashes with nocturnal silk
+
+- **Where:** `1440-gallery.jpg` (top-right tile `Hands joined in promise` has harsh pink/magenta stage lighting; bottom-right tile crops across faces/glasses).
+- **Fix:** Apply Vachan's shared warm candlelit shadow grade (`#0E1A18` shadows, gently tamed neon magentas/cyans, soft edge vignette) across all gallery plates in `pipeline/photos.ts`, and tune `focus` coordinates in `sources.json` so every portrait crop frames faces cleanly.
+
+#### 5. [P1 · Duplicate Elder Card & Keepsake Microcopy]
+
+- **Where:** `1440-elders.jpg`, `390-keepsake.jpg`, `1440-keepsake.jpg`, `1440-events.jpg`.
+- **What's wrong:**
+  1. On `1440-elders.jpg`, **`Smt. Gurmeet & Shri Baldev Singh Bhatia`** appears in the top featured audio card _and_ repeats immediately underneath as the bottom-right card.
+  2. On `390-keepsake.jpg` (earlier capture), pre-RSVP copy read `"at the union of / Sharma Family"` + `"Sending blessings from afar"` (`1440-keepsake.jpg` already improved this to `"Inscribed in witness for / Sharma Family"` + `"Select your celebrations above..."`—confirm 390 px matches the updated component).
+  3. Technical file extensions in luxury buttons: `"Save Keepsake Card (.png)"` and `"Download .ics"` feel slightly utilitarian; soften to `"Save Keepsake Card"` and `"Add to Calendar (.ics)"` (or `"Apple / Outlook"`). Similarly tighten `"Demo voice · AI preview · full transcript below"` in Elders' Witness to `"Demo voice · Transcript below"`.
+
+#### 6. [P2 · Typographic Polish (`text-wrap: balance` & Non-Breaking Times)]
+
+- **Where:** `390-events.jpg`, `390-rsvp.jpg`, `390-keepsake.jpg`, `390-hi-vows.jpg`, `390-footer.jpg`.
+- **Fix:**
+  - Use non-breaking spaces inside times (`1:00\u00A0pm`, `5:00\u00A0PM\u00A0IST`) so `pm` / `PM IST` never orphans alone on a new line (`390-rsvp.jpg`, `390-events.jpg`).
+  - Add `text-wrap: balance;` on section headings, subtitles, and the closing sign-off (`"With love, Kavya, Siddharth & our families"` currently orphans `"families"` alone on `390-footer.jpg`, and `390-hi-vows.jpg` orphans `शब्द।`).
+  - Keep `UDAIPUR, RAJASTHAN` `white-space: nowrap` in `390-keepsake.jpg`.
+  - Still open from Round 2: nudge 1440 px Hero portrait slightly upward so `Kavya & Siddharth` completely clears Kavya's chin/mouth.
+
+---
+
+_Round 3 complete for Vachan. Overall trajectory is genuinely premium, sincere, and parent-forwardable once the mobile gallery blank-tile bug, stale font credit, and Vows `Pause` contrast are fixed._
