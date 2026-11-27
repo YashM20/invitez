@@ -23,6 +23,29 @@
       "font": "italic 400 clamp(36px, 10vw, 72px)/1.1 Georgia, 'Times New Roman', serif",
       "title": "Kavya & Siddharth",
       "preload": []
+    },
+    "tana-bana": {
+      "background": "#24080d",
+      "color": "#f6efe2",
+      "colorScheme": "dark",
+      "font": "400 clamp(34px, 5.4vw, 66px)/1.2 Georgia, 'Times New Roman', serif",
+      "title": "Kavya & Siddharth",
+      "preload": [
+        {
+          "as": "image",
+          "type": "image/avif",
+          "imagesrcset": "/o/tana-bana/placeholder/story-2-480.avif 480w, /o/tana-bana/placeholder/story-2-960.avif 960w, /o/tana-bana/placeholder/story-2-1600.avif 1600w",
+          "imagesizes": "(min-width: 1024px) 78vw, 94vw"
+        }
+      ]
+    },
+    "vachan": {
+      "background": "#0c1816",
+      "color": "#d9b262",
+      "colorScheme": "dark",
+      "font": "400 clamp(34px, 9vw, 66px)/1.2 Georgia, 'Times New Roman', serif",
+      "title": "Kavya & Siddharth",
+      "preload": []
     }
   }
 }

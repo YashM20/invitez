@@ -24,6 +24,8 @@ const MODULES = import.meta.glob<TemplateModule>("../*/index.tsx");
 export const ORIGINAL_TEMPLATES = [
   { slug: "rann", name: "Rann" },
   { slug: "opening-credits", name: "Opening Credits" },
+  { slug: "tana-bana", name: "Tana Bana" },
+  { slug: "vachan", name: "Vachan" },
 ] as const;
 
 function loaderFor(slug: string): (() => Promise<TemplateModule>) | undefined {

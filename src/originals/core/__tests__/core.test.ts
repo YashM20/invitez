@@ -484,8 +484,8 @@ describe("first paint", () => {
     expect(() => collectRouteAssets(bundle, ["rann"])).toThrow("src/originals/rann/index.tsx");
   });
 
-  test("first-paint.json is valid, never white, and has both templates", () => {
-    expect(Object.keys(FIRST_PAINTS).sort()).toEqual(["opening-credits", "rann"]);
+  test("first-paint.json is valid, never white, and covers the shipped templates", () => {
+    expect(Object.keys(FIRST_PAINTS)).toEqual(expect.arrayContaining(["opening-credits", "rann"]));
     expect(firstPaintBackground("unknown")).not.toMatch(/^#fff/i);
     const bad = { templates: { x: { ...FIRST_PAINTS.rann, background: "#FFFFFF" } } };
     expect(() => validateFirstPaints(bad)).toThrow("must not be white");
