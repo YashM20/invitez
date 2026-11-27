@@ -27,3 +27,19 @@ Scores are /50: emotion, sellability, elder appeal, uniqueness, buildability.
 
 Together with Opening Credits, that gives three distinct pillars: dark cinema, heritage album, and
 letterpress letter.
+
+## Round 2: modern concepts (2026-11-27)
+
+The user found the heritage shortlist "too old, generic; needs modern". From four quick modern
+proposals, the user **locked**:
+
+- **Stories:** a luxurious Instagram-Stories-style invite. Full-screen vertical chapters (couple,
+  families, each event, RSVP) are tapped through with progress bars. Each chapter has a short video loop
+  or a slowly moving photo. It ends on "You're invited, <family>" with one-tap RSVP.
+- **Monogram:** the couple launched like a fashion brand (Jacquemus/Aesop): a bespoke modern monogram and
+  colour system, huge initials that glide and lock together into the monogram on scroll, bold colour
+  blocks, editorial type and crisp photos. The monogram doubles as a keepsake.
+
+Not chosen: Glass (frosted cards over slow-motion video) and Studio (a 3D invitation card,
+product-reveal style). Next: full write-ups of Stories and Monogram, plus a search for more modern
+concepts.
