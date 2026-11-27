@@ -103,4 +103,53 @@ _Judged against `originals/research/new-concepts/concepts-a.md` (Concept 2 · Ta
 
 ---
 
-_Waiting for Round 3 shots: full below-the-fold sections (`390` + `1440` + `hi` + colourway preview): Two Threads on Tussar Ivory, Our Weave, Celebrations Itinerary, Countdown, Travel, Gallery, RSVP & Confirmation Card, Closing Fold._
+## Round 3 — Full-Page & Below-the-Fold Review (`2026-11-27`, `14:37–14:48`)
+
+**Reviewed shots:** `390` + `1440` across `gate`, `hero-mid`, `hero`, `families`, `story`, `events`, `countdown`, `venue`, `gallery`, `wishes`, `rsvp`, `footer`, plus `hi-390-gate.jpg` and `hi-390-hero.jpg` (`originals/plan/shots/tana-bana/`).
+
+### What Shines Across the Full Experience
+
+- **Alternating Silk & Tussar Rhythm:** Moving between deep Banarasi Garnet silk (`Hero`, `Story`, `Countdown`, `Gallery`, `Closing Fold`) and warm light woven Tussar (`Families`, `Celebrations`, `Venue`, `Wishes`, `RSVP`) creates effortless readability for elders and genuine textile luxury.
+- **Standout craft details:** The interlocking crimson-and-gold _gathbandhan_ SVG knot between the two family cards (`1440-families.jpg`), the woven Meenakari top accent ribbon + **three tactile colour-swatch circles** on ceremony cards (`1440-events.jpg`), the clean geometric medallion behind the Countdown (`1440-countdown.jpg`), and the **live 4-colourway silk switcher** in the Closing Fold (`Banarasi Garnet`, `Kanjivaram Emerald`, `Kasavu Ivory`, `Paithani Plum` — `1440-footer.jpg`) are genuinely couture!
+- **Hindi Gate & Hero (`hi-390-gate.jpg`, `hi-390-hero.jpg`):** `ताना कुलकर्णी पुणे | बाना भाटिया चंडीगढ़` and monumental `काव्या और सिद्धार्थ` look dignified and authentic.
+
+### Ranked Improvements (Final Polish Pass)
+
+#### 1. [P0 · Blank Photo Slots] Unloaded / solid-maroon rectangles in Families & Portrait Gallery
+
+- **Where:** `1440-families.jpg` (right-hand Partner B portrait is a solid blank maroon box), `390-gallery.jpg` (3 of 5 tiles blank), and `1440-gallery.jpg` (2 of 5 tiles blank).
+- **Fix:** Verify every manifest image key resolves cleanly and decodes reliably when scrolled into view (check `loading="lazy"` + `content-visibility: auto` interaction, and await `img.decode()` after scroll in `shots.py`) so zero blank boxes ever appear to guests.
+
+#### 2. [P0 · Hard Vertical Centre Seam] Abrupt 50% light-to-dark split line runs down non-Gate silk sections
+
+- **Where:** `390-story.jpg`, `1440-story.jpg`, `390-countdown.jpg`, `1440-countdown.jpg`, `390-gallery.jpg`, `1440-gallery.jpg`, `390-footer.jpg`, `1440-footer.jpg` (exact vertical `x = 50%` seam), plus faint vertical edge on `hi-390-hero.jpg`.
+- **What's wrong:** While a centre seam makes physical sense on the **Gate** (where two drapes meet), an abrupt vertical light-to-dark split down the exact middle of Story, Countdown, Gallery, and Closing Fold reads like a background tiling seam bug rather than continuous handloom silk.
+- **Fix:** Use a smooth, continuous silk sheen (`radial-gradient` + gentle `135deg linear-gradient` with zero sharp 50% stop jump) for all full-width silk sections below the Gate.
+
+#### 3. [P1 · Warmth of Tussar Ground & Story/Gallery Photo Selection]
+
+- **Where:** `390-families.jpg`, `1440-families.jpg`, `1440-wishes.jpg`, `390-story.jpg`, `1440-story.jpg`, `1440-gallery.jpg`.
+- **What's wrong:**
+  1. The Tussar background (`ambientCG Fabric035` overlay) currently cools/darkens toward greyish-greige (`#D8D2C6`) rather than luminous warm raw tussar ivory (`#F4EDE0`). Soften the weave overlay opacity (~`0.08`) and warm the base colour slightly so it glows like _Good Earth_ silk-paper.
+  2. The `2022 · A Monsoon Detour in Bandra` photo (`390-story.jpg`, `1440-story.jpg`) is an extreme tight macro of two half-faces (one eye + glasses/mustache) that feels jarring against the otherwise stately editorial photography—replace with a warmer, wider candid portrait or detail frame.
+  3. In `1440-gallery.jpg`, warm the cool cyan-teal bokeh on tile #1 to match garnet silk, and avoid duplicating the Hero portrait immediately as tile #2 if another distinct candid frame is available.
+
+#### 4. [P1 · Guest-Facing Demo String, Duplicate Heading & Hindi Ampersand]
+
+- **Where:** `1440-events.jpg`, `1440-wishes.jpg`, `hi-390-gate.jpg`.
+- **Fix:**
+  1. **`1440-events.jpg`:** Remove `(fictional demo venue)` from the visible ceremony card address—keep demo notes in config comments/README, never printed on the wedding card!
+  2. **`1440-wishes.jpg`:** Both the section headline and the left card heading read `"Your Presence Is Our Blessing"`. Differentiate the section headline (e.g., `"Wishes & Broadcast"` or `"Blessings From Near & Afar"`) so it doesn't repeat identically.
+  3. **`hi-390-gate.jpg`:** Replace English `&` in `काव्या & सिद्धार्थ` with `काव्या और सिद्धार्थ` (matching `hi-390-hero.jpg`).
+
+#### 5. [P2 · Typographic Polish (`text-wrap: balance`, Non-Breaking Times & Dangling Middot)]
+
+- **Where:** `390-rsvp.jpg`, `1440-rsvp.jpg`, `390-footer.jpg`, `390-countdown.jpg`.
+- **Fix:**
+  - Use non-breaking space in time spans (`5:00\u00A0pm`, `11:30\u00A0pm`) so `pm` never wraps alone onto a new line (`390-rsvp.jpg`).
+  - Add `text-wrap: balance;` to section titles, subtitles, and the closing line (`390-footer.jpg` currently orphans `"us."` alone on line 3; `1440-rsvp.jpg` orphans `"warmly."`).
+  - Hide the trailing middot `·` on `390-countdown.jpg` (`BARAAT & WEDDING CEREMONY ·` wrapping above `SATURDAY, 20 FEBRUARY 2027`).
+
+---
+
+_Round 3 complete for Tana Bana. Once the blank lazy-loaded tiles, the 50% vertical silk seam on below-the-fold sections, and `(fictional demo venue)` are cleaned up, Tana Bana is genuinely couture-grade and ready to forward proudly._
