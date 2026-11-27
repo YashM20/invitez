@@ -1,0 +1,152 @@
+{
+  "$comment": "Photo sources for Weekend. Swap art by editing `src` (URL or repo-relative file) and re-running `bun src/originals/weekend/pipeline/photos.ts`. Keys are what the template reads; never rename them.",
+  "outDir": "photos",
+  "photos": [
+    {
+      "key": "hero-morning",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lake_Palace%2C_Lake_Pichola%2C_Udaipur.jpg/1920px-Lake_Palace%2C_Lake_Pichola%2C_Udaipur.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_Palace,_Lake_Pichola,_Udaipur.jpg",
+      "author": "Clément Bardot (Wikimedia Commons)",
+      "licence": "CC BY-SA 4.0",
+      "alt": "Sunlit white marble and sandstone lakeside palace floating on calm morning water in Udaipur",
+      "focus": [0.5, 0.48],
+      "grade": "morning",
+      "exposure": 1.04
+    },
+    {
+      "key": "hero-golden",
+      "src": "https://images.unsplash.com/photo-1695956353120-54ce5e91632b?auto=format&fit=crop&w=1800&q=85",
+      "page": "https://unsplash.com/photos/1695956353120-54ce5e91632b",
+      "author": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "alt": "Udaipur lakeside sandstone havelis and lit lanterns reflected on calm water beneath an apricot sunset sky",
+      "focus": [0.5, 0.54],
+      "crop": [0, 0.22, 1, 0.64],
+      "grade": "golden",
+      "exposure": 1.03
+    },
+    {
+      "key": "hero-evening",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/03-farmhouse-lawn-night.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#3)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth holding hands on an evening courtyard lawn beneath glowing warm string lights",
+      "focus": [0.5, 0.44],
+      "grade": "evening",
+      "exposure": 1.08
+    },
+    {
+      "key": "welcome-couple",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/04-laughing-closeup.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#4)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Close-up candid portrait of Kavya and Siddharth laughing warmly together, foreheads nearly touching",
+      "focus": [0.5, 0.36],
+      "grade": "warm-couple",
+      "exposure": 1.12
+    },
+    {
+      "key": "story-1",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/01-rooftop-blue-hour.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#1)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth smiling together on a Mumbai rooftop terrace at twilight",
+      "focus": [0.52, 0.38],
+      "grade": "warm-couple",
+      "exposure": 1.1
+    },
+    {
+      "key": "story-2",
+      "src": "https://images.unsplash.com/photo-1589901164570-f9de6556e1c1?auto=format&fit=crop&w=1800&q=85",
+      "page": "https://unsplash.com/photos/1589901164570-f9de6556e1c1",
+      "author": "Unsplash contributor",
+      "licence": "Unsplash License",
+      "alt": "Sunlit sandstone architecture of Udaipur rising over golden lake waters",
+      "focus": [0.52, 0.46],
+      "grade": "morning",
+      "exposure": 1.02
+    },
+    {
+      "key": "story-3",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/05-old-city-lane.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#5)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth walking hand in hand down a lantern-lit sandstone heritage lane",
+      "focus": [0.5, 0.44],
+      "grade": "golden",
+      "exposure": 1.12
+    },
+    {
+      "key": "event-mehendi",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/02-mehendi-chai.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#2)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya cradling a steaming clay kulhad of masala chai with freshly painted bridal mehendi",
+      "focus": [0.5, 0.46],
+      "grade": "warm-couple",
+      "exposure": 1.1
+    },
+    {
+      "key": "event-sangeet",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/06-sangeet-dancing.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#6)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth dancing mid-twirl at the evening sangeet surrounded by applauding family",
+      "focus": [0.48, 0.36],
+      "grade": "evening",
+      "exposure": 1.06
+    },
+    {
+      "key": "event-haldi",
+      "src": "https://images.pexels.com/photos/33508493/pexels-photo-33508493.jpeg",
+      "page": "https://www.pexels.com/photo/joyful-haldi-ceremony-with-flower-petals-33508493/",
+      "author": "The Visionary Vows (Pexels)",
+      "licence": "Pexels License",
+      "alt": "A joyful morning Haldi ceremony showered in sunlit marigold petals",
+      "focus": [0.5, 0.36],
+      "grade": "morning",
+      "exposure": 1.03
+    },
+    {
+      "key": "event-wedding",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/03-farmhouse-lawn-night.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#3)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth standing together in warm golden lantern light on the lakeside lawn",
+      "focus": [0.5, 0.45],
+      "crop": [0.06, 0.08, 0.88, 0.88],
+      "grade": "golden",
+      "exposure": 1.12
+    },
+    {
+      "key": "event-reception",
+      "src": "https://images.pexels.com/photos/31029995/pexels-photo-31029995.jpeg",
+      "page": "https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "A tranquil sandstone lakeside pavilion in Udaipur bathed in soft morning light",
+      "focus": [0.64, 0.62],
+      "grade": "morning",
+      "exposure": 1.02
+    },
+    {
+      "key": "concierge-lake",
+      "src": "https://images.pexels.com/photos/31029995/pexels-photo-31029995.jpeg",
+      "page": "https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Panoramic view of a serene sunlit sandstone pavilion overlooking calm Udaipur lake waters",
+      "focus": [0.64, 0.56],
+      "crop": [0, 0.36, 1, 0.46],
+      "grade": "morning",
+      "exposure": 1.02
+    }
+  ]
+}
