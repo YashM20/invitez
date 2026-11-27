@@ -1,20 +1,21 @@
 # Stories — Asset Credits & Licences
 
+> **COPYRIGHTED — replace before selling.** Personal-use demo only; never deploy publicly.
+
 Every external asset bundled under `public/o/stories/` is documented below.
-All external stock photos, video loops, music, and fonts are free/open-licensed (SIL OFL 1.1, CC BY 4.0, Pexels License, Mixkit Stock Video Free License).
+Stock photos, video loops, music and fonts are used under their own licences (SIL OFL 1.1, CC BY 4.0, Pexels License, Mixkit Stock Video Free License).
 Demo photography and stock clips are stand-ins to be swapped with a real couple's own photography and vertical clips in production.
 
 ## Demo Photography
 
 | key | author | licence | source |
 | --- | --- | --- | --- |
-| `cover` | Generated with agy (Gemini) for this project | Own generated demo asset | originals/research/assets/shootout/agy-work-oc/results.md (#4) |
+| `cover` | Generated with agy (Gemini) for this project | Own generated demo asset | originals/research/assets/shootout/agy-work-oc/results.md (#6) |
 | `couple` | Generated with agy (Gemini) for this project | Own generated demo asset | originals/research/assets/shootout/agy-work-oc/results.md (#1) |
 | `story-1` | Generated with agy (Gemini) for this project | Own generated demo asset | originals/research/assets/shootout/agy-work-oc/results.md (#5) |
 | `story-2` | Generated with agy (Gemini) for this project | Own generated demo asset | originals/research/assets/shootout/agy-work-oc/results.md (#2) |
 | `story-3` | Generated with agy (Gemini) for this project | Own generated demo asset | originals/research/assets/shootout/agy-work-oc/results.md (#3) |
-| `event-mehendi` | Generated with agy (Gemini) for this project | Own generated demo asset | originals/research/assets/shootout/agy-work-oc/results.md (#2) |
-| `event-sangeet` | Generated with agy (Gemini) for this project | Own generated demo asset | originals/research/assets/shootout/agy-work-oc/results.md (#6) |
+| `finale` | Generated with agy (Gemini) for this project | Own generated demo asset | originals/research/assets/shootout/agy-work-oc/results.md (#4) |
 | `event-haldi` | The Visionary Vows | Pexels License | https://www.pexels.com/photo/joyful-haldi-ceremony-with-flower-petals-33508493/ |
 | `event-wedding` | Ashraful Raj | Pexels License | https://www.pexels.com/photo/young-couple-at-an-indian-wedding-19230329/ |
 | `event-reception` | Pexels contributor | Pexels License | https://www.pexels.com/photo/couple-in-traditional-wedding-dress-8565495/ |

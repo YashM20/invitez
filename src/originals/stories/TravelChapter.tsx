@@ -48,10 +48,10 @@ export function TravelChapter({ photo, active, onOpenGuide }: TravelChapterProps
                 <dd>{t(mainVenue.name)}</dd>
               </div>
             )}
-            {config.travel?.weather && (
+            {config.travel?.stays && config.travel.stays.length > 0 && (
               <div>
-                <dt>{t(ST.weatherLabel)}</dt>
-                <dd>{t(config.travel.weather)}</dd>
+                <dt>{t(ST.staysLabel)}</dt>
+                <dd>{config.travel.stays.map((s) => t(s.name)).join(" · ")}</dd>
               </div>
             )}
           </dl>

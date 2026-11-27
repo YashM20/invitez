@@ -4,14 +4,8 @@
  * venue name, 3 tactile dress-code colour dots + attire guidance, and a 3-pill quick bar:
  * Map, Calendar (.ics), and Details ↑ (opening the Event Details BottomSheet).
  */
-import {
-  AddToCalendar,
-  langAttrs,
-  MapLink,
-  useInvite,
-  type EventView,
-} from "../core";
-import { StoryPhoto } from "./assets";
+import { AddToCalendar, langAttrs, MapLink, useInvite, type EventView } from "../core";
+import { StoryPhoto, StoryVideo } from "./assets";
 import type { EventVisual } from "./config";
 import { ST } from "./copy";
 
@@ -21,6 +15,9 @@ export interface EventChapterProps {
   eventNumber: number;
   eventTotal: number;
   active: boolean;
+  preloadNext: boolean;
+  paused: boolean;
+  reducedMotion: boolean;
   onOpenDetails: () => void;
 }
 
@@ -30,6 +27,9 @@ export function EventChapter({
   eventNumber,
   eventTotal,
   active,
+  preloadNext,
+  paused,
+  reducedMotion,
   onOpenDetails,
 }: EventChapterProps) {
   const { lang, t } = useInvite();
@@ -41,14 +41,25 @@ export function EventChapter({
       {...langAttrs(lang)}
     >
       <div className="st-media">
-        <StoryPhoto name={visual.photo} className="st-media-img st-ken-burns" />
+        {visual.video ? (
+          <StoryVideo
+            name={visual.video}
+            active={active}
+            preloadNext={preloadNext}
+            paused={paused}
+            reducedMotion={reducedMotion}
+          />
+        ) : visual.photo ? (
+          <StoryPhoto name={visual.photo} className="st-media-img st-ken-burns" />
+        ) : null}
       </div>
       <div className="st-scrim st-scrim--bottom" aria-hidden="true" />
 
       <div className="st-event__inner">
         <div className="st-event__top st-rise">
           <p className="st-eyebrow">
-            {t(visual.mood)} · {String(eventNumber).padStart(2, "0")}/{String(eventTotal).padStart(2, "0")}
+            {t(visual.mood)} · {String(eventNumber).padStart(2, "0")}/
+            {String(eventTotal).padStart(2, "0")}
           </p>
           <h2 className="st-event__title">{view.title}</h2>
 
@@ -84,12 +95,7 @@ export function EventChapter({
         <div className="st-quickbar st-rise st-rise--d3" data-interactive="true">
           <MapLink venue={view.venue}>
             {({ directions }) => (
-              <a
-                className="st-qpill"
-                href={directions}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a className="st-qpill" href={directions} target="_blank" rel="noopener noreferrer">
                 <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M8 14s4.5-4.1 4.5-7.8A4.5 4.5 0 1 0 3.5 6.2C3.5 9.9 8 14 8 14Z"
@@ -146,11 +152,7 @@ export interface EventDetailsContentProps {
 }
 
 /** Content rendered inside the Event Details BottomSheet. */
-export function EventDetailsContent({
-  view,
-  visual,
-  onJumpToRsvp,
-}: EventDetailsContentProps) {
+export function EventDetailsContent({ view, visual, onJumpToRsvp }: EventDetailsContentProps) {
   const { lang, t } = useInvite();
   return (
     <div className="st-edetails" {...langAttrs(lang)}>
@@ -196,9 +198,7 @@ export function EventDetailsContent({
         </div>
       )}
 
-      {view.event.kidsWelcome && (
-        <p className="st-edetails__kids">{t(ST.kidsWelcome)}</p>
-      )}
+      {view.event.kidsWelcome && <p className="st-edetails__kids">{t(ST.kidsWelcome)}</p>}
 
       <div className="st-edetails__actions">
         <MapLink venue={view.venue}>

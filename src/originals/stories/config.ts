@@ -8,7 +8,9 @@ import { SCORE_URL } from "./assets";
 export type StoriesSkin = "obsidian" | "limestone" | "forest";
 
 export interface EventVisual {
-  photo: string;
+  /** Graded still (Ken Burns drift). Ignored when `video` is set. */
+  photo?: string;
+  /** Muted 9:16 loop with poster; takes precedence over `photo`. */
   video?: string;
   /** Three tactile dress-code colour dots shown on the event card. */
   swatches: [string, string, string];
@@ -65,16 +67,16 @@ export const storiesDemo: StoriesConfig = {
   couplePhoto: "couple",
   familiesVideo: "candles",
   familiesFallbackPhoto: "story-3",
-  storyPhotos: ["story-1", "story-2", "story-3"],
+  storyPhotos: ["story-1", "finale", "story-3"],
   events: {
     "welcome-mehendi": {
-      photo: "event-mehendi",
+      photo: "story-2",
       swatches: ["#E6D5B8", "#C89F7B", "#7F9B82"],
       mood: { en: "Afternoon Courtyard", hi: "दोपहर का आँगन" },
       accent: "#d6b67a",
     },
     "sangeet-cocktail": {
-      photo: "event-sangeet",
+      video: "bokeh-lights",
       swatches: ["#233329", "#7C2D3B", "#D4AF6A"],
       mood: { en: "Evening Lights", hi: "संगीत की शाम" },
       accent: "#e3b76c",
@@ -100,39 +102,18 @@ export const storiesDemo: StoriesConfig = {
   },
   countdownVideo: "dusk-water",
   venuePhoto: "venue-dusk",
-  finalePhoto: "story-3",
+  finalePhoto: "finale",
   gallery: [
+    { photo: "cover", caption: { en: "Sangeet night, mid-twirl", hi: "संगीत की रात, थिरकते क़दम" } },
+    { photo: "finale", caption: { en: "The laugh we fell for", hi: "वही हँसी, जिस पर दिल आया" } },
+    { photo: "couple", caption: { en: "Rooftop at blue hour, Mumbai", hi: "मुंबई की छत पर साँझ" } },
+    { photo: "story-1", caption: { en: "Old city lanes, hand in hand", hi: "पुराने शहर की गलियाँ" } },
     {
-      photo: "cover",
-      caption: { en: "Blue hour laughter, Mumbai", hi: "मुंबई की एक शाम" },
+      photo: "story-2",
+      caption: { en: "Kulhad chai, fresh mehendi", hi: "कुल्हड़ चाय और ताज़ा मेहंदी" },
     },
-    {
-      photo: "couple",
-      caption: { en: "Rooftop terrace at dusk", hi: "छत पर गोधूलि बेला" },
-    },
-    {
-      photo: "story-1",
-      caption: { en: "Old city lanterns, hand in hand", hi: "पुराने शहर की गलियाँ" },
-    },
-    {
-      photo: "event-mehendi",
-      caption: { en: "Fresh mehendi & kulhad chai", hi: "मेहंदी और कुल्हड़ चाय" },
-    },
-    {
-      photo: "event-sangeet",
-      caption: { en: "Mid-twirl under courtyard lights", hi: "रोशनी तले संगीत की धुन" },
-    },
-    {
-      photo: "story-3",
-      caption: { en: "Quiet moments beneath string lights", hi: "रोशनी के नीचे शांत पल" },
-    },
-    {
-      photo: "event-haldi",
-      caption: { en: "Marigold showers in morning light", hi: "सुबह की धूप और गेंदे के फूल" },
-    },
-    {
-      photo: "gallery-bangles",
-      caption: { en: "Antique gold & heirloom weave", hi: "सोने के कंगन और रेशम" },
-    },
+    { photo: "story-3", caption: { en: "Under the string lights", hi: "झालरों की रोशनी तले" } },
+    { photo: "event-haldi", caption: { en: "Marigold morning", hi: "गेंदे की सुनहरी सुबह" } },
+    { photo: "gallery-bangles", caption: { en: "Heirloom gold", hi: "पुश्तैनी सोना" } },
   ],
 };

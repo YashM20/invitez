@@ -29,16 +29,17 @@ export function StoryChapter({ photos, beatIndex, onSelectBeat, active }: StoryC
       {...langAttrs(lang)}
     >
       <div className="st-media">
-        <StoryPhoto
-          key={photoKey}
-          name={photoKey}
-          className="st-media-img st-ken-burns"
-        />
+        <StoryPhoto key={photoKey} name={photoKey} className="st-media-img st-ken-burns" />
       </div>
       <div className="st-scrim st-scrim--bottom" aria-hidden="true" />
 
       <div className="st-story__inner">
-        <div className="st-story__subbar" data-interactive="true" role="tablist" aria-label={t(ST.chStory)}>
+        <div
+          className="st-story__subbar"
+          data-interactive="true"
+          role="tablist"
+          aria-label={t(ST.chStory)}
+        >
           {beats.map((b, i) => (
             <button
               key={b.id}

@@ -433,9 +433,6 @@ export function StoryEngine({
                   {String(index + 1).padStart(2, "0")}/{String(chapters.length).padStart(2, "0")}
                 </span>
                 <span className="st-topbar__label">{activeChapter?.label}</span>
-                {manualPaused && opened && (
-                  <span className="st-topbar__badge">{t(ST.pausedBadge)}</span>
-                )}
               </div>
 
               <div className="st-topbar__controls">
@@ -496,8 +493,23 @@ export function StoryEngine({
                   )}
                 </LangToggle>
 
-                <button type="button" className="st-pill st-pill--elder" onClick={onEnterOnePage}>
-                  {t(ST.allPageShort)}
+                <button
+                  type="button"
+                  className="st-pill st-pill--elder"
+                  onClick={onEnterOnePage}
+                  aria-label={t(ST.allPageLabel)}
+                  title={t(ST.allPageLabel)}
+                >
+                  <svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true">
+                    <path
+                      d="M3.5 1.5h5l3 3v8h-8v-11Z M8.5 1.5v3h3 M5.5 7.5h4 M5.5 10h4"
+                      stroke="currentColor"
+                      strokeWidth="1.2"
+                      strokeLinejoin="round"
+                      fill="none"
+                    />
+                  </svg>
+                  <span>{t(ST.allPageShort)}</span>
                 </button>
               </div>
             </div>
@@ -514,6 +526,7 @@ export function StoryEngine({
                 <div
                   key={ch.id}
                   className={isCurrent ? "st-slide is-active" : "st-slide"}
+                  data-chapter={ch.id}
                   aria-hidden={!isCurrent || undefined}
                 >
                   {ch.render({

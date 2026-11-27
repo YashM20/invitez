@@ -193,8 +193,10 @@ writeFileSync(
   [
     "# Stories — Asset Credits & Licences",
     "",
+    "> **COPYRIGHTED — replace before selling.** Personal-use demo only; never deploy publicly.",
+    "",
     "Every external asset bundled under `public/o/stories/` is documented below.",
-    "All external stock photos, video loops, music, and fonts are free/open-licensed (SIL OFL 1.1, CC BY 4.0, Pexels License, Mixkit Stock Video Free License).",
+    "Stock photos, video loops, music and fonts are used under their own licences (SIL OFL 1.1, CC BY 4.0, Pexels License, Mixkit Stock Video Free License).",
     "Demo photography and stock clips are stand-ins to be swapped with a real couple's own photography and vertical clips in production.",
     "",
     "## Demo Photography",

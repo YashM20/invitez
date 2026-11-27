@@ -35,16 +35,17 @@ export function GalleryChapter({
       {...langAttrs(lang)}
     >
       <div className="st-media">
-        <StoryPhoto
-          key={frame.photo}
-          name={frame.photo}
-          className="st-media-img st-ken-burns"
-        />
+        <StoryPhoto key={frame.photo} name={frame.photo} className="st-media-img st-ken-burns" />
       </div>
       <div className="st-scrim st-scrim--bottom" aria-hidden="true" />
 
       <div className="st-gallery__inner">
-        <div className="st-gallery__dots" data-interactive="true" role="tablist" aria-label={t(ST.chGallery)}>
+        <div
+          className="st-gallery__dots"
+          data-interactive="true"
+          role="tablist"
+          aria-label={t(ST.chGallery)}
+        >
           {frames.map((f, i) => (
             <button
               key={f.photo}

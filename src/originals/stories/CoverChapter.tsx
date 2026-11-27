@@ -7,7 +7,7 @@
  */
 import { langAttrs, useInvite } from "../core";
 import { StoryPhoto } from "./assets";
-import { ST } from "./copy";
+import { invocationText, ST } from "./copy";
 
 export interface CoverChapterProps {
   photo: string;
@@ -35,7 +35,9 @@ export function CoverChapter({ photo, opened, onOpen, onEnterOnePage }: CoverCha
 
       <div className="st-cover__inner">
         <header className="st-cover__top">
-          {showInvocation && inv.text && <p className="st-invocation">{t(inv.text)}</p>}
+          {showInvocation && inv.text && (
+            <p className="st-invocation">{invocationText(t(inv.text))}</p>
+          )}
           <p className="st-eyebrow">{guest ? greeting : t(ST.weddingOf)}</p>
         </header>
 

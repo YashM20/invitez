@@ -41,7 +41,8 @@ export const ST = {
     en: "Prefer a simple page? View all details →",
     hi: "सरल एक पेज पर सभी विवरण देखें →",
   },
-  allPageShort: { en: "One page", hi: "एक पेज" },
+  allPageShort: { en: "Page", hi: "पेज" },
+  allPageLabel: { en: "View as one page", hi: "एक पेज पर देखें" },
   backToStories: { en: "Stories view", hi: "स्टोरीज़ देखें" },
   weddingOf: { en: "The wedding celebration of", hi: "शुभ विवाह निमंत्रण" },
   soundOn: { en: "Sound on", hi: "संगीत चालू" },
@@ -51,7 +52,6 @@ export const ST = {
   previousChapter: { en: "Previous chapter", hi: "पिछला अध्याय" },
   nextChapter: { en: "Next chapter", hi: "अगला अध्याय" },
   language: { en: "Language", hi: "भाषा" },
-  pausedBadge: { en: "Paused", hi: "रुका हुआ" },
 
   // Tap hint
   tapHint: {
@@ -100,6 +100,7 @@ export const ST = {
   kidsWelcome: { en: "Children warmly welcome", hi: "बच्चे सादर आमंत्रित हैं" },
   etiquetteLabel: { en: "Good to know", hi: "विशेष जानकारी" },
   venueLabel: { en: "Venue", hi: "स्थान" },
+  detailsEyebrow: { en: "Details", hi: "विवरण" },
 
   // Chapter 9: Countdown
   countdownEyebrow: { en: "Counting down to Udaipur", hi: "उदयपुर उत्सव तक शेष समय" },
@@ -126,22 +127,24 @@ export const ST = {
   whatsappDesk: { en: "Message Hospitality Desk", hi: "व्हाट्सऐप पर संपर्क करें" },
   livestreamLabel: { en: "Watch Live Online", hi: "सीधा प्रसारण (ऑनलाइन)" },
   faqLabel: { en: "Questions & Answers", hi: "सामान्य प्रश्न" },
+  travelSheetTitle: { en: "Travel, stay & FAQ", hi: "यात्रा, ठहराव एवं प्रश्न" },
 
   // Chapter 11: Gallery
   galleryEyebrow: { en: "Moments", hi: "यादगार झलकियाँ" },
   gridPill: { en: "Grid", hi: "ग्रिड" },
+  gallerySheetTitle: { en: "All photographs", hi: "सभी तस्वीरें" },
   closeSheet: { en: "Close", hi: "बंद करें" },
 
   // Chapter 12: Finale & RSVP
   youreInvited: { en: "You're invited,", hi: "सादर आमंत्रण," },
   defaultHousehold: { en: "Friends & Family", hi: "प्रिय मित्र एवं परिजन" },
   eventsReserved: {
-    en: "{n} celebrations reserved for your household · Confirm in 15 seconds",
-    hi: "आपके परिवार के लिए {n} समारोह आरक्षित · 15 सेकंड में पुष्टि करें",
+    en: "{n} celebrations reserved for your household.",
+    hi: "आपके परिवार के लिए {n} समारोह आरक्षित।",
   },
   oneEventReserved: {
-    en: "1 celebration reserved for your household · Confirm in 15 seconds",
-    hi: "आपके परिवार के लिए 1 समारोह आरक्षित · 15 सेकंड में पुष्टि करें",
+    en: "1 celebration reserved for your household.",
+    hi: "आपके परिवार के लिए 1 समारोह आरक्षित।",
   },
   confirmRsvp: { en: "Confirm RSVP", hi: "उपस्थिति दर्ज करें" },
   rsvpConfirmedCta: { en: "View Weekend Card", hi: "अपना वीकेंड कार्ड देखें" },
@@ -152,8 +155,8 @@ export const ST = {
     hi: 'संगीत: "Heartwarming" · केविन मैकलियोड (CC BY 4.0)',
   },
   visualsCredit: {
-    en: "Demo photography & stock video loops · see CREDITS.md",
-    hi: "डेमो फ़ोटोग्राफ़ी एवं वीडियो क्लिप्स · CREDITS.md",
+    en: "Preview photography & video: Pexels, Mixkit and our own demo shoot",
+    hi: "प्रीव्यू तस्वीरें एवं वीडियो: Pexels, Mixkit और हमारा डेमो शूट",
   },
 
   // RSVP Sheet & Weekend Card
@@ -183,12 +186,18 @@ export const ST = {
 
   // Elder One-Page Mode
   elderBanner: {
-    en: "Simple reading view · All details on one page",
-    hi: "सरल पठन दृश्य · सभी विवरण एक ही पेज पर",
+    en: "All details on one page",
+    hi: "सभी विवरण एक ही पेज पर",
   },
+  confirmIn: { en: "Takes about 15 seconds", hi: "बस 15 सेकंड लगेंगे" },
   scheduleHeading: { en: "Your Celebrations", hi: "समारोह का कार्यक्रम" },
   rsvpHeading: { en: "Confirm Your Attendance", hi: "अपनी उपस्थिति की पुष्टि करें" },
 } satisfies Record<string, Localized>;
+
+/** Typesets an invocation with Devanagari double dandas instead of ASCII pipes. */
+export function invocationText(text: string): string {
+  return text.replace(/\|\|/g, "॥").replace(/\s+/g, " ").trim();
+}
 
 /**
  * Extracts a clean household display name for the finale headline:

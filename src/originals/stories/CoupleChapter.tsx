@@ -43,6 +43,9 @@ export function CoupleChapter({ photo, active }: CoupleChapterProps) {
               </p>
             )}
           </div>
+          <span className="st-couple__amp" aria-hidden="true">
+            &amp;
+          </span>
           <div className="st-couple__card">
             <p className="st-couple__name">{t(partnerB.displayName)}</p>
             {partnerB.hometown && (

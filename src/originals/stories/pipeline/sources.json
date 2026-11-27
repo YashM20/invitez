@@ -4,12 +4,12 @@
   "photos": [
     {
       "key": "cover",
-      "src": "originals/research/assets/shootout/agy-work-oc/raw/04-laughing-closeup.jpg",
-      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#4)",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/06-sangeet-dancing.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#6)",
       "author": "Generated with agy (Gemini) for this project",
       "licence": "Own generated demo asset",
-      "alt": "Kavya and Siddharth leaning close together mid-laugh in warm evening light",
-      "focus": [0.5, 0.38],
+      "alt": "Kavya twirling mid-dance with Siddharth under courtyard string lights as friends clap",
+      "focus": [0.47, 0.4],
       "grade": "obsidian",
       "exposure": 1.03
     },
@@ -58,26 +58,15 @@
       "exposure": 1.06
     },
     {
-      "key": "event-mehendi",
-      "src": "originals/research/assets/shootout/agy-work-oc/raw/02-mehendi-chai.jpg",
-      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#2)",
+      "key": "finale",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/04-laughing-closeup.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#4)",
       "author": "Generated with agy (Gemini) for this project",
       "licence": "Own generated demo asset",
-      "alt": "Bridal mehendi hands cradling a steaming clay kulhad of chai in warm evening light",
-      "focus": [0.5, 0.45],
-      "grade": "warm",
-      "exposure": 1.05
-    },
-    {
-      "key": "event-sangeet",
-      "src": "originals/research/assets/shootout/agy-work-oc/raw/06-sangeet-dancing.jpg",
-      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#6)",
-      "author": "Generated with agy (Gemini) for this project",
-      "licence": "Own generated demo asset",
-      "alt": "Kavya and Siddharth dancing mid-twirl under courtyard string lights surrounded by clapping guests",
-      "focus": [0.51, 0.36],
+      "alt": "Kavya and Siddharth leaning close together mid-laugh in warm evening light",
+      "focus": [0.5, 0.3],
       "grade": "obsidian",
-      "exposure": 1.04
+      "exposure": 1.03
     },
     {
       "key": "event-haldi",

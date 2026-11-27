@@ -38,7 +38,9 @@ export function RsvpChapter({ photo, active, rsvp, onOpenRsvp }: RsvpChapterProp
         <div className="st-finale__card st-rise">
           <p className="st-eyebrow">{t(ST.youreInvited)}</p>
           <h2 className="st-finale__household">{household}</h2>
-          <p className="st-finale__sub">{reservedLine}</p>
+          <p className="st-finale__sub">
+            {reservedLine} <span className="st-finale__nowrap">{t(ST.confirmIn)}</span>
+          </p>
 
           <div className="st-finale__actions" data-interactive="true">
             <button

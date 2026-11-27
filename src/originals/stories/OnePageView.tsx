@@ -21,7 +21,7 @@ import {
 } from "../core";
 import { photoAsset, StoryPhoto } from "./assets";
 import type { StoriesConfig } from "./config";
-import { householdTitle, ST } from "./copy";
+import { householdTitle, invocationText, ST } from "./copy";
 import { RsvpPanel } from "./RsvpSheet";
 
 const SHORT_LANG: Partial<Record<Lang, string>> = { en: "EN", hi: "हि", mr: "मर" };
@@ -95,7 +95,9 @@ export function OnePageView({ cfg, rsvp, onBackToStories }: OnePageViewProps) {
         {/* Hero */}
         <section className="st-page__hero">
           <p className="st-page__banner">{t(ST.elderBanner)}</p>
-          {showInvocation && inv.text && <p className="st-page__invocation">{t(inv.text)}</p>}
+          {showInvocation && inv.text && (
+            <p className="st-page__invocation">{invocationText(t(inv.text))}</p>
+          )}
           <p className="st-page__greeting">{greeting}</p>
           <h1 className="st-page__names">
             {t(config.partnerA.firstName)} <span className="st-page__amp">&amp;</span>{" "}

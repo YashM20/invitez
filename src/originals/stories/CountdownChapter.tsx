@@ -66,18 +66,14 @@ export function CountdownChapter({
             return (
               <div className="st-countdown__grid">
                 <div className="st-countdown__cell">
-                  <span className="st-countdown__num">
-                    {String(state.days).padStart(2, "0")}
-                  </span>
+                  <span className="st-countdown__num">{String(state.days).padStart(2, "0")}</span>
                   <span className="st-countdown__unit">{t(ST.unitDays)}</span>
                 </div>
                 <span className="st-countdown__sep" aria-hidden="true">
                   :
                 </span>
                 <div className="st-countdown__cell">
-                  <span className="st-countdown__num">
-                    {String(state.hours).padStart(2, "0")}
-                  </span>
+                  <span className="st-countdown__num">{String(state.hours).padStart(2, "0")}</span>
                   <span className="st-countdown__unit">{t(ST.unitHours)}</span>
                 </div>
                 <span className="st-countdown__sep" aria-hidden="true">

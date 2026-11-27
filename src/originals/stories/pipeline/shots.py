@@ -3,7 +3,8 @@
     uv run --with playwright --with pillow python src/originals/stories/pipeline/shots.py \
         --base http://127.0.0.1:5108 --widths 390,1440
 
-Writes JPEGs (<= 200 KB) to originals/plan/shots/stories/<prefix><width>-<name>.jpg.
+Walks every chapter (story beats included, gallery frames once), then the four bottom sheets
+and the elder one-page view. Writes JPEGs (<= 200 KB) to originals/plan/shots/stories/.
 """
 
 import argparse
@@ -17,39 +18,58 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../.."))
 OUT = os.path.join(ROOT, "originals/plan/shots/stories")
 
 
-def save(page, name, width, prefix=""):
+def save(page, name, width, prefix="", full=False):
     from PIL import Image
 
-    png = page.screenshot(type="png")
+    png = page.screenshot(type="png", full_page=full)
     img = Image.open(io.BytesIO(png)).convert("RGB")
-    fname = f"{prefix}{width}-{name}.jpg" if prefix else f"{width}-{name}.jpg"
+    if full and img.height > 6000:
+        img = img.crop((0, 0, img.width, 6000))
+    fname = f"{prefix}{width}-{name}.jpg"
     path = os.path.join(OUT, fname)
-    for q in (84, 76, 68, 60, 52):
+    for q in (84, 76, 68, 60, 52, 44):
         buf = io.BytesIO()
         img.save(buf, "JPEG", quality=q, optimize=True, progressive=True)
         if buf.tell() <= 200 * 1024:
             break
     with open(path, "wb") as f:
         f.write(buf.getvalue())
-    print(f"{path} {buf.tell() // 1024} KB")
+    print(f"{fname} {buf.tell() // 1024} KB")
 
 
 def wait_images(page):
     page.evaluate(
         """async () => {
           await document.fonts.ready;
-          const imgs = [...document.querySelectorAll('img')];
+          const imgs = [...document.querySelectorAll('.st-slide.is-active img, .st-sheet img')];
           await Promise.all(imgs.map(i => {
             if (i.complete && i.naturalWidth > 0) return i.decode?.().catch(() => {});
             return new Promise(res => {
               const done = () => res();
               i.addEventListener('load', done, { once: true });
               i.addEventListener('error', done, { once: true });
-              setTimeout(done, 2500);
+              setTimeout(done, 3000);
             });
           }));
         }"""
     )
+
+
+def slug(text):
+    s = "".join(c if c.isascii() and c.isalnum() else "-" for c in text.lower())
+    while "--" in s:
+        s = s.replace("--", "-")
+    return s.strip("-")[:22] or "chapter"
+
+
+def open_chapter(page, chapter_id):
+    """Jump to a chapter via ArrowRight until its slide is active."""
+    for _ in range(40):
+        if page.locator(f'.st-slide.is-active[data-chapter="{chapter_id}"]').count():
+            return
+        page.keyboard.press("ArrowRight")
+        time.sleep(0.12)
+    raise RuntimeError(f"chapter {chapter_id} not reached")
 
 
 def main():
@@ -58,9 +78,10 @@ def main():
     ap.add_argument("--widths", default="390,1440")
     ap.add_argument("--query", default="g=sharma-family&lang=en")
     ap.add_argument("--prefix", default="")
-    ap.add_argument("--all-chapters", action="store_true")
+    ap.add_argument("--only", default="", help="comma list: chapters,sheets,page")
     args = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
+    only = set(filter(None, args.only.split(","))) or {"chapters", "sheets", "page"}
 
     url = f"{args.base}/o/stories" + (f"?{args.query}" if args.query else "")
     sizes = {390: (390, 844, 2), 768: (768, 1024, 1), 1440: (1440, 900, 1)}
@@ -86,40 +107,66 @@ def main():
             page.wait_for_selector(".st-cover__cta")
             wait_images(page)
             time.sleep(0.6)
-            save(page, "00-cover", width, args.prefix)
+            if "chapters" in only:
+                save(page, "00-cover", width, args.prefix)
 
-            # Tap Open Invitation
             page.click(".st-cover__cta")
-            time.sleep(0.7)
-            wait_images(page)
-
-            if args.all_chapters:
-                # Walk every chapter by inspecting progress segments count
-                total = page.locator(".st-progress__seg").count()
-                for idx in range(1, total):
-                    wait_images(page)
-                    time.sleep(0.55)
-                    label = page.locator(".st-topbar__label").inner_text().strip().lower()
-                    slug = "".join(c if c.isalnum() else "-" for c in label).strip("-")[:24]
-                    save(page, f"{idx:02d}-{slug}", width, args.prefix)
-                    if idx < total - 1:
-                        page.keyboard.press("ArrowRight")
-                        time.sleep(0.35)
-            else:
-                # Checkpoint 1: Cover -> Finale -> RSVP Sheet -> One-Page Elder Mode
-                save(page, "01-finale", width, args.prefix)
-                page.click(".st-finale__actions .st-btn--primary")
-                time.sleep(0.5)
-                save(page, "02-rsvp-sheet", width, args.prefix)
-                page.keyboard.press("Escape")
-                time.sleep(0.3)
-
-            # Capture One-Page Elder Mode
-            page.click(".st-pill--elder")
-            page.wait_for_selector(".st-page__names")
-            wait_images(page)
+            time.sleep(0.3)
+            # Freeze auto-advance so each capture is deterministic.
+            page.click(".st-topbar__controls .st-icon-pill")
             time.sleep(0.5)
-            save(page, "elder-page", width, args.prefix)
+
+            if "chapters" in only:
+                seen = set()
+                step = 1
+                for _ in range(60):
+                    wait_images(page)
+                    time.sleep(0.7)
+                    chapter = page.locator(".st-slide.is-active").get_attribute("data-chapter")
+                    key = chapter if chapter != "story" else f"story-{step}"
+                    if key not in seen:
+                        seen.add(key)
+                        save(page, f"{step:02d}-{slug(chapter)}", width, args.prefix)
+                        step += 1
+                    if chapter == "rsvp":
+                        break
+                    if chapter == "gallery":
+                        # Skip the remaining gallery frames.
+                        while page.locator('.st-slide.is-active[data-chapter="gallery"]').count():
+                            page.keyboard.press("ArrowRight")
+                            time.sleep(0.12)
+                        continue
+                    page.keyboard.press("ArrowRight")
+                    time.sleep(0.35)
+
+            if "sheets" in only:
+                page.goto(url, wait_until="networkidle")
+                page.click(".st-cover__cta")
+                time.sleep(0.3)
+                page.click(".st-topbar__controls .st-icon-pill")
+                for chapter, trigger, name in [
+                    ("event-sangeet-cocktail", ".st-slide.is-active .st-qpill--accent", "sheet-event"),
+                    ("travel", ".st-slide.is-active .st-travel__actions .st-btn--gold", "sheet-travel"),
+                    ("gallery", ".st-slide.is-active .st-qpill--accent", "sheet-gallery"),
+                    ("rsvp", ".st-slide.is-active .st-finale__actions .st-btn--primary", "sheet-rsvp"),
+                ]:
+                    open_chapter(page, chapter)
+                    time.sleep(0.4)
+                    page.eval_on_selector(trigger, "el => el.click()")
+                    page.wait_for_selector(".st-sheet")
+                    time.sleep(0.6)
+                    wait_images(page)
+                    save(page, name, width, args.prefix)
+                    page.keyboard.press("Escape")
+                    time.sleep(0.4)
+
+            if "page" in only:
+                page.goto(url, wait_until="networkidle")
+                page.click(".st-cover__elder")
+                page.wait_for_selector(".st-page__names")
+                time.sleep(0.6)
+                page.evaluate("() => window.scrollTo(0, 0)")
+                save(page, "elder-page", width, args.prefix)
 
             if errors:
                 print(f"PAGE ERRORS ({width}):", *errors, sep="\n  ")

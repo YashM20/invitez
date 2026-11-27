@@ -836,8 +836,7 @@
 /* ─────────────────────────── Chapter 12 · Finale & RSVP ─────────────────────────── */
 
 .st-media-img--still {
-  object-position: 52% 24% !important;
-  transform: translate3d(0, -10%, 0) scale(1.1);
+  transform: scale(1.04);
 }
 
 .st-finale__inner {
@@ -1408,13 +1407,11 @@
 
 .st-page__banner {
   margin: 0 0 18px;
-  font-size: 13px;
-  font-weight: 600;
-  color: #7c5633;
-  background: #f1e9db;
-  display: inline-block;
-  padding: 5px 14px;
-  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a6a45;
 }
 
 .st-page__invocation {
@@ -2005,5 +2002,19 @@
 
   .st-slide {
     transition-duration: 120ms;
+  }
+}
+
+.st-finale__nowrap {
+  white-space: nowrap;
+}
+
+.st-pill--elder {
+  gap: 5px;
+}
+
+@media (max-width: 479px) {
+  .st-topbar__label {
+    display: none;
   }
 }

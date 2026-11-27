@@ -60,12 +60,8 @@ export function FamiliesChapter({
             <p className="st-families__role">
               {t(ST.parentsOf)} · {t(partnerA.firstName)}
             </p>
-            {partnerA.parents && (
-              <p className="st-families__parents">{t(partnerA.parents)}</p>
-            )}
-            {partnerA.hometown && (
-              <p className="st-families__city">{t(partnerA.hometown)}</p>
-            )}
+            {partnerA.parents && <p className="st-families__parents">{t(partnerA.parents)}</p>}
+            {partnerA.hometown && <p className="st-families__city">{t(partnerA.hometown)}</p>}
           </div>
 
           <div className="st-families__rule" aria-hidden="true" />
@@ -74,12 +70,8 @@ export function FamiliesChapter({
             <p className="st-families__role">
               {t(ST.parentsOf)} · {t(partnerB.firstName)}
             </p>
-            {partnerB.parents && (
-              <p className="st-families__parents">{t(partnerB.parents)}</p>
-            )}
-            {partnerB.hometown && (
-              <p className="st-families__city">{t(partnerB.hometown)}</p>
-            )}
+            {partnerB.parents && <p className="st-families__parents">{t(partnerB.parents)}</p>}
+            {partnerB.hometown && <p className="st-families__city">{t(partnerB.hometown)}</p>}
           </div>
         </div>
 
