@@ -304,7 +304,11 @@
     {
       "id": "farewell-reception",
       "order": 5,
-      "tierVisibility": ["tier1_inner_circle", "tier2_extended_and_friends", "tier3_reception_only"],
+      "tierVisibility": [
+        "tier1_inner_circle",
+        "tier2_extended_and_friends",
+        "tier3_reception_only"
+      ],
       "date": "2027-02-21",
       "dayLabel": {
         "en": "Sunday, 21 February 2027",

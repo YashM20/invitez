@@ -17,13 +17,13 @@
 
 ## Recommendations
 
-| | **T1: illustrated, MP-class** | **T2: different direction** |
-|---|---|---|
-| **Segment** | Urban Hindu/regional couples 25–35 and their families, 150–400 guests, 3+ events. Elders must "see their real card, alive" | Urban/NRI/destination/interfaith couples, 25–35, design-literate, who find palaces clichéd |
-| **Concept** | One under-served cultural world (not generic "royal"), one strong layered scene, a scroll narrative | **Photo-led editorial night:** dark/neutral palette, big Devanagari/regional + Latin type, scroll-scrubbed photos, optional frosted cards. No illustration |
-| **Price** | **₹3,999 / US$49**, flat, edits included | **₹4,999 / US$59**; optional **₹9,999 "Studio"** (bespoke monogram, photo treatments, own domain) |
-| **Add-ons** | Save-the-date ₹999 · teaser video ₹999–1,499 · second-family version ₹999 · custom domain | Same, plus monogram pack |
-| **Test** | Landing-page A/B ₹2,999 vs ₹3,999 before launch | Same |
+|             | **T1: illustrated, MP-class**                                                                                              | **T2: different direction**                                                                                                                                |
+| ----------- | -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Segment** | Urban Hindu/regional couples 25–35 and their families, 150–400 guests, 3+ events. Elders must "see their real card, alive" | Urban/NRI/destination/interfaith couples, 25–35, design-literate, who find palaces clichéd                                                                 |
+| **Concept** | One under-served cultural world (not generic "royal"), one strong layered scene, a scroll narrative                        | **Photo-led editorial night:** dark/neutral palette, big Devanagari/regional + Latin type, scroll-scrubbed photos, optional frosted cards. No illustration |
+| **Price**   | **₹3,999 / US$49**, flat, edits included                                                                                   | **₹4,999 / US$59**; optional **₹9,999 "Studio"** (bespoke monogram, photo treatments, own domain)                                                          |
+| **Add-ons** | Save-the-date ₹999 · teaser video ₹999–1,499 · second-family version ₹999 · custom domain                                  | Same, plus monogram pack                                                                                                                                   |
+| **Test**    | Landing-page A/B ₹2,999 vs ₹3,999 before launch                                                                            | Same                                                                                                                                                       |
 
 **v1 must have (both):**
 

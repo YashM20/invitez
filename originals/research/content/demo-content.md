@@ -1,21 +1,21 @@
 # Demo Content Pack — Kavya & Siddharth (100% Fictional)
 
-> **Fictional Data Notice:** Every person, family, venue (*Surya Vilas Haveli*), phone number, email, and link in this pack and in [demo-content.json](./demo-content.json) is **100% fictional**. Created specifically as shared demo content for both original templates (**T1** and **T2**) so neither template touches real people or copied copy.
+> **Fictional Data Notice:** Every person, family, venue (_Surya Vilas Haveli_), phone number, email, and link in this pack and in [demo-content.json](./demo-content.json) is **100% fictional**. Created specifically as shared demo content for both original templates (**T1** and **T2**) so neither template touches real people or copied copy.
 
 ---
 
 ## 1. Fictional Couple & Families
 
 - **Partner A:** **Kavya Kulkarni** (conservation architect, raised in Pune, based in Mumbai)
-  - *Parents:* Dr. Sunita & Mr. Mahesh Kulkarni (Pune)
-  - *Elders' Blessings:* Late Smt. Vasudha & Late Shri Prabhakar Kulkarni
-  - *Sibling:* Rhea Kulkarni
+  - _Parents:_ Dr. Sunita & Mr. Mahesh Kulkarni (Pune)
+  - _Elders' Blessings:_ Late Smt. Vasudha & Late Shri Prabhakar Kulkarni
+  - _Sibling:_ Rhea Kulkarni
 - **Partner B:** **Siddharth Bhatia** (product designer, raised in Chandigarh, based in Mumbai)
-  - *Parents:* Mrs. Harpreet & Mr. Rajeev Bhatia (Chandigarh)
-  - *Elders' Blessings:* Smt. Gurmeet & Shri Baldev Singh Bhatia
-  - *Sibling:* Kabir Bhatia
-- **Cultural Blend:** Maharashtrian + Punjabi cross-regional destination wedding — naturally showcases rich ritual variety (*Antarpat*, *Chooda*, *Mehendi*, *Sangeet*, *Haldi*, *Baraat & Pheras*, *Reception Brunch*) while staying warm, relatable, and NRI-friendly.
-- **Dates & Venue:** **19 – 21 February 2027** at **Surya Vilas Haveli** *(fictional lakeside heritage haveli)*, Fateh Sagar Road, Udaipur, Rajasthan.
+  - _Parents:_ Mrs. Harpreet & Mr. Rajeev Bhatia (Chandigarh)
+  - _Elders' Blessings:_ Smt. Gurmeet & Shri Baldev Singh Bhatia
+  - _Sibling:_ Kabir Bhatia
+- **Cultural Blend:** Maharashtrian + Punjabi cross-regional destination wedding — naturally showcases rich ritual variety (_Antarpat_, _Chooda_, _Mehendi_, _Sangeet_, _Haldi_, _Baraat & Pheras_, _Reception Brunch_) while staying warm, relatable, and NRI-friendly.
+- **Dates & Venue:** **19 – 21 February 2027** at **Surya Vilas Haveli** _(fictional lakeside heritage haveli)_, Fateh Sagar Road, Udaipur, Rajasthan.
 - **Monogram:** `K & S` (no forced hashtag — deliberately left `null` to model modern taste).
 
 ---
@@ -23,22 +23,25 @@
 ## 2. Invitation Copy — English & Hindi (Devanagari)
 
 ### English (Warm-Modern — Default for Demo)
-> **\|\| Shri Ganeshaya Namah \|\|** *(configurable/optional)*
+
+> **\|\| Shri Ganeshaya Namah \|\|** _(configurable/optional)_
 >
-> *With the eternal blessings of Late Smt. Vasudha & Late Shri Prabhakar Kulkarni*
-> *and the affectionate blessings of Smt. Gurmeet & Shri Baldev Singh Bhatia*
+> _With the eternal blessings of Late Smt. Vasudha & Late Shri Prabhakar Kulkarni_
+> _and the affectionate blessings of Smt. Gurmeet & Shri Baldev Singh Bhatia_
 >
 > **Together with our parents and families,**
 > **Kavya Kulkarni & Siddharth Bhatia**
 > warmly invite you to join us by the lakes of Udaipur for three days of rituals, music, unhurried meals, and celebration as we begin our life together.
 >
 > **19 – 21 February 2027 · Surya Vilas Haveli, Udaipur**
-> *We cannot wait to celebrate with the people who mean the most to us.*
+> _We cannot wait to celebrate with the people who mean the most to us._
 
-*(See [demo-content.json](./demo-content.json) `copyVariants.en` for `traditionalFormal` and `playfulWitty` alternate hero copy, ideal for contrasting T1 vs T2 tones.)*
+_(See [demo-content.json](./demo-content.json) `copyVariants.en` for `traditionalFormal` and `playfulWitty` alternate hero copy, ideal for contrasting T1 vs T2 tones.)_
 
 ### Hindi — Devanagari (Warm-Modern & Traditional-Formal)
+
 **Warm-Modern:**
+
 > **॥ श्री गणेशाय नमः ॥**
 >
 > अपनों के स्नेह और बड़ों के आशीर्वाद के साथ,
@@ -46,9 +49,10 @@
 > अपने परिवारों संग आपको उदयपुर में तीन दिनों के उत्सव, संगीत और खुशियों में शामिल होने के लिए दिल से आमंत्रित करते हैं।
 >
 > **19 – 21 फ़रवरी 2027 · सूर्य विलास हवेली, उदयपुर (राजस्थान)**
-> *आपके साथ इस नए सफ़र की शुरुआत का हमें बेसब्री से इंतज़ार रहेगा।*
+> _आपके साथ इस नए सफ़र की शुरुआत का हमें बेसब्री से इंतज़ार रहेगा।_
 
 **Traditional-Formal:**
+
 > **॥ श्री गणेशाय नमः ॥**
 >
 > स्व. श्रीमती वसुधा एवं स्व. श्री प्रभाकर कुलकर्णी के पावन आशीर्वाद तथा श्रीमती गुरमीत एवं श्री बलदेव सिंह भाटिया के स्नेहाशीष के साथ,
@@ -69,16 +73,17 @@
 
 ## 4. Five-Event Itinerary (with Guest-Tier Visibility)
 
-| # | Event | Date & Time | Venue (within Surya Vilas Haveli) | Dress Code | Tier Visibility |
-| --- | --- | --- | --- | --- | --- |
-| **1** | **Welcome Lunch & Mehendi** *(स्वागत भोज एवं मेहंदी)* | Fri, 19 Feb 2027 · 1:00 PM – 5:00 PM | The Courtyard Gardens | Sunlit Pastels & Easy Prints | Tier 1 (Close Family & Friends) |
-| **2** | **Sangeet & Cocktail Evening** *(संगीत एवं कॉकटेल संध्या)* | Fri, 19 Feb 2027 · 7:30 PM – 11:30 PM | Darbar Hall & Terrace | Indo-Western Glam & Jewel Tones | Tier 1 + Tier 2 |
-| **3** | **Haldi & Chooda Ceremony** *(हल्दी एवं चूड़ा रस्म)* | Sat, 20 Feb 2027 · 10:00 AM – 1:00 PM | Lotus Pool Deck | Marigold, Mustard & Ivory | Tier 1 (Close Family & Friends) |
-| **4** | **Baraat & Wedding Ceremony** *(बारात एवं शुभ विवाह)* | Sat, 20 Feb 2027 · **Baraat 5:00 PM · Varmala 6:30 PM · Shubh Muhurat 7:15 PM** (ends 9:30 PM) | Lakeside Mandap Pavilion | Traditional Indian Heritage | Tier 1 + Tier 2 |
-| **5** | **Reception & Farewell Brunch** *(स्वागत समारोह एवं विदाई ब्रंच)* | Sun, 21 Feb 2027 · 11:30 AM – 3:00 PM | The Verandah Lawns | Breezy Formal / Festive Daywear | All Tiers (Tier 1, 2 & 3) |
+| #     | Event                                                         | Date & Time                                                                                    | Venue (within Surya Vilas Haveli) | Dress Code                      | Tier Visibility                 |
+| ----- | ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | --------------------------------- | ------------------------------- | ------------------------------- |
+| **1** | **Welcome Lunch & Mehendi** _(स्वागत भोज एवं मेहंदी)_             | Fri, 19 Feb 2027 · 1:00 PM – 5:00 PM                                                           | The Courtyard Gardens             | Sunlit Pastels & Easy Prints    | Tier 1 (Close Family & Friends) |
+| **2** | **Sangeet & Cocktail Evening** _(संगीत एवं कॉकटेल संध्या)_         | Fri, 19 Feb 2027 · 7:30 PM – 11:30 PM                                                          | Darbar Hall & Terrace             | Indo-Western Glam & Jewel Tones | Tier 1 + Tier 2                 |
+| **3** | **Haldi & Chooda Ceremony** _(हल्दी एवं चूड़ा रस्म)_               | Sat, 20 Feb 2027 · 10:00 AM – 1:00 PM                                                          | Lotus Pool Deck                   | Marigold, Mustard & Ivory       | Tier 1 (Close Family & Friends) |
+| **4** | **Baraat & Wedding Ceremony** _(बारात एवं शुभ विवाह)_           | Sat, 20 Feb 2027 · **Baraat 5:00 PM · Varmala 6:30 PM · Shubh Muhurat 7:15 PM** (ends 9:30 PM) | Lakeside Mandap Pavilion          | Traditional Indian Heritage     | Tier 1 + Tier 2                 |
+| **5** | **Reception & Farewell Brunch** _(स्वागत समारोह एवं विदाई ब्रंच)_ | Sun, 21 Feb 2027 · 11:30 AM – 3:00 PM                                                          | The Verandah Lawns                | Breezy Formal / Festive Daywear | All Tiers (Tier 1, 2 & 3)       |
 
 ### Sample Personalised Guest Tokens (for Testing Tiered Rendering)
-- `?g=sharma-family` → **"Dear Sharma Family"** (*Saparivar*, 4 seats) → sees **all 5 events**
+
+- `?g=sharma-family` → **"Dear Sharma Family"** (_Saparivar_, 4 seats) → sees **all 5 events**
 - `?g=ananya-dev` → **"Dear Ananya & Dev"** (2 seats) → sees **Sangeet, Wedding, Brunch**
 - `?g=rohan-mumbai` → **"Dear Rohan"** (1 seat) → sees **Reception & Farewell Brunch only**
 
@@ -87,9 +92,9 @@
 ## 5. Travel, Stay, Gifting & Live-Stream
 
 - **Airport:** Maharana Pratap Airport, Udaipur (`UDR`), ~45 min drive. Complimentary shuttles every 90 min on 19 Feb (9 AM–5 PM) and 21 Feb (2 PM–6 PM).
-- **Room Blocks (Fictional):** *Surya Vilas Haveli* (code `KAVYASID27`) and *Aravalli Lakeview Suites* (code `KSWEDDING`, 8 min away with 15-min shuttles).
+- **Room Blocks (Fictional):** _Surya Vilas Haveli_ (code `KAVYASID27`) and _Aravalli Lakeview Suites_ (code `KSWEDDING`, 8 min away with 15-min shuttles).
 - **Weather:** Late February days ~26 °C, lakeside evenings ~12 °C (pack sunglasses + light shawl/jacket).
-- **Gifting Note:** *"Your presence in Udaipur — and your warm blessings from near or far — is genuinely the only gift we ask for. As we will be travelling back to Mumbai right after the wedding, we kindly request no boxed gifts."*
+- **Gifting Note:** _"Your presence in Udaipur — and your warm blessings from near or far — is genuinely the only gift we ask for. As we will be travelling back to Mumbai right after the wedding, we kindly request no boxed gifts."_
 - **Live-Stream:** Saturday Wedding Ceremony broadcast starting **6:15 PM IST (20 Feb 2027)** via private passcode-protected link for elderly and overseas guests.
 
 ---
