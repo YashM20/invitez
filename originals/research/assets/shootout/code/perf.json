@@ -1,0 +1,191 @@
+{
+  "chromium_headless": true,
+  "cases": [
+    {
+      "viewport": "390x844@2x",
+      "cpu_throttle": 1,
+      "mirrors": 54,
+      "intro_frames": {
+        "frames": 307,
+        "mean_ms": 23.56,
+        "p50_ms": 16.7,
+        "p95_ms": 50,
+        "max_ms": 100,
+        "over_20ms": 95,
+        "dropped_est": 127
+      },
+      "wave_frames": {
+        "frames": 122,
+        "mean_ms": 29.1,
+        "p50_ms": 33.3,
+        "p95_ms": 50,
+        "max_ms": 50.1,
+        "over_20ms": 77,
+        "dropped_est": 91
+      },
+      "wave_trace": {
+        "UpdateLayoutTree": {
+          "count": 125,
+          "ms": 259.69
+        },
+        "Layerize": {
+          "count": 123,
+          "ms": 29.03
+        },
+        "UpdateLayer": {
+          "count": 4855,
+          "ms": 60.38
+        },
+        "window_ms": 3581.6
+      },
+      "idle_frames": {
+        "frames": 154,
+        "mean_ms": 23.27,
+        "p50_ms": 16.7,
+        "p95_ms": 33.5,
+        "max_ms": 66.7,
+        "over_20ms": 54,
+        "dropped_est": 61
+      },
+      "idle_trace": {
+        "UpdateLayoutTree": {
+          "count": 155,
+          "ms": 44.49
+        },
+        "Layerize": {
+          "count": 155,
+          "ms": 2.91
+        },
+        "UpdateLayer": {
+          "count": 82,
+          "ms": 1.06
+        },
+        "window_ms": 3603.0
+      }
+    },
+    {
+      "viewport": "390x844@2x",
+      "cpu_throttle": 4,
+      "mirrors": 54,
+      "intro_frames": {
+        "frames": 347,
+        "mean_ms": 21.7,
+        "p50_ms": 16.7,
+        "p95_ms": 33.4,
+        "max_ms": 166.7,
+        "over_20ms": 61,
+        "dropped_est": 105
+      },
+      "wave_frames": {
+        "frames": 136,
+        "mean_ms": 26.47,
+        "p50_ms": 16.7,
+        "p95_ms": 50,
+        "max_ms": 183.3,
+        "over_20ms": 59,
+        "dropped_est": 80
+      },
+      "wave_trace": {
+        "UpdateLayoutTree": {
+          "count": 138,
+          "ms": 774.33
+        },
+        "Layerize": {
+          "count": 137,
+          "ms": 54.99
+        },
+        "UpdateLayer": {
+          "count": 5410,
+          "ms": 134.7
+        },
+        "window_ms": 3620.4
+      },
+      "idle_frames": {
+        "frames": 169,
+        "mean_ms": 21.3,
+        "p50_ms": 16.7,
+        "p95_ms": 33.4,
+        "max_ms": 83.3,
+        "over_20ms": 39,
+        "dropped_est": 47
+      },
+      "idle_trace": {
+        "UpdateLayoutTree": {
+          "count": 171,
+          "ms": 111.6
+        },
+        "Layerize": {
+          "count": 170,
+          "ms": 5.28
+        },
+        "UpdateLayer": {
+          "count": 291,
+          "ms": 8.72
+        },
+        "window_ms": 3604.6
+      }
+    },
+    {
+      "viewport": "1440x900@1x",
+      "cpu_throttle": 1,
+      "mirrors": 54,
+      "intro_frames": {
+        "frames": 204,
+        "mean_ms": 36.04,
+        "p50_ms": 33.3,
+        "p95_ms": 66.6,
+        "max_ms": 266.7,
+        "over_20ms": 152,
+        "dropped_est": 237
+      },
+      "wave_frames": {
+        "frames": 99,
+        "mean_ms": 35.86,
+        "p50_ms": 33.4,
+        "p95_ms": 50.1,
+        "max_ms": 100,
+        "over_20ms": 77,
+        "dropped_est": 114
+      },
+      "wave_trace": {
+        "UpdateLayoutTree": {
+          "count": 102,
+          "ms": 136.58
+        },
+        "Layerize": {
+          "count": 100,
+          "ms": 13.88
+        },
+        "UpdateLayer": {
+          "count": 3484,
+          "ms": 31.84
+        },
+        "window_ms": 3584.8
+      },
+      "idle_frames": {
+        "frames": 94,
+        "mean_ms": 37.76,
+        "p50_ms": 33.35,
+        "p95_ms": 66.6,
+        "max_ms": 99.9,
+        "over_20ms": 70,
+        "dropped_est": 119
+      },
+      "idle_trace": {
+        "UpdateLayoutTree": {
+          "count": 95,
+          "ms": 23.25
+        },
+        "Layerize": {
+          "count": 95,
+          "ms": 1.98
+        },
+        "UpdateLayer": {
+          "count": 41,
+          "ms": 0.36
+        },
+        "window_ms": 3600.5
+      }
+    }
+  ]
+}
