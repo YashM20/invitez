@@ -7,6 +7,7 @@ import {
   type ComponentType,
   type LazyExoticComponent,
 } from "react";
+import { firstPaintBackground } from "./originals/core/first-paint";
 import { TemplateFrame } from "./shell/TemplateFrame";
 
 const Gallery = lazy(() => import("./shell/Gallery").then((m) => ({ default: m.Gallery })));
@@ -76,7 +77,11 @@ export function AppRouter() {
 
   if (route.kind === "original") {
     return (
-      <Suspense fallback={<div style={{ minHeight: "100svh" }} />}>
+      <Suspense
+        fallback={
+          <div style={{ minHeight: "100svh", background: firstPaintBackground(route.slug) }} />
+        }
+      >
         <OriginalsRoute key={route.slug} slug={route.slug} />
       </Suspense>
     );

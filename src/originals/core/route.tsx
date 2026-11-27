@@ -6,9 +6,10 @@
  *   export default function Template(): ReactNode   // rendered inside <InviteProvider>
  *   export const config?: InviteConfig               // optional; default is the demo couple
  */
-import { lazy, Suspense, useMemo, type ComponentType } from "react";
+import { lazy, Suspense, useEffect, useMemo, type ComponentType } from "react";
 import { InviteProvider } from "./context";
 import { demoInvite } from "./demo";
+import { firstPaintBackground, handOffFirstPaint, pinPageBackground } from "./first-paint";
 import { InviteMeta } from "./meta";
 import type { InviteConfig } from "./types";
 
@@ -59,6 +60,9 @@ function Placeholder({ slug, known }: { slug: string; known: boolean }) {
 
 export default function OriginalsRoute({ slug }: { slug: string }) {
   const loader = loaderFor(slug);
+  // Template background on <html>/<body> for as long as the route is mounted: no white flash
+  // between chunks (also on client-side navigation from the gallery).
+  useEffect(() => pinPageBackground(slug), [slug]);
   const Template = useMemo(
     () =>
       loader
@@ -68,6 +72,8 @@ export default function OriginalsRoute({ slug }: { slug: string }) {
             const config = mod.config ?? demoInvite;
             return {
               default: function MountedTemplate() {
+                // The template has committed: fade out the static first paint (if any).
+                useEffect(() => handOffFirstPaint(), []);
                 return (
                   <InviteProvider config={config}>
                     <InviteMeta />
@@ -81,10 +87,13 @@ export default function OriginalsRoute({ slug }: { slug: string }) {
     [loader],
   );
   if (!Template) {
+    handOffFirstPaint();
     return <Placeholder slug={slug} known={ORIGINAL_TEMPLATES.some((t) => t.slug === slug)} />;
   }
   return (
-    <Suspense fallback={<div style={{ minHeight: "100svh" }} />}>
+    <Suspense
+      fallback={<div style={{ minHeight: "100svh", background: firstPaintBackground(slug) }} />}
+    >
       <Template />
     </Suspense>
   );

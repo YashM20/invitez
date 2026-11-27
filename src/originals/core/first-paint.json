@@ -1,0 +1,28 @@
+{
+  "$comment": "First paint for /o/<slug> before any JS: page background plus the couple's names, drawn by an inline script from index.html (core/build/first-paint-plugin.ts). Templates ask core to change their entry. `preload` lists hero assets fetched with the HTML.",
+  "templates": {
+    "rann": {
+      "background": "#10142b",
+      "color": "#f2eee4",
+      "colorScheme": "dark",
+      "font": "400 clamp(36px, 10vw, 72px)/1.1 Georgia, 'Times New Roman', serif",
+      "title": "Kavya & Siddharth",
+      "preload": [
+        {
+          "as": "image",
+          "type": "image/avif",
+          "imagesrcset": "/o/rann/placeholder/curtain-560.avif 560w, /o/rann/placeholder/curtain-1087.avif 1087w",
+          "imagesizes": "52vw"
+        }
+      ]
+    },
+    "opening-credits": {
+      "background": "#0e0d0c",
+      "color": "#ede8df",
+      "colorScheme": "dark",
+      "font": "italic 400 clamp(36px, 10vw, 72px)/1.1 Georgia, 'Times New Roman', serif",
+      "title": "Kavya & Siddharth",
+      "preload": []
+    }
+  }
+}
