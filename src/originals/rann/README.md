@@ -16,6 +16,11 @@ A Kutchi wedding stitched in mirror-work on the white salt desert, from dusk to 
 | `fonts.css`                                                                                  | self-hosted Eczar, Rasa, Shrikhand, Mukta (OFL, `font-display: swap`)                   |
 | `tools/`                                                                                     | `prep.py` (placeholders), `encode.ts` (sharp → manifest), `shots.py` (review shots)     |
 
+## Demo content
+
+`demo.ts` moves core's demo couple from Udaipur to the white Rann (fictional camp near Dhordo,
+Kutch; Bhuj airport) so the demo matches the template's world. A real couple's config replaces it.
+
 ## Motion
 
 - **Intro (5.5 s):**
@@ -40,7 +45,7 @@ A Kutchi wedding stitched in mirror-work on the white salt desert, from dusk to 
 
 ## Asset manifest and real art
 
-Code only ever reads `assets.json` keys: `moon`, `heroFar`, `heroNear`, `toran` (with `mirrors`,
+Code only ever reads `assets.json` keys: `moon`, `heroFar`, `huts` (own layer, stood on the horizon with a contact shadow and haze), `heroNear`, `toran` (with `mirrors`,
 the socket centres/radii as fractions of the image), `curtain`, `grain`, `roundelA`, `roundelB`,
 `patch1..3`, `quilt`, `garbaRing`, `vignetteYoke`, `vignetteMedallion`, `vignetteVarmala`,
 `gallery1..6`. Every current file is a placeholder: see `public/o/rann/placeholder/PLACEHOLDERS.md`.

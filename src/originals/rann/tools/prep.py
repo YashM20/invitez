@@ -126,7 +126,20 @@ def panorama(out: str) -> dict:
     lab, n = ndimage.label(hut)
     sizes = ndimage.sum(hut, lab, range(1, n + 1))
     hut = np.isin(lab, 1 + np.where(sizes > 1500)[0])
-    alpha = np.maximum(alpha, hut.astype(np.float32))
+    # Huts become their own layer (so CSS can sit them on the horizon with a contact shadow);
+    # the far band gets salt copied in from further right where they stood.
+    hut_a = Image.fromarray((hut * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.3))
+    huts = scene.copy()
+    huts.putalpha(hut_a)
+    ys, xs = np.where(hut)
+    box = (int(xs.min()) - 3, int(ys.min()) - 3, int(xs.max()) + 4, int(ys.max()) + 4)
+    huts.crop(box).save(os.path.join(out, "huts.png"))
+    cover = ndimage.binary_dilation(hut, iterations=5)
+    patched = a.copy()
+    rows, cols = np.where(cover & (yy >= hz[None, :]))
+    patched[rows, cols] = a[rows, np.minimum(cols + 420, W - 1)]
+    scene = Image.fromarray(patched.astype(np.uint8))
+    alpha = np.where(cover & (yy < hz[None, :]), 0, alpha)
     am = Image.fromarray((alpha * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8))
     full = scene.copy()
     full.putalpha(am)
@@ -141,7 +154,30 @@ def panorama(out: str) -> dict:
     na = np.clip(np.arange(near.height) / 40.0, 0, 1)[:, None] * np.ones((1, W))
     near.putalpha(Image.fromarray((na * 255).astype(np.uint8)))
     near.save(os.path.join(out, "hero-near.png"))
-    return {"horizonY": round(float(np.median(hz) - 90) / far.height, 4)}
+    return {
+        "horizonY": round(float(np.median(hz) - 90) / far.height, 4),
+        "huts": {"box": box, "baseFromHorizon": int(box[3] - np.median(hz)), "sceneW": W},
+    }
+
+
+def moon_disc(moon: Image.Image) -> Image.Image:
+    """The shoot-out moon has a stitched crescent in its disc; blend 8 rotations of the centre so
+    it reads as a full, couched-thread disc."""
+    w, h = moon.size
+    cx, cy, r = w / 2, h / 2, 0.175 * w
+    rgb = moon.convert("RGB")
+    acc = np.zeros((h, w, 3), np.float32)
+    for k in range(8):
+        acc += np.array(rgb.rotate(45 * k, resample=Image.BICUBIC, center=(cx, cy))).astype(np.float32)
+    acc /= 8
+    yy, xx = np.mgrid[0:h, 0:w]
+    d = np.hypot(xx - cx, yy - cy)
+    m = np.clip((r - d) / 6.0, 0, 1)[..., None]
+    base = np.array(rgb).astype(np.float32)
+    out = base * (1 - m) + acc * m
+    res = Image.fromarray(out.clip(0, 255).astype(np.uint8))
+    res.putalpha(moon.getchannel("A"))
+    return res
 
 
 def toran(out: str) -> dict:
@@ -180,9 +216,8 @@ def main() -> None:
     os.makedirs(out, exist_ok=True)
     fetch(cache)
     meta = {"far": panorama(out), "toran": toran(out)}
-    key_magenta(Image.open(os.path.join(SHOOT, "01-full-moon.jpg")), h_lo=0.76).save(
-        os.path.join(out, "moon.png")
-    )
+    moon = key_magenta(Image.open(os.path.join(SHOOT, "01-full-moon.jpg")), h_lo=0.76)
+    moon_disc(moon).save(os.path.join(out, "moon.png"))
     key_magenta(Image.open(os.path.join(SHOOT, "05-garba-ring.jpg")), h_lo=0.79, v_min=0.6).save(
         os.path.join(out, "garba-ring.png")
     )

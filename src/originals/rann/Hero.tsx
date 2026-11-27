@@ -286,6 +286,14 @@ export function Hero() {
           <div className="rh-land">
             <Art name="heroFar" priority alt="" className="rh-far" sizes="max(100vw, 122vh)" />
             <i className="rh-shimmer rh-shimmer--far" />
+            <div
+              className="rh-huts"
+              style={{ "--huts-mask": `url(${asset("huts").src})` } as CSSProperties}
+            >
+              <i className="rh-huts__shadow" />
+              <Art name="huts" priority alt="" sizes="(min-width: 700px) 20vw, 40vw" />
+              <i className="rh-huts__haze" />
+            </div>
           </div>
         </div>
 
@@ -326,8 +334,10 @@ export function Hero() {
         </div>
 
         <div className="rh-band rh-band--toran" aria-hidden="true">
-          <Toran index={0} />
-          <Toran index={1} />
+          <div className="rh-torans">
+            <Toran index={0} />
+            <Toran index={1} />
+          </div>
         </div>
 
         <div className="rh-curtain rh-curtain--l" aria-hidden="true">

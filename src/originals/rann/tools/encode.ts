@@ -64,6 +64,7 @@ const mirrors = mirrorPx.map(([x, y, r]) => ({
 const SPECS: Spec[] = [
   { key: "moon", file: "moon.png", widths: [360, 480, 720], alt: "" },
   { key: "heroFar", file: "hero-far.png", widths: [800, 1276], alt: "", quality: 60 },
+  { key: "huts", file: "huts.png", widths: [260, 401], alt: "" },
   { key: "heroNear", file: "hero-near.png", widths: [800, 1276], alt: "", quality: 60 },
   { key: "toran", file: "toran.png", widths: [640, 900, 1234], alt: "", extra: { mirrors } },
   { key: "curtain", file: "curtain.jpg", widths: [560, 1087], alt: "", quality: 55 },

@@ -15,6 +15,14 @@
     "src": "/o/rann/placeholder/hero-far-1276.webp",
     "alt": ""
   },
+  "huts": {
+    "w": 401,
+    "h": 196,
+    "avif": "/o/rann/placeholder/huts-260.avif 260w, /o/rann/placeholder/huts-401.avif 401w",
+    "webp": "/o/rann/placeholder/huts-260.webp 260w, /o/rann/placeholder/huts-401.webp 401w",
+    "src": "/o/rann/placeholder/huts-401.webp",
+    "alt": ""
+  },
   "heroNear": {
     "w": 1276,
     "h": 220,

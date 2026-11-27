@@ -171,6 +171,40 @@
   mask-image: linear-gradient(transparent 10%, #000 30%);
 }
 
+/* Huts: their own layer, standing on the horizon, softened by distance. */
+.rh-huts {
+  position: absolute;
+  left: 11%;
+  width: 17%;
+  aspect-ratio: 401 / 196;
+  top: calc(var(--farW) * 0.005);
+}
+
+.rh-huts img {
+  position: relative;
+  width: 100%;
+  height: auto;
+  filter: saturate(0.92) brightness(0.9);
+}
+
+.rh-huts__shadow {
+  position: absolute;
+  left: -6%;
+  right: -10%;
+  bottom: -7%;
+  height: 18%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(6 8 26 / 0.6), rgb(6 8 26 / 0.25) 60%, transparent);
+}
+
+.rh-huts__haze {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgb(140 156 212 / 0.28), rgb(110 124 190 / 0.08));
+  -webkit-mask: var(--huts-mask) 0 0 / 100% 100% no-repeat;
+  mask: var(--huts-mask) 0 0 / 100% 100% no-repeat;
+}
+
 /* ── copy: invocation, names, date ─────────────────────── */
 .rh-copy {
   position: absolute;
@@ -312,6 +346,14 @@
   z-index: 25;
 }
 
+/* One toran on phones; from 700 px a pair mirrored about the centre, their inner band ends
+   trimmed so they read as one continuous piece. Drop and sway move the pair together. */
+.rh-torans {
+  display: flex;
+  justify-content: center;
+  transform-origin: 50% 0;
+}
+
 .rh-toran {
   flex: none;
   width: var(--tw);
@@ -322,14 +364,23 @@
 }
 
 @container rh (min-width: 700px) {
+  .rh-toran--0 .rh-toran__sway {
+    clip-path: inset(0 2.6% 0 0);
+  }
+
   .rh-toran--1 {
     display: block;
+    margin-left: calc(var(--tw) * -0.052);
+  }
+
+  .rh-toran--1 .rh-toran__sway {
+    clip-path: inset(0 2.6% 0 0);
+    transform: scaleX(-1);
   }
 }
 
 .rh-toran__sway {
   position: relative;
-  transform-origin: 50% 0;
 }
 
 .rh-toran img {
@@ -574,12 +625,10 @@
   }
 
   /* group 4 — the toran drops (2.2 s), then sways */
-  .rh-toran {
-    animation: rh-drop 1.3s var(--ease-spring) calc(2.2s + var(--k) * 0.12s) both;
-  }
-
-  .rh-toran__sway {
-    animation: rh-sway 6s ease-in-out calc(var(--k) * -2.3s) infinite alternate;
+  .rh-torans {
+    animation:
+      rh-drop 1.3s var(--ease-spring) 2.2s both,
+      rh-sway 6s ease-in-out 3.5s infinite alternate;
   }
 
   .rh-cta {

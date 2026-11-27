@@ -3,7 +3,8 @@
  * Mounted at /o/rann by the originals core route (inside <InviteProvider>).
  */
 import { lazy, Suspense, useEffect, useState } from "react";
-import { AudioGate, demoInvite, langAttrs, useInvite, UI, type InviteConfig } from "../core";
+import { AudioGate, langAttrs, useInvite, UI, type InviteConfig } from "../core";
+import { rannDemo } from "./demo";
 import { asset } from "./assets";
 import { Hero } from "./Hero";
 import "./fonts.css";
@@ -15,12 +16,12 @@ const loadBelow = () => import("./Below");
 const Below = lazy(loadBelow);
 
 /**
- * Demo couple plus Rann's demo gallery. A gallery `image.src` is a key in ./assets.json; the
+ * Demo couple (moved to Kutch, see ./demo.ts) plus Rann's demo gallery. A gallery `image.src` is a key in ./assets.json; the
  * lightbox `full` image is the resolved URL.
  */
 const GALLERY_KEYS = ["gallery1", "gallery2", "gallery3", "gallery4", "gallery5", "gallery6"];
 export const config: InviteConfig = {
-  ...demoInvite,
+  ...rannDemo,
   gallery: {
     heading: { en: "Moments", hi: "पल" },
     items: GALLERY_KEYS.map((key) => {
