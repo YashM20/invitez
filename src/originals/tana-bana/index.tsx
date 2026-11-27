@@ -17,13 +17,23 @@ import {
   type LangFontStacks,
 } from "../core";
 import { SILK_WEAVE_URL, TUSSAR_WEAVE_URL } from "./assets";
+import { Ceremonies } from "./Ceremonies";
+import { ClosingFold } from "./ClosingFold";
 import { demo, type SilkSkin, type TanaBanaConfig } from "./config";
 import { TB } from "./copy";
+import { CountdownBand } from "./CountdownBand";
+import { Families } from "./Families";
 import { Gate } from "./Gate";
 import { Hero } from "./Hero";
 import { ZariDefs } from "./motifs";
+import { PortraitGallery } from "./PortraitGallery";
+import { RsvpSection } from "./RsvpSection";
+import { Story } from "./Story";
+import { VenueTravel } from "./VenueTravel";
+import { Wishes } from "./Wishes";
 import "./fonts.css";
 import "./tb.css";
+import "./sections.css";
 
 const HERO_FONTS = [
   "/o/tana-bana/fonts/prata-normal-latin-400.woff2",
@@ -68,6 +78,24 @@ function useHideOnScroll(ref: RefObject<HTMLElement | null>, active: boolean) {
       lastY = y;
     });
   }, [ref, active]);
+}
+
+/**
+ * Mount below-the-fold sections after Gate Unfurl, one per idle slice, keeping initial paint
+ * light and Total Blocking Time (TBT) near 0 ms on mobile.
+ */
+function useStagedMount(total: number, start: boolean): number {
+  const [mounted, setMounted] = useState(0);
+  useEffect(() => {
+    if (!start || mounted >= total) return;
+    if (typeof window.requestIdleCallback === "function") {
+      const id = window.requestIdleCallback(() => setMounted((v) => v + 1), { timeout: 350 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const id = setTimeout(() => setMounted((v) => v + 1), 36);
+    return () => clearTimeout(id);
+  }, [start, mounted, total]);
+  return mounted;
 }
 
 function Controls() {
@@ -119,10 +147,33 @@ function Controls() {
 
 function Weave({ cfg }: { cfg: TanaBanaConfig }) {
   const [unfolded, setUnfolded] = useState(false);
-  const [skin] = useState<SilkSkin>(() => initialSkin(cfg.defaultSkin));
+  const [skin, setSkin] = useState<SilkSkin>(() => initialSkin(cfg.defaultSkin));
 
   useLangFonts(TANA_BANA_FONTS);
   usePreloadFonts(HERO_FONTS);
+
+  const handleSkin = (next: SilkSkin) => {
+    setSkin(next);
+    if (typeof window !== "undefined") {
+      const u = new URL(window.location.href);
+      u.searchParams.set("skin", next);
+      window.history.replaceState(null, "", u);
+    }
+  };
+
+  const sections = [
+    <Families key="families" partnerA={cfg.partners.partnerA} partnerB={cfg.partners.partnerB} />,
+    <Story key="story" photos={cfg.storyPhotos} />,
+    <Ceremonies key="events" ceremonies={cfg.ceremonies} />,
+    <CountdownBand key="countdown" />,
+    <VenueTravel key="venue" photo={cfg.venuePhoto} />,
+    <PortraitGallery key="gallery" frames={cfg.gallery} />,
+    <Wishes key="wishes" />,
+    <RsvpSection key="rsvp" />,
+    <ClosingFold key="footer" skin={skin} onSelectSkin={handleSkin} />,
+  ];
+
+  const mounted = useStagedMount(sections.length, unfolded);
 
   const surfaceVars = {
     "--tb-silk-weave-url": `url(${SILK_WEAVE_URL})`,
@@ -139,6 +190,7 @@ function Weave({ cfg }: { cfg: TanaBanaConfig }) {
       >
         <main className="tb-main">
           <Hero photo={cfg.hero} unfolded={unfolded} />
+          {sections.slice(0, mounted)}
         </main>
         <Controls />
       </AudioGate>

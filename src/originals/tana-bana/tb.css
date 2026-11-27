@@ -17,9 +17,9 @@
   --tb-silk-lumen: #742230;
   --tb-silk-mid: #410f17;
   --tb-silk-deep: #24080d;
-  --tb-tussar: #f4ede0;
-  --tb-tussar-warm: #eae0cc;
-  --tb-tussar-card: #faf5eb;
+  --tb-tussar: #f6f0e4;
+  --tb-tussar-warm: #eee4d2;
+  --tb-tussar-card: #fcf8f0;
   --tb-zari: #cfa55b;
   --tb-zari-hi: #edd6a3;
   --tb-zari-lo: #8e682b;
@@ -171,23 +171,15 @@ html:has(.tb[data-skin="plum"]) {
   position: relative;
   background-color: var(--tb-silk);
   background-image:
-    /* Lustrous katan-silk vertical drape sheen catching candlelight near folds */
-    linear-gradient(
-      90deg,
-      rgb(16 3 6 / 0.42) 0%,
-      rgb(237 214 163 / 0.06) 24%,
-      rgb(255 244 222 / 0.11) 48%,
-      rgb(16 3 6 / 0.18) 52%,
-      rgb(255 244 222 / 0.09) 76%,
-      rgb(16 3 6 / 0.44) 100%
-    ),
     radial-gradient(
-      115% 78% at 28% 20%,
-      color-mix(in srgb, var(--tb-silk-lumen) 64%, transparent),
-      transparent 66%
+      95% 75% at 50% 24%,
+      rgb(255 244 222 / 0.08) 0%,
+      color-mix(in srgb, var(--tb-silk-lumen) 52%, transparent) 46%,
+      transparent 78%
     ),
+    radial-gradient(120% 85% at 22% 18%, rgb(237 214 163 / 0.05), transparent 62%),
     linear-gradient(
-      138deg,
+      140deg,
       var(--tb-silk-deep) 0%,
       var(--tb-silk) 38%,
       var(--tb-silk-lumen) 54%,
@@ -196,7 +188,7 @@ html:has(.tb[data-skin="plum"]) {
     );
 }
 
-/* Layer 2: Restrained CC0 silk-weave micro-grain (11% opacity — lustrous katan silk, never burlap) */
+/* Layer 2: Restrained CC0 silk-weave micro-grain (10% opacity — lustrous katan silk, never burlap) */
 .tb-silk::before {
   content: "";
   position: absolute;
@@ -204,13 +196,13 @@ html:has(.tb[data-skin="plum"]) {
   pointer-events: none;
   background-image:
     var(--tb-silk-weave-url),
-    repeating-linear-gradient(45deg, rgb(255 245 225 / 0.024) 0 1px, transparent 1px 4px),
-    repeating-linear-gradient(-45deg, rgb(12 4 6 / 0.036) 0 1px, transparent 1px 4px);
+    repeating-linear-gradient(45deg, rgb(255 245 225 / 0.022) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(-45deg, rgb(12 4 6 / 0.032) 0 1px, transparent 1px 4px);
   background-size:
     190px 190px,
     auto,
     auto;
-  opacity: 0.11;
+  opacity: 0.1;
 }
 
 .tb-tussar {
@@ -227,13 +219,13 @@ html:has(.tb[data-skin="plum"]) {
   pointer-events: none;
   background-image:
     var(--tb-tussar-weave-url),
-    repeating-linear-gradient(0deg, rgb(92 64 34 / 0.026) 0 1px, transparent 1px 5px),
-    repeating-linear-gradient(90deg, rgb(92 64 34 / 0.016) 0 1px, transparent 1px 7px);
+    repeating-linear-gradient(0deg, rgb(132 92 44 / 0.02) 0 1px, transparent 1px 5px),
+    repeating-linear-gradient(90deg, rgb(132 92 44 / 0.012) 0 1px, transparent 1px 7px);
   background-size:
-    240px 240px,
+    220px 220px,
     auto,
     auto;
-  opacity: 0.26;
+  opacity: 0.075;
 }
 
 /* ───────────────────────── shared motifs ───────────────────────── */
@@ -476,16 +468,15 @@ html:has(.tb[data-skin="plum"]) {
 }
 
 .tb-gate__thread-accent--a {
-  top: 0;
-  bottom: 0;
+  top: 66%;
+  left: 0;
   right: 9%;
-  width: 2px;
+  height: 1.5px;
   background: linear-gradient(
-    180deg,
+    90deg,
     transparent,
     var(--tb-thread-a),
     var(--tb-zari-hi),
-    var(--tb-thread-a),
     transparent
   );
 }
@@ -498,8 +489,8 @@ html:has(.tb[data-skin="plum"]) {
   background: linear-gradient(
     90deg,
     transparent,
-    var(--tb-thread-b),
     var(--tb-zari-hi),
+    var(--tb-thread-b),
     transparent
   );
 }
@@ -998,35 +989,29 @@ html:has(.tb[data-skin="plum"]) {
 
 .tb-hero__sheen-sweep {
   position: absolute;
-  inset: -20% -30%;
-  width: 44%;
-  background: linear-gradient(
-    108deg,
-    transparent 0%,
-    rgb(237 214 163 / 0.04) 34%,
-    rgb(255 245 218 / 0.24) 50%,
-    rgb(237 214 163 / 0.04) 66%,
-    transparent 100%
+  inset: -20% -35%;
+  width: 70%;
+  background: radial-gradient(
+    ellipse 36% 85% at 50% 50%,
+    rgb(255 245 218 / 0.22) 0%,
+    rgb(237 214 163 / 0.08) 42%,
+    transparent 74%
   );
-  transform: translateX(-160%);
+  transform: translateX(-140%) skewX(-16deg);
 }
 
 .tb-hero__sheen-drift {
   position: absolute;
-  inset: -15% -55%;
-  width: 110%;
-  background: linear-gradient(
-    112deg,
-    transparent 0%,
-    transparent 30%,
-    rgb(237 214 163 / 0.03) 42%,
-    rgb(255 246 225 / 0.08) 50%,
-    rgb(237 214 163 / 0.03) 58%,
-    transparent 70%,
-    transparent 100%
+  inset: -20% -30%;
+  width: 80%;
+  background: radial-gradient(
+    ellipse 42% 88% at 50% 50%,
+    rgb(255 246 225 / 0.1) 0%,
+    rgb(237 214 163 / 0.04) 44%,
+    transparent 74%
   );
-  transform: translateX(-45%);
-  opacity: 0.72;
+  transform: translateX(-30%) skewX(-14deg);
+  opacity: 0.85;
 }
 
 /* Band 5: Kinari zari strips & corner hanging silk tassels */
@@ -1490,7 +1475,7 @@ html:has(.tb[data-skin="plum"]) {
 
 @keyframes tb-hero-sweep {
   0% {
-    transform: translateX(-160%);
+    transform: translateX(-140%) skewX(-16deg);
     opacity: 0;
   }
   15% {
@@ -1500,7 +1485,7 @@ html:has(.tb[data-skin="plum"]) {
     opacity: 1;
   }
   100% {
-    transform: translateX(350%);
+    transform: translateX(260%) skewX(-16deg);
     opacity: 0;
   }
 }
@@ -1560,10 +1545,10 @@ html:has(.tb[data-skin="plum"]) {
 
 @keyframes tb-sheen-drift {
   from {
-    transform: translateX(-25%);
+    transform: translateX(-30%) skewX(-14deg);
   }
   to {
-    transform: translateX(145%);
+    transform: translateX(115%) skewX(-14deg);
   }
 }
 

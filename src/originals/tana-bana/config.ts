@@ -29,12 +29,42 @@ export interface TanaBanaConfig {
   gallery: string[];
 }
 
+/** Strip internal "(fictional ...)" demo labels from guest-facing invite copy while keeping the venue fictional. */
+function cleanDemoText(s?: string): string | undefined {
+  return s?.replace(/\s*\([^)]*(?:fictional|काल्पनिक)[^)]*\)/gi, "").trim();
+}
+
 export const demo: TanaBanaConfig = {
   invite: {
     ...demoInvite,
+    venues: demoInvite.venues.map((v) => ({
+      ...v,
+      address: {
+        en: cleanDemoText(v.address.en) ?? v.address.en,
+        hi: cleanDemoText(v.address.hi) ?? v.address.hi,
+      },
+    })),
+    travel: demoInvite.travel
+      ? {
+          ...demoInvite.travel,
+          stays: demoInvite.travel.stays?.map((st) => ({
+            ...st,
+            name: { en: cleanDemoText(st.name.en) ?? st.name.en },
+          })),
+          desk: demoInvite.travel.desk
+            ? {
+                ...demoInvite.travel.desk,
+                name: {
+                  en:
+                    cleanDemoText(demoInvite.travel.desk.name.en) ?? demoInvite.travel.desk.name.en,
+                },
+              }
+            : undefined,
+        }
+      : undefined,
     theme: {
       palette: {
-        paper: "#F4EDE0",
+        paper: "#F6F0E4",
         ink: "#1E1315",
         accent: "#5A1721",
         accent2: "#CFA55B",
@@ -53,7 +83,7 @@ export const demo: TanaBanaConfig = {
   defaultSkin: "garnet",
   hero: "story-2",
   partners: { partnerA: "partner-a", partnerB: "partner-b" },
-  storyPhotos: ["story-1", "hero", "story-3"],
+  storyPhotos: ["event-reception", "hero", "story-3"],
   ceremonies: {
     "welcome-mehendi": {
       photo: "event-mehendi",
@@ -88,13 +118,13 @@ export const demo: TanaBanaConfig = {
   },
   venuePhoto: "venue",
   gallery: [
-    "hero",
-    "story-2",
     "gallery-1",
+    "story-3",
     "event-haldi",
     "gallery-2",
     "gallery-3",
     "event-wedding",
+    "event-reception",
     "gallery-4",
   ],
 };

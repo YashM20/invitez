@@ -103,6 +103,7 @@ export const TB = {
 
   // Gifting & Livestream
   wishesKicker: { en: "Blessings & Broadcast", hi: "आशीर्वाद एवं सीधा प्रसारण" },
+  wishesTitle: { en: "Warmth From Near & Far", hi: "समीप एवं दूर से स्नेहाशीष" },
   giftingHeading: { en: "Your Presence Is Our Blessing", hi: "आपकी उपस्थिति ही हमारा उपहार है" },
   livestreamHeading: { en: "Join Us Live From Afar", hi: "दूर से ही हमारे उत्सव में जुड़ें" },
   watchLive: { en: "Ceremony Broadcast Link", hi: "सीधा प्रसारण लिंक" },

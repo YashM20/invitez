@@ -27,7 +27,7 @@ true;
 
 STOPS = [
     ("hero", "0"),
-    ("families", "__at('#tb-families', 0)"),
+    ("families", "__at('#tb-families', 0.16)"),
     ("story", "__at('#tb-story', 0)"),
     ("events", "__at('#tb-events', 0)"),
     ("countdown", "__at('#tb-countdown', 0)"),
@@ -109,7 +109,25 @@ def main():
                     print(f"skip {name}: {str(e).splitlines()[0]}")
                     continue
                 page.evaluate(f"window.scrollTo(0, {y})")
-                time.sleep(1.4)
+                time.sleep(0.5)
+                page.evaluate(
+                    """async () => {
+                      const imgs = [...document.querySelectorAll('img')].filter(i => {
+                        const r = i.getBoundingClientRect();
+                        return r.bottom > -300 && r.top < innerHeight + 300;
+                      });
+                      await Promise.all(imgs.map(i => {
+                        if (i.complete && i.naturalWidth > 0) return i.decode?.().catch(() => {});
+                        return new Promise(res => {
+                          const done = () => res();
+                          i.addEventListener('load', done, { once: true });
+                          i.addEventListener('error', done, { once: true });
+                          setTimeout(done, 3000);
+                        });
+                      }));
+                    }"""
+                )
+                time.sleep(1.2)
                 save(page, name, width, args.prefix)
             if errors:
                 print("PAGE ERRORS:", *errors, sep="\n  ")

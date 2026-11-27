@@ -198,7 +198,7 @@ export function Hero({ photo, unfolded }: { photo: string; unfolded: boolean }) 
                 </span>
               </h1>
 
-              {secondaryNames && (
+              {secondaryNames && (unfolded || lang !== "en") && (
                 <p className="tb-hero__secondary" {...langAttrs(secondaryNames.scriptLang)}>
                   {secondaryNames.text}
                 </p>
