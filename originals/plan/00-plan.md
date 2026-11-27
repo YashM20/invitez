@@ -1,4 +1,4 @@
-# Originals — plan (draft for approval, 2026-11-27)
+# Originals — plan (decisions taken 2026-11-27)
 
 Inputs: six research reports in [`../research/`](../research/): market, design, tech, content, ux, assets.
 Start with each folder's `SUMMARY.md`. Ground rules are in [`../README.md`](../README.md). **Nothing is built
@@ -69,11 +69,13 @@ the guest-link generator UI). Those come in stage 4, after the templates.
 
 ## 4. Architecture (from [`../research/tech/SUMMARY.md`](../research/tech/SUMMARY.md))
 
-- **Separate app** at `originals/app/` (own Vite config). No imports from `src/`, `research/` or
-  `public/t/`; extractable later with `git subtree split`.
-- **Static-first:** components are authored in React 19, and each couple is **prerendered to static
-  HTML**. Phones get a vanilla core of ≤ 8 KB gz plus lazy islands (RSVP, gallery, audio). React alone is
-  66 KB gz, so shipping it to phones would blow the budget.
+- **Same app, separate folder (user decision):** the templates live in the existing Vite app under
+  `src/originals/` (`core/`, `rann/`, `opening-credits/`), each a lazy route (`/o/rann`,
+  `/o/opening-credits`). They import nothing from `src/templates/`, `src/framer-shim/`,
+  `src/framer-modules/`, `research/` or `public/t/`; their assets go in `public/o/`.
+- **Performance within one app:** React is already in the app's entry chunk, so each template route adds
+  only its own lazy chunk. Budgets in section 2 still apply and are measured per route; prerendering to
+  static HTML stays an option if the measurements miss.
 - **Animation:** native CSS scroll-driven animations as the base. One shared scroll/IntersectionObserver
   hub plus `motion/mini` (≈ 7 KB) as the fallback. Compositor-only properties; loops pause off-screen.
 - **Content:** a typed config per couple (draft in [`../research/tech/content-schema.ts`](../research/tech/content-schema.ts)).
@@ -84,7 +86,7 @@ the guest-link generator UI). Those come in stage 4, after the templates.
 
 **Unproven, so phase 1 is a spike:**
 
-- static-first plus CSS timelines reaching reference-level polish;
+- CSS scroll timelines plus a light React layer reaching reference-level polish within budget;
 - the decode cost of AVIF with alpha;
 - the savings from Indic font subsetting;
 - the Apps Script quotas and CORS behaviour.
@@ -112,28 +114,33 @@ the guest-link generator UI). Those come in stage 4, after the templates.
 
 ## 6. Phases and estimates (agent working time)
 
-| #   | phase                                                                                                                                                                     | output                                           | estimate                    |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | --------------------------- |
-| 0   | **User decisions** (section 7)                                                                                                                                            | —                                                | —                           |
-| 1   | **Spike:** scaffold `originals/app/`, prerender one page, a Rann hero with placeholder layers, the mirror wave and one scroll-driven section; measure against the budgets | go/no-go on static-first; a measured perf report | 4–6 h                       |
-| 2   | **Image model shoot-out:** the same 6 Rann and Opening Credits prompts on agy and on Codex; pick a model per asset type                                                   | a comparison sheet and the chosen model          | 1–2 h                       |
-| 3   | **Shared core:** config schema, headless sections, family links, RSVP (Apps Script), `.ics`, OG, i18n, font subsetting, audio gate                                        | the core package with tests                      | 8–12 h                      |
-| 4   | **Rann assets plus build**                                                                                                                                                | T1 complete on demo content                      | 14 h assets + 12–18 h build |
-| 5   | **Opening Credits assets plus build**                                                                                                                                     | T2 complete on demo content                      | 4–5 h assets + 8–12 h build |
-| 6   | **QA:** perf budgets on a throttled phone profile, accessibility, reduced motion, cultural review, 390/768/1440 checks                                                    | a QA report; fixes                               | 4–6 h                       |
+| #   | phase                                                                                                                                                               | output                                            | estimate                    |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | --------------------------- |
+| 0   | **User decisions** (section 7)                                                                                                                                      | —                                                 | —                           |
+| 1   | **Spike:** scaffold `src/originals/` and its route, a Rann hero with placeholder layers, the mirror wave and one scroll-driven section; measure against the budgets | a measured perf report and the approach confirmed | 4–6 h                       |
+| 2   | **Image model shoot-out:** the same 6 Rann and Opening Credits prompts on agy and on Codex; pick a model per asset type                                             | a comparison sheet and the chosen model           | 1–2 h                       |
+| 3   | **Shared core:** config schema, headless sections, family links, RSVP (Apps Script), `.ics`, OG, i18n, font subsetting, audio gate                                  | the core package with tests                       | 8–12 h                      |
+| 4   | **Rann assets plus build**                                                                                                                                          | T1 complete on demo content                       | 14 h assets + 12–18 h build |
+| 5   | **Opening Credits assets plus build**                                                                                                                               | T2 complete on demo content                       | 4–5 h assets + 8–12 h build |
+| 6   | **QA:** perf budgets on a throttled phone profile, accessibility, reduced motion, cultural review, 390/768/1440 checks                                              | a QA report; fixes                                | 4–6 h                       |
 
 Total ≈ 55–75 agent-hours, about 3–5 calendar days with 2–3 agents in parallel (phases 4 and 5 can
 overlap after phase 3). Stage 4 (ops: intake form, preview links, payments, the guest-link generator) is
 separate and comes after.
 
-## 7. Decisions needed from the user
+## 7. Decisions (user, 2026-11-27)
 
-1. **Directions:** Rann for T1 and Opening Credits for T2, or swap one for an alternative from section 1.
-2. **T1 art source:** AI layers plus our own clean-up (fast, cheap), or commission one hero plate from a
-   Kutchi artisan with AI for the rest (the design lead's recommendation; slower, costs money, more
-   authentic).
-3. **Image models:** approve the agy-vs-Codex shoot-out (phase 2). agy's quota of about 11 images per 5 h
-   makes it impractical for batches on its own.
-4. **Architecture:** approve static-first (no React runtime on guests' phones), subject to the phase 1
-   spike.
+1. **Directions:** Rann (T1) and Opening Credits (T2).
+2. **T1 art: hybrid, try all.** Pilot every source on the same Rann elements, then pick per asset:
+   - AI images from agy;
+   - AI images from Codex;
+   - art drawn in code (SVG/CSS stitches, mirrors, toran, salt crust);
+   - cleaned-up composites.
+
+   Commissioning a Kutchi artisan for the hero stays an option for the user to arrange.
+
+3. **Image models: decide properly.** Both agy and Codex image generation are free but rate-limited, so
+   the phase 2 shoot-out runs identical prompts on both, logs the quota each uses, and plans the full asset
+   batch around both limits.
+4. **Architecture:** the same app, in a separate folder (see section 4).
 5. **Scope:** templates plus core features now; ops tooling (payments, intake) later in stage 4.
