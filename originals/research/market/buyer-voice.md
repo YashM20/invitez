@@ -48,7 +48,7 @@ Researched 2026-11-27. `[S#]` = [sources.md](sources.md).
 | 7 | **DIY editing friction** | MP FAQ | MP's FAQ must answer "Do I need software to edit?", "How long does it take?" and "What is Framer?"; a Framer account is required; there is **no editing service** [S1, S2] |
 | 8 | **No refunds, no proof** | MP policies | "All sales final"; "Third-party reviews (Google, Trustpilot, Reddit, Justdial): none found" [S2] |
 | 9 | **Links that die** | InviteCraze FAQ | Page and every guest reply "permanently deleted" 10 days after the wedding: "download your guest list… before then" [S6] |
-| 10 | **Generic look** | WeddingWire forum and Reddit snippets | "Not sure we're in any way unique/fun lol" (WeddingWire user) [S13]; "every couple a Mughal miniature" (Mandap Chat on the 2015–22 Pinterest era) [S12] |
+| 10 | **Generic look** | Reddit snippet via GummySearch; Mandap Chat | "Not sure we're in any way unique/fun lol" (Reddit comment about a WeddingWire site) [S13]; "every couple a Mughal miniature" (Mandap Chat on the 2015–22 Pinterest era) [S12] |
 | 11 | **Platform glitches** | Trustpilot (Joy) | "When it works is excellent. Unfortunately, I have found glitches when building my wedding website on more than one occasion." [S29] |
 | 12 | **RSVP tool frustration** | WeddingWire forum snippets | Some say WeddingWire's RSVP was "frustrating" and moved to Zola/The Knot; Zola/Knot RSVP seen as easy [S13] |
 
