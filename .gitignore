@@ -45,3 +45,4 @@ __pycache__/
 # CDN-exact asset bytes fetched by scripts/fetch-cdn-variants.ts (copyrighted binaries)
 research/**/assets-cdn/
 originals/research/assets/pilots/raw/
+originals/research/assets/shootout/*/raw/
