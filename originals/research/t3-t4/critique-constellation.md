@@ -122,3 +122,70 @@ Reviewed the 6 updated hero shots (`390-hero.jpg`, `390-hero-mid.jpg`, `390-hero
 - Ready to review all remaining sections once captured: Hindi (`?lang=hi`) + guest link, Story SVG
   constellation, Events sky chart + tapped glass card, Orbit Countdown, Telescope Gallery, RSVP
   guest-star addition, Footer full sky, and `prefers-reduced-motion`.
+
+---
+
+## Round 3 (Full-Page Review · `2026-11-27`)
+
+Reviewed all 18 updated 390px and 1440px full-page screenshots (`gate`, `hero`, `hero-mid`,
+`hero-merged`, `story`, `events`, `countdown`, `gallery`, `travel`, `rsvp`, `footer`).
+
+### Resolved Since Round 2 & Standout Craft
+
+- **Gate language switcher added (`390-gate.jpg`):** `EN | हि` sits cleanly centered at the top of
+  the Gate.
+- **Hero mobile date & conjunction card fixed (`390-hero.jpg`, `390-hero-merged.jpg`, `1440-hero-merged.jpg`):**
+  Orphan separator dot is gone, `Kavya & Siddharth` + smooth full invite sentence reads cleanly, and
+  card opacity prevents background stars from bleeding into body text.
+- **Museum-grade new sections:** **Orbit Countdown** (`85 03 25 02` inside the closing gold-to-silver
+  orbital arc), **Telescope Eyepiece Gallery** (top row — circular brass-ticked apertures with
+  lat/lon `OBS · 01` captions), and **Desktop Events Sky Chart** (`1440-events.jpg`, ringed
+  wedding-ceremony star + crisp faux-glass detail card) all look genuinely award-calibre.
+
+---
+
+### Ranked Improvements (Final Polish)
+
+#### P0 — Must Fix (Visual Bugs)
+
+1. **Neon magenta chroma-key illustrations in Gallery (`1440-gallery.jpg` bottom-left & bottom-right):**
+   - Observations 04 and 06 use raw un-keyed `#FF00FF` magenta-background cartoon illustrations from
+     the Rann shootout right beside twilight photography. The bright neon-pink rings shatter the
+     luxury-minimal midnight-navy mood.
+   - **Fix:** Replace both with moody/twilight Pexels/Unsplash wedding photography matching OBS
+     01–03 & 05 (e.g. candlelit mandap, mehendi hands, dusk lakeside lights) and credit them in
+     `public/o/constellation/CREDITS.md`.
+2. **Severe star & label overlaps in Footer Sky (`390-footer.jpg`, `1440-footer.jpg`):**
+   - On `390-footer.jpg`, `Kabir Bhatia`'s large opaque yellow circle lands directly on top of the
+     central `K & S` monogram, and `Rhea Kulkarni` collides straight over `Harpreet & Rajeev Bh...`.
+   - The guest stars render as flat pastel polka-dots rather than luminous stars.
+   - **Fix:** Enforce a central exclusion zone (`r ≥ 0.25`) around `K & S` plus deterministic
+     golden-angle spiral spacing (`angle = i * 2.39996`, `r = 0.28 + 0.14 * sqrt(i)`) so labels
+     never collide at 390px or 1440px, and render guest stars as **crisp glowing pinpoint stars**
+     (`3px` core + soft radial halo) matching the hero and story sky.
+3. **Mobile Sky Chart tooltip overlaps neighbouring event stars & truncates (`390-events.jpg`):**
+   - `Baraat & Wedding Cere... / Rises at 5:00 pm` truncates and covers the Haldi (`03`) and
+     Reception (`05`) star dots on 390px.
+   - **Fix:** Use a compact mobile badge (`04 · 5:00 pm` or short label) positioned away from adjacent
+     nodes since the full title and details card sit right below.
+4. **Mobile conjunction bloom still fogs out the upper sky (`390-hero-merged.jpg`):**
+   - `1440-hero-merged.jpg` looks luminous and contained, while `390-hero-merged.jpg` still washes
+     the top 55% of portrait screens into flat grey-taupe fog. Normalize halo radius to
+     `min(uRes.x, uRes.y)` with steeper outer falloff (`exp(-d * 9.5)`) so deep `#050814` navy
+     frames the core on mobile too.
+
+#### P1 — High-Impact UX & Layout Polish
+
+5. **RSVP radio inputs look checked in BOTH states (`390-rsvp.jpg`, `1440-rsvp.jpg`):**
+   - Unstyled white native radio dots sit inside both `Joyfully attending` and `Regretfully
+     declining`, looking like both options are selected simultaneously.
+   - **Fix:** Custom-style the radio indicator (`appearance: none`, hollow `1px` starlight ring
+     unselected, glowing warm gold core + gold pill border when `:checked`).
+6. **Add year/city labels & trim height on mobile Story Constellation (`390-story.jpg`):**
+   - On `390px`, the constellation SVG fills an entire 844px viewport with 4 unlabeled dots before
+     the first story card appears. Cap mobile SVG height (`~300px`) and add subtle `2022 · 2024 ·
+     2026 · 2027` labels beside the stars.
+7. **Keep audio/language controls reachable on scroll + verify Hindi & RSVP-star persistence:**
+   - Keep a subtle fixed top-right mute/lang pill once scrolled past hero, and verify `?lang=hi`
+     (`390` + `1440`), an RSVP-submitted named star appearing in the Footer sky, and
+     `prefers-reduced-motion`.
