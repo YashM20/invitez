@@ -3,10 +3,10 @@
 Two **original** templates, owned by us and built from scratch. They are a separate product from the
 recreations in `src/templates/` (which are personal-use copies of missingpieceinvites.com).
 
-| template | brief |
-| --- | --- |
-| **T1** | Same genre and quality bar as the missingpiece templates (illustrated, layered, scroll-animated Indian wedding invite), but our own concept, art, copy, layout and motion. |
-| **T2** | A completely different creative direction. Nobody should be able to tell it was inspired by any existing invite site. |
+| template | brief                                                                                                                                                                      |
+| -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **T1**   | Same genre and quality bar as the missingpiece templates (illustrated, layered, scroll-animated Indian wedding invite), but our own concept, art, copy, layout and motion. |
+| **T2**   | A completely different creative direction. Nobody should be able to tell it was inspired by any existing invite site.                                                      |
 
 ## Ground rules (binding)
 
@@ -31,5 +31,7 @@ originals/
     design/   trends, creative directions, quality teardown of the reference templates
     tech/     component + animation architecture, performance, delivery
     assets/   asset strategy, image-generation pilots, licensed sources
+    content/  communities, wording, sensitivity checklist, demo couple
+    ux/       guest/couple flow teardowns, v1 operations model
   plan/       concepts, the build plan (after research)
 ```
