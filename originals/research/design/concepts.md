@@ -3,7 +3,8 @@
 2026-11-27. Inputs: [teardown.md](teardown.md) (quality bar), [trends.md](trends.md), and the market
 research in [../market/SUMMARY.md](../market/SUMMARY.md) and
 [../market/styles-and-gaps.md](../market/styles-and-gaps.md). From market research we take:
-- avoid palace/jharokha/peacock and Ganesh-arch as the *concept*;
+
+- avoid palace/jharokha/peacock and Ganesh-arch as the _concept_;
 - T1 should be one under-served regional world (Gujarati, Bengali, Marwari, Jain and others are thin in
   catalogues);
 - T2's best-ranked lane is photo-led editorial night;
@@ -33,23 +34,24 @@ That is both the ethical route and a selling point.
 ### T1-A · **Rann**: a wedding stitched in mirrors (Gujarati / Kutchi)
 
 **Story:** a night on the white salt desert of Kutch, told in embroidery: chain-stitch, appliqué and
-mirror-work (*abhla*), from dusk Pithi to moonlit Garba to dawn.
+mirror-work (_abhla_), from dusk Pithi to moonlit Garba to dawn.
 
-**Emotional hook:** it looks *hand-made by family*. Kutchi mothers and grandmothers embroider wedding
+**Emotional hook:** it looks _hand-made by family_. Kutchi mothers and grandmothers embroider wedding
 textiles. The invite feels like an heirloom you scroll through.
 
 **Scroll narrative (~12 vh on phone):**
-| Section | What happens |
-| --- | --- |
-| Hero (2 vh) | Dusk over endless white salt flats, low horizon, distant bhunga huts (round mud huts, conical thatch). An embroidered **dupatta curtain parts sideways** (not upward), the moon rises, a mirror-work **toran** drops across the top. The couple's names are **chain-stitched** in Gujarati/Devanagari with Latin below. |
-| Couple | Two embroidered roundels (portraits in appliqué), parents' names as stitched labels; a running stitch joins the two roundels. |
-| Story | Three appliqué patches ("met", "first trip", "proposal") slide onto a ralli-style quilt; a running stitch draws around each one as it lands. |
+
+| Section              | What happens                                                                                                                                                                                                                                                                                                            |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hero (2 vh)          | Dusk over endless white salt flats, low horizon, distant bhunga huts (round mud huts, conical thatch). An embroidered **dupatta curtain parts sideways** (not upward), the moon rises, a mirror-work **toran** drops across the top. The couple's names are **chain-stitched** in Gujarati/Devanagari with Latin below. |
+| Couple               | Two embroidered roundels (portraits in appliqué), parents' names as stitched labels; a running stitch joins the two roundels.                                                                                                                                                                                           |
+| Story                | Three appliqué patches ("met", "first trip", "proposal") slide onto a ralli-style quilt; a running stitch draws around each one as it lands.                                                                                                                                                                            |
 | Events (0.8 vh each) | Each event is a quilt panel with its own thread colour, while the sky moves through the day: Pithi (turmeric morning) → Mehendi (leaf green) → Garba/Dandiya (deep night with a slowly rotating ring of dancers) → Hast Milap (madder red) → Reception (moon). Chips: date, time, venue, dress code, `.ics`, map, RSVP. |
-| Countdown | Digits embroidered inside a large mirror roundel. Day-of state: "Today". After: "Married N days ago". |
-| Venue | A stitched route: a running-stitch line draws from the airport/station to the venue over a quilted map, plus a static map tile and directions. |
-| Gallery | The couple's photos inside teardrop/round mirror frames; a sheen sweeps across each frame as it enters. Tap opens a lightbox. |
-| RSVP | Per-event attendance plus a headcount stepper. On submit, **a new mirror is stitched onto the toran** with the guest's name as a thread label. |
-| Footer | Dawn on the salt; the toran sways once; a thank-you note; a discreet credit. |
+| Countdown            | Digits embroidered inside a large mirror roundel. Day-of state: "Today". After: "Married N days ago".                                                                                                                                                                                                                   |
+| Venue                | A stitched route: a running-stitch line draws from the airport/station to the venue over a quilted map, plus a static map tile and directions.                                                                                                                                                                          |
+| Gallery              | The couple's photos inside teardrop/round mirror frames; a sheen sweeps across each frame as it enters. Tap opens a lightbox.                                                                                                                                                                                           |
+| RSVP                 | Per-event attendance plus a headcount stepper. On submit, **a new mirror is stitched onto the toran** with the guest's name as a thread label.                                                                                                                                                                          |
+| Footer               | Dawn on the salt; the toran sways once; a thank-you note; a discreet credit.                                                                                                                                                                                                                                            |
 
 **Signature moment:** **the mirror wave.** At the end of the intro, every mirror on the toran and border
 catches the moonlight in a ripple outward from the centre (25 ms stagger, 2.2 s wave). Afterwards the
@@ -63,6 +65,7 @@ marigold thread `#E3A21A`, leaf thread `#2F7D5B`, lippan mud `#A9785A`, mirror `
 with **Shrikhand** for Gujarati/Latin display accents; UI **Mukta** (Devanagari + Latin).
 
 **Motion language:** "thread and cloth".
+
 - Stitches: SVG stroke-draw, 1.2–1.8 s, `cubic-bezier(.22,1,.36,1)`, 50–70 ms per-letter stagger.
 - Cloth: springs with visible weight (stiffness 70, damping 14, mass 1.2), with one small settle.
 - Intro: 5.5 s in four groups: sky and moon at 0 ms → curtain parts at 300 ms (2.4 s, overdamped) →
@@ -73,6 +76,7 @@ with **Shrikhand** for Gujarati/Latin display accents; UI **Mukta** (Devanagari 
 - Section reveal grammar: patches slide in 24 px and a running stitch outlines them.
 
 **Assets** (T = needs transparency):
+
 - Sky gradient (CSS).
 - Moon (T).
 - Far salt horizon strip with bhungas (T).
@@ -99,6 +103,7 @@ Cormorant. Events change colour with time of day. Kutch is a region none of the 
 rivals use.
 
 **Image-generation brief:**
+
 - `Hand-embroidered textile illustration of a full moon, cream chain-stitch rays, small round mirror discs, on flat #00FF00 background, isolated, no text, 2048px square`
 - `Wide panorama 4:1 of white salt desert at dusk, cracked hexagonal salt crust, very low horizon, three small round mud huts with conical thatched roofs far left, rendered as appliqué fabric and chain-stitch embroidery on indigo cloth, flat, textile texture visible, no people, no text`
 - `Embroidered door hanging (toran) of triangular flaps, madder red and marigold thread, 21 empty round mirror sockets, mirror-work style, front view, isolated on #00FF00, 3000px wide`
@@ -109,18 +114,19 @@ rivals use.
 
 ### T1-B · **Alpona**: the first look (Bengali)
 
-**Story:** from the first white alpona drawn at dawn to *Shubho Drishti*, the moment the bride lowers the
+**Story:** from the first white alpona drawn at dawn to _Shubho Drishti_, the moment the bride lowers the
 betel leaves and the couple see each other.
 
 **Emotional hook:** shyness and the first look. Every Bengali family knows that moment, and guests get to
 "perform" it with their thumb.
 
 **Scroll narrative (~11 vh):**
+
 - **Hero:** a top-down red floor; a hand draws a white alpona live from the centre outward while conch
   shells and brass lamps slide in. The camera lifts (scale 1.35→1) as the pattern completes, and the names
   (Bengali + Latin) sit in the lotus centre.
 - **Couple:** **Shubho Drishti.** Two betel leaves cover the bride's face; scrolling parts them. The groom
-  wears a shola-pith *topor*, the bride a *mukut*.
+  wears a shola-pith _topor_, the bride a _mukut_.
 - **Story:** three panels in a bold-outline, flat-fill folk style with sweeping brush lines.
 - **Events:** Aiburobhat → Gaye Holud (turmeric yellow) → Biye (alta red) → Bou Bhaat (reception). Each
   event draws its own small alpona ring as it enters.
@@ -140,6 +146,7 @@ banana leaf `#3E6B2F`, terracotta `#B5562F`, ink `#2A1E1A`.
 **Galada** for Bengali display accents.
 
 **Motion:** "the drawing hand".
+
 - Alpona strokes: a continuous stroke-draw, 3 s for the hero ring at constant speed (linear), then
   ease-out petals.
 - Leaves: scroll-scrubbed, with no spring.
@@ -148,6 +155,7 @@ banana leaf `#3E6B2F`, terracotta `#B5562F`, ink `#2A1E1A`.
 - Four depth bands in the hero (floor, alpona, props, foreground leaves).
 
 **Assets:**
+
 - Floor texture (opaque).
 - Alpona SVG paths (code).
 - Conch ×2 (T), lamp ×3 (T) and flame (T).
@@ -165,6 +173,7 @@ subsetting.
 nothing in the reference set or the market scan is Bengali-led.
 
 **Image-generation brief:**
+
 - `Two large heart-shaped betel leaves held vertically side by side, glossy green with visible veins, flat gouache illustration, isolated on #00FF00, 2048px`
 - `Bengali bride seen from front, red Banarasi sari, white shola-pith crown, sandalwood dots on forehead, bold sweeping outlines with flat colour fills, folk-painting look, isolated on #00FF00, no text`
 - `Top-down view of a polished red cement floor with soft wear and texture, seamless tile, 1024px, no objects`
@@ -174,12 +183,13 @@ nothing in the reference set or the market scan is Bengali-led.
 
 ### T1-C · **Phad**: our story, sung from a painted scroll (Marwari folk)
 
-**Story:** in Rajasthan a *bhopa* sings an epic at night, lighting one panel of a long painted cloth at a
+**Story:** in Rajasthan a _bhopa_ sings an epic at night, lighting one panel of a long painted cloth at a
 time with a lamp. Here the epic is the couple's.
 
 **Emotional hook:** being told a story by firelight; the couple as the heroes of a folk epic.
 
 **Scroll narrative (~13 vh):**
+
 - **Hero:** a rolled cloth on a dark ground unrolls (scaleX from a cylinder); the couple stand in the
   central hero position of the composition (largest figures); names in **Yatra One**.
 - **Story, events and couple:** one **horizontal panorama** pinned in place, which vertical scroll pans
@@ -200,12 +210,14 @@ sky blue `#4E8FC7`, unbleached cloth `#F3E3C3`, lamp glow `#FFB347`.
 **Type:** **Yatra One** (Devanagari + Latin display), **Martel** (Devanagari + Latin body).
 
 **Motion:**
+
 - The pan is scroll-scrubbed and linear.
 - Lamp: a spring (stiffness 120, damping 20) lagging the scroll; flame flicker 0.9–1.4 s.
 - Panels "wake" (desaturated → full colour over 600 ms).
 - Two depth bands only (cloth and lamp), because the form is flat.
 
 **Assets:**
+
 - One panorama (≈ 9000 × 1600, tiled into 6 AVIF tiles).
 - Lamp and flame (T).
 - Rolled-cloth ends (T).
@@ -213,6 +225,7 @@ sky blue `#4E8FC7`, unbleached cloth `#F3E3C3`, lamp glow `#FFB347`.
   grayscale tile set).
 
 **Feasibility / perf risk: High.**
+
 - The pinned horizontal pan is scroll-jacking that elders find confusing.
 - The panorama is large, and the radial mask over large tiles is costly on budget Android.
 - Phad is a hereditary craft of specific painter families, so it needs a commissioned artist, which gives
@@ -222,6 +235,7 @@ sky blue `#4E8FC7`, unbleached cloth `#F3E3C3`, lamp glow `#FFB347`.
 references. But Rajasthan sits next to the saturated "royal" lane in buyers' minds.
 
 **Image-generation brief:**
+
 - `Long horizontal folk narrative painting on unbleached cloth, flat colours chrome yellow vermilion leaf green, bold dark outlines, episodes separated by architecture and trees, a modern couple as the largest central figures, no deities, no text, 6:1`
 - `Brass oil lamp with single flame, side view, gouache, isolated on #00FF00`
 
@@ -234,22 +248,23 @@ references. But Rajasthan sits next to the saturated "royal" lane in buyers' min
 **Story:** the invite plays like a film's opening titles and the guests are the cast. Dark, photo-led,
 typographic, bilingual.
 
-**Emotional hook:** being *cast*. With a family link, that family is credited by name ("and introducing
+**Emotional hook:** being _cast_. With a family link, that family is credited by name ("and introducing
 the Mehta family"), and the WhatsApp preview reads like a billing block.
 
 **Scroll narrative (~10 vh):**
-| Section | What happens |
-| --- | --- |
-| Gate | Black frame, one line: "A Kapoor × Iyer production", and a **Begin** button. The button earns the audio gesture; the score fades in over 2 s. |
-| Hero | Names in huge **Bodoni Moda** over black, Devanagari in **Rozha One** beneath. The couple's photo is revealed *through the letterforms*. Scrolling **flies the camera into one letter** until the photo is full-bleed. |
-| Couple | "Starring": two portrait cards with roles ("as the bride / as the groom") and parents' names as "with". |
-| Story | A scroll-scrubbed photo sequence (6–12 frames) with timecode, film grain and letterbox bars that open at the start and close at the end. |
-| Events | **Scenes** written as screenplay slug lines: `SCENE 2 · EXT. FARMHOUSE LAWN · NIGHT. Sangeet.` Each scene has date/time/venue, dress code ("wardrobe"), `.ics`, map and RSVP. A hard cut between scenes (a 120 ms dip to black) gives the rhythm. |
-| Countdown | "Premieres in": large tabular figures with a slow ticking sweep ring. Day-of: "Tonight". After: "Now showing: married N days". |
-| Venue | "Locations": a dark-styled static map and a "getting there" call-sheet list. |
-| Gallery | A **contact sheet** grid with grease-pencil circles on the picks; tap to open a full frame. |
-| RSVP | A **call sheet**: per-event "in/out" plus headcount. The confirmation shows the guest's personal call times, with a `.ics` bundle. |
-| Footer | **End credits roll** with family credits, "special thanks", the music licence credit and a discreet studio credit. It ends on "The beginning." |
+
+| Section   | What happens                                                                                                                                                                                                                                      |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Gate      | Black frame, one line: "A Kapoor × Iyer production", and a **Begin** button. The button earns the audio gesture; the score fades in over 2 s.                                                                                                     |
+| Hero      | Names in huge **Bodoni Moda** over black, Devanagari in **Rozha One** beneath. The couple's photo is revealed _through the letterforms_. Scrolling **flies the camera into one letter** until the photo is full-bleed.                            |
+| Couple    | "Starring": two portrait cards with roles ("as the bride / as the groom") and parents' names as "with".                                                                                                                                           |
+| Story     | A scroll-scrubbed photo sequence (6–12 frames) with timecode, film grain and letterbox bars that open at the start and close at the end.                                                                                                          |
+| Events    | **Scenes** written as screenplay slug lines: `SCENE 2 · EXT. FARMHOUSE LAWN · NIGHT. Sangeet.` Each scene has date/time/venue, dress code ("wardrobe"), `.ics`, map and RSVP. A hard cut between scenes (a 120 ms dip to black) gives the rhythm. |
+| Countdown | "Premieres in": large tabular figures with a slow ticking sweep ring. Day-of: "Tonight". After: "Now showing: married N days".                                                                                                                    |
+| Venue     | "Locations": a dark-styled static map and a "getting there" call-sheet list.                                                                                                                                                                      |
+| Gallery   | A **contact sheet** grid with grease-pencil circles on the picks; tap to open a full frame.                                                                                                                                                       |
+| RSVP      | A **call sheet**: per-event "in/out" plus headcount. The confirmation shows the guest's personal call times, with a `.ics` bundle.                                                                                                                |
+| Footer    | **End credits roll** with family credits, "special thanks", the music licence credit and a discreet studio credit. It ends on "The beginning."                                                                                                    |
 
 **Signature moment:** **into the letter.** The couple's photo lives inside their names, and scrolling dives
 through the "&" (or the first letter) into the full photo. One gesture that people screen-record.
@@ -263,6 +278,7 @@ contrast to match Bodoni), **Anek Latin / Anek Devanagari** (width axis, used co
 slug lines, normal width for body).
 
 **Motion language:** "edit, don't animate".
+
 - Hard cuts and 600–900 ms dissolves; slow push-ins (scale 1→1.06 over 8 s, the only idle loop on
   photos).
 - Title tracking reveals (letter-spacing 0.5em→0.12em, 1.6 s, `cubic-bezier(.16,1,.3,1)`).
@@ -272,6 +288,7 @@ slug lines, normal width for body).
 - Five depth bands appear in the "into the letter" shot (black field, type, photo, grain, bars).
 
 **Assets:**
+
 - The couple's photos (6–20, AVIF, graded by our pipeline).
 - A 256 px noise tile (≤ 30 KB).
 - Optional 3-second film-leader SVG.
@@ -279,6 +296,7 @@ slug lines, normal width for body).
 - A type-only fallback when photos are weak: title cards with no images.
 
 **Feasibility / perf risk: Low–Medium.**
+
 - The text mask zoom uses SVG `<clipPath>` or `background-clip:text` with transform scale; compositor-only
   if the photo layer is promoted.
 - Payload is photos only (≈ 1.2 MB above the fold budget).
@@ -289,6 +307,7 @@ invite-site layout (cards, medallions, frames). The grammar is borrowed from cin
 "trailer" and "coming soon" clichés to stay clear of the video-invite market.
 
 **Image-generation brief** (only for demo photos, never shipped as a couple):
+
 - `Candid editorial photo of a South Asian couple laughing on a rooftop at blue hour, 35mm film look, soft grain, shallow depth of field, muted warm tones, no text`
 - `Close-up of hands with fresh mehendi holding a cup of chai, tungsten light, film grain, dark background`
 - `Wide shot of a farmhouse lawn at night with string lights and empty chairs, cinematic 2.39:1, moody`
@@ -302,6 +321,7 @@ invite-site layout (cards, medallions, frames). The grammar is borrowed from cin
 **Emotional hook:** joy and play. It feels like a friend made it at a print studio.
 
 **Scroll narrative (~10 vh):**
+
 - **Hero:** a cover poster with giant overprinted names; pink and blue plates **misregistered**, then
   snapping into register.
 - **Couple:** two-ink halftone portraits.
@@ -323,11 +343,13 @@ with overprint purple arising from `multiply`.
 **IBM Plex Mono** + **IBM Plex Sans Devanagari** (details).
 
 **Motion:**
+
 - Snappy (springs stiffness 400, damping 28), stamp presses (scale 1.25→1 in 180 ms, with a 2 px shake).
 - Idle: misregistration jitter ±1 px stepped at 8 fps, and paper grain.
 - Three bands: paper, ink plates, stickers.
 
 **Assets:**
+
 - Paper grain tile.
 - Halftone pipeline (pre-rendered two-plate PNGs per photo, or a small shader).
 - Stickers and stamps (SVG).
@@ -352,6 +374,7 @@ borrows the rule of the threshold kolam (never lift the hand) as a metaphor for 
 **Emotional hook:** uniqueness. No other couple has this invite, and guests help finish the pattern.
 
 **Scroll narrative (~9 vh):**
+
 - **Hero:** a dot lattice appears from the centre (8 ms stagger per dot) and the line draws through it
   over 4 s; names in light Mukta.
 - **Couple:** two sub-patterns interlock.
@@ -371,6 +394,7 @@ borrows the rule of the threshold kolam (never lift the hand) as a metaphor for 
 **Type:** **Mukta** (Devanagari + Latin, light to bold) with **Schibsted Grotesk** for Latin display.
 
 **Motion:**
+
 - Line drawing at constant speed (linear) on the line, with ease-out on dots
   (`cubic-bezier(.33,1,.68,1)`, 400 ms).
 - Idle: the line's dash offset drifts slowly (a 30 s loop), so the pattern "shimmers".
@@ -392,6 +416,7 @@ austere (market note).
 ## Recommendation
 
 **T1 → Rann (T1-A).**
+
 - It is a coherent single art language (textile), which fixes the references' style-mixing weakness.
 - Its signature (the mirror wave) is code, not megabytes, which helps the "fast on budget phones"
   differentiator.
@@ -404,8 +429,9 @@ austere (market note).
 - Phad is the most original but the riskiest (scroll-jacking, payload, appropriation).
 
 **T2 → Opening Credits (T2-A).**
+
 - It is the market's #1-ranked open lane (photo-led editorial night) and needs no illustration budget.
-- It has the lightest payload, and its personalisation (family credits, billing-block OG card) *is* market
+- It has the lightest payload, and its personalisation (family credits, billing-block OG card) _is_ market
   differentiator #2.
 - Nothing in it reads as an invite site.
 - **Two Inks** is the fun alternative for a younger segment.

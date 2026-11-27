@@ -19,17 +19,17 @@ templates, not as layer counts.
 
 The same skeleton under every skin. Offsets measured on `city` at 390 (page 15,233 px = 18.0 viewports):
 
-| Beat | y (px) | Length | Notes |
-| --- | --- | --- | --- |
-| Hero: names over illustrated sky + rising architecture | 0 | ~2.3 vh | Names only, no date. Lanterns/petals/aurora live here. |
-| Blessing line + "INVITE" + couple names (again) | 1,971 | ~1 vh | Mantra (Devanagari/Gurmukhi/Arabic) as a small line in Gotu. |
-| Map CTA medallion | 2,796 | ~1.7 vh | Sticky ring CTA, scroll-linked. |
-| Events ×6 (Mehendi → Reception) | 4,220–7,630 | **682 px each (0.81 vh)** | Framed illustration + title + 3 detail lines + "See the route". `mountain` 613 px, `ayodhya` 732 px per event. |
-| Photo slideshow ("bride and groom") | 8,029 | ~1.7 vh | Sticky frame, 2–3 s autoplay. |
-| RSVP | 9,486 | ~1.6 vh | A WhatsApp link medallion. No form. |
-| Things to know (hashtag, weather, staff, parking) | 10,848 | ~2.3 vh | Icon + heading + one paragraph each. |
-| Instagram "follow the action" | 12,754 | ~1.6 vh | Moon/medallion CTA. |
-| Countdown | 14,134 | ~1.3 vh | **Last**, as the closing beat. |
+| Beat                                                   | y (px)      | Length                    | Notes                                                                                                          |
+| ------------------------------------------------------ | ----------- | ------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Hero: names over illustrated sky + rising architecture | 0           | ~2.3 vh                   | Names only, no date. Lanterns/petals/aurora live here.                                                         |
+| Blessing line + "INVITE" + couple names (again)        | 1,971       | ~1 vh                     | Mantra (Devanagari/Gurmukhi/Arabic) as a small line in Gotu.                                                   |
+| Map CTA medallion                                      | 2,796       | ~1.7 vh                   | Sticky ring CTA, scroll-linked.                                                                                |
+| Events ×6 (Mehendi → Reception)                        | 4,220–7,630 | **682 px each (0.81 vh)** | Framed illustration + title + 3 detail lines + "See the route". `mountain` 613 px, `ayodhya` 732 px per event. |
+| Photo slideshow ("bride and groom")                    | 8,029       | ~1.7 vh                   | Sticky frame, 2–3 s autoplay.                                                                                  |
+| RSVP                                                   | 9,486       | ~1.6 vh                   | A WhatsApp link medallion. No form.                                                                            |
+| Things to know (hashtag, weather, staff, parking)      | 10,848      | ~2.3 vh                   | Icon + heading + one paragraph each.                                                                           |
+| Instagram "follow the action"                          | 12,754      | ~1.6 vh                   | Moon/medallion CTA.                                                                                            |
+| Countdown                                              | 14,134      | ~1.3 vh                   | **Last**, as the closing beat.                                                                                 |
 
 Total length: **14–19 viewports on phone** (12.6k–15.8k px), 12–17 on desktop. `savethedate-city2` is the
 short form (5.4k px, 6.4 vh, no audio/countdown/RSVP).
@@ -41,7 +41,7 @@ short form (5.4k px, 6.4 vh, no audio/countdown/RSVP).
   14×50, 7×60, plus singles at 44–65). Measured: in a 200 px scroll the sprites travel at **0.3, 0.35, 0.4,
   0.45, 0.5, 0.6, 0.7** of the scroll delta, i.e. **7 distinct depth bands**, with 34/30/25 sprites in the
   three most common bands on phone. Blend: `hard-light` on the sprites, `multiply` on textures.
-  The depth reads as "volume" because sprite *size* also correlates with speed (bigger = nearer = faster).
+  The depth reads as "volume" because sprite _size_ also correlates with speed (bigger = nearer = faster).
 - **Papercraft templates** (`mountain`, `whimsical`): **0 scroll parallax**. Depth comes from 12–16
   stacked transparent PNG planes (proscenium arch, leaves, hills, trees, balloon, castle-on-cloud) that each
   run their own idle loop, plus `multiply` shadows. A diorama, not a camera move.
@@ -55,16 +55,16 @@ short form (5.4k px, 6.4 vh, no audio/countdown/RSVP).
 
 Source values (`Page.js`):
 
-| Layer | From | Transition | Notes |
-| --- | --- | --- | --- |
-| Lanterns (each) | `y` +300…+900, `rotate` ±7…±30° | spring **5.2 s, bounce 0.2** | All start together; variety comes from start offsets and rotations, not delays. |
-| Architecture strip ("Tomb", gopuram, fort) | `y` +400 (phone) / +1000, `scale` 1.5–1.8 | spring **5.6 s, bounce 0** or 5 s | Overdamped, monumental. |
-| Couple names | `y` +400…+600 | spring 5.2 s | Rises with the sky. |
-| Sky crossfade (sunset → night/day) | opacity 0→1 | spring **8.5 s** | Lighting change as time-of-day story. |
-| `ayodhya` hero | `y` 520→0, `scale` 2→1 | **3.6 s**; second group 5.2 s; third 3 s at **1.4 s delay** | Only explicit stagger in the set. |
-| `mountain` planes | `y` −70…−200 (drop in) | springs 3/5/6 s, bounce 0.2; one group 2 s at **2 s delay** | Names split per letter. |
-| `city-2` car | `x` −920, `y` +340, `scale` 2 | spring stiffness 70, damping 53, mass 1.6 | Drives in, drives off on scroll. |
-| Micro UI (music toggle, buttons) | opacity/scale | springs **1 s, bounce 0.1–0.2** | |
+| Layer                                      | From                                      | Transition                                                  | Notes                                                                           |
+| ------------------------------------------ | ----------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Lanterns (each)                            | `y` +300…+900, `rotate` ±7…±30°           | spring **5.2 s, bounce 0.2**                                | All start together; variety comes from start offsets and rotations, not delays. |
+| Architecture strip ("Tomb", gopuram, fort) | `y` +400 (phone) / +1000, `scale` 1.5–1.8 | spring **5.6 s, bounce 0** or 5 s                           | Overdamped, monumental.                                                         |
+| Couple names                               | `y` +400…+600                             | spring 5.2 s                                                | Rises with the sky.                                                             |
+| Sky crossfade (sunset → night/day)         | opacity 0→1                               | spring **8.5 s**                                            | Lighting change as time-of-day story.                                           |
+| `ayodhya` hero                             | `y` 520→0, `scale` 2→1                    | **3.6 s**; second group 5.2 s; third 3 s at **1.4 s delay** | Only explicit stagger in the set.                                               |
+| `mountain` planes                          | `y` −70…−200 (drop in)                    | springs 3/5/6 s, bounce 0.2; one group 2 s at **2 s delay** | Names split per letter.                                                         |
+| `city-2` car                               | `x` −920, `y` +340, `scale` 2             | spring stiffness 70, damping 53, mass 1.6                   | Drives in, drives off on scroll.                                                |
+| Micro UI (music toggle, buttons)           | opacity/scale                             | springs **1 s, bounce 0.1–0.2**                             |                                                                                 |
 
 Measured on phone: nothing moves for the first ~0.8 s (asset load + hydration), the bulk of motion lands
 between **1.0 and 2.5 s**, and the lantern skies keep settling until **~7–9 s**. So the hero "breathes in"
@@ -90,17 +90,17 @@ on sticky overlap and scroll.
 Measured "still moving at rest" (elements changing over 1.2 s with no input): `mountain` 30, `whimsical`
 29–33, `city` 6, `city-3` 4–5, `city-2` 4, `ayodhya` 2–3, `beach` 0–1.
 
-| Loop | Period (one way, mirrored) | Amplitude |
-| --- | --- | --- |
-| Papercraft hills / leaves bob | 4–5.6 s | `y` 10–18 px |
-| Trees sway | ~5 s | `x` ±33 px |
-| Moon rock | ~5 s | rotate 10–19° |
-| Cloud castle drift | 5 s | `x` 84–102 px |
-| Hot-air balloon | 3.5 s | `x` 16, `y` −24 px |
-| Ships rocking | 1 s | rotate 0→1° |
-| CTA medallion spin | 10 s linear | 360° |
-| Music toggle pulse | ~1–2 s | `scale` 1→1.1 |
-| Petals canvas | continuous | 60 particles (30 on phone) |
+| Loop                          | Period (one way, mirrored) | Amplitude                  |
+| ----------------------------- | -------------------------- | -------------------------- |
+| Papercraft hills / leaves bob | 4–5.6 s                    | `y` 10–18 px               |
+| Trees sway                    | ~5 s                       | `x` ±33 px                 |
+| Moon rock                     | ~5 s                       | rotate 10–19°              |
+| Cloud castle drift            | 5 s                        | `x` 84–102 px              |
+| Hot-air balloon               | 3.5 s                      | `x` 16, `y` −24 px         |
+| Ships rocking                 | 1 s                        | rotate 0→1°                |
+| CTA medallion spin            | 10 s linear                | 360°                       |
+| Music toggle pulse            | ~1–2 s                     | `scale` 1→1.1              |
+| Petals canvas                 | continuous                 | 60 particles (30 on phone) |
 
 Loops pause off-screen (`loopPauseOffscreen`) in most layers. Periods are long and amplitudes small; the
 papercraft loops are slightly out of phase (3.5/3.8/4/5/5.6 s), which avoids a visible "beat".
@@ -167,7 +167,7 @@ On `raabta-2` desktop the toggle collapses to 1 px (bug).
 1. Same skeleton and copy in all 14; the skins are interchangeable (the same event vignettes appear in
    `mountain` and `ayodhya`).
 2. Below the hero, nothing enters; sections just scroll by. No reveal grammar, no per-section motion idea.
-3. Events are 6 identical cards; no sense of the wedding *days* progressing (morning→night, colour shift).
+3. Events are 6 identical cards; no sense of the wedding _days_ progressing (morning→night, colour shift).
 4. Typography monoculture (Cormorant 400); weak contrast on detail lines; non-Latin scripts in fallback
    fonts.
 5. RSVP is a WhatsApp link; countdown is last and dead after the date; map is a link per card.
@@ -184,6 +184,7 @@ On `raabta-2` desktop the toggle collapses to 1 px (bug).
 third of the weight.**
 
 Motion
+
 - [ ] Hero intro lasts 4–7 s, overdamped (bounce ≤ 0.2), first motion within 300 ms of first paint, with a
       real stagger (≥ 3 groups, 150–600 ms apart), not everything at t=0.
 - [ ] Hero has **≥ 5 parallax depth bands** (phone and desktop), speed correlated with scale/blur.
@@ -196,6 +197,7 @@ Motion
 - [ ] `prefers-reduced-motion`: loops off, intros become fades ≤ 400 ms, no parallax.
 
 Structure and pacing
+
 - [ ] Total length 10–16 viewports on phone; each event 0.7–1.0 vh; no section longer than 2.5 vh
       without a new visual event.
 - [ ] Events show progression (time-of-day/colour/motif change per event), not one repeated card.
@@ -205,21 +207,25 @@ Structure and pacing
 - [ ] Guest-specific view possible (`?g=` shows only that guest's events).
 
 Type
+
 - [ ] A distinctive display face (not Cormorant) with **Devanagari display support** (OFL), weights ≥ 2,
       and the mantra/names in Devanagari set as display type, not a fallback.
 - [ ] Display name ≥ 17% of viewport width on phone; detail text ≥ 16 px with WCAG AA contrast on texture.
 
 Art
+
 - [ ] One coherent illustration language across the page (no style mixing).
 - [ ] Texture (grain/paper) on every surface, but under 60 KB per tile.
 - [ ] No reference signatures: no sky lanterns, rose-petal canvas, sailing ships, vintage cars, dome/gopuram
       rising from the bottom, sticky ring medallions.
 
 Audio
+
 - [ ] Tap-to-open gate that earns the gesture; music fades in over 1.5–2 s and out on hide; visible, labelled
       toggle; licensed track logged in PROVENANCE.
 
 Performance
+
 - [ ] Phone first-load transfer ≤ 2.5 MB before the intro starts, total ≤ 8 MB; LCP ≤ 2.0 s on 4G mid
       phone; CLS 0; 60 fps during the intro on a mid-range Android; AVIF/WebP with sized `<img>`.
 - [ ] No sticky element ever overlaps readable text.
