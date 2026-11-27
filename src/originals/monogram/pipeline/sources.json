@@ -1,0 +1,161 @@
+{
+  "$comment": "Photo sources for Monogram. Uses our 6 generated demo-couple frames in agy-work-oc first, filled with Pexels editorial stills. Run `bun src/originals/monogram/pipeline/photos.ts`.",
+  "outDir": "photos",
+  "photos": [
+    {
+      "key": "hero",
+      "src": "originals/research/assets/shootout/agy-work-oc/04-laughing-closeup.webp",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#4)",
+      "author": "Generated demo couple (agy / Gemini 3.1 Flash Image)",
+      "licence": "Own generated asset",
+      "alt": "Kavya and Siddharth laughing close together in warm evening light",
+      "focus": [0.5, 0.36],
+      "grade": "atelier",
+      "exposure": 1.06
+    },
+    {
+      "key": "couple-a",
+      "src": "originals/research/assets/shootout/agy-work-oc/02-mehendi-chai.webp",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#2)",
+      "author": "Generated demo couple (agy / Gemini 3.1 Flash Image)",
+      "licence": "Own generated asset",
+      "alt": "Kavya smiling over a terracotta kulhad of chai, hands adorned with fresh bridal mehendi",
+      "focus": [0.5, 0.34],
+      "grade": "atelier",
+      "exposure": 1.04
+    },
+    {
+      "key": "couple-b",
+      "src": "originals/research/assets/shootout/agy-work-oc/01-rooftop-blue-hour.webp",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#1)",
+      "author": "Generated demo couple (agy / Gemini 3.1 Flash Image)",
+      "licence": "Own generated asset",
+      "alt": "Siddharth in a charcoal linen bandhgala smiling warmly on a rooftop at blue hour",
+      "focus": [0.46, 0.3],
+      "crop": [0.47, 0.04, 0.42, 0.92],
+      "grade": "atelier",
+      "exposure": 1.06
+    },
+    {
+      "key": "story-1",
+      "src": "originals/research/assets/shootout/agy-work-oc/01-rooftop-blue-hour.webp",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#1)",
+      "author": "Generated demo couple (agy / Gemini 3.1 Flash Image)",
+      "licence": "Own generated asset",
+      "alt": "Kavya and Siddharth smiling together on a Mumbai rooftop terrace at blue hour",
+      "focus": [0.5, 0.36],
+      "grade": "atelier",
+      "exposure": 1.04
+    },
+    {
+      "key": "story-2",
+      "src": "originals/research/assets/shootout/agy-work-oc/03-farmhouse-lawn-night.webp",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#3)",
+      "author": "Generated demo couple (agy / Gemini 3.1 Flash Image)",
+      "licence": "Own generated asset",
+      "alt": "Kavya and Siddharth holding hands on a garden lawn under glowing tungsten string lights",
+      "focus": [0.5, 0.48],
+      "grade": "evening",
+      "exposure": 1.08
+    },
+    {
+      "key": "story-3",
+      "src": "originals/research/assets/shootout/agy-work-oc/05-old-city-lane.webp",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#5)",
+      "author": "Generated demo couple (agy / Gemini 3.1 Flash Image)",
+      "licence": "Own generated asset",
+      "alt": "Kavya and Siddharth walking hand-in-hand down a lantern-lit historic sandstone lane",
+      "focus": [0.5, 0.44],
+      "grade": "atelier",
+      "exposure": 1.05
+    },
+    {
+      "key": "event-mehendi",
+      "src": "originals/research/assets/shootout/agy-work-oc/02-mehendi-chai.webp",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#2)",
+      "author": "Generated demo couple (agy / Gemini 3.1 Flash Image)",
+      "licence": "Own generated asset",
+      "alt": "Fresh bridal mehendi hands holding a warm terracotta kulhad cup of masala chai",
+      "focus": [0.5, 0.56],
+      "grade": "sunlit",
+      "exposure": 1.05
+    },
+    {
+      "key": "event-sangeet",
+      "src": "originals/research/assets/shootout/agy-work-oc/06-sangeet-dancing.webp",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#6)",
+      "author": "Generated demo couple (agy / Gemini 3.1 Flash Image)",
+      "licence": "Own generated asset",
+      "alt": "Kavya and Siddharth twirling mid-dance under sangeet string lights",
+      "focus": [0.48, 0.36],
+      "grade": "evening",
+      "exposure": 1.04
+    },
+    {
+      "key": "event-haldi",
+      "src": "https://images.pexels.com/photos/33508493/pexels-photo-33508493.jpeg",
+      "page": "https://www.pexels.com/photo/joyful-haldi-ceremony-with-flower-petals-33508493/",
+      "author": "The Visionary Vows",
+      "licence": "Pexels License",
+      "alt": "Joyful haldi celebration with a shower of sunlit marigold petals",
+      "focus": [0.5, 0.35],
+      "grade": "sunlit",
+      "exposure": 1.02
+    },
+    {
+      "key": "event-wedding",
+      "src": "https://images.pexels.com/photos/19230329/pexels-photo-19230329.jpeg",
+      "page": "https://www.pexels.com/photo/young-couple-at-an-indian-wedding-19230329/",
+      "author": "Ashraful Raj",
+      "licence": "Pexels License",
+      "alt": "Bridal silhouette in warm dusk light beneath a sheer crimson veil",
+      "focus": [0.44, 0.38],
+      "grade": "editorial",
+      "exposure": 1.04
+    },
+    {
+      "key": "event-reception",
+      "src": "https://images.pexels.com/photos/8565495/pexels-photo-8565495.jpeg",
+      "page": "https://www.pexels.com/photo/couple-in-traditional-wedding-dress-8565495/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Couple embracing in pale ivory and champagne formal wedding attire",
+      "focus": [0.5, 0.32],
+      "grade": "sunlit",
+      "exposure": 1.02
+    },
+    {
+      "key": "venue",
+      "src": "https://images.pexels.com/photos/31029995/pexels-photo-31029995.jpeg",
+      "page": "https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Sunlit lakeside sandstone pavilion in Udaipur across calm water",
+      "focus": [0.62, 0.56],
+      "grade": "sunlit",
+      "exposure": 1.04
+    },
+    {
+      "key": "gallery-detail",
+      "src": "https://images.pexels.com/photos/34245192/pexels-photo-34245192.jpeg",
+      "page": "https://www.pexels.com/photo/34245192/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Close-up of bridal hands with gold bangles and woven textile trim",
+      "focus": [0.5, 0.5],
+      "grade": "editorial",
+      "exposure": 1.04
+    },
+    {
+      "key": "gallery-garlands",
+      "src": "https://images.pexels.com/photos/7669990/pexels-photo-7669990.jpeg",
+      "page": "https://www.pexels.com/photo/happy-couple-on-their-wedding-day-7669990/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Couple exchanging floral garlands surrounded by family",
+      "focus": [0.5, 0.34],
+      "grade": "editorial",
+      "exposure": 1.03
+    }
+  ]
+}
