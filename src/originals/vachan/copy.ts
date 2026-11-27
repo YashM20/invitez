@@ -71,8 +71,8 @@ export const VC = {
   listenElder: { en: "Hear Elders’ Blessing", hi: "बड़ों का आशीर्वाद सुनें" },
   pauseElder: { en: "Pause Blessing", hi: "आशीर्वाद रोकें" },
   elderDemoTag: {
-    en: "Demo voice · AI preview · full transcript below",
-    hi: "डेमो स्वर · पूर्वावलोकन · पूर्ण संदेश नीचे",
+    en: "Demo voice · Transcript below",
+    hi: "डेमो स्वर · पाठ नीचे उपलब्ध",
   },
 
   // Events Chapter
@@ -88,7 +88,7 @@ export const VC = {
   directions: { en: "Directions", hi: "दिशा-निर्देश" },
   addCalendar: { en: "Add to Calendar", hi: "कैलेंडर में जोड़ें" },
   googleCal: { en: "Google Calendar", hi: "गूगल कैलेंडर" },
-  downloadIcs: { en: "Download .ics", hi: ".ics डाउनलोड" },
+  downloadIcs: { en: "Apple / Outlook", hi: "कैलेंडर फ़ाइल" },
 
   // Countdown
   countdownEyebrow: { en: "The Auspicious Hour", hi: "शुभ बेला की प्रतीक्षा" },
@@ -174,17 +174,21 @@ export const VC = {
   keepsakeBadge: { en: "Official Witness Keepsake", hi: "साक्षी स्मृति-पत्र" },
   keepsakeTitle: { en: "Witness to the Promise", hi: "वचन के साक्षी" },
   keepsakeSubtitle: {
-    en: "This keepsake records your presence at the union of",
-    hi: "यह स्मृति-पत्र साक्षी है शुभ परिणय का —",
+    en: "Inscribed in witness for",
+    hi: "साक्षी रूप में अंकित",
   },
   keepsakeEventsLabel: { en: "Confirmed Celebrations", hi: "पुष्ट समारोह" },
   keepsakeBlessingLabel: { en: "Your Inscribed Blessing", hi: "आपका आशीर्वाद" },
+  keepsakePreviewEvents: {
+    en: "Select your celebrations above to inscribe them here.",
+    hi: "ऊपर समारोह चुनें — वे यहाँ स्वर्णाक्षरों में अंकित होंगे।",
+  },
   keepsakeNoEvents: {
     en: "Sending blessings from afar — you are held closely in our hearts.",
     hi: "दूर से भेजे गए आपके आशीर्वाद हमारे हृदय के सबसे निकट हैं।",
   },
-  downloadCard: { en: "Save Keepsake Card (.png)", hi: "स्मृति-पत्र सहेजें (.png)" },
-  addAllIcs: { en: "Add All My Events (.ics)", hi: "सभी समारोह जोड़ें (.ics)" },
+  downloadCard: { en: "Save Keepsake Card", hi: "स्मृति-पत्र सहेजें" },
+  addAllIcs: { en: "Add All My Events", hi: "सभी समारोह जोड़ें" },
   editRsvp: { en: "Update response", hi: "विवरण बदलें" },
   previewCardHint: {
     en: "Submit your RSVP above to inscribe your family’s personal gold-on-emerald Witness Keepsake Card.",
@@ -195,7 +199,7 @@ export const VC = {
   footerSignOffTitle: { en: "With Gratitude & Warmth", hi: "सस्नेह एवं कृतज्ञता सहित" },
   creditsToggle: { en: "Credits & Licences", hi: "श्रेय एवं लाइसेंस" },
   creditsSummary: {
-    en: "Demo voices: AI-synthesised preview (Microsoft Edge Neural TTS en-IN / hi-IN). Silk weave: Poly Haven “Crepe Satin” (CC0 1.0). Ambient tanpura drone: original synthesis (CC0 1.0). Fonts: Playfair Display, Laila, Amita, Plus Jakarta Sans, Noto Sans Devanagari (SIL OFL 1.1). Demo photos: Pexels License & project-generated placeholder (see CREDITS.md).",
-    hi: "डेमो स्वर: एआई-निर्मित पूर्वावलोकन (Microsoft Edge Neural TTS)। सिल्क बनावट: Poly Haven “Crepe Satin” (CC0 1.0)। तानपुरा ध्वनि: मौलिक संश्लेषण (CC0 1.0)। फ़ॉन्ट्स: Playfair Display, Laila, Amita, Plus Jakarta Sans, Noto Sans Devanagari (SIL OFL 1.1)। डेमो तस्वीरें: Pexels License (विस्तार CREDITS.md में)।",
+    en: "Demo voices: AI-synthesised preview (Microsoft Edge Neural TTS en-IN / hi-IN — replace before selling). Silk weave: Poly Haven “Crepe Satin” (CC0 1.0). Ambient tanpura drone: original synthesis (CC0 1.0). Fonts: Playfair Display, Noto Serif Devanagari, Plus Jakarta Sans, Noto Sans Devanagari (SIL OFL 1.1). Demo photos: Pexels License & project-generated placeholder (see CREDITS.md).",
+    hi: "डेमो स्वर: एआई-निर्मित पूर्वावलोकन (Microsoft Edge Neural TTS)। सिल्क बनावट: Poly Haven “Crepe Satin” (CC0 1.0)। तानपुरा ध्वनि: मौलिक संश्लेषण (CC0 1.0)। फ़ॉन्ट्स: Playfair Display, Noto Serif Devanagari, Plus Jakarta Sans, Noto Sans Devanagari (SIL OFL 1.1)। डेमो तस्वीरें: Pexels License (विस्तार CREDITS.md में)।",
   },
 } satisfies Record<string, Localized>;

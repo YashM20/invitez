@@ -10,6 +10,7 @@
  *   6. Monumental gold-foil couple names (promotes Devanagari primary when lang === "hi"!), dates,
  *      city, and a clean segmented scroll-down golden thread below the cue label.
  */
+import { useEffect, useState } from "react";
 import { formatDateSpan, langAttrs, LoopZone, useInvite } from "../core";
 import { getVoiceClip, Photo } from "./assets";
 import { VC } from "./copy";
@@ -37,6 +38,13 @@ export interface HeroProps {
 export function Hero({ photo, elderMode }: HeroProps) {
   const { config, t, lang, events, greeting } = useInvite();
   const { opened, muted, playback, toggleClip, seekCue } = useVachanAudio();
+  const [entered, setEntered] = useState(false);
+
+  useEffect(() => {
+    if (!opened) return;
+    const id = requestAnimationFrame(() => setEntered(true));
+    return () => cancelAnimationFrame(id);
+  }, [opened]);
 
   const a = config.partnerA;
   const b = config.partnerB;
@@ -54,7 +62,7 @@ export function Hero({ photo, elderMode }: HeroProps) {
     <section
       id="vc-hero"
       className="vc-hero"
-      data-entered={opened ? "" : undefined}
+      data-entered={entered ? "" : undefined}
       aria-labelledby="vc-hero-title"
     >
       <LoopZone className="vc-hero__stage">
@@ -68,17 +76,19 @@ export function Hero({ photo, elderMode }: HeroProps) {
         {/* Band 2: Warm candlelit radial aura */}
         <div className="vc-hero__aura" aria-hidden="true" />
 
-        {/* Band 3: Luminous candlelit couple portrait positioned high so smiles sit above titles */}
+        {/* Band 3: Luminous candlelit couple portrait (Gate already preloads it; avoid double decode before open) */}
         <div className="vc-hero__portrait-wrap" aria-hidden="true">
           <div className="vc-hero__portrait-frame">
-            <Photo
-              name={photo}
-              priority
-              sizes="100vw"
-              className="vc-hero__portrait-img"
-              style={{ objectPosition: "50% 18%" }}
-              decorative
-            />
+            {opened && (
+              <Photo
+                name={photo}
+                priority
+                sizes="100vw"
+                className="vc-hero__portrait-img"
+                style={{ objectPosition: "50% 13%" }}
+                decorative
+              />
+            )}
           </div>
           <div className="vc-hero__vignette" />
         </div>

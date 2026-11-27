@@ -1,0 +1,1712 @@
+/* ==========================================================================
+   Vachan · Below-the-Fold Chapters & Keepsake Witness Card
+   Every section uses `content-visibility: auto` for crisp mobile scroll & TBT,
+   compositor-only hover/reveal transitions, and 390 / 768 / 1440 layouts.
+   ========================================================================== */
+
+.vc-section {
+  position: relative;
+  padding-block: clamp(4.2rem, 9vw, 7.2rem);
+  padding-inline: clamp(1.1rem, 4vw, 2.4rem);
+  background: var(--vc-bg);
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 760px;
+}
+
+.vc-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(86%, 56rem);
+  height: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(217, 178, 98, 0.24) 24%,
+    rgba(240, 217, 163, 0.4) 50%,
+    rgba(217, 178, 98, 0.24) 76%,
+    transparent 100%
+  );
+}
+
+.vc-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 68rem;
+  margin-inline: auto;
+}
+
+.vc-head {
+  text-align: center;
+  max-width: 42rem;
+  margin: 0 auto clamp(2.4rem, 5.5vw, 4rem);
+}
+
+.vc-eyebrow {
+  margin: 0 0 0.55rem;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-eyebrow--tight {
+  margin-bottom: 0.35rem;
+}
+
+.vc-heading {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 5.4vw, 3.35rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.vc-lead {
+  margin: 0.85rem auto 0;
+  max-width: 38rem;
+  font-size: 0.96rem;
+  color: var(--vc-sage);
+  text-wrap: balance;
+}
+
+.vc-silk-card {
+  border-radius: 14px;
+  background: var(--vc-card);
+  border: 1px solid var(--vc-gold-line);
+  box-shadow:
+    inset 0 1px 0 rgba(240, 217, 163, 0.12),
+    0 20px 44px -26px rgba(0, 0, 0, 0.72);
+}
+
+/* ---------- Transcript Disclosure (Muted Elders & Accessibility) ---------- */
+.vc-transcript {
+  width: 100%;
+  max-width: 42rem;
+  margin-inline: auto;
+  border-radius: 10px;
+  border: 1px solid var(--vc-gold-line-soft);
+  background: rgba(11, 22, 20, 0.65);
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.vc-transcript__summary {
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--vc-gold-label);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 36px;
+}
+
+.vc-transcript__summary::-webkit-details-marker {
+  display: none;
+}
+
+.vc-transcript__summary::after {
+  content: "+";
+  font-size: 1.1rem;
+  color: var(--vc-gold);
+}
+
+.vc-transcript[open] .vc-transcript__summary::after {
+  content: "−";
+}
+
+.vc-transcript__body {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--vc-gold-line-soft);
+  font-size: 0.88rem;
+  color: var(--vc-ivory);
+}
+
+.vc-transcript__body p {
+  margin: 0.45rem 0;
+}
+
+.vc-transcript__note {
+  font-size: 0.76rem;
+  color: var(--vc-sage);
+}
+
+/* ==========================================================================
+   CHAPTER I · THE PROMISE (VOWS)
+   ========================================================================== */
+.vc-vows__list {
+  position: relative;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0 0 0 1.8rem;
+  max-width: 44rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.vc-vows__list::before {
+  content: "";
+  position: absolute;
+  top: 1.4rem;
+  bottom: 1.4rem;
+  left: 0.55rem;
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    rgba(217, 178, 98, 0.25) 0%,
+    rgba(240, 217, 163, 0.6) 50%,
+    rgba(217, 178, 98, 0.25) 100%
+  );
+}
+
+.vc-vows__item {
+  position: relative;
+}
+
+.vc-vows__card {
+  position: relative;
+  width: 100%;
+  text-align: left;
+  padding: 1.15rem 1.3rem;
+  border-radius: 12px;
+  border: 1px solid var(--vc-gold-line-soft);
+  background: rgba(16, 33, 30, 0.68);
+  color: var(--vc-ivory);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition:
+    border-color 280ms ease,
+    background-color 280ms ease,
+    transform 280ms var(--vc-ease);
+}
+
+.vc-vows__card:hover {
+  border-color: var(--vc-gold-line);
+  background: rgba(21, 41, 37, 0.85);
+}
+
+.vc-vows__card.is-active {
+  border-color: rgba(240, 217, 163, 0.68);
+  background: rgba(24, 48, 43, 0.92);
+  box-shadow: 0 14px 36px -22px rgba(217, 178, 98, 0.45);
+}
+
+.vc-vows__knot {
+  position: absolute;
+  left: -1.56rem;
+  top: 1.45rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid var(--vc-gold);
+  background: var(--vc-bg);
+  transition:
+    background-color 280ms ease,
+    box-shadow 280ms ease,
+    transform 280ms var(--vc-ease);
+}
+
+.vc-vows__card.is-active .vc-vows__knot {
+  background: var(--vc-gold-bright);
+  box-shadow: 0 0 12px rgba(240, 217, 163, 0.9);
+  transform: scale(1.25);
+}
+
+.vc-vows__speaker {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-vows__text {
+  font-family: var(--vc-font-display);
+  font-style: italic;
+  font-size: clamp(1.08rem, 2.7vw, 1.32rem);
+  line-height: 1.5;
+  color: var(--vc-ivory);
+}
+
+.vc-vows__card[lang="hi"] .vc-vows__text {
+  font-family: var(--vc-font-deva-display);
+  font-style: normal;
+  line-height: 1.65;
+}
+
+.vc-vows__card.is-active .vc-vows__text {
+  color: var(--vc-gold-bright);
+}
+
+.vc-vows__footer {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.vc-vows__couplet {
+  margin: 0;
+  max-width: 42rem;
+  padding: 1.5rem 1.7rem;
+  text-align: center;
+}
+
+.vc-vows__couplet-text {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-style: italic;
+  font-size: clamp(1.04rem, 2.4vw, 1.24rem);
+  color: var(--vc-gold-bright);
+}
+
+.vc-vows__couplet[lang="hi"] .vc-vows__couplet-text {
+  font-family: var(--vc-font-deva-display);
+  font-style: normal;
+}
+
+.vc-vows__couplet-src {
+  margin-top: 0.75rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vc-sage);
+}
+
+/* ==========================================================================
+   CHAPTER II · THE COUPLE
+   ========================================================================== */
+.vc-couple__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.6rem;
+  align-items: center;
+}
+
+.vc-partner {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.vc-partner__frame {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--vc-bg-deep);
+}
+
+.vc-partner__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 900ms var(--vc-ease);
+}
+
+.vc-partner:hover .vc-partner__img {
+  transform: scale(1.03);
+}
+
+.vc-partner__rim {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(217, 178, 98, 0.34);
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+.vc-partner__body {
+  padding: 1.45rem 1.5rem 1.65rem;
+}
+
+.vc-partner__name {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 3.6vw, 1.95rem);
+  line-height: 1.2;
+}
+
+.vc-partner__meta {
+  margin: 0.45rem 0 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-partner__parents {
+  margin: 0.4rem 0 0;
+  font-size: 0.88rem;
+  color: var(--vc-sage);
+}
+
+.vc-partner__bio {
+  margin: 0.85rem 0 0;
+  font-size: 0.94rem;
+  color: var(--vc-ivory);
+  opacity: 0.92;
+}
+
+.vc-couple__monogram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  padding-block: 0.4rem;
+}
+
+.vc-couple__monogram-line {
+  flex: 1 1 auto;
+  max-width: 5.5rem;
+  height: 1px;
+  background: var(--vc-gold-line);
+}
+
+.vc-couple__monogram-badge {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-size: 1.35rem;
+  color: var(--vc-gold-bright);
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--vc-gold-line);
+  background: rgba(15, 31, 28, 0.88);
+}
+
+@media (min-width: 860px) {
+  .vc-couple__grid {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 1.8rem;
+  }
+  .vc-couple__monogram {
+    flex-direction: column;
+    height: 100%;
+  }
+  .vc-couple__monogram-line {
+    width: 1px;
+    height: 4.5rem;
+    flex: 0 0 auto;
+  }
+}
+
+/* ==========================================================================
+   CHAPTER III · THE JOURNEY (STORY)
+   ========================================================================== */
+.vc-story__timeline {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.2rem, 5vw, 3.6rem);
+}
+
+.vc-story__beat {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.vc-story__knot {
+  display: none;
+}
+
+.vc-story__media {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--vc-gold-line);
+  aspect-ratio: 16 / 10;
+  background: var(--vc-bg-deep);
+}
+
+.vc-story__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vc-story__copy {
+  padding: 1.5rem 1.6rem;
+}
+
+.vc-story__year {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--vc-gold-label);
+}
+
+.vc-story__title {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(1.35rem, 3.2vw, 1.75rem);
+  color: var(--vc-gold-bright);
+}
+
+.vc-story__body {
+  margin: 0.7rem 0 0;
+  font-size: 0.95rem;
+  color: var(--vc-ivory);
+  opacity: 0.92;
+}
+
+@media (min-width: 860px) {
+  .vc-story__timeline::before {
+    content: "";
+    position: absolute;
+    top: 2rem;
+    bottom: 2rem;
+    left: 50%;
+    width: 1px;
+    transform: translateX(-50%);
+    background: linear-gradient(
+      180deg,
+      transparent,
+      rgba(217, 178, 98, 0.42) 15%,
+      rgba(217, 178, 98, 0.42) 85%,
+      transparent
+    );
+  }
+  .vc-story__beat {
+    grid-template-columns: 1fr 1fr;
+    gap: 3.4rem;
+  }
+  .vc-story__beat.is-alt .vc-story__media {
+    order: 2;
+  }
+  .vc-story__knot {
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 11px;
+    height: 11px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: var(--vc-gold-bright);
+    box-shadow: 0 0 12px rgba(240, 217, 163, 0.75);
+    z-index: 2;
+  }
+}
+
+/* ==========================================================================
+   CHAPTER IV · THE ELDERS' WITNESS & BLESSINGS
+   ========================================================================== */
+.vc-elders__voice {
+  padding: clamp(1.4rem, 4vw, 2.2rem);
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.vc-elders__voice-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.vc-elders__voice-speaker {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(1.3rem, 3.2vw, 1.75rem);
+}
+
+.vc-elders__caption {
+  text-align: center;
+}
+
+.vc-elders__quote {
+  margin: 0 auto;
+  max-width: 42ch;
+  font-family: var(--vc-font-display);
+  font-style: italic;
+  font-size: clamp(1.08rem, 2.8vw, 1.38rem);
+  color: var(--vc-ivory);
+  transition: color 300ms ease;
+}
+
+.vc-elders__caption[lang="hi"] .vc-elders__quote {
+  font-family: var(--vc-font-deva-display);
+  font-style: normal;
+  line-height: 1.65;
+}
+
+.vc-elders__quote.is-speaking {
+  color: var(--vc-gold-bright);
+}
+
+.vc-elders__demo-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.75rem;
+  color: var(--vc-sage);
+}
+
+.vc-elders__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .vc-elders__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.35rem;
+  }
+}
+
+.vc-elder-card {
+  padding: 1.5rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.vc-elder-card.is-memory {
+  border-color: rgba(240, 217, 163, 0.36);
+}
+
+.vc-elder-card__tag {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-elder-card__names {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(1.22rem, 2.8vw, 1.52rem);
+  line-height: 1.3;
+}
+
+.vc-elder-card__rel {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--vc-sage);
+}
+
+.vc-elder-card__blessing {
+  margin: 0.45rem 0 0;
+  font-size: 0.94rem;
+  font-style: italic;
+  color: var(--vc-ivory);
+  opacity: 0.94;
+}
+
+.vc-elder-card__blessing[lang="hi"] {
+  font-style: normal;
+}
+
+.vc-elders__lineage {
+  margin: 2rem auto 0;
+  max-width: 44rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--vc-sage);
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--vc-gold-line-soft);
+}
+
+.vc-elders__lineage p {
+  margin: 0;
+}
+
+/* ==========================================================================
+   CHAPTER V · THE CELEBRATIONS (EVENTS)
+   ========================================================================== */
+.vc-events__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.vc-event {
+  position: relative;
+  overflow: hidden;
+}
+
+.vc-event__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 820px) {
+  .vc-event__layout {
+    grid-template-columns: 36% 1fr;
+  }
+}
+
+.vc-event__media {
+  position: relative;
+  min-height: 230px;
+  aspect-ratio: 16 / 10;
+  background: var(--vc-bg-deep);
+  overflow: hidden;
+}
+
+@media (min-width: 820px) {
+  .vc-event__media {
+    aspect-ratio: auto;
+    height: 100%;
+  }
+}
+
+.vc-event__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vc-event__num {
+  position: absolute;
+  top: 0.9rem;
+  left: 0.9rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 0.84rem;
+  color: var(--vc-gold-bright);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(12, 24, 22, 0.8);
+  border: 1px solid var(--vc-gold-line);
+}
+
+.vc-event__body {
+  padding: clamp(1.35rem, 3.2vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.vc-event__when {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-event__title {
+  margin: 0.25rem 0 0;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(1.45rem, 3.4vw, 2rem);
+  line-height: 1.22;
+}
+
+.vc-event__sub {
+  margin: 0.55rem 0 0;
+  font-size: 0.94rem;
+  color: var(--vc-ivory);
+  opacity: 0.9;
+}
+
+.vc-event__muhurat {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: 8px;
+  background: rgba(217, 178, 98, 0.1);
+  border: 1px solid rgba(217, 178, 98, 0.34);
+}
+
+.vc-event__label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vc-gold-bright);
+}
+
+.vc-event__muhurat-val {
+  font-size: 0.88rem;
+  color: var(--vc-ivory);
+}
+
+.vc-event__facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+}
+
+@media (min-width: 640px) {
+  .vc-event__facts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.vc-event__facts dt {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-event__facts dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.9rem;
+  color: var(--vc-ivory);
+}
+
+.vc-event__note {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--vc-sage);
+}
+
+.vc-event__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding-top: 0.3rem;
+}
+
+/* ==========================================================================
+   COUNTDOWN BAND
+   ========================================================================== */
+.vc-countdown__card {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2.6rem, 6vw, 4.4rem) clamp(1.3rem, 4vw, 2.5rem);
+  text-align: center;
+}
+
+.vc-countdown__ring {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: min(82vw, 380px);
+  height: min(82vw, 380px);
+  transform: translate(-50%, -50%);
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+.vc-countdown__ring svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--vc-gold);
+  stroke-width: 0.8;
+}
+
+.vc-countdown__inner-ring {
+  stroke-dasharray: 2 5;
+}
+
+@keyframes vc-compass-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .vc:not([data-elder="true"]) .vc-countdown__ring svg {
+    animation: vc-compass-spin 72s linear infinite;
+  }
+}
+
+.vc-countdown__body {
+  position: relative;
+  z-index: 2;
+}
+
+.vc-countdown__heading {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(1.85rem, 4.8vw, 3rem);
+  line-height: 1.2;
+}
+
+.vc-countdown__grid {
+  margin: 2rem auto 1.6rem;
+  max-width: 34rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(0.5rem, 2.2vw, 1.35rem);
+}
+
+.vc-countdown__unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.9rem 0.4rem;
+  border-radius: 10px;
+  border: 1px solid var(--vc-gold-line-soft);
+  background: rgba(10, 21, 19, 0.72);
+}
+
+.vc-countdown__num {
+  font-family: "Playfair Display", Georgia, serif;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(1.75rem, 5.2vw, 3rem);
+  line-height: 1.05;
+  color: var(--vc-gold-bright);
+}
+
+.vc-countdown__label {
+  margin-top: 0.35rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vc-sage);
+}
+
+.vc-countdown__big {
+  margin: 1.5rem 0;
+  font-family: var(--vc-font-display);
+  font-size: clamp(1.5rem, 4vw, 2.3rem);
+  color: var(--vc-gold-bright);
+}
+
+.vc-countdown__meta {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--vc-sage);
+}
+
+/* ==========================================================================
+   CHAPTER VI · VENUE, HOSPITALITY & FAQ
+   ========================================================================== */
+.vc-venue__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .vc-venue__grid {
+    grid-template-columns: 42% 1fr;
+  }
+}
+
+.vc-venue__visual {
+  overflow: hidden;
+}
+
+.vc-venue__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--vc-bg-deep);
+}
+
+.vc-venue__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vc-venue__places {
+  padding: 1.3rem 1.4rem;
+}
+
+.vc-venue__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.vc-venue__item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--vc-gold-line-soft);
+}
+
+.vc-venue__item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.vc-venue__idx {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--vc-gold-label);
+  font-size: 0.85rem;
+}
+
+.vc-venue__name {
+  flex: 1 1 auto;
+  font-size: 0.9rem;
+  color: var(--vc-ivory);
+}
+
+.vc-venue__addr {
+  margin: 1rem 0 0;
+  font-size: 0.8rem;
+  color: var(--vc-sage);
+}
+
+.vc-venue__dossier {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.vc-venue__pair {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+}
+
+@media (min-width: 680px) {
+  .vc-venue__pair {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.vc-dossier-card {
+  padding: 1.25rem 1.4rem;
+}
+
+.vc-dossier-card__title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--vc-ivory);
+}
+
+.vc-dossier-card__meta {
+  margin: 0 0 0.4rem;
+  font-size: 0.84rem;
+  color: var(--vc-gold-bright);
+}
+
+.vc-dossier-card__body {
+  margin: 0.45rem 0 0;
+  font-size: 0.9rem;
+  color: var(--vc-sage);
+}
+
+.vc-stays {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.vc-stays__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  color: var(--vc-ivory);
+  font-size: 0.94rem;
+}
+
+.vc-code-pill {
+  font-size: 0.76rem;
+  color: var(--vc-gold-bright);
+  padding: 0.16rem 0.55rem;
+  border-radius: 6px;
+  border: 1px solid var(--vc-gold-line);
+  background: rgba(217, 178, 98, 0.1);
+}
+
+.vc-concierge__links {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.vc-link {
+  color: var(--vc-gold-label);
+  font-size: 0.84rem;
+  text-underline-offset: 3px;
+}
+
+.vc-faq {
+  margin-top: 2.6rem;
+}
+
+.vc-faq__heading {
+  margin: 0 0 1.2rem;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(1.45rem, 3.2vw, 2rem);
+  text-align: center;
+}
+
+.vc-faq__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+}
+
+@media (min-width: 820px) {
+  .vc-faq__list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.vc-faq__item {
+  padding: 1rem 1.2rem;
+}
+
+.vc-faq__q {
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.94rem;
+  color: var(--vc-ivory);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.vc-faq__q::-webkit-details-marker {
+  display: none;
+}
+
+.vc-faq__q::after {
+  content: "+";
+  color: var(--vc-gold);
+  font-size: 1.15rem;
+}
+
+.vc-faq__item[open] .vc-faq__q::after {
+  content: "−";
+}
+
+.vc-faq__a {
+  margin: 0.7rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--vc-gold-line-soft);
+  font-size: 0.88rem;
+  color: var(--vc-sage);
+}
+
+/* ==========================================================================
+   CHAPTER VII · GALLERY & LIGHTBOX
+   ========================================================================== */
+.vc-gallery__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(0.75rem, 2.2vw, 1.35rem);
+}
+
+@media (min-width: 820px) {
+  .vc-gallery__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.vc-gallery__card {
+  position: relative;
+}
+
+.vc-gallery__btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  padding: 0;
+  border: 1px solid var(--vc-gold-line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--vc-bg-deep);
+  cursor: pointer;
+  text-align: left;
+  transition:
+    border-color 280ms ease,
+    box-shadow 280ms ease;
+}
+
+.vc-gallery__btn:hover,
+.vc-gallery__btn:focus-visible {
+  border-color: var(--vc-gold-bright);
+  box-shadow: 0 0 0 1px rgba(240, 217, 163, 0.35);
+}
+
+.vc-gallery__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms var(--vc-ease);
+}
+
+.vc-gallery__btn:hover .vc-gallery__img {
+  transform: scale(1.04);
+}
+
+.vc-gallery__rim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 58%, rgba(8, 17, 16, 0.88) 100%);
+  pointer-events: none;
+}
+
+.vc-gallery__cap {
+  position: absolute;
+  left: 0.85rem;
+  right: 0.85rem;
+  bottom: 0.75rem;
+  font-size: 0.8rem;
+  color: var(--vc-ivory);
+}
+
+.vc-lightbox {
+  padding: 0;
+  border: 1px solid var(--vc-gold-line);
+  border-radius: 14px;
+  background: #081110;
+  color: var(--vc-ivory);
+  max-width: min(94vw, 66rem);
+  max-height: 92dvh;
+  overflow: hidden;
+}
+
+.vc-lightbox::backdrop {
+  background: rgba(5, 11, 10, 0.88);
+}
+
+.vc-lightbox__img {
+  display: block;
+  max-width: 100%;
+  max-height: 82dvh;
+  margin: auto;
+  object-fit: contain;
+}
+
+.vc-lightbox__btn {
+  position: absolute;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--vc-gold-line);
+  background: rgba(12, 24, 22, 0.88);
+  color: var(--vc-gold-bright);
+  cursor: pointer;
+}
+
+.vc-lightbox__close {
+  top: 0.8rem;
+  right: 0.8rem;
+}
+
+.vc-lightbox__prev {
+  left: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.vc-lightbox__next {
+  right: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ==========================================================================
+   CHAPTER VIII · STAND AS OUR WITNESS (RSVP + WITNESS KEEPSAKE CARD)
+   ========================================================================== */
+.vc-rsvp__stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .vc-rsvp__stack {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.vc-rsvp__folio {
+  padding: clamp(1.35rem, 3.6vw, 2.2rem);
+}
+
+.vc-rsvp__closed {
+  padding: 2rem;
+  text-align: center;
+}
+
+.vc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.vc-form__row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .vc-form__row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.vc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.vc-field__label {
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-input,
+.vc-select {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.65rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--vc-gold-line);
+  background: rgba(9, 19, 17, 0.82);
+  color: var(--vc-ivory);
+  font-family: var(--vc-font-body);
+  font-size: 0.94rem;
+}
+
+.vc-input:focus,
+.vc-select:focus {
+  outline: 2px solid var(--vc-gold-bright);
+  outline-offset: 1px;
+}
+
+.vc-textarea {
+  resize: vertical;
+  min-height: 76px;
+}
+
+.vc-form__events {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.vc-rsvp-event {
+  padding: 1rem 1.05rem;
+  border-radius: 12px;
+  border: 1px solid var(--vc-gold-line-soft);
+  background: rgba(11, 23, 21, 0.72);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.vc-rsvp-event.is-in {
+  border-color: rgba(217, 178, 98, 0.46);
+  background: rgba(19, 38, 34, 0.86);
+}
+
+.vc-rsvp-event__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.vc-rsvp-event__title {
+  font-size: 0.96rem;
+  color: var(--vc-ivory);
+}
+
+.vc-rsvp-event__when {
+  font-size: 0.8rem;
+  color: var(--vc-sage);
+}
+
+.vc-seg {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+
+.vc-seg__btn {
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--vc-gold-line-soft);
+  background: rgba(12, 24, 22, 0.7);
+  color: var(--vc-sage);
+  font-family: var(--vc-font-body);
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.vc-seg__btn[aria-checked="true"] {
+  border-color: var(--vc-gold-bright);
+  background: rgba(217, 178, 98, 0.22);
+  color: var(--vc-gold-bright);
+  font-weight: 500;
+}
+
+.vc-rsvp-event__details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.vc-mini-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.76rem;
+  color: var(--vc-gold-label);
+}
+
+.vc-voice-mock {
+  padding: 0.95rem 1.05rem;
+  border-radius: 12px;
+  border: 1px dashed var(--vc-gold-line);
+  background: rgba(11, 22, 20, 0.56);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.vc-voice-mock__head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.vc-voice-mock__title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--vc-gold-label);
+}
+
+.vc-voice-mock__hint,
+.vc-voice-mock__err {
+  font-size: 0.8rem;
+  color: var(--vc-sage);
+  margin: 0;
+}
+
+.vc-voice-mock__attached {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.vc-voice-mock__ok {
+  font-size: 0.82rem;
+  color: var(--vc-gold-bright);
+}
+
+.vc-voice-mock__player {
+  max-width: 100%;
+  height: 36px;
+}
+
+.vc-form__submit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.vc-err {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #f3a4a6;
+}
+
+/* ---------- The Gold-on-Emerald Witness Keepsake Card ---------- */
+.vc-keepsake {
+  position: relative;
+  border-radius: 16px;
+  padding: 0.85rem;
+  border: 1px solid rgba(240, 217, 163, 0.5);
+  box-shadow: 0 28px 60px -28px rgba(0, 0, 0, 0.85);
+}
+
+.vc-keepsake.is-sealed {
+  border-color: var(--vc-gold-bright);
+  box-shadow:
+    0 0 0 1px rgba(240, 217, 163, 0.3),
+    0 28px 60px -24px rgba(217, 178, 98, 0.28);
+}
+
+.vc-keepsake__inner {
+  position: relative;
+  border-radius: 11px;
+  border: 1px solid rgba(217, 178, 98, 0.28);
+  padding: 2rem 1.4rem 1.6rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.vc-keepsake__thread {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 24px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, var(--vc-gold-bright), transparent);
+}
+
+.vc-keepsake__badge {
+  margin: 0.4rem 0 0;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-keepsake__couple {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(1.7rem, 4.2vw, 2.3rem);
+  line-height: 1.15;
+}
+
+.vc-keepsake__date {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.12rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vc-sage);
+}
+
+.vc-keepsake__date .vc-dot {
+  display: none;
+}
+
+@media (min-width: 520px) {
+  .vc-keepsake__date {
+    flex-direction: row;
+    gap: 0;
+  }
+  .vc-keepsake__date .vc-dot {
+    display: inline-block;
+  }
+}
+
+.vc-keepsake__rule {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-block: 0.45rem;
+}
+
+.vc-keepsake__rule span {
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--vc-gold-line);
+}
+
+.vc-keepsake__rule i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--vc-gold-bright);
+}
+
+.vc-keepsake__sub {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--vc-sage);
+}
+
+.vc-keepsake__holder {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-size: clamp(1.35rem, 3.4vw, 1.85rem);
+  line-height: 1.25;
+}
+
+.vc-keepsake__section {
+  width: 100%;
+  margin-top: 0.45rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--vc-gold-line-soft);
+}
+
+.vc-keepsake__label {
+  margin: 0 0 0.45rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-keepsake__events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.86rem;
+}
+
+.vc-keepsake__events li {
+  display: flex;
+  flex-direction: column;
+  color: var(--vc-ivory);
+}
+
+.vc-keepsake__events span {
+  font-size: 0.78rem;
+  color: var(--vc-sage);
+}
+
+.vc-keepsake__empty {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--vc-sage);
+}
+
+.vc-keepsake__blessing {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-style: italic;
+  font-size: 1.02rem;
+  color: var(--vc-gold-bright);
+}
+
+.vc-keepsake__actions {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.vc-keepsake__hint {
+  margin: 0.3rem 0 0;
+  font-size: 0.76rem;
+  color: var(--vc-sage);
+}
+
+.vc-keepsake__monogram {
+  margin: 0.5rem 0 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--vc-gold-label);
+  opacity: 0.8;
+}
+
+/* ==========================================================================
+   FOOTER & VISIBLE CREDITS
+   ========================================================================== */
+.vc-footer {
+  position: relative;
+  padding: clamp(4rem, 8vw, 6rem) clamp(1.1rem, 4vw, 2.4rem) clamp(3rem, 6vw, 4.5rem);
+  background: linear-gradient(180deg, var(--vc-bg) 0%, #07100e 100%);
+  text-align: center;
+  border-top: 1px solid var(--vc-gold-line-soft);
+}
+
+.vc-footer__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.vc-footer__thread {
+  width: 1px;
+  height: 44px;
+  background: linear-gradient(180deg, transparent, var(--vc-gold-bright));
+}
+
+.vc-footer__knot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--vc-gold-bright);
+  box-shadow: 0 0 10px rgba(240, 217, 163, 0.75);
+}
+
+.vc-footer__closing {
+  margin: 0 auto;
+  max-width: 34rem;
+  font-size: 0.98rem;
+  color: var(--vc-ivory);
+  text-wrap: balance;
+}
+
+.vc-footer__names {
+  margin: 0.6rem 0 0;
+  font-family: var(--vc-font-display);
+  font-size: clamp(1.45rem, 3.8vw, 2.2rem);
+  text-wrap: balance;
+}
+
+.vc-footer__families {
+  margin: 0.5rem 0 0;
+  font-size: 0.84rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vc-sage);
+}
+
+.vc-footer__credits {
+  margin-top: 2.2rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--vc-gold-line-soft);
+  max-width: 48rem;
+}
+
+.vc-footer__credits-title {
+  margin: 0 0 0.45rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-footer__credits-body {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.65;
+  color: var(--vc-sage);
+}

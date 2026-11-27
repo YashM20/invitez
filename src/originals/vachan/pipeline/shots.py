@@ -26,18 +26,18 @@ true;
 """
 
 STOPS = [
-    ("hero", "0"),
-    ("vows", "__at('#vc-vows', 0)"),
-    ("couple", "__at('#vc-couple', 0)"),
-    ("story", "__at('#vc-story', 0)"),
-    ("elders", "__at('#vc-elders', 0)"),
-    ("events", "__at('#vc-events', 0)"),
-    ("countdown", "__at('#vc-countdown', 0)"),
-    ("venue", "__at('#vc-venue', 0)"),
-    ("gallery", "__at('#vc-gallery', 0)"),
-    ("rsvp", "__at('#vc-rsvp', 0)"),
-    ("keepsake", "__at('#vc-keepsake', 0)"),
-    ("footer", "__at('#vc-footer', 0)"),
+    ("hero", "#vc-hero"),
+    ("vows", "#vc-vows"),
+    ("couple", "#vc-couple"),
+    ("story", "#vc-story"),
+    ("elders", "#vc-elders"),
+    ("events", "#vc-events"),
+    ("countdown", "#vc-countdown"),
+    ("venue", "#vc-venue"),
+    ("gallery", "#vc-gallery"),
+    ("rsvp", "#vc-rsvp"),
+    ("keepsake", "#vc-keepsake"),
+    ("footer", "#vc-footer"),
 ]
 
 
@@ -104,17 +104,51 @@ def main():
                 save(page, "gate", width, args.prefix)
             page.click(btn)
             time.sleep(args.wait)
+            page.wait_for_selector("#vc-footer", timeout=6000)
+            overflow = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
+            if overflow > 1:
+                print(f"OVERFLOW WARNING ({width}): +{overflow}px")
             page.evaluate(HELPERS)
-            for name, expr in STOPS:
+            for name, sel in STOPS:
                 if only and name not in only:
                     continue
-                try:
-                    y = page.evaluate(expr)
-                except Exception as e:
-                    print(f"skip {name}: {str(e).splitlines()[0]}")
+                ok = page.evaluate(
+                    """(s) => {
+                      const el = document.querySelector(s);
+                      if (!el) return false;
+                      el.scrollIntoView({ behavior: 'instant', block: 'start' });
+                      return true;
+                    }""",
+                    sel,
+                )
+                if not ok:
+                    print(f"skip {name}: missing {sel}")
                     continue
-                page.evaluate(f"window.scrollTo(0, {y})")
-                time.sleep(1.4)
+                time.sleep(0.25)
+                # Second pass after content-visibility: auto expands upstream sections
+                page.evaluate(
+                    "(s) => document.querySelector(s)?.scrollIntoView({ behavior: 'instant', block: 'start' })",
+                    sel,
+                )
+                page.evaluate(
+                    """() => Promise.all(
+                      [...document.images]
+                        .filter((img) => {
+                          const r = img.getBoundingClientRect();
+                          return r.bottom > -200 && r.top < innerHeight + 400;
+                        })
+                        .map((img) => {
+                          img.loading = 'eager';
+                          if (img.complete && img.naturalWidth > 0) return img.decode().catch(() => {});
+                          return new Promise((res) => {
+                            img.addEventListener('load', () => img.decode().catch(() => {}).finally(res), { once: true });
+                            img.addEventListener('error', res, { once: true });
+                            setTimeout(res, 2500);
+                          });
+                        })
+                    )"""
+                )
+                time.sleep(1.1)
                 save(page, name, width, args.prefix)
             if errors:
                 print(f"PAGE ERRORS ({width}):", *errors, sep="\n  ")

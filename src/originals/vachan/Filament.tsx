@@ -53,7 +53,7 @@ export interface AcousticFilamentProps {
 }
 
 export function AcousticFilament({ kind, elderMode = false, className }: AcousticFilamentProps) {
-  const { sampleAmplitude, playback } = useVachanAudio();
+  const { opened, sampleAmplitude, playback } = useVachanAudio();
   const reducedMotion = usePrefersReducedMotion();
   const wrapRef = useRef<HTMLDivElement>(null);
   const haloRef = useRef<SVGPathElement>(null);
@@ -67,7 +67,7 @@ export function AcousticFilament({ kind, elderMode = false, className }: Acousti
     const halo = haloRef.current;
     const core = coreRef.current;
     if (!halo || !core) return;
-    if (reducedMotion || elderMode || !inView) {
+    if (!opened || reducedMotion || elderMode || !inView) {
       halo.setAttribute("d", FLAT_PATH);
       core.setAttribute("d", FLAT_PATH);
       return;
@@ -94,7 +94,7 @@ export function AcousticFilament({ kind, elderMode = false, className }: Acousti
 
     rafId = requestAnimationFrame(frame);
     return () => cancelAnimationFrame(rafId);
-  }, [elderMode, inView, isThisPlaying, kind, reducedMotion, sampleAmplitude]);
+  }, [elderMode, inView, isThisPlaying, kind, opened, reducedMotion, sampleAmplitude]);
 
   return (
     <div

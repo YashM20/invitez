@@ -18,11 +18,22 @@ import {
 import { SILK_TEXTURE_URL } from "./assets";
 import { demo, type VachanConfig } from "./config";
 import { VC } from "./copy";
+import { CountdownBand } from "./CountdownBand";
+import { Couple } from "./Couple";
+import { EldersWitness } from "./EldersWitness";
+import { Events } from "./Events";
+import { Footer } from "./Footer";
+import { GalleryBand } from "./GalleryBand";
 import { Gate } from "./Gate";
 import { Hero } from "./Hero";
 import { useVachanAudio, VachanAudioProvider } from "./sound";
+import { Story } from "./Story";
+import { VenueGuide } from "./VenueGuide";
+import { VowsChapter } from "./VowsChapter";
+import { WitnessRsvp } from "./WitnessRsvp";
 import "./fonts.css";
 import "./vachan.css";
+import "./sections.css";
 
 /** Preload only the hero's Latin display faces; Devanagari loads lazily via unicode-range. */
 const HERO_FONTS = [
@@ -60,6 +71,25 @@ function useHideOnScroll(ref: RefObject<HTMLElement | null>, active: boolean) {
       lastY = y;
     });
   }, [ref, active]);
+}
+
+/**
+ * Mount below-the-fold chapters one idle slice at a time after opening the Gate, so initial load
+ * paints only Gate + Hero with ~0 ms TBT (same proven strategy as Opening Credits).
+ */
+function useChapters(total: number, start: boolean): number {
+  const [mounted, setMounted] = useState(0);
+  useEffect(() => {
+    if (!start || mounted >= total) return;
+    const step = () => setMounted((v) => Math.min(total, v + 2));
+    if (typeof window.requestIdleCallback === "function") {
+      const id = window.requestIdleCallback(step, { timeout: 120 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const id = setTimeout(step, 24);
+    return () => clearTimeout(id);
+  }, [start, mounted, total]);
+  return mounted;
 }
 
 function Controls({ elderMode, onToggleElder }: { elderMode: boolean; onToggleElder: () => void }) {
@@ -126,6 +156,21 @@ function Sanctuary({ cfg }: { cfg: VachanConfig }) {
   usePreloadFonts(HERO_FONTS);
   useLangFonts(VACHAN_FONTS);
 
+  const chapters = [
+    <VowsChapter key="vows" elderMode={elderMode} />,
+    <Couple key="couple" partnerA={cfg.couple.partnerA} partnerB={cfg.couple.partnerB} />,
+    <Story key="story" photos={cfg.storyPhotos} />,
+    <EldersWitness key="elders" elders={cfg.elders} elderMode={elderMode} />,
+    <Events key="events" photos={cfg.eventPhotos} />,
+    <CountdownBand key="countdown" />,
+    <VenueGuide key="venue" photo={cfg.venuePhoto} />,
+    <GalleryBand key="gallery" frames={cfg.gallery} />,
+    <WitnessRsvp key="rsvp" />,
+    <Footer key="footer" />,
+  ];
+
+  const mounted = useChapters(chapters.length, opened);
+
   return (
     <div
       className="vc"
@@ -134,7 +179,8 @@ function Sanctuary({ cfg }: { cfg: VachanConfig }) {
       style={{ "--vc-silk-url": `url(${SILK_TEXTURE_URL})` } as CSSProperties}
     >
       <main>
-        <Hero photo={cfg.hero} elderMode={elderMode} />
+        {opened && <Hero photo={cfg.hero} elderMode={elderMode} />}
+        {chapters.slice(0, mounted)}
       </main>
 
       {!opened && (
