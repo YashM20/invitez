@@ -84,4 +84,33 @@ _Judged against `originals/research/new-concepts/concepts-b.md` (Concept 5 · Va
 
 ---
 
-_Waiting for Round 2 shots (overflow fixed + Round 1 polish + below-the-fold sections: Vows, Elders' Witness, Celebrations, Gallery, RSVP & Keepsake Witness Card, Footer)._
+## Round 2 — Gate & Hero Polish Check (`2026-11-27`, `14:32–14:33`)
+
+**Reviewed shots:** `originals/plan/shots/vachan/`: `390-gate.jpg`, `1440-gate.jpg`, `390-hero.jpg`, `1440-hero.jpg`, `390-hi-hero.jpg`, `1440-hi-hero.jpg`.
+
+### Every Single Round 1 & 1b P0/P1 Issue Resolved
+
+- **390 px overflow & filament alignment fixed:** Both `390-hero.jpg` and `390-hi-hero.jpg` fit cleanly inside 390 px with dead-centre symmetric `•────────────•` filament endpoints and zero stray progress bar.
+- **Hindi Hero (`390-hi-hero.jpg`, `1440-hi-hero.jpg`) is a showstopper:** Promoting `काव्या और सिद्धार्थ` to monumental spun-gold foil with italic `Kavya & Siddharth` gracefully underneath feels sincerely bilingual, regal, and deeply parent-forwardable.
+- **Couture restraint restored:** The SaaS pill badge is gone (now whisper-quiet `KAVYA · Demo voice · Captions`), the Gate note tightened cleanly (`21 s spoken vow · captions included · works quietly`), top controls compacted neatly (`EN | हि | Aa | ⦀`), vertical thread cleanly segmented above/below typography, and subtle Banarasi diamond _jaal_ + veiled portrait on the Gate elevate the sanctuary atmosphere dramatically.
+
+### Minor Remaining Polish (For Round 3)
+
+#### 1. [P1 · Desktop Face Clearance] Gold names still cross Kavya's chin/mouth on 1440 px Hero
+
+- **Where:** `1440-hero.jpg`, `1440-hi-hero.jpg`.
+- **What's wrong:** Portrait luminosity is much warmer and clearer now, but `Kavya & Siddharth` / `काव्या और सिद्धार्थ` still sits slightly over the lower edge of Kavya's face/smile.
+- **Fix:** Nudge the portrait crop upward slightly (`object-position: 50% 14%`) and/or trim ~8–10 px of vertical padding inside the vow card so the names settle ~24–32 px lower over the couple's shoulders, leaving both faces 100% clear.
+
+#### 2. [P2 · Tiny Dangling Middot] Trailing `·` on 390 px Gate date line
+
+- **Where:** `390-gate.jpg` (`19 – 21 FEBRUARY 2027 ·` wrapping above `UDAIPUR, RAJASTHAN`).
+- **Fix:** Hide the middot separator when date and city stack onto two lines on mobile (note `390-hero.jpg` already sits cleanly on a single line).
+
+#### 3. [P2 · Portfolio Distinctiveness] Shared hero photo with _Tana Bana_
+
+- **Note:** Both templates currently share the same placeholder hero portrait. Swap one hero source before final showcase so _Vachan_ and _Tana Bana_ read as completely separate editorial worlds in the gallery.
+
+---
+
+_Waiting for Round 3 shots: full below-the-fold sections (`390` + `1440` + `hi` + Elder View): Vows Chapter, Elders' Witness (audio + transcript), Celebrations, Gallery, Hospitality, Smart RSVP & Keepsake Witness Card, Closing Countdown & Footer._
