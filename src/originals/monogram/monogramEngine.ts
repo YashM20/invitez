@@ -1,8 +1,9 @@
 /**
- * Deterministic Typographic Monogram Engine — Latin + Devanagari / Marathi.
+ * Deterministic typographic monogram engine: Latin + Devanagari / Marathi.
  *
- * Pure geometry & layout solver shared by `<MonogramMark />` (live SVG),
- * `<Hero />` (kinetic scroll lock-up), and `monogramExport.ts` (2048px PNG + SVG).
+ * Pure geometry shared by `<MonogramMark />` (live SVG), `<Hero />` (the kinetic lock-up renders
+ * each glyph in this same 400×400 space, so the locked frame is pixel-identical), and
+ * `monogramExport.ts` (SVG + 2048 px PNG).
  */
 import type { Lang } from "../core";
 
@@ -12,9 +13,9 @@ export type MonogramModePreference = "auto" | LatinLockupMode;
 export type LetterGeometry = "diagonal" | "curved" | "stem";
 
 export interface MonogramInput {
-  /** Partner A first name (or explicit override glyph). */
+  /** Partner A first name (the initial / akshara is extracted). */
   partnerA: string;
-  /** Partner B first name (or explicit override glyph). */
+  /** Partner B first name. */
   partnerB: string;
   /** Script / language controlling extraction & lockup rules. */
   lang: Lang;
@@ -22,9 +23,25 @@ export interface MonogramInput {
   year?: string;
   /** Preferred Latin lockup mode ("auto" picks by letterform geometry). */
   mode?: MonogramModePreference;
-  /** Optional explicit override glyphs (e.g. bare consonants "क" & "स"). */
+  /** Optional explicit glyphs (e.g. bare consonants "क" & "स"). */
   overrideA?: string;
   overrideB?: string;
+  /**
+   * Small-size layout (header crest, ≤ 40 px): Devanagari vertical seals collapse to a
+   * side-by-side rail so both aksharas stay legible.
+   */
+  compact?: boolean;
+}
+
+export interface GlyphPlacement {
+  x: number;
+  /** Alphabetic baseline. */
+  y: number;
+  fontSize: number;
+  italic?: boolean;
+  /** Approximate optical centre (for transform origins in the kinetic hero). */
+  cx: number;
+  cy: number;
 }
 
 export interface MonogramLayout {
@@ -36,24 +53,35 @@ export interface MonogramLayout {
   yearFull: string;
   latinMode?: LatinLockupMode;
   devaMode?: DevanagariLockupMode;
+  /** The mode actually drawn (`latinMode ?? devaMode`). */
+  mode: LatinLockupMode | DevanagariLockupMode;
   geomA?: LetterGeometry;
   geomB?: LetterGeometry;
-  /** Logical SVG coordinate space (always square 400×400 for print/export parity). */
+  /** Logical SVG coordinate space (always 400×400 for print/export parity). */
   viewBox: [number, number, number, number];
-  /** Positions & optical metrics inside the 400×400 space. */
-  a: { x: number; y: number; fontSize: number; italic?: boolean };
-  b: { x: number; y: number; fontSize: number; italic?: boolean };
-  /** Whether glyph B uses a background-coloured stroke knockout halo (Latin interlock only). */
+  a: GlyphPlacement;
+  b: GlyphPlacement;
+  /** Glyph B gets a background-coloured knockout halo (Latin interlock on solid grounds only). */
   knockoutB: boolean;
   knockoutWidth: number;
-  /** Decorative architectural rule(s) in 400×400 space. */
+  /** Hairline rules (stroked lines). */
   rules: { x1: number; y1: number; x2: number; y2: number; width: number }[];
-  /** Optional centred geometric bindu dot (Devanagari shirorekha/vertical seal). */
+  /** Filled bars: the extended shirorekha rail, fused exactly onto the glyphs' own headline. */
+  rails: { x: number; y: number; w: number; h: number }[];
+  /** Centred geometric bindu (Devanagari rail separator). */
   bindu?: { cx: number; cy: number; r: number };
-  /** Optional hairline framing cartouche (Diagonal Seal). */
-  frame?: { x: number; y: number; w: number; h: number; rx: number };
-  /** Optional micro year stamp coordinates. */
-  stamp?: { x: number; y: number; text: string; anchor: "middle" | "end" | "start" };
+  /** Hairline framing cartouche (Diagonal Seal). */
+  frame?: { x: number; y: number; w: number; h: number };
+  /** Year / house stamp. */
+  stamp?: {
+    x: number;
+    y: number;
+    text: string;
+    anchor: "middle" | "end" | "start";
+    size: number;
+    /** Tracking in SVG units (Latin only; Devanagari is never tracked). */
+    tracking: number;
+  };
 }
 
 const DIAGONAL_LETTERS = new Set(["A", "K", "M", "N", "V", "W", "X", "Y", "Z"]);
@@ -62,11 +90,15 @@ const NARROW_LETTERS = new Set(["I", "J", "L", "F", "T"]);
 const WIDE_LETTERS = new Set(["M", "W", "Q", "G", "O"]);
 
 /**
- * Optical kerning nudges (in SVG units within 400×400 space) for classic Latin pairs.
- * Negative pulls the pair closer; positive opens space so heavy serifs never collide.
+ * Optical kerning nudges (SVG units in the 400 space) for awkward Latin pairs. Negative pulls the
+ * pair closer; positive opens space so heavy serifs and italic terminals never collide.
  */
 const PAIR_KERN: Record<string, number> = {
-  KS: 2,
+  KS: 14,
+  KR: 10,
+  KB: 10,
+  XS: 12,
+  AS: 6,
   SK: 0,
   AV: -18,
   VA: -18,
@@ -95,10 +127,22 @@ const PAIR_KERN: Record<string, number> = {
   VS: -8,
 };
 
-/** Devanagari virama (halant) and attaching vowel signs / diacritics. */
-const VIRAMA = "\u094D";
-const DEVA_RANGE = /[\u0900-\u097F]/;
-const TALL_OR_WIDE_MATRA = /[\u093F\u0940\u0941\u0942\u0943\u0944\u0947\u0948\u094B\u094C\u094D]/;
+// ── Devanagari metrics ────────────────────────────────────────────────────────
+// Measured from Tiro Devanagari Marathi (canvas scan at 400 px, see README): the headline
+// (shirorekha) runs from 0.66 em to 0.7275 em above the baseline across the full advance; upper
+// matras (ि ी े ै ो ौ ं) rise to ~1.015 em; lower signs (ु ू ृ, rakar) drop to ~0.28 em.
+export const DEVA_METRICS = {
+  headTop: 0.7275,
+  headBottom: 0.66,
+  upperTop: 1.015,
+  lowerBottom: 0.28,
+} as const;
+
+const VIRAMA = "्";
+const DEVA_RANGE = /[ऀ-ॿ]/;
+const DEVA_UPPER = /[ँंिीॅेैॉोौ]/;
+const DEVA_LOWER = /[ुूृॄॢॣ]|्र/;
+const DEVA_CONSONANT = /[ऄ-हक़-ॡॲ-ॿ]/;
 const DEVA_DIGITS = ["०", "१", "२", "३", "४", "५", "६", "७", "८", "९"];
 
 export function classifyLatin(ch: string): LetterGeometry {
@@ -109,32 +153,24 @@ export function classifyLatin(ch: string): LetterGeometry {
 }
 
 export function extractLatinInitial(name: string): string {
-  const cleaned = name
-    .trim()
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "");
+  const cleaned = name.trim().normalize("NFKD").replace(/[̀-ͯ]/g, "");
   const match = /[A-Za-z]/.exec(cleaned);
-  return match ? match[0].toUpperCase() : "A";
+  if (!match) throw new Error(`[monogram] no Latin initial in "${name}"`);
+  return match[0].toUpperCase();
 }
 
 /**
- * Extract the first complete orthographic syllable (akshara) from a Devanagari word.
- * Never slices by codepoint [0]: uses `Intl.Segmenter` and continues across virama (`्`)
- * so conjuncts + matras (`काव्या` → `का`, `सिद्धार्थ` → `सि`, `श्रीया` → `श्री`, `प्रिया` → `प्रि`)
- * stay intact and never render broken half-forms.
+ * The first complete orthographic syllable (akshara) of a Devanagari word. Never slices by
+ * codepoint: `Intl.Segmenter` graphemes, continued across a virama so conjuncts and matras stay
+ * intact (`काव्या` → `का`, `सिद्धार्थ` → `सि`, `श्रीया` → `श्री`, `प्रिया` → `प्रि`).
  */
 export function extractDevanagariAkshara(name: string, lang: Lang = "hi"): string {
   const trimmed = name.trim();
-  if (!trimmed) return "क";
-  if (!DEVA_RANGE.test(trimmed)) return trimmed[0] ?? "क";
+  if (!DEVA_RANGE.test(trimmed)) throw new Error(`[monogram] no Devanagari akshara in "${name}"`);
 
   const segmenter = new Intl.Segmenter(lang === "mr" ? "mr" : "hi", { granularity: "grapheme" });
   const clusters = Array.from(segmenter.segment(trimmed), (s) => s.segment);
-  if (clusters.length === 0) return trimmed;
-
-  // Walk from the first Devanagari cluster; merge any virama-linked conjunct cluster chain.
   const startIdx = clusters.findIndex((c) => DEVA_RANGE.test(c));
-  if (startIdx < 0) return clusters[0];
 
   let akshara = clusters[startIdx];
   let idx = startIdx;
@@ -149,15 +185,42 @@ export function extractDevanagariAkshara(name: string, lang: Lang = "hi"): strin
   return akshara;
 }
 
-export function hasTallOrWideDevaAttachment(akshara: string): boolean {
-  return TALL_OR_WIDE_MATRA.test(akshara) || akshara.length >= 3;
+export function devaHasUpper(akshara: string): boolean {
+  // Reph (र् + consonant) sits above the headline too.
+  return DEVA_UPPER.test(akshara) || /^र्./.test(akshara);
+}
+
+export function devaHasLower(akshara: string): boolean {
+  return DEVA_LOWER.test(akshara);
+}
+
+export function devaIsConjunct(akshara: string): boolean {
+  return akshara.includes(VIRAMA);
+}
+
+/** Estimated advance in em for Tiro Devanagari Marathi (good to ±0.1 em; rails tolerate it). */
+export function devaAdvance(akshara: string): number {
+  const chars = Array.from(akshara);
+  let w = 0;
+  chars.forEach((ch, i) => {
+    const next = chars[i + 1];
+    if (DEVA_CONSONANT.test(ch) || /[ऄ-औ]/.test(ch)) {
+      const half = next === VIRAMA;
+      const isRakar = ch === "र" && chars[i - 1] === VIRAMA;
+      const isReph = ch === "र" && half && i === 0;
+      w += isRakar || isReph ? 0 : half ? 0.42 : 0.76;
+    } else if (/[ािीोौॉ]/.test(ch)) {
+      w += 0.26;
+    }
+  });
+  return Math.max(0.6, w);
 }
 
 export function toDevanagariDigits(str: string): string {
   return str.replace(/[0-9]/g, (d) => DEVA_DIGITS[Number(d)] ?? d);
 }
 
-/** Auto-select the strongest architectural Latin lockup mode for any pair of initials. */
+/** Auto-select the Latin lockup for any pair of initials. */
 export function pickLatinMode(
   a: string,
   b: string,
@@ -169,164 +232,257 @@ export function pickLatinMode(
   const gB = classifyLatin(b);
   if (gA === "stem" && gB === "stem") return "diagonal-seal";
   if (WIDE_LETTERS.has(a) && WIDE_LETTERS.has(b)) return "rule-counter";
+  if (
+    DIAGONAL_LETTERS.has(a) &&
+    DIAGONAL_LETTERS.has(b) &&
+    (WIDE_LETTERS.has(a) || WIDE_LETTERS.has(b))
+  )
+    return "rule-counter";
   return "interlock";
 }
 
-/** Auto-select Devanagari lockup: shirorekha rail for clean syllables, vertical seal for tall/conjunct aksharas. */
+/** Rail for clean aksharas; vertical seal when either carries a tall matra or a conjunct. */
 export function pickDevanagariMode(a: string, b: string): DevanagariLockupMode {
-  if (hasTallOrWideDevaAttachment(a) || hasTallOrWideDevaAttachment(b)) {
-    return "vertical-seal";
-  }
-  return "shirorekha-rail";
+  const tall = (g: string) => devaHasUpper(g) || devaIsConjunct(g);
+  return tall(a) || tall(b) ? "vertical-seal" : "shirorekha-rail";
+}
+
+const round = (n: number) => Math.round(n * 100) / 100;
+
+function devaRail(
+  glyphA: string,
+  glyphB: string,
+): Pick<MonogramLayout, "a" | "b" | "rails" | "rules" | "bindu" | "stamp"> & { stampY: number } {
+  const { headTop, headBottom, upperTop, lowerBottom } = DEVA_METRICS;
+  const wA = devaAdvance(glyphA);
+  const wB = devaAdvance(glyphB);
+  const gap = 0.42;
+  // Fit the row (plus rail overhang) into ~290 units.
+  const F = Math.min(150, 290 / (wA + gap + wB + 0.44));
+  const total = (wA + gap + wB) * F;
+  const left = 200 - total / 2;
+  const right = 200 + total / 2;
+  const hasUpper = devaHasUpper(glyphA) || devaHasUpper(glyphB);
+  const hasLower = devaHasLower(glyphA) || devaHasLower(glyphB);
+  // Centre the ink box (top of rail / matras … baseline / lower signs) at y≈200.
+  const top = (hasUpper ? upperTop : headTop) * F;
+  const bottom = (hasLower ? lowerBottom : 0) * F;
+  const baseline = 196 + (top - bottom) / 2;
+  const overhang = 0.22 * F;
+  const datumY = baseline + bottom + 0.27 * F;
+  return {
+    a: {
+      x: round(left + (wA * F) / 2),
+      y: round(baseline),
+      fontSize: round(F),
+      cx: round(left + (wA * F) / 2),
+      cy: round(baseline - 0.4 * F),
+    },
+    b: {
+      x: round(right - (wB * F) / 2),
+      y: round(baseline),
+      fontSize: round(F),
+      cx: round(right - (wB * F) / 2),
+      cy: round(baseline - 0.4 * F),
+    },
+    rails: [
+      {
+        x: round(left - overhang),
+        y: round(baseline - headTop * F),
+        w: round(total + overhang * 2),
+        h: round((headTop - headBottom) * F),
+      },
+    ],
+    rules: [
+      {
+        x1: round(left - overhang),
+        y1: round(datumY),
+        x2: round(right + overhang),
+        y2: round(datumY),
+        width: 1.4,
+      },
+    ],
+    bindu: {
+      cx: round(left + wA * F + (gap * F) / 2),
+      cy: round(baseline - 0.3 * F),
+      r: round(0.028 * F),
+    },
+    stampY: round(datumY + 32),
+  };
 }
 
 export function computeMonogramLayout(input: MonogramInput): MonogramLayout {
   const isIndicScript = input.lang === "hi" || input.lang === "mr";
   const yearFull = (input.year ?? "2027").trim();
   const yearShort = yearFull.slice(-2);
+  const base = { lang: input.lang, viewBox: [0, 0, 400, 400] as [number, number, number, number] };
 
   if (isIndicScript) {
     const glyphA = input.overrideA?.trim() || extractDevanagariAkshara(input.partnerA, input.lang);
     const glyphB = input.overrideB?.trim() || extractDevanagariAkshara(input.partnerB, input.lang);
-    const devaMode = pickDevanagariMode(glyphA, glyphB);
+    const picked = pickDevanagariMode(glyphA, glyphB);
+    const devaMode: DevanagariLockupMode = input.compact ? "shirorekha-rail" : picked;
     const yearStamp = toDevanagariDigits(yearFull);
-
-    if (devaMode === "vertical-seal") {
-      // Clean horizontal hairline rule (no bindu touching upper matra loops) + generous clearance
-      // so tall matras (ि, ी, ै) on Akshara2 have crisp air below the divider.
-      return {
-        script: "devanagari",
-        lang: input.lang,
-        glyphA,
-        glyphB,
-        yearShort: toDevanagariDigits(yearShort),
-        yearFull: yearStamp,
-        devaMode,
-        viewBox: [0, 0, 400, 400],
-        a: { x: 200, y: 146, fontSize: 112 },
-        b: { x: 200, y: 318, fontSize: 112 },
-        knockoutB: false,
-        knockoutWidth: 0,
-        rules: [{ x1: 120, y1: 184, x2: 280, y2: 184, width: 1.5 }],
-        stamp: { x: 200, y: 376, text: yearStamp, anchor: "middle" },
-      };
-    }
-
-    // Shirorekha Unification: both bare aksharas aligned on a single baseline with an intentional
-    // wide architectural overline (clear gap above glyph shirorekhas — zero double-bar clash),
-    // centred bindu separator, and lower datum hairline.
-    return {
-      script: "devanagari",
-      lang: input.lang,
+    const common = {
+      ...base,
+      script: "devanagari" as const,
       glyphA,
       glyphB,
       yearShort: toDevanagariDigits(yearShort),
       yearFull: yearStamp,
       devaMode,
-      viewBox: [0, 0, 400, 400],
-      a: { x: 128, y: 248, fontSize: 142 },
-      b: { x: 272, y: 248, fontSize: 142 },
+      mode: devaMode,
       knockoutB: false,
       knockoutWidth: 0,
-      rules: [
-        // Architectural overline framing bar with generous air above natural glyph shirorekha
-        { x1: 68, y1: 116, x2: 332, y2: 116, width: 1.4 },
-        // Lower architectural datum hairline
-        { x1: 68, y1: 298, x2: 332, y2: 298, width: 1.4 },
-      ],
-      bindu: { cx: 200, cy: 208, r: 4.2 },
-      stamp: { x: 200, y: 344, text: yearStamp, anchor: "middle" },
+    };
+
+    if (devaMode === "vertical-seal") {
+      const { headTop, upperTop, lowerBottom } = DEVA_METRICS;
+      const F = 116;
+      const topA = (devaHasUpper(glyphA) ? upperTop : headTop) * F;
+      const botA = (devaHasLower(glyphA) ? lowerBottom : 0) * F;
+      const topB = (devaHasUpper(glyphB) ? upperTop : headTop) * F;
+      const botB = (devaHasLower(glyphB) ? lowerBottom : 0) * F;
+      const air = 0.2 * F;
+      const stampGap = 56;
+      const height = topA + botA + air * 2 + topB + botB + stampGap;
+      const y0 = (400 - height) / 2;
+      const yA = y0 + topA;
+      const yRule = yA + botA + air;
+      const yB = yRule + air + topB;
+      const halfRule = Math.max(devaAdvance(glyphA), devaAdvance(glyphB)) * F * 0.42;
+      return {
+        ...common,
+        a: { x: 200, y: round(yA), fontSize: F, cx: 200, cy: round(yA - 0.4 * F) },
+        b: { x: 200, y: round(yB), fontSize: F, cx: 200, cy: round(yB - 0.4 * F) },
+        rules: [
+          {
+            x1: round(200 - halfRule),
+            y1: round(yRule),
+            x2: round(200 + halfRule),
+            y2: round(yRule),
+            width: 1.4,
+          },
+        ],
+        rails: [],
+        stamp: {
+          x: 200,
+          y: round(yB + botB + stampGap - 6),
+          text: yearStamp,
+          anchor: "middle",
+          size: 20,
+          tracking: 0,
+        },
+      };
+    }
+
+    const rail = devaRail(glyphA, glyphB);
+    return {
+      ...common,
+      a: rail.a,
+      b: rail.b,
+      rails: rail.rails,
+      rules: rail.rules,
+      bindu: rail.bindu,
+      stamp: { x: 200, y: rail.stampY, text: yearStamp, anchor: "middle", size: 20, tracking: 0 },
     };
   }
 
-  // ── Latin Engine ──────────────────────────────────────────────────────────
+  // ── Latin ──────────────────────────────────────────────────────────────────
   const glyphA = input.overrideA?.trim().toUpperCase() || extractLatinInitial(input.partnerA);
   const glyphB = input.overrideB?.trim().toUpperCase() || extractLatinInitial(input.partnerB);
   const geomA = classifyLatin(glyphA);
   const geomB = classifyLatin(glyphB);
   const latinMode = pickLatinMode(glyphA, glyphB, input.mode);
-  const pairKey = `${glyphA}${glyphB}`;
-
-  if (latinMode === "diagonal-seal") {
-    // Upper-left I1, lower-right I2 across a razor-thin 45° architectural hairline slash
-    // inside a crisp square cartouche with tabular year stamp in lower-left.
-    const narrowA = NARROW_LETTERS.has(glyphA) ? 4 : 0;
-    const narrowB = NARROW_LETTERS.has(glyphB) ? -4 : 0;
-    return {
-      script: "latin",
-      lang: input.lang,
-      glyphA,
-      glyphB,
-      yearShort,
-      yearFull,
-      latinMode,
-      geomA,
-      geomB,
-      viewBox: [0, 0, 400, 400],
-      a: { x: 138 + narrowA, y: 174, fontSize: 134, italic: false },
-      b: { x: 262 + narrowB, y: 300, fontSize: 134, italic: true },
-      knockoutB: false,
-      knockoutWidth: 0,
-      rules: [{ x1: 112, y1: 288, x2: 288, y2: 112, width: 1.35 }],
-      frame: { x: 40, y: 40, w: 320, h: 320, rx: 0 },
-      stamp: { x: 70, y: 332, text: `EST. ${yearShort}`, anchor: "start" },
-    };
-  }
-
-  if (latinMode === "rule-counter") {
-    // Aesop / Celine ultra-minimal: wide-tracked glyphs separated by a tall architectural bar.
-    const wideScale = WIDE_LETTERS.has(glyphA) || WIDE_LETTERS.has(glyphB) ? 142 : 156;
-    const offset = WIDE_LETTERS.has(glyphA) && WIDE_LETTERS.has(glyphB) ? 94 : 84;
-    return {
-      script: "latin",
-      lang: input.lang,
-      glyphA,
-      glyphB,
-      yearShort,
-      yearFull,
-      latinMode,
-      geomA,
-      geomB,
-      viewBox: [0, 0, 400, 400],
-      a: { x: 200 - offset, y: 244, fontSize: wideScale, italic: false },
-      b: { x: 200 + offset, y: 244, fontSize: wideScale, italic: false },
-      knockoutB: false,
-      knockoutWidth: 0,
-      rules: [{ x1: 200, y1: 86, x2: 200, y2: 294, width: 1.35 }],
-      stamp: { x: 200, y: 344, text: `EST. ${yearFull}`, anchor: "middle" },
-    };
-  }
-
-  // Default: Interlock Axis — pair-specific optical kerning + slight vertical step on I2
-  // with background-coloured stroke knockout (`paint-order: stroke fill`) so crossing serifs
-  // weave cleanly like an engraved Parisian couture emblem.
-  const kern = PAIR_KERN[pairKey] ?? 0;
-  const widthAdjA = WIDE_LETTERS.has(glyphA) ? 14 : NARROW_LETTERS.has(glyphA) ? -14 : 0;
-  const widthAdjB = WIDE_LETTERS.has(glyphB) ? 14 : NARROW_LETTERS.has(glyphB) ? -14 : 0;
-  const halfSpan = Math.max(40, Math.min(72, 54 + (widthAdjA + widthAdjB) * 0.45 + kern * 0.5));
-  const baseFontSize = WIDE_LETTERS.has(glyphA) || WIDE_LETTERS.has(glyphB) ? 182 : 196;
-
-  return {
-    script: "latin",
-    lang: input.lang,
+  const common = {
+    ...base,
+    script: "latin" as const,
     glyphA,
     glyphB,
     yearShort,
     yearFull,
-    latinMode: "interlock",
+    latinMode,
+    mode: latinMode,
     geomA,
     geomB,
-    viewBox: [0, 0, 400, 400],
-    a: { x: 200 - halfSpan, y: 226, fontSize: baseFontSize, italic: false },
-    b: { x: 200 + halfSpan + 6, y: 246, fontSize: baseFontSize, italic: true },
+    rails: [],
+  };
+
+  if (latinMode === "diagonal-seal") {
+    // I1 upper-left, I2 lower-right across a 45° hairline inside a square cartouche.
+    const narrowA = NARROW_LETTERS.has(glyphA) ? 4 : 0;
+    const narrowB = NARROW_LETTERS.has(glyphB) ? -4 : 0;
+    const F = 134;
+    return {
+      ...common,
+      a: { x: 138 + narrowA, y: 174, fontSize: F, cx: 138 + narrowA, cy: 174 - 0.36 * F },
+      b: {
+        x: 262 + narrowB,
+        y: 300,
+        fontSize: F,
+        italic: true,
+        cx: 262 + narrowB,
+        cy: 300 - 0.36 * F,
+      },
+      knockoutB: false,
+      knockoutWidth: 0,
+      rules: [{ x1: 112, y1: 288, x2: 288, y2: 112, width: 1.35 }],
+      frame: { x: 40, y: 40, w: 320, h: 320 },
+      stamp: { x: 70, y: 334, text: `EST. ${yearShort}`, anchor: "start", size: 16, tracking: 3.2 },
+    };
+  }
+
+  if (latinMode === "rule-counter") {
+    // Aesop / Celine minimal: two capitals either side of a tall architectural rule.
+    const wide = WIDE_LETTERS.has(glyphA) || WIDE_LETTERS.has(glyphB);
+    const F = wide ? 142 : 156;
+    const offset = WIDE_LETTERS.has(glyphA) && WIDE_LETTERS.has(glyphB) ? 94 : 84;
+    return {
+      ...common,
+      a: { x: 200 - offset, y: 244, fontSize: F, cx: 200 - offset, cy: 244 - 0.36 * F },
+      b: { x: 200 + offset, y: 244, fontSize: F, cx: 200 + offset, cy: 244 - 0.36 * F },
+      knockoutB: false,
+      knockoutWidth: 0,
+      rules: [{ x1: 200, y1: 86, x2: 200, y2: 294, width: 1.35 }],
+      stamp: {
+        x: 200,
+        y: 340,
+        text: `EST. ${yearFull}`,
+        anchor: "middle",
+        size: 16,
+        tracking: 3.2,
+      },
+    };
+  }
+
+  // Interlock Axis: pair-specific optical kerning, I2 stepped down and italic, with a canvas-
+  // coloured knockout halo where strokes cross (solid grounds only).
+  const kern = PAIR_KERN[`${glyphA}${glyphB}`] ?? 0;
+  const widthAdjA = WIDE_LETTERS.has(glyphA) ? 14 : NARROW_LETTERS.has(glyphA) ? -14 : 0;
+  const widthAdjB = WIDE_LETTERS.has(glyphB) ? 14 : NARROW_LETTERS.has(glyphB) ? -14 : 0;
+  const halfSpan = Math.max(40, Math.min(72, 54 + (widthAdjA + widthAdjB) * 0.45 + kern * 0.5));
+  const F = WIDE_LETTERS.has(glyphA) || WIDE_LETTERS.has(glyphB) ? 182 : 196;
+  const ax = 200 - halfSpan;
+  const bx = 200 + halfSpan + 6;
+  return {
+    ...common,
+    a: { x: ax, y: 226, fontSize: F, cx: ax, cy: 226 - 0.36 * F },
+    b: { x: bx, y: 242, fontSize: F, italic: true, cx: bx, cy: 242 - 0.36 * F },
     knockoutB: true,
     knockoutWidth: 9,
-    rules: [{ x1: 68, y1: 310, x2: 332, y2: 310, width: 1.35 }],
-    stamp: { x: 200, y: 356, text: `${glyphA} / ${glyphB} · ${yearShort}`, anchor: "middle" },
+    rules: [{ x1: 76, y1: 300, x2: 324, y2: 300, width: 1.35 }],
+    stamp: {
+      x: 200,
+      y: 340,
+      text: `${glyphA} / ${glyphB} · ${yearShort}`,
+      anchor: "middle",
+      size: 18,
+      tracking: 4.6,
+    },
   };
 }
 
-/** Curated verification pairs for the Monogram Specimen Sheet (Latin + Hindi + Marathi). */
+/** Curated verification pairs for the specimen sheet (Latin + Hindi + Marathi). */
 export interface SpecimenPair {
   id: string;
   label: string;
@@ -342,12 +498,11 @@ export interface SpecimenPair {
 export const SPECIMEN_PAIRS: readonly SpecimenPair[] = [
   {
     id: "ks-auto",
-    label: "K & S · Interlock (Demo)",
+    label: "K & S · Interlock (demo)",
     partnerA: "Kavya",
     partnerB: "Siddharth",
     lang: "en",
-    mode: "auto",
-    note: "Diagonal + Curved → Interlock Axis with optical kern & stroke halo",
+    note: "Diagonal + curved → interlock axis, kerned so the S terminal clears the K leg",
   },
   {
     id: "aa-auto",
@@ -355,8 +510,7 @@ export const SPECIMEN_PAIRS: readonly SpecimenPair[] = [
     partnerA: "Aarav",
     partnerB: "Ananya",
     lang: "en",
-    mode: "auto",
-    note: "Identical initials → 45° hairline slash & architectural cartouche",
+    note: "Identical initials → 45° hairline and cartouche; they never collide",
   },
   {
     id: "mw-auto",
@@ -364,8 +518,7 @@ export const SPECIMEN_PAIRS: readonly SpecimenPair[] = [
     partnerA: "Meera",
     partnerB: "Waseem",
     lang: "en",
-    mode: "auto",
-    note: "Wide symmetric diagonals → tall Aesop-style vertical axis bar",
+    note: "Two wide diagonals → tall Aesop-style axis rule",
   },
   {
     id: "ij-auto",
@@ -373,17 +526,16 @@ export const SPECIMEN_PAIRS: readonly SpecimenPair[] = [
     partnerA: "Ishaan",
     partnerB: "Jiya",
     lang: "en",
-    mode: "auto",
-    note: "Narrow vertical stems → balanced seal without crowding",
+    note: "Two narrow stems → seal, balanced without crowding",
   },
   {
     id: "av-interlock",
-    label: "A & V · Tight Tapered Kern",
+    label: "A & V · Interlock",
     partnerA: "Aditi",
     partnerB: "Vikram",
     lang: "en",
     mode: "interlock",
-    note: "Counter-angled diagonals pulled tight via PAIR_KERN (-18)",
+    note: "Counter-angled diagonals pulled tight by the kerning table (−18)",
   },
   {
     id: "qj-rule",
@@ -392,42 +544,42 @@ export const SPECIMEN_PAIRS: readonly SpecimenPair[] = [
     partnerB: "Jhanvi",
     lang: "en",
     mode: "rule-counter",
-    note: "Descender tail Q separated cleanly from narrow J",
+    note: "The Q tail kept clear of the narrow J",
   },
   {
     id: "deva-bare",
     label: "क & स · Shirorekha Rail",
-    partnerA: "क",
-    partnerB: "स",
+    partnerA: "कविता",
+    partnerB: "समीर",
     lang: "hi",
     overrideA: "क",
     overrideB: "स",
-    note: "Unified shirorekha top bar + centred bindu, zero letter-spacing",
+    note: "One rail fused onto both headlines (0.66–0.73 em), bindu between, no tracking",
   },
   {
     id: "deva-demo",
-    label: "का & सि · Vertical Seal (Demo HI)",
+    label: "का & सि · Vertical Seal (demo)",
     partnerA: "काव्या",
     partnerB: "सिद्धार्थ",
     lang: "hi",
-    note: "Full akshara extraction (का + सि); matra auto-selects vertical seal",
+    note: "Akshara extraction (का + सि); the ि matra triggers the stacked seal",
   },
   {
     id: "deva-conjunct",
-    label: "श्री & प्रि · Conjunct Preservation",
+    label: "श्री & प्रि · Conjuncts",
     partnerA: "श्रीया",
     partnerB: "प्रिया",
     lang: "hi",
-    note: "Intl.Segmenter + virama continuation keeps conjuncts unbroken",
+    note: "Segmenter + virama continuation keeps conjuncts whole",
   },
   {
     id: "marathi-locl",
-    label: "ल & श · Marathi locl Forms",
+    label: "ल & श · Marathi forms",
     partnerA: "लक्ष्मी",
     partnerB: "शंतनू",
     lang: "mr",
     overrideA: "ल",
     overrideB: "श",
-    note: "lang='mr' in Tiro Devanagari Marathi preserves authentic Marathi ल & श",
+    note: "lang=mr in Tiro Devanagari Marathi gives the Marathi ल and श",
   },
 ];

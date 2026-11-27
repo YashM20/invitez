@@ -1,23 +1,72 @@
 /**
- * Section 2 · Hero — The Kinetic Lock-Up (`185vh` scroll track, `100svh` sticky stage).
+ * Section 2 · Hero: the kinetic lock-up (`200svh` track, `100svh` sticky stage).
  *
- * Signature Moment: Partner A's monumental initial sits near the left edge and Partner B's
- * near the right edge, framing the crisp 3:4 editorial couple portrait between them.
- * On scroll, both initials glide steadily inward via compositor-only `translate3d` and lock
- * into the couple's unified house monogram with architectural hairline rule & year stamp.
+ * Partner A's initial sits at the left edge, Partner B's at the right, flanking a 3:4 portrait.
+ * Scrolling glides them inward and down until they lock into the house monogram in the lower
+ * third of the photo (below the couple's faces); the rule draws in, the year stamp settles, and
+ * the header crest takes over.
+ *
+ * Every moving piece is an SVG drawn in the engine's 400×400 space, so the locked frame is the
+ * exact `<MonogramMark>`. Each glyph is rendered twice: espresso ink behind the portrait, and
+ * ivory inside the portrait's clip, so a letter is ink on bone and ivory on the photo at every
+ * scroll position (no washed-out veil, no sticker halo). Only transform and opacity animate:
+ * native `animation-timeline` where supported, the core `--p` hub otherwise.
  */
-import { useEffect, useRef, type CSSProperties } from "react";
+import { useCallback, useRef, type CSSProperties } from "react";
 import {
   LoopZone,
   formatDateSpan,
   langAttrs,
+  supportsScrollTimeline,
   useInvite,
   usePrefersReducedMotion,
   useScrollProgress,
 } from "../core";
 import { Photo, type PhotoKey } from "./assets";
 import { MG } from "./copy";
-import { computeMonogramLayout, type MonogramModePreference } from "./monogramEngine";
+import {
+  computeMonogramLayout,
+  type MonogramLayout,
+  type MonogramModePreference,
+} from "./monogramEngine";
+import { MonogramSvg } from "./MonogramMark";
+
+const NATIVE = typeof window !== "undefined" && supportsScrollTimeline();
+/** Progress at which the header crest takes over. */
+const LOCK_AT = 0.9;
+
+function glyphVars(layout: MonogramLayout, which: "a" | "b"): CSSProperties {
+  const g = layout[which];
+  return {
+    "--gx": ((g.cx - 200) / 400).toFixed(4),
+    "--gy": ((g.cy - 200) / 400).toFixed(4),
+    "--fs": (g.fontSize / 400).toFixed(4),
+    "--dir": which === "a" ? -1 : 1,
+  } as CSSProperties;
+}
+
+function Kinetic({ layout, tone }: { layout: MonogramLayout; tone: "ink" | "ivory" }) {
+  const ivory = tone === "ivory";
+  return (
+    <div className={`mg-kin mg-kin--${tone}`} aria-hidden="true">
+      {ivory && <MonogramSvg layout={layout} parts={["structure"]} className="mg-kin__structure" />}
+      <MonogramSvg
+        layout={layout}
+        parts={["a"]}
+        className="mg-kin__glyph mg-kin__glyph--a"
+        style={glyphVars(layout, "a")}
+      />
+      <MonogramSvg
+        layout={layout}
+        parts={["b"]}
+        halo={false}
+        className="mg-kin__glyph mg-kin__glyph--b"
+        style={glyphVars(layout, "b")}
+      />
+      {ivory && <MonogramSvg layout={layout} parts={["stamp"]} className="mg-kin__stamp" />}
+    </div>
+  );
+}
 
 export function Hero({
   photo,
@@ -35,161 +84,92 @@ export function Hero({
   const reduced = usePrefersReducedMotion();
   const lockedRef = useRef(false);
 
-  const aFirst = t(config.partnerA.firstName);
-  const bFirst = t(config.partnerB.firstName);
   const aFull = t(config.partnerA.displayName);
   const bFull = t(config.partnerB.displayName);
   const dateLine = config.dateLine ? t(config.dateLine) : formatDateSpan(config, events, lang);
-
   const layout = computeMonogramLayout({
-    partnerA: aFirst,
-    partnerB: bFirst,
+    partnerA: t(config.partnerA.firstName),
+    partnerB: t(config.partnerB.firstName),
     lang,
     year,
     mode,
   });
 
-  // Shared core scroll hub writes `--p` (0..1) while hero is in view; drives compositor transforms.
-  useScrollProgress(sectionRef, {
-    range: "contain",
-    cssVar: "--p",
-    onProgress: (p) => {
-      const nextLocked = p >= 0.88;
-      if (nextLocked !== lockedRef.current) {
-        lockedRef.current = nextLocked;
-        onLockChange?.(nextLocked);
+  const onProgress = useCallback(
+    (p: number) => {
+      const next = p >= LOCK_AT;
+      if (next !== lockedRef.current) {
+        lockedRef.current = next;
+        onLockChange?.(next);
       }
     },
+    [onLockChange],
+  );
+  // Native timelines need no `--p`; the hub still reports progress for the header hand-off.
+  useScrollProgress(sectionRef, {
+    range: "contain",
+    cssVar: NATIVE || reduced ? null : "--p",
+    onProgress,
   });
-
-  // Under reduced motion, immediately lock the emblem and keep the header crest ready on scroll.
-  useEffect(() => {
-    if (!reduced) return;
-    const el = sectionRef.current;
-    if (el) el.style.setProperty("--p", "1");
-  }, [reduced]);
-
-  const isIndic = layout.script === "devanagari";
-  // Convert the engine's exact locked target coordinates (in 400×400 space) to em offsets
-  // relative to stage centre so the kinetic HTML glyphs land on the exact monogram lockup.
-  const lockedOffsetAx = ((layout.a.x - 200) / 400) * 1.45;
-  const lockedOffsetAy = ((layout.a.y - 235) / 400) * 1.45;
-  const lockedOffsetBx = ((layout.b.x - 200) / 400) * 1.45;
-  const lockedOffsetBy = ((layout.b.y - 235) / 400) * 1.45;
-
-  const lockVars = {
-    "--mg-lock-ax": `${lockedOffsetAx.toFixed(3)}em`,
-    "--mg-lock-ay": `${lockedOffsetAy.toFixed(3)}em`,
-    "--mg-lock-bx": `${lockedOffsetBx.toFixed(3)}em`,
-    "--mg-lock-by": `${lockedOffsetBy.toFixed(3)}em`,
-  } as CSSProperties;
 
   return (
     <section
       ref={sectionRef}
       id="mg-hero"
       className="mg-hero"
-      data-script={isIndic ? "indic" : "latin"}
-      data-mode={layout.latinMode ?? layout.devaMode}
+      data-native={NATIVE ? "" : undefined}
       data-reduced={reduced ? "" : undefined}
+      data-script={layout.script === "devanagari" ? "indic" : "latin"}
+      data-mode={layout.mode}
       aria-labelledby="mg-hero-names"
     >
       <div className="mg-hero__sticky">
-        {/* Architectural top inscription strip */}
         <div className="mg-hero__bar">
           <p className="mg-hero__inscription" {...langAttrs(lang)}>
             <span className="mg-hero__inscription-kicker">{t(MG.invitationFor)}</span>
-            <span className="mg-hero__inscription-sep" aria-hidden="true">
-              ·
-            </span>
             <span className="mg-hero__inscription-guest">{greeting}</span>
           </p>
           <p className="mg-hero__edition-tag" {...langAttrs(lang)}>
-            <span>{t(MG.editionLabel)}</span>
-            <span className="mg-hero__inscription-sep" aria-hidden="true">
-              ·
-            </span>
-            <span>{t(config.city)}</span>
+            {t(MG.editionLabel)} · {t(config.city)}
           </p>
         </div>
 
-        {/* Central kinetic theatre: 3:4 portrait flanked by monumental gliding initials */}
-        <div className="mg-hero__theatre" style={lockVars}>
-          <LoopZone className="mg-hero__portrait-wrap">
-            <div className="mg-hero__portrait-frame">
-              <div className="mg-hero__portrait-drift">
+        <div className="mg-hero__theatre">
+          <div className="mg-hero__stage">
+            <Kinetic layout={layout} tone="ink" />
+            <LoopZone className="mg-hero__portrait">
+              <div className="mg-hero__drift">
                 <Photo
                   name={photo}
                   priority
-                  sizes="(min-width: 1024px) 34vw, (min-width: 768px) 52vw, 76vw"
-                  className="mg-hero__portrait-img"
+                  sizes="(min-width: 900px) 420px, 74vw"
+                  className="mg-hero__img"
                 />
               </div>
-              <div className="mg-hero__portrait-veil" aria-hidden="true" />
-            </div>
-          </LoopZone>
-
-          {/* Gliding initials: dark ink on bone flanks crossfading compositor-only to luminous ivory
-              over the lower warm editorial gradient — keeping faces bright & zero white sticker stroke. */}
-          <div className="mg-hero__kinetic" aria-hidden="true">
-            {layout.devaMode === "shirorekha-rail" && <span className="mg-hero__shirorekha" />}
-
-            <span
-              className="mg-hero__initial mg-hero__initial--a"
-              lang={lang}
-              data-script={isIndic ? "indic" : undefined}
-            >
-              <span className="mg-hero__glyph mg-hero__glyph--ink">{layout.glyphA}</span>
-              <span className="mg-hero__glyph mg-hero__glyph--light">{layout.glyphA}</span>
-            </span>
-
-            {/* Axis hairline / diagonal slash / bindu that draws in as initials lock */}
-            <span className="mg-hero__axis">
-              {layout.bindu ? <span className="mg-hero__bindu" /> : null}
-            </span>
-
-            <span
-              className={
-                layout.b.italic
-                  ? "mg-hero__initial mg-hero__initial--b is-italic"
-                  : "mg-hero__initial mg-hero__initial--b"
-              }
-              lang={lang}
-              data-script={isIndic ? "indic" : undefined}
-            >
-              <span className="mg-hero__glyph mg-hero__glyph--ink">{layout.glyphB}</span>
-              <span className="mg-hero__glyph mg-hero__glyph--light">{layout.glyphB}</span>
-            </span>
-
-            {/* Year stamp reveals cleanly beneath the hairline bar once lock-up completes */}
-            {layout.stamp && (
-              <span className="mg-hero__stamp" {...langAttrs(lang)}>
-                {layout.stamp.text}
-              </span>
-            )}
+              <div className="mg-hero__veil" aria-hidden="true" />
+              <Kinetic layout={layout} tone="ivory" />
+            </LoopZone>
           </div>
         </div>
 
-        {/* Colour-block lower editorial band */}
         <div className="mg-hero__band">
           <div className="mg-hero__band-inner">
             <div className="mg-hero__identity">
               <h1 id="mg-hero-names" className="mg-hero__names" {...langAttrs(lang)}>
-                <span>{aFull}</span>
-                <span className="mg-hero__names-amp" aria-hidden="true">
-                  &amp;
+                <span className="mg-nowrap">{aFull}</span>{" "}
+                <span className="mg-nowrap">
+                  <span className="mg-hero__amp" aria-hidden="true">
+                    &amp;
+                  </span>{" "}
+                  {bFull}
                 </span>
-                <span>{bFull}</span>
               </h1>
               <p className="mg-hero__sub" {...langAttrs(lang)}>
-                <span>{dateLine}</span>
-                <span className="mg-hero__sub-sep" aria-hidden="true">
-                  /
-                </span>
-                <span>{t(config.city)}</span>
+                <span className="mg-nowrap">{dateLine}</span>
+                <span className="mg-hero__sub-sep" aria-hidden="true" />
+                <span className="mg-nowrap">{t(config.city)}</span>
               </p>
             </div>
-
             <div className="mg-hero__cue" aria-hidden="true">
               <span className="mg-hero__cue-text" {...langAttrs(lang)}>
                 {t(MG.scrollToLock)}

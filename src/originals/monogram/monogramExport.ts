@@ -45,13 +45,19 @@ export function buildMonogramSvgString(input: MonogramInput, style: ExportStyle)
 
   if (layout.frame) {
     parts.push(
-      `  <rect x="${layout.frame.x}" y="${layout.frame.y}" width="${layout.frame.w}" height="${layout.frame.h}" rx="${layout.frame.rx}" fill="none" stroke="${style.ink}" stroke-width="1.4" opacity="0.78" />`,
+      `  <rect x="${layout.frame.x}" y="${layout.frame.y}" width="${layout.frame.w}" height="${layout.frame.h}" fill="none" stroke="${style.ink}" stroke-width="1.4" opacity="0.78" />`,
     );
   }
 
   for (const r of layout.rules) {
     parts.push(
       `  <line x1="${r.x1}" y1="${r.y1}" x2="${r.x2}" y2="${r.y2}" stroke="${style.ink}" stroke-width="${r.width}" opacity="0.74" />`,
+    );
+  }
+
+  for (const r of layout.rails) {
+    parts.push(
+      `  <rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="${style.ink}" />`,
     );
   }
 
@@ -74,9 +80,9 @@ export function buildMonogramSvgString(input: MonogramInput, style: ExportStyle)
   );
 
   if (layout.stamp) {
-    const ls = isIndic ? "" : ' letter-spacing="3.2"';
+    const ls = layout.stamp.tracking ? ` letter-spacing="${layout.stamp.tracking}"` : "";
     parts.push(
-      `  <text x="${layout.stamp.x}" y="${layout.stamp.y}" text-anchor="${layout.stamp.anchor}" fill="${style.ink}" opacity="0.72" font-family="${monoFamily}" font-size="${isIndic ? 16 : 14}"${ls}>${escapeXml(layout.stamp.text)}</text>`,
+      `  <text x="${layout.stamp.x}" y="${layout.stamp.y}" text-anchor="${layout.stamp.anchor}" fill="${style.ink}" opacity="0.8" font-family="${monoFamily}" font-size="${layout.stamp.size}" font-weight="500"${ls}>${escapeXml(layout.stamp.text)}</text>`,
     );
   }
 
@@ -125,6 +131,9 @@ function drawMonogramToContext(
   }
   ctx.restore();
 
+  ctx.fillStyle = style.ink;
+  for (const r of layout.rails) ctx.fillRect(r.x, r.y, r.w, r.h);
+
   if (layout.bindu) {
     ctx.fillStyle = style.ink;
     ctx.beginPath();
@@ -158,8 +167,9 @@ function drawMonogramToContext(
   if (layout.stamp) {
     ctx.save();
     ctx.fillStyle = style.ink;
-    ctx.globalAlpha = 0.72;
-    ctx.font = `400 ${isIndic ? 16 : 14}px ${monoFamily}`;
+    ctx.globalAlpha = 0.8;
+    ctx.font = `500 ${layout.stamp.size}px ${monoFamily}`;
+    if (!isIndic) ctx.letterSpacing = `${layout.stamp.tracking}px`;
     ctx.textAlign =
       layout.stamp.anchor === "start" ? "left" : layout.stamp.anchor === "end" ? "right" : "center";
     ctx.fillText(layout.stamp.text, layout.stamp.x, layout.stamp.y);
@@ -167,6 +177,27 @@ function drawMonogramToContext(
   }
 
   ctx.restore();
+}
+
+/** Loads exactly the faces a layout needs (Tiro may never have loaded in the English view). */
+async function ensureFonts(layout: MonogramLayout, extra: string[] = []): Promise<void> {
+  const isIndic = layout.script === "devanagari";
+  const glyphs = `${layout.glyphA}${layout.glyphB}`;
+  const loads = isIndic
+    ? [
+        document.fonts.load('400 100px "Tiro Devanagari Marathi"', glyphs),
+        document.fonts.load('500 20px "Noto Sans Devanagari"', layout.yearFull),
+      ]
+    : [
+        document.fonts.load('350 100px "Fraunces"', glyphs),
+        document.fonts.load('italic 350 100px "Fraunces"', glyphs),
+        document.fonts.load('500 20px "IBM Plex Mono"', layout.stamp?.text ?? "0"),
+      ];
+  for (const f of extra) loads.push(document.fonts.load(f));
+  const faces = await Promise.all(loads);
+  if (faces.slice(0, 1).every((list) => list.length === 0)) {
+    throw new Error("[monogram] monogram webfont failed to load; refusing to export a fallback");
+  }
 }
 
 function triggerDownload(blob: Blob, filename: string) {
@@ -194,8 +225,8 @@ export async function downloadMonogramPng(
   filename: string,
   size = 2048,
 ): Promise<void> {
-  await document.fonts.ready;
   const layout = computeMonogramLayout(input);
+  await ensureFonts(layout);
   const canvas = document.createElement("canvas");
   canvas.width = size;
   canvas.height = size;
@@ -221,11 +252,18 @@ export interface RsvpPassData {
   dateLine: string;
   city: string;
   events: { title: string; when: string; venue: string; count: number }[];
+  /** Localised pass strings (the pass follows the guest's language). */
+  labels: { pass: string; guests: (n: number) => string; house: string };
 }
 
 /** Downloads a 1200×1600 monogrammed Confirmation & Keepsake Pass PNG after RSVP. */
 export async function downloadRsvpPassPng(data: RsvpPassData, filename: string): Promise<void> {
-  await document.fonts.ready;
+  await ensureFonts(computeMonogramLayout(data.monogram), [
+    '400 54px "Fraunces"',
+    '500 30px "Fraunces"',
+    '400 24px "DM Sans"',
+    '400 22px "IBM Plex Mono"',
+  ]);
   const W = 1200;
   const H = 1600;
   const canvas = document.createElement("canvas");
@@ -253,15 +291,15 @@ export async function downloadRsvpPassPng(data: RsvpPassData, filename: string):
   // Header metadata
   ctx.fillStyle = ink;
   ctx.textAlign = "center";
-  ctx.font = '400 22px "IBM Plex Mono", monospace';
   ctx.globalAlpha = 0.65;
-  ctx.fillText("CONFIRMED GUEST PASS", W / 2, 504);
+  ctx.font = '400 22px "IBM Plex Mono", "Noto Sans Devanagari", monospace';
+  ctx.fillText(data.labels.pass, W / 2, 504);
   ctx.globalAlpha = 1;
 
-  ctx.font = '400 54px "Fraunces", Georgia, serif';
+  ctx.font = '400 54px "Fraunces", "Tiro Devanagari Marathi", Georgia, serif';
   ctx.fillText(data.guestName, W / 2, 586);
 
-  ctx.font = '400 24px "DM Sans", sans-serif';
+  ctx.font = '400 24px "DM Sans", "Noto Sans Devanagari", sans-serif';
   ctx.globalAlpha = 0.72;
   ctx.fillText(`${data.coupleLine} · ${data.dateLine}`, W / 2, 636);
   ctx.fillText(data.city, W / 2, 672);
@@ -280,17 +318,17 @@ export async function downloadRsvpPassPng(data: RsvpPassData, filename: string):
   let y = 804;
   ctx.textAlign = "left";
   for (const ev of data.events.slice(0, 5)) {
-    ctx.font = '500 30px "Fraunces", Georgia, serif';
+    ctx.font = '500 30px "Fraunces", "Tiro Devanagari Marathi", Georgia, serif';
     ctx.fillStyle = ink;
     ctx.fillText(ev.title, 116, y);
 
-    ctx.font = '400 21px "IBM Plex Mono", monospace';
+    ctx.font = '400 21px "IBM Plex Mono", "Noto Sans Devanagari", monospace';
     ctx.globalAlpha = 0.72;
     ctx.textAlign = "right";
-    ctx.fillText(`${ev.count} ${ev.count === 1 ? "GUEST" : "GUESTS"}`, W - 116, y);
+    ctx.fillText(data.labels.guests(ev.count), W - 116, y);
     ctx.textAlign = "left";
 
-    ctx.font = '400 22px "DM Sans", sans-serif';
+    ctx.font = '400 22px "DM Sans", "Noto Sans Devanagari", sans-serif';
     ctx.fillText(`${ev.when} · ${ev.venue}`, 116, y + 36);
     ctx.globalAlpha = 1;
 
@@ -301,7 +339,8 @@ export async function downloadRsvpPassPng(data: RsvpPassData, filename: string):
   ctx.textAlign = "center";
   ctx.font = '400 20px "IBM Plex Mono", monospace';
   ctx.globalAlpha = 0.55;
-  ctx.fillText(`HOUSE OF ${data.coupleLine.toUpperCase()}`, W / 2, H - 96);
+  ctx.font = '400 20px "IBM Plex Mono", "Noto Sans Devanagari", monospace';
+  ctx.fillText(data.labels.house, W / 2, H - 96);
 
   const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
   if (!blob) throw new Error("[monogram] Pass PNG encoding failed");

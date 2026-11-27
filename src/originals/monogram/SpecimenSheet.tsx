@@ -139,7 +139,7 @@ export function SpecimenSheet({
         </div>
         <div className="mg-specimen__grid">
           {SPECIMEN_PAIRS.map((pair) => {
-            const layout = computeMonogramLayout({
+            const input = {
               partnerA: pair.partnerA,
               partnerB: pair.partnerB,
               lang: pair.lang,
@@ -147,14 +147,14 @@ export function SpecimenSheet({
               mode: pair.mode,
               overrideA: pair.overrideA,
               overrideB: pair.overrideB,
-            });
+            };
+            const layout = computeMonogramLayout(input);
+            const crestLayout = computeMonogramLayout({ ...input, compact: true });
             return (
               <article key={pair.id} className="mg-specimen-card">
                 <div className="mg-specimen-card__head">
                   <strong className="mg-specimen-card__label">{pair.label}</strong>
-                  <span className="mg-specimen-card__badge">
-                    {layout.latinMode ?? layout.devaMode}
-                  </span>
+                  <span className="mg-specimen-card__badge">{layout.mode}</span>
                 </div>
 
                 <div className="mg-specimen-card__stage">
@@ -167,7 +167,7 @@ export function SpecimenSheet({
                       <span className="mg-mono">56px</span>
                     </div>
                     <div className="mg-specimen-card__crest">
-                      <MonogramSvg layout={layout} variant="crest" />
+                      <MonogramSvg layout={crestLayout} variant="crest" />
                       <span className="mg-mono">28px</span>
                     </div>
                   </div>
@@ -209,16 +209,24 @@ export function SpecimenSheet({
             </div>
           </div>
           <div className="mg-tester-preview">
-            <MonogramMark
-              partnerA={customA || "K"}
-              partnerB={customB || "S"}
-              lang={/[\u0900-\u097F]/.test(customA + customB) ? "hi" : "en"}
-              year="2027"
-              mode={customMode}
-            />
+            <TesterPreview a={customA} b={customB} mode={customMode} />
           </div>
         </div>
       </section>
     </div>
+  );
+}
+
+/** Validates typed names before handing them to the engine (which throws on unusable input). */
+function TesterPreview({ a, b, mode }: { a: string; b: string; mode: MonogramModePreference }) {
+  const deva = /[ऀ-ॿ]/;
+  const latin = /[A-Za-z]/;
+  const bothDeva = deva.test(a) && deva.test(b);
+  const bothLatin = latin.test(a) && latin.test(b);
+  if (!bothDeva && !bothLatin) {
+    return <p className="mg-mono">Type two names in the same script (Latin or Devanagari).</p>;
+  }
+  return (
+    <MonogramMark partnerA={a} partnerB={b} lang={bothDeva ? "hi" : "en"} year="2027" mode={mode} />
   );
 }

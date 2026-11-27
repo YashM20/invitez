@@ -23,6 +23,7 @@ import { MonogramMark } from "./MonogramMark";
 import { SpecimenSheet } from "./SpecimenSheet";
 import "./fonts.css";
 import "./monogram.css";
+import "./hero.css";
 
 /** Only hero Latin faces preloaded; Devanagari loads lazily on demand via unicode-range. */
 const HERO_FONTS = [
@@ -48,12 +49,6 @@ const MONOGRAM_FONTS: LangFontStacks = {
 };
 
 const SHORT_LANG: Partial<Record<Lang, string>> = { en: "EN", hi: "हि", mr: "मर" };
-const PALETTES: readonly { id: MonogramPalette; dot: string }[] = [
-  { id: "bone", dot: "#F6F2EB" },
-  { id: "terracotta", dot: "#C96A42" },
-  { id: "noir", dot: "#151413" },
-];
-
 function initialPalette(fallback: MonogramPalette): MonogramPalette {
   if (typeof window === "undefined") return fallback;
   const qs = new URLSearchParams(window.location.search);

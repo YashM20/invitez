@@ -1,0 +1,525 @@
+/* ==========================================================================
+   Section 2 · Hero: the kinetic lock-up (`200svh` track, `100svh` sticky stage)
+   Geometry: the portrait (--pw × --ph) is centred in the theatre; both kinetic layers are an
+   --M square centred on it and dropped by --lock-y, so the locked mark sits in the lower third.
+   ========================================================================== */
+.mg-hero {
+  --pw: min(80vw, 46svh, 400px);
+  --ph: calc(var(--pw) * 4 / 3);
+  --M: calc(var(--pw) * 0.74);
+  --lock-y: calc(var(--ph) * 0.19);
+  --spread: 34vw;
+  --s0: 1.55;
+
+  /* JS fallback timeline (core hub writes --p); native timelines ignore these. */
+  --p: 0;
+  --t: clamp(0, calc(var(--p) / 0.72), 1);
+  --ie: calc(1 - var(--t) * var(--t) * (3 - 2 * var(--t)));
+  --r: clamp(0, calc((var(--p) - 0.56) / 0.3), 1);
+  --st: clamp(0, calc((var(--p) - 0.7) / 0.22), 1);
+  --v: clamp(0, calc(0.4 + var(--p) * 1.1), 1);
+
+  position: relative;
+  height: 200svh;
+  background: var(--mg-canvas);
+  view-timeline: --mg-lock block;
+}
+
+.mg-hero[data-mode="vertical-seal"] {
+  --M: calc(var(--pw) * 0.62);
+  --lock-y: calc(var(--ph) * 0.17);
+}
+
+@media (min-width: 900px) {
+  .mg-hero {
+    --pw: min(30vw, 44svh, 420px);
+    --spread: min(31vw, 470px);
+    --s0: 1.7;
+  }
+}
+
+.mg-hero__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 560px;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
+  overflow: hidden;
+  contain: layout paint;
+}
+
+/* Top inscription: always a single line. */
+.mg-hero__bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 14px clamp(16px, 4vw, 48px);
+  border-bottom: 1px solid var(--mg-rule);
+  position: relative;
+  z-index: 4;
+}
+
+.mg-hero__inscription,
+.mg-hero__edition-tag {
+  margin: 0;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.9em;
+  white-space: nowrap;
+  font-family: var(--mg-font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mg-muted);
+}
+
+.mg-hero__inscription[data-script="indic"],
+.mg-hero__edition-tag[data-script="indic"] {
+  font-family: var(--mg-font-body);
+  font-size: 13px;
+}
+
+.mg-hero__inscription-kicker {
+  display: none;
+}
+
+.mg-hero__inscription-guest {
+  color: var(--mg-ink);
+  font-weight: 500;
+}
+
+.mg-hero__edition-tag {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .mg-hero__bar {
+    justify-content: space-between;
+  }
+  .mg-hero__inscription-kicker,
+  .mg-hero__edition-tag {
+    display: inline-flex;
+  }
+  .mg-hero__inscription,
+  .mg-hero__edition-tag {
+    font-size: 11px;
+  }
+}
+
+/* Theatre & stage */
+.mg-hero__theatre {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+}
+
+.mg-hero__stage {
+  position: relative;
+  width: var(--pw);
+  height: var(--ph);
+}
+
+.mg-hero__portrait {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  background: var(--mg-sand);
+  box-shadow: 0 0 0 1px var(--mg-rule-strong);
+}
+
+.mg-hero__drift,
+.mg-hero__img {
+  width: 100%;
+  height: 100%;
+}
+
+.mg-hero__img {
+  object-fit: cover;
+}
+
+/* Warm, bottom-weighted shade only where the ivory mark lands; faces stay untouched. */
+.mg-hero__veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 15, 12, 0) 0%,
+    rgba(20, 15, 12, 0) 44%,
+    rgba(20, 15, 12, 0.34) 66%,
+    rgba(20, 15, 12, 0.72) 100%
+  );
+  opacity: var(--v);
+}
+
+/* Kinetic layers */
+.mg-kin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--M);
+  height: var(--M);
+  margin-left: calc(var(--M) / -2);
+  margin-top: calc(var(--M) / -2 + var(--lock-y));
+  pointer-events: none;
+}
+
+.mg-kin--ink {
+  z-index: 1;
+  color: var(--mg-ink);
+}
+
+.mg-kin--ivory {
+  color: #f7f2ea;
+}
+
+.mg-kin > .mg-mark {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.mg-kin__glyph {
+  --start-x: calc(
+    var(--dir) * min(var(--spread), 50vw - var(--fs) * var(--M) * 0.36 * var(--s0) - 12px)
+  );
+  --from-x: calc(var(--start-x) - var(--gx) * var(--M));
+  --from-y: calc(-1 * var(--lock-y) - var(--gy) * var(--M));
+  transform-origin: calc(50% + var(--gx) * 100%) calc(50% + var(--gy) * 100%);
+  transform: translate3d(calc(var(--from-x) * var(--ie)), calc(var(--from-y) * var(--ie)), 0)
+    rotate(calc(var(--dir) * 4deg * var(--ie))) scale(calc(1 + (var(--s0) - 1) * var(--ie)));
+  will-change: transform;
+}
+
+.mg-kin__structure {
+  transform: scaleX(var(--r));
+  opacity: var(--r);
+}
+
+.mg-hero[data-mode="rule-counter"] .mg-kin__structure {
+  transform: scaleY(var(--r));
+}
+
+.mg-hero[data-mode="diagonal-seal"] .mg-kin__structure {
+  transform: scale(calc(0.94 + 0.06 * var(--r)));
+}
+
+.mg-kin__stamp {
+  opacity: var(--st);
+  transform: translate3d(0, calc((1 - var(--st)) * 10px), 0);
+}
+
+/* Lower colour-block band */
+.mg-hero__band {
+  position: relative;
+  z-index: 4;
+  background: var(--mg-sand);
+  border-top: 1px solid var(--mg-rule-strong);
+}
+
+.mg-hero__band-inner {
+  width: min(1240px, 100%);
+  margin: 0 auto;
+  padding: clamp(16px, 2.6svh, 26px) clamp(18px, 4vw, 48px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 28px;
+}
+
+.mg-hero__names {
+  margin: 0;
+  font-family: var(--mg-font-display);
+  font-size: clamp(25px, 3.2vw, 36px);
+  font-weight: 400;
+  line-height: 1.12;
+  font-variation-settings:
+    "opsz" 48,
+    "SOFT" 20;
+  text-wrap: balance;
+}
+
+.mg-hero__names[data-script="indic"] {
+  line-height: 1.32;
+}
+
+.mg-hero__amp {
+  font-style: italic;
+  color: var(--mg-accent);
+  margin-inline-end: 0.06em;
+}
+
+.mg-hero__sub {
+  margin: 6px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: var(--mg-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mg-muted);
+}
+
+.mg-hero__sub[data-script="indic"] {
+  font-family: var(--mg-font-body);
+  font-size: 14px;
+}
+
+.mg-hero__sub-sep {
+  display: none;
+  width: 18px;
+  height: 1px;
+  background: var(--mg-rule-strong);
+}
+
+@media (min-width: 600px) {
+  .mg-hero__sub {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+  }
+  .mg-hero__sub-sep {
+    display: inline-block;
+  }
+}
+
+.mg-hero__cue {
+  display: none;
+  align-items: center;
+  gap: 14px;
+}
+
+@media (min-width: 768px) {
+  .mg-hero__cue {
+    display: flex;
+  }
+}
+
+.mg-hero__cue-text {
+  font-family: var(--mg-font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mg-muted);
+}
+
+.mg-hero__cue-text[data-script="indic"] {
+  font-family: var(--mg-font-body);
+  font-size: 13px;
+}
+
+.mg-hero__cue-track {
+  position: relative;
+  width: 64px;
+  height: 1px;
+  background: var(--mg-rule-strong);
+  overflow: hidden;
+}
+
+.mg-hero__cue-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--mg-accent);
+  transform-origin: left;
+  transform: scaleX(var(--t));
+}
+
+/* ── Intro (after the gate): portrait wipes up, initials arrive from the edges ── */
+@media (prefers-reduced-motion: no-preference) {
+  .mg-hero__portrait {
+    animation: mg-hero-wipe 1100ms var(--mg-ease) 150ms both;
+  }
+  .mg-kin--ink {
+    animation: mg-hero-arrive 1300ms var(--mg-ease) 450ms both;
+  }
+  .mg-kin--ivory {
+    animation: mg-fade 1300ms var(--mg-ease) 450ms both;
+  }
+  .mg-hero__bar,
+  .mg-hero__band {
+    animation: mg-fade 900ms ease 900ms both;
+  }
+  .mg-hero__drift {
+    animation: mg-hero-drift 20s ease-in-out 1.2s infinite alternate;
+  }
+}
+
+@keyframes mg-hero-wipe {
+  from {
+    clip-path: inset(10% 0 0 0);
+    opacity: 0;
+  }
+  to {
+    clip-path: inset(0);
+    opacity: 1;
+  }
+}
+
+@keyframes mg-hero-arrive {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes mg-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes mg-hero-drift {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.03);
+  }
+}
+
+/* ── Native scroll timeline (compositor) ── */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .mg-hero[data-native] .mg-kin__glyph {
+      animation: mg-kin-glide linear both;
+      animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1);
+      animation-timeline: --mg-lock;
+      animation-range: contain 0% contain 72%;
+    }
+    .mg-hero[data-native] .mg-kin__structure {
+      animation: mg-kin-rule linear both;
+      animation-timeline: --mg-lock;
+      animation-range: contain 56% contain 86%;
+    }
+    .mg-hero[data-native][data-mode="rule-counter"] .mg-kin__structure {
+      animation-name: mg-kin-rule-y;
+    }
+    .mg-hero[data-native][data-mode="diagonal-seal"] .mg-kin__structure {
+      animation-name: mg-kin-seal;
+    }
+    .mg-hero[data-native] .mg-kin__stamp {
+      animation: mg-kin-stamp linear both;
+      animation-timeline: --mg-lock;
+      animation-range: contain 70% contain 92%;
+    }
+    .mg-hero[data-native] .mg-hero__veil {
+      animation: mg-kin-veil linear both;
+      animation-timeline: --mg-lock;
+      animation-range: contain 0% contain 55%;
+    }
+    .mg-hero[data-native] .mg-hero__cue-fill {
+      animation: mg-kin-cue linear both;
+      animation-timeline: --mg-lock;
+      animation-range: contain 0% contain 72%;
+    }
+  }
+}
+
+@keyframes mg-kin-glide {
+  from {
+    transform: translate3d(var(--from-x), var(--from-y), 0) rotate(calc(var(--dir) * 4deg))
+      scale(var(--s0));
+  }
+  to {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes mg-kin-rule {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes mg-kin-rule-y {
+  from {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes mg-kin-seal {
+  from {
+    transform: scale(0.94);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes mg-kin-stamp {
+  from {
+    transform: translate3d(0, 10px, 0);
+    opacity: 0;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes mg-kin-veil {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes mg-kin-cue {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Reduced motion: pre-locked monogram above the fold, no scroll track. */
+.mg-hero[data-reduced] {
+  --p: 1;
+  height: auto;
+}
+
+.mg-hero[data-reduced] .mg-hero__sticky {
+  position: relative;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mg-hero {
+    --p: 1;
+    height: auto;
+  }
+  .mg-hero .mg-hero__sticky {
+    position: relative;
+  }
+  .mg-kin__glyph {
+    will-change: auto;
+  }
+}

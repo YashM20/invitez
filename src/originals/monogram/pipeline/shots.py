@@ -100,14 +100,14 @@ def main():
 
             if args.sheet or "sheet" in only:
                 sheet_url = f"{args.base}/o/monogram?sheet=1"
-                page.goto(sheet_url, wait_until="networkidle")
+                page.goto(sheet_url, wait_until="load", timeout=90000)
                 page.evaluate("document.fonts.ready")
                 time.sleep(0.8)
                 save(page, "monogram-sheet", width, full_page=True)
 
             if not (args.sheet and not only):
                 url = f"{args.base}/o/monogram" + (f"?{args.query}" if args.query else "")
-                page.goto(url, wait_until="networkidle")
+                page.goto(url, wait_until="load", timeout=90000)
                 page.wait_for_selector(".mg-gate__enter")
                 page.evaluate("document.fonts.ready")
                 time.sleep(0.8)
