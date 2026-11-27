@@ -1,4 +1,11 @@
 import { describe, expect, test } from "bun:test";
+import {
+  bodyScript,
+  collectRouteAssets,
+  headScript,
+  type ChunkLike,
+} from "../build/first-paint-plugin";
+import { FIRST_PAINTS, firstPaintBackground, validateFirstPaints } from "../first-paint";
 import { buildIcs, calendarData, googleCalendarUrl, icsEscape, icsFold } from "../calendar";
 import { countdownFor, countdownState } from "../countdown";
 import { demoInvite as cfg } from "../demo";
@@ -437,5 +444,58 @@ describe("Marathi UI strings", () => {
       expect([key, text.mr]).not.toContainEqual(undefined);
     for (const text of Object.values(MEAL_LABELS)) expect(text.mr).toBeTruthy();
     expect(t(UI.submit, "mr")).toBe("उत्तर पाठवा");
+  });
+});
+
+describe("first paint", () => {
+  const chunk = (fileName: string, extra: Partial<ChunkLike> = {}): ChunkLike => ({
+    type: "chunk",
+    fileName,
+    ...extra,
+  });
+  const bundle: Record<string, ChunkLike> = {
+    entry: chunk("assets/index.js", { isEntry: true, imports: ["assets/vendor-react.js"] }),
+    react: chunk("assets/vendor-react.js"),
+    route: chunk("assets/route.js", {
+      moduleIds: [
+        String.raw`D:\repo\src\originals\core\route.tsx`,
+        String.raw`D:\repo\src\originals\core\demo.ts`,
+      ],
+      imports: ["assets/vendor-react.js", "assets/hooks.js"],
+      viteMetadata: { importedCss: new Set(["assets/hooks.css"]) },
+    }),
+    hooks: chunk("assets/hooks.js"),
+    oc: chunk("assets/oc.js", {
+      facadeModuleId: "/repo/src/originals/opening-credits/index.tsx",
+      imports: ["assets/route.js", "assets/hooks.js", "assets/Gallery.js"],
+      viteMetadata: { importedCss: new Set(["assets/oc.css"]) },
+    }),
+    gallery: chunk("assets/Gallery.js"),
+    css: { type: "asset", fileName: "assets/oc.css" },
+  };
+
+  test("collects the route + template chunks, minus what the entry already loads", () => {
+    expect(collectRouteAssets(bundle, ["opening-credits"])).toEqual({
+      "opening-credits": {
+        js: ["/assets/route.js", "/assets/hooks.js", "/assets/oc.js", "/assets/Gallery.js"],
+        css: ["/assets/hooks.css", "/assets/oc.css"],
+      },
+    });
+    expect(() => collectRouteAssets(bundle, ["rann"])).toThrow("src/originals/rann/index.tsx");
+  });
+
+  test("first-paint.json is valid, never white, and has both templates", () => {
+    expect(Object.keys(FIRST_PAINTS).sort()).toEqual(["opening-credits", "rann"]);
+    expect(firstPaintBackground("unknown")).not.toMatch(/^#fff/i);
+    const bad = { templates: { x: { ...FIRST_PAINTS.rann, background: "#FFFFFF" } } };
+    expect(() => validateFirstPaints(bad)).toThrow("must not be white");
+    expect(() => validateFirstPaints({ templates: { x: { title: "" } } })).toThrow();
+  });
+
+  test("the inline scripts do nothing outside /o/<slug>", () => {
+    const head = headScript({});
+    expect(head).toContain("if(!m)return;");
+    expect(head).toContain("if(!p)return;");
+    expect(bodyScript()).toContain("if(!p)return;");
   });
 });

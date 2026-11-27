@@ -2,11 +2,14 @@ import path from "node:path";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
+import { originalsFirstPaint } from "./src/originals/core/build/first-paint-plugin";
 
 export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    // /o/<slug>: inline first paint + modulepreload of the route's chunks (no-op on other paths).
+    originalsFirstPaint(),
     {
       // On Windows, a file locked mid-write (EBUSY/EPERM) makes chokidar emit "error". Unhandled,
       // that kills the shared dev server; log it loudly instead and keep serving.

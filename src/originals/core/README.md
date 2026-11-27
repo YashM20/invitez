@@ -135,6 +135,21 @@ family's OFL.txt (the script prints its URL). `usePreloadFonts([...])` preloads 
   by a font without Marathi forms (Rozha One, Kalam, Hind, Tiro Devanagari Hindi) throws. Verified
   for Marathi: Tiro Devanagari Marathi, Mukta, Martel / Martel Sans, Noto Devanagari, Baloo 2.
 
+### First paint and loading (`/o/<slug>`)
+
+- `first-paint.json` holds each template's background, text colour and names (system fonts, so
+  nothing to download) and its hero preloads. Ask core to change your entry.
+- `build/first-paint-plugin.ts` (registered in `vite.config.ts`) puts two inline scripts in
+  `index.html`. On `/o/<slug>` the head script pins the background and starts every chunk the route
+  needs (`modulepreload` of core's route chunk, the template's `index.tsx` chunk and their imports,
+  its CSS, and the hero preloads) alongside the app entry. The body script draws the background and
+  the names. On other paths both return at once.
+- The route pins `<html>`/`<body>` to the template background while mounted (also after
+  client-side navigation; restored on leaving), its loading fallbacks use the same colour, and
+  `handOffFirstPaint()` fades the static paint out once the template has committed. Never white.
+- Templates: keep the first view's LCP element cheap. Images in the first view should be in the
+  `preload` list; anything that waits for an intro animation delays LCP.
+
 ## Adding a couple
 
 1. Copy `demo.ts` into a new module and edit it; the
