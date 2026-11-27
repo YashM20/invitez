@@ -1,0 +1,144 @@
+{
+  "photos": {
+    "story-2": {
+      "base": "/o/stories/photos/story-2",
+      "width": 848,
+      "height": 1264,
+      "widths": [540, 848],
+      "alt": "Kavya holding a warm clay cup of masala chai with freshly patterned bridal mehendi",
+      "focus": [0.5, 0.42],
+      "ambient": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBQCdASowAFUAPsFep060JSgiI4sCgBgJZQZwDDIEfQ83rARbNY6k+ZMSNVvD5EpzL0AA/vGvuxnwRS11B7W3exEwT23xngQhxOzrQjbceLPFoqcpOlkJ7pY+QSFsYDqORAgcKY2hlCWCAtuWN7HYn00rbotLGKydo/n6PRLsjJZLr74DrIgvqcIJVFJNUd/FO5H+bfjAAAAA"
+    },
+    "cover": {
+      "base": "/o/stories/photos/cover",
+      "width": 848,
+      "height": 1264,
+      "widths": [540, 848],
+      "alt": "Kavya and Siddharth leaning close together mid-laugh in warm evening light",
+      "focus": [0.5, 0.38],
+      "ambient": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwBACdASowAFUAPsFWpU+npCMiJXVaqPAYCWUAxByUAMKPNGP/wggaaO+HbMU3DsAA/vFgT5nIlt4/adEBb8PXpTb79Mjtfr3DvY2sNdJyZaU/D/VZmpG88nPMrFO0LjprNOJHhwQ9UYJ/CoUNTcntjL3B/Z89S3TXaQDpVkFpA9KccXWkYAAA"
+    },
+    "couple": {
+      "base": "/o/stories/photos/couple",
+      "width": 1264,
+      "height": 848,
+      "widths": [540, 960, 1264],
+      "alt": "Kavya and Siddharth smiling at each other on a rooftop terrace at blue hour",
+      "focus": [0.5, 0.34],
+      "ambient": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBQCdASowAFUAPsFUo0+npCeiJzQMAPAYCWMAwu/pAIM0X1pH3fqHjOr6n8JlSsCpoAD+7tjvm5V/HU9wnjDsP52FQKVkPSkpFLZLMrlqeXKZ6v4PlHQDpKTg39FfQmX34IA8hhx2FVGjwX0fVVgNYEY9Kkc7cu9szHYbjjSOYPIb/+sC2dU6i1c4MZGmrEXjOakAAAA="
+    },
+    "story-1": {
+      "base": "/o/stories/photos/story-1",
+      "width": 1264,
+      "height": 848,
+      "widths": [540, 960, 1264],
+      "alt": "Kavya and Siddharth walking hand-in-hand down a lantern-lit old city lane at dusk",
+      "focus": [0.51, 0.44],
+      "ambient": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACwBACdASowAFUAPsFgpU+npaMiI5gKgPAYCWUAwjv8AIOG9nA6C5OuF5NkIRKAAP7vNdEPGfIPVxXvliNf6tCO05q6rTVDOVzQXvi0E3Znw3HireSWMv8fBPRo9regZsJRQqBGHWUAl7WFxWuaa2rQ1kPQgF+WkNDFEyQ1AQHSPZZuCtQ2lXx8aSfE4AAA"
+    },
+    "event-mehendi": {
+      "base": "/o/stories/photos/event-mehendi",
+      "width": 848,
+      "height": 1264,
+      "widths": [540, 848],
+      "alt": "Bridal mehendi hands cradling a steaming clay kulhad of chai in warm evening light",
+      "focus": [0.5, 0.45],
+      "ambient": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBQCdASowAFUAPsFep060JSgiI4sCgBgJZQZwDDIEfQ83rARbNY6k+ZMSNVvD5EpzL0AA/vGvuxnwRS11B7W3exEwT23xngQhxOzrQjbceLPFoqcpOlkJ7pY+QSFsYDqORAgcKY2hlCWCAtuWN7HYn00rbotLGKydo/n6PRLsjJZLr74DrIgvqcIJVFJNUd/FO5H+bfjAAAAA"
+    },
+    "story-3": {
+      "base": "/o/stories/photos/story-3",
+      "width": 1264,
+      "height": 848,
+      "widths": [540, 960, 1264],
+      "alt": "Kavya and Siddharth holding hands under warm string lights on a quiet garden lawn",
+      "focus": [0.52, 0.44],
+      "ambient": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASowAFUAPsFgqlCnpSOioch48BgJZwDDNAW54hloRxNkITovvtgA/vJxh2isKMZBSmc7h4yUYkvCzAsNB9jmeqPV5Z2KcPW4ymuUC90MXWKyTMytDbX017nJR0cCsVlXct/TZamCR7K9FkVG4KAAAA=="
+    },
+    "event-sangeet": {
+      "base": "/o/stories/photos/event-sangeet",
+      "width": 1264,
+      "height": 848,
+      "widths": [540, 960, 1264],
+      "alt": "Kavya and Siddharth dancing mid-twirl under courtyard string lights surrounded by clapping guests",
+      "focus": [0.51, 0.36],
+      "ambient": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwBACdASowAFUAPsFcpU+nqauiI5gLAXAYCWUAvzBsI/AC8bxqLNPUlGWLx2nkemgA/vENGvN6vSfl4qi5RUFRQJ2qYfoQJViYa/GW6rJLvialdSOoapJhQZljmupNRBzklcU4KH+MfxX01+hdV3MYIBIetiCQs8Wa54T5H6IR7JXvmfLUKGAA"
+    },
+    "event-haldi": {
+      "base": "/o/stories/photos/event-haldi",
+      "width": 1067,
+      "height": 1600,
+      "widths": [540, 960, 1067],
+      "alt": "Sunlit marigold petals falling during a joyful Haldi ceremony",
+      "focus": [0.5, 0.36],
+      "ambient": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASowAFUAPsFgqFCnpSiioclpEBgJZQDLJJjAh+dtwScv7ECdctCxSj1Tnm/7wAD+8AhlFf1Uw5LRtsWy4MqlRWOtTs+rvWfsci2Sdvgtu644asSXw8gdRwc/RCNqrLJLvMaEcHZpqWARVC3zwPlbccB7BMpn2IcbA7hAAAAA"
+    },
+    "venue-dusk": {
+      "base": "/o/stories/photos/venue-dusk",
+      "width": 1067,
+      "height": 1600,
+      "widths": [540, 960, 1067],
+      "alt": "Sandstone lakeside haveli arches overlooking calm waters in Udaipur",
+      "focus": [0.6, 0.54],
+      "ambient": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwBACdASowAFUAPsFSo00ntaMiLHSa6rAYCWcGcAzTwK3dnQxnOpSMqzT3ejXhfAAA/uHC0dvG8w8GkFk2wXU7QWykFylvNmIAJ9NMNOlJ+9psaCzdHXTwuN9XjH+CuF3W8PVdoHyM2WEH2AiuX5aV07BumJrirqp4i8h3mS5iQAAA"
+    },
+    "gallery-bangles": {
+      "base": "/o/stories/photos/gallery-bangles",
+      "width": 1600,
+      "height": 1067,
+      "widths": [540, 960, 1440],
+      "alt": "Bridal hands adorned with antique gold bangles and fine zari",
+      "focus": [0.5, 0.48],
+      "ambient": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACQBACdASowAFUAPsFcpU+npS+iIcw58BgJZQCzeF/AfxkJ9Czz0uZzG8tTRYAA/vCyssjYRgaa/1d7Ur4T9BUWcV83Vt7R0d+NbSWfuuaNR/69+1DgRLnQTCNm8rKmTsUvHJgu9Aw7XCX5In5cwolADUg8ARpkZQj2MWy9QpMtiLQMVech5GV9FrX2a64SFWmNwAAA"
+    },
+    "event-wedding": {
+      "base": "/o/stories/photos/event-wedding",
+      "width": 1067,
+      "height": 1600,
+      "widths": [540, 960, 1067],
+      "alt": "Ceremonial wedding portrait framed in warm sheer silk and gold light",
+      "focus": [0.44, 0.36],
+      "ambient": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAADwBgCdASowAFUAPsFapE2npSOiJzQMkPAYCUAYko7pxgNK/tBvVjYWJ4HKad5nlEuk7fzrdx2GyT715epMSG4AAP7ny35+jYOB47BKhx+rfviWLEH9a4Rl3JkBwzQOFFLH54mbIE45BooILaSOTNQdwbleQzJ60Q21z/L1afOLljUCLGEUXA5X2ZmK6wIs8D58iDsX4ncFiyAgT62rEjG86QX3bF8oQAO7rs1Qy11B9LW+VghW3XH2nh6kkVYrgAA="
+    },
+    "event-reception": {
+      "base": "/o/stories/photos/event-reception",
+      "width": 1067,
+      "height": 1600,
+      "widths": [540, 960, 1067],
+      "alt": "Couple embracing in breezy ivory and gold festive daywear",
+      "focus": [0.5, 0.32],
+      "ambient": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwBACdASowAFUAPsFgpFAnpSMiocvA8BgJZwDJiATYVmlKQX+qxFSFyLbKAAD+66JG+rcYTVfIe6OgwajbNCmvdOHjz+nsdVGYVqv0eD62/85sv5n+qafXyqSeYDyMU1r75XKgF6XdcVXzllsiLjM4dMApJNuq9VSCmBsFKkLn8AAA"
+    }
+  },
+  "videos": {
+    "candles": {
+      "mp4": "/o/stories/videos/candles.mp4",
+      "posterAvif": "/o/stories/videos/candles-poster.avif",
+      "posterWebp": "/o/stories/videos/candles-poster.webp",
+      "width": 540,
+      "height": 960,
+      "durationSec": 4.5,
+      "alt": "Warm flickering candlelight glowing softly in a quiet evening room",
+      "ambient": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABwBgCdASowAFUAPsFOoEq/qCMhsdZrA/AYCWMtgYnlPAKVA9AGmuF16ptJI7BG4NFyY3U1qI5Zo/JyLgAA/vGhH9ooHw+c7sIldJ/2EnkulvvADxitzu3giQziGUsurL9mcAIe2xKd8dyAlE8rdt6rPin3hKakvxwMdRVt5+drfrKZrSkuc31xYF0I9/W+p7grHM8XjZqYqS7ygoC40Mv8XW/NJu44izr+u9/OTdaNc7Pj3PZE4ljeciR0faNP4M5G5Gq7ndLKtJzW9l2QAA=="
+    },
+    "dusk-water": {
+      "mp4": "/o/stories/videos/dusk-water.mp4",
+      "posterAvif": "/o/stories/videos/dusk-water-poster.avif",
+      "posterWebp": "/o/stories/videos/dusk-water-poster.webp",
+      "width": 540,
+      "height": 960,
+      "durationSec": 4.5,
+      "alt": "Golden dusk sunlight shimmering gently across calm dark waters",
+      "ambient": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBQCdASowAFUAPsFepk+npSMqIctJQBgJZQC/bIpRK39AIS7mmo7O5ttdVyuf7XdUIAD+8AXH78ufALiLqgtzKm5pfv/7gvZMAIBYEdha0I+WJFpk4wE+tXIZNznhxno4HQt6cjtOGaTsN2BEvJFg+4o0h8oLcQLAY0AURXXLRZff/+ehN4AA"
+    },
+    "bokeh-lights": {
+      "mp4": "/o/stories/videos/bokeh-lights.mp4",
+      "posterAvif": "/o/stories/videos/bokeh-lights-poster.avif",
+      "posterWebp": "/o/stories/videos/bokeh-lights-poster.webp",
+      "width": 540,
+      "height": 960,
+      "durationSec": 4.5,
+      "alt": "Soft golden bokeh lights twinkling against a warm evening backdrop",
+      "ambient": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBQCdASowAFUAPsFSoUwqMSciLHbboiAYCWMAvJv3RFEKNzjCzVovGzBg2+hFXfgAAP72w7x19HGi3clEmEcyUKQqQ3hRjbIldd2488oTvgqProunfyrIPkFqry8wNa7eYjZe6wXQD/3p1ojiYDM1KK9cjf+S63VJOvfCuiarijw+yDRtqxyAbhoXOhz0ubXauuFMZjp2oaGyVtLUpxPFTWjCp0hnP5tXT/AA"
+    }
+  }
+}
