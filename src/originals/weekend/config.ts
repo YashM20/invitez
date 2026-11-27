@@ -53,7 +53,7 @@ export interface WeekendConfig {
   days: WeekendDayMeta[];
   eventsMeta: Record<string, EventHospitalityMeta>;
   packingList: PackingNote[];
-  gallery: { photo: string; caption: Localized; span?: "wide" | "tall" }[];
+  gallery: { photo: string; caption: Localized }[];
 }
 
 export const demo: WeekendConfig = {
@@ -180,24 +180,20 @@ export const demo: WeekendConfig = {
     {
       photo: "portrait",
       caption: { en: "Kavya & Siddharth", hi: "काव्या एवं सिद्धार्थ" },
-      span: "tall",
     },
     {
       photo: "hero-morning",
       caption: { en: "Morning on the lake, Udaipur", hi: "उदयपुर की झील पर सुबह" },
-      span: "wide",
     },
     { photo: "event-mehendi", caption: { en: "Mehendi and kulhad chai", hi: "मेहंदी और कुल्हड़ चाय" } },
     { photo: "story-2022", caption: { en: "Blue hour in Mumbai", hi: "मुंबई की एक शाम" } },
     {
       photo: "welcome",
       caption: { en: "The old city at dusk", hi: "शाम की पुरानी गलियाँ" },
-      span: "wide",
     },
     {
       photo: "event-sangeet",
       caption: { en: "Mid-twirl at the sangeet", hi: "संगीत की रात" },
-      span: "tall",
     },
     {
       photo: "hero-golden",
@@ -206,7 +202,6 @@ export const demo: WeekendConfig = {
     {
       photo: "hero-evening",
       caption: { en: "Under the lawn lights", hi: "रोशनी के नीचे" },
-      span: "wide",
     },
   ],
 };

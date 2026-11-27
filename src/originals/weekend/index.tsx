@@ -13,11 +13,20 @@ import {
 } from "../core";
 import { LINEN_GRAIN_URL } from "./assets";
 import { demo, type WeekendConfig } from "./config";
+import { Concierge } from "./Concierge";
+import { CountdownBand } from "./CountdownBand";
+import { Footer } from "./Footer";
+import { Gatherings } from "./Gatherings";
+import { Glance } from "./Glance";
 import { Hero } from "./Hero";
 import { HorizonProvider, useHorizon } from "./HorizonContext";
 import { Ribbon } from "./Ribbon";
+import { Rsvp } from "./Rsvp";
+import { Faq, GalleryBand, Story } from "./Story";
+import { Welcome } from "./Welcome";
 import "./fonts.css";
 import "./wk.css";
+import "./sections.css";
 
 /** Only the two Latin hero faces are preloaded; Devanagari arrives by unicode-range on demand. */
 const HERO_FONTS = [
@@ -73,7 +82,17 @@ function Shell({ cfg }: { cfg: WeekendConfig }) {
         <Ribbon cfg={cfg} />
         <main>
           <Hero cfg={cfg} />
+          <Welcome cfg={cfg} />
+          <Glance cfg={cfg} />
+          <Gatherings cfg={cfg} />
+          <CountdownBand />
+          <Concierge cfg={cfg} />
+          <Story cfg={cfg} />
+          <GalleryBand cfg={cfg} />
+          <Faq />
+          <Rsvp />
         </main>
+        <Footer />
       </AudioGate>
       <div className="wk-grain" aria-hidden="true" />
     </div>

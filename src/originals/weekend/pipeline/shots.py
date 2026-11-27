@@ -41,12 +41,15 @@ SECTION_STOPS = [
 ]
 
 
+TAG = ""
+
+
 def save(page, name, width):
     from PIL import Image
 
     png = page.screenshot(type="png")
     img = Image.open(io.BytesIO(png)).convert("RGB")
-    path = os.path.join(OUT, f"{width}-{name}.jpg")
+    path = os.path.join(OUT, f"{width}-{name}{('-' + TAG) if TAG else ''}.jpg")
     for q in (84, 76, 68, 60, 52):
         buf = io.BytesIO()
         img.save(buf, "JPEG", quality=q, optimize=True, progressive=True)
@@ -63,7 +66,10 @@ def main():
     ap.add_argument("--widths", default="390,1440")
     ap.add_argument("--only", default="")
     ap.add_argument("--query", default="")
+    ap.add_argument("--tag", default="", help="file-name suffix, e.g. hi or rohan")
     args = ap.parse_args()
+    global TAG
+    TAG = args.tag
     os.makedirs(OUT, exist_ok=True)
     only = set(filter(None, args.only.split(",")))
     url = f"{args.base}/o/weekend" + (f"?{args.query}" if args.query else "")
