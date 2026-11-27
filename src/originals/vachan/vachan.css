@@ -1,0 +1,1262 @@
+/* ==========================================================================
+   Vachan · The Spoken Promise
+   Banarasi Emerald-Obsidian Silk (#0C1816) & Spun Liquid Gold (#D9B262)
+   All animation properties are compositor-only (transform, opacity, clip-path)
+   except the single non-looping hero foil glint and throttled SVG filament.
+   ========================================================================== */
+
+.vc {
+  --vc-bg: #0c1816;
+  --vc-bg-deep: #081110;
+  --vc-pine: #132623;
+  --vc-card-solid: #152825;
+  --vc-card: linear-gradient(160deg, rgba(22, 43, 39, 0.92) 0%, rgba(13, 27, 24, 0.95) 100%);
+  --vc-gold: #d9b262;
+  --vc-gold-bright: #f0d9a3;
+  --vc-gold-label: #e6c67a;
+  --vc-gold-deep: #9e7432;
+  --vc-gold-line: rgba(217, 178, 98, 0.26);
+  --vc-gold-line-soft: rgba(217, 178, 98, 0.14);
+  --vc-ivory: #f4ede1;
+  --vc-sage: #a3b2ab;
+  --vc-sindoor: #a63437;
+
+  --vc-font-display: var(--oc-font-display, "Playfair Display", Georgia, serif);
+  --vc-font-body: var(--oc-font-body, "Plus Jakarta Sans", system-ui, sans-serif);
+  --vc-font-deva-display: "Noto Serif Devanagari", serif;
+  --vc-font-deva-body: "Noto Sans Devanagari", system-ui, sans-serif;
+
+  --vc-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --vc-ease-soft: cubic-bezier(0.16, 1, 0.3, 1);
+
+  position: relative;
+  min-height: 100dvh;
+  background-color: var(--vc-bg);
+  color: var(--vc-ivory);
+  font-family: var(--vc-font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.vc *,
+.vc *::before,
+.vc *::after {
+  box-sizing: border-box;
+}
+
+.vc-nowrap {
+  white-space: nowrap;
+}
+
+/* Elder Mode: higher contrast, solid silk panels, larger text, zero shimmer */
+.vc[data-elder="true"] {
+  font-size: 18px;
+  line-height: 1.72;
+  --vc-ivory: #f7f2e8;
+  --vc-sage: #c3cfc9;
+  --vc-gold-label: #f0d9a3;
+  --vc-gold-line: rgba(240, 217, 163, 0.44);
+}
+
+/* Devanagari typography hygiene: NEVER letter-space or break conjuncts/matras */
+.vc [data-script="indic"],
+.vc [lang="hi"],
+.vc [lang="mr"] {
+  letter-spacing: 0 !important;
+  font-kerning: normal;
+  line-height: 1.6;
+}
+
+/* ---------- Reusable Satin Gold-Foil Typography ---------- */
+.vc-gold-foil {
+  display: inline-block;
+  color: var(--vc-gold-label);
+  background-image: linear-gradient(
+    125deg,
+    #b88d44 0%,
+    #e6c67a 28%,
+    #f6e5be 48%,
+    #d9b262 72%,
+    #a57b36 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Protect Devanagari upper matras & lower ukars from gradient clipping */
+.vc [lang="hi"] .vc-gold-foil,
+.vc [lang="mr"] .vc-gold-foil,
+.vc .vc-gold-foil[lang="hi"],
+.vc .vc-gold-foil[lang="mr"] {
+  padding-block: 0.24em;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.vc[data-elder="true"] .vc-gold-foil {
+  background-image: none;
+  -webkit-text-fill-color: #f0d9a3;
+  color: #f0d9a3;
+}
+
+@media (forced-colors: active) {
+  .vc-gold-foil {
+    background-image: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}
+
+.vc-dot {
+  display: inline-block;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--vc-gold);
+  vertical-align: middle;
+  margin-inline: 0.6em;
+  opacity: 0.85;
+}
+
+/* Subtle Banarasi geometric diamond buti micro-lattice (pure CSS, 0 KB) */
+.vc-gate__buti,
+.vc-silk-buti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.065;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(217, 178, 98, 0.7) 1px, transparent 1.5px),
+    linear-gradient(45deg, transparent 48%, rgba(217, 178, 98, 0.22) 50%, transparent 52%),
+    linear-gradient(-45deg, transparent 48%, rgba(217, 178, 98, 0.22) 50%, transparent 52%);
+  background-size: 44px 44px;
+}
+
+.vc-buti-surface {
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(217, 178, 98, 0.08) 1px, transparent 1.5px),
+    linear-gradient(160deg, rgba(22, 43, 39, 0.94) 0%, rgba(13, 27, 24, 0.97) 100%);
+  background-size:
+    36px 36px,
+    100% 100%;
+}
+
+/* ---------- Buttons & Whisper-Quiet Header Pills ---------- */
+.vc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 46px;
+  padding: 0.7rem 1.45rem;
+  border-radius: 999px;
+  font-family: var(--vc-font-body);
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid var(--vc-gold-line);
+  transition:
+    transform 240ms var(--vc-ease),
+    border-color 240ms ease,
+    background-color 240ms ease,
+    color 240ms ease;
+}
+
+.vc-btn--compact {
+  min-height: 44px;
+  padding: 0.48rem 1rem;
+  font-size: 0.8rem;
+}
+
+.vc-btn:focus-visible,
+.vc-pill:focus-visible,
+.vc-cue-dot:focus-visible {
+  outline: 2px solid var(--vc-gold-bright);
+  outline-offset: 3px;
+}
+
+.vc-btn--gold {
+  background: linear-gradient(135deg, rgba(217, 178, 98, 0.22), rgba(158, 116, 50, 0.14));
+  border-color: rgba(240, 217, 163, 0.56);
+  color: var(--vc-gold-bright);
+  box-shadow:
+    inset 0 1px 0 rgba(246, 229, 190, 0.28),
+    0 12px 28px -14px rgba(0, 0, 0, 0.72);
+}
+
+.vc-btn--gold:hover {
+  background: linear-gradient(135deg, rgba(217, 178, 98, 0.32), rgba(158, 116, 50, 0.2));
+  border-color: var(--vc-gold-bright);
+  transform: translateY(-1px);
+}
+
+.vc-btn--quiet {
+  background: rgba(12, 24, 22, 0.64);
+  border-color: rgba(217, 178, 98, 0.24);
+  color: var(--vc-ivory);
+}
+
+.vc-btn--quiet:hover {
+  background: rgba(22, 43, 39, 0.85);
+  border-color: rgba(240, 217, 163, 0.48);
+}
+
+.vc-btn--subtle {
+  min-height: 44px;
+  padding: 0.46rem 1.02rem;
+  font-size: 0.82rem;
+  background: rgba(18, 36, 33, 0.78);
+  border-color: rgba(217, 178, 98, 0.32);
+  color: var(--vc-gold-bright);
+}
+
+.vc-btn--subtle:hover {
+  background: rgba(26, 51, 46, 0.92);
+  border-color: var(--vc-gold-bright);
+}
+
+.vc-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vc-play-ring {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(240, 217, 163, 0.65);
+  background: rgba(217, 178, 98, 0.14);
+  color: var(--vc-gold-bright);
+}
+
+.vc-play-ring::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px solid rgba(217, 178, 98, 0.32);
+  pointer-events: none;
+}
+
+/* Whisper-quiet top-right controls (38px visual pill, 44px accessible hit box) */
+.vc-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 38px;
+  padding: 0 0.65rem;
+  border-radius: 999px;
+  border: 1px solid rgba(217, 178, 98, 0.22);
+  background: rgba(12, 24, 22, 0.72);
+  color: var(--vc-ivory);
+  font-family: var(--vc-font-body);
+  font-size: 0.74rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    border-color 200ms ease,
+    background-color 200ms ease,
+    color 200ms ease;
+}
+
+.vc-pill::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+}
+
+.vc-pill:hover {
+  border-color: rgba(240, 217, 163, 0.52);
+}
+
+.vc-pill.is-active {
+  background: rgba(217, 178, 98, 0.18);
+  border-color: rgba(240, 217, 163, 0.72);
+  color: var(--vc-gold-bright);
+}
+
+.vc[data-elder="true"] .vc-pill {
+  min-width: 48px;
+  height: 48px;
+  font-size: 0.88rem;
+}
+
+.vc-lang-group {
+  display: inline-flex;
+  gap: 0.28rem;
+}
+
+.vc-controls {
+  position: fixed;
+  top: max(0.75rem, env(safe-area-inset-top));
+  right: max(0.75rem, env(safe-area-inset-right));
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+  transition:
+    transform 360ms var(--vc-ease),
+    opacity 320ms ease;
+}
+
+.vc-controls[data-hidden] {
+  transform: translateY(-130%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.vc-pill__eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 11px;
+}
+
+.vc-pill__eq i {
+  display: block;
+  width: 2px;
+  height: 4px;
+  border-radius: 1px;
+  background: var(--vc-gold-bright);
+  transform-origin: bottom;
+}
+
+.vc-pill__eq[data-on] i:nth-child(1) {
+  height: 8px;
+}
+.vc-pill__eq[data-on] i:nth-child(2) {
+  height: 11px;
+}
+.vc-pill__eq[data-on] i:nth-child(3) {
+  height: 6px;
+}
+
+/* ==========================================================================
+   SECTION 1 · THE THREAD & GATE
+   ========================================================================== */
+.vc-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: max(4rem, env(safe-area-inset-top)) 1.5rem max(2rem, env(safe-area-inset-bottom));
+  background: var(--vc-bg);
+  overflow-y: auto;
+}
+
+.vc-gate__bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.vc-gate__bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 22%;
+  opacity: 0.36;
+  transform: scale(1.04);
+}
+
+.vc-gate__veil {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(56% 48% at 50% 34%, rgba(20, 44, 39, 0.45) 0%, rgba(12, 24, 22, 0.88) 72%),
+    linear-gradient(
+      180deg,
+      rgba(8, 17, 16, 0.84) 0%,
+      rgba(12, 24, 22, 0.7) 44%,
+      rgba(8, 17, 16, 0.94) 100%
+    );
+}
+
+.vc-gate__silk,
+.vc-silk-weave {
+  position: absolute;
+  inset: 0;
+  background-image: var(--vc-silk-url);
+  background-size: 320px 320px;
+  background-repeat: repeat;
+  opacity: 0.16;
+  mix-blend-mode: soft-light;
+}
+
+.vc-gate__sheen,
+.vc-silk-sheen {
+  position: absolute;
+  inset: -25%;
+  background: linear-gradient(
+    118deg,
+    transparent 34%,
+    rgba(217, 178, 98, 0.055) 47%,
+    rgba(240, 217, 163, 0.09) 50%,
+    rgba(217, 178, 98, 0.04) 53%,
+    transparent 66%
+  );
+  pointer-events: none;
+}
+
+.vc-gate__top {
+  position: absolute;
+  top: max(0.8rem, env(safe-area-inset-top));
+  right: max(0.8rem, env(safe-area-inset-right));
+  z-index: 3;
+}
+
+.vc-gate__thread-top,
+.vc-gate__thread-bottom {
+  position: absolute;
+  left: 50%;
+  width: 1px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.vc-gate__thread-top {
+  top: 0;
+  height: clamp(2.8rem, 10vh, 6rem);
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(217, 178, 98, 0.55) 50%,
+    rgba(240, 217, 163, 0.78) 100%
+  );
+}
+
+.vc-gate__thread-bottom {
+  bottom: 0;
+  height: clamp(2.6rem, 9vh, 5.2rem);
+  background: linear-gradient(
+    180deg,
+    rgba(240, 217, 163, 0.62) 0%,
+    rgba(217, 178, 98, 0.32) 55%,
+    transparent 100%
+  );
+}
+
+.vc-gate__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 34rem;
+  gap: 0.85rem;
+}
+
+.vc-gate__invocation {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--vc-gold-label);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.vc-gate__knot {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  margin-block: 0.15rem;
+}
+
+.vc-knot__core {
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: var(--vc-gold-bright);
+  box-shadow: 0 0 10px rgba(240, 217, 163, 0.75);
+}
+
+.vc-knot__halo {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px solid rgba(217, 178, 98, 0.45);
+}
+
+.vc-gate__witness {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.92rem;
+}
+
+.vc-gate__witness-label {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  color: var(--vc-gold-label);
+}
+
+.vc-gate__guest {
+  font-weight: 500;
+  color: var(--vc-ivory);
+}
+
+.vc-gate__names {
+  margin: 0.2rem 0 0;
+  font-family: var(--vc-font-display);
+  font-weight: 400;
+  font-size: clamp(2.45rem, 8.2vw, 4.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+.vc-gate__amp {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.vc-gate__meta {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  row-gap: 0.2rem;
+  font-size: 0.84rem;
+  color: var(--vc-sage);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.vc-gate__actions {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.vc-gate__note {
+  margin: 0.35rem 0 0;
+  max-width: 26rem;
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--vc-sage);
+}
+
+/* ==========================================================================
+   SECTION 2 · THE ILLUMINATION (HERO & SIGNATURE SPOKEN THREAD)
+   ========================================================================== */
+.vc-hero {
+  position: relative;
+  min-height: 100dvh;
+  background: var(--vc-bg);
+  overflow: clip;
+}
+
+.vc-hero__stage {
+  position: relative;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Band 1: Emerald-obsidian silk + CC0 weave + buti + sheen */
+.vc-hero__silk-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: var(--vc-bg);
+  background-image:
+    radial-gradient(85% 58% at 50% 18%, rgba(28, 60, 53, 0.5) 0%, rgba(12, 24, 22, 0) 68%),
+    linear-gradient(180deg, #0b1614 0%, #10221f 48%, #091311 100%);
+  pointer-events: none;
+}
+
+/* Band 2: Warm candlelit radial aura */
+.vc-hero__aura {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    radial-gradient(56% 46% at 50% 34%, rgba(217, 178, 98, 0.16) 0%, transparent 72%),
+    radial-gradient(64% 46% at 50% 88%, rgba(217, 178, 98, 0.08) 0%, transparent 72%);
+  pointer-events: none;
+}
+
+/* Band 3: Luminous couple portrait framed high so faces shine above the title */
+.vc-hero__portrait-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.vc-hero__portrait-frame {
+  position: absolute;
+  inset: 0;
+  transform: scale(1.06);
+  opacity: 0.48;
+  transition:
+    transform 5.6s var(--vc-ease),
+    opacity 2.4s var(--vc-ease);
+}
+
+.vc-hero[data-entered] .vc-hero__portrait-frame {
+  transform: scale(1);
+  opacity: 0.88;
+}
+
+.vc-hero__portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Bottom-weighted velvet scrim: keeps upper portrait clear & warm, anchors lower typography */
+.vc-hero__vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      62% 48% at 50% 28%,
+      rgba(12, 24, 22, 0.04) 0%,
+      rgba(12, 24, 22, 0.44) 68%,
+      rgba(12, 24, 22, 0.88) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(12, 24, 22, 0.72) 0%,
+      rgba(12, 24, 22, 0.08) 22%,
+      rgba(12, 24, 22, 0.14) 44%,
+      rgba(12, 24, 22, 0.8) 66%,
+      rgba(12, 24, 22, 0.96) 86%,
+      #0c1816 100%
+    );
+}
+
+/* Band 4: Zari gold dust motes */
+.vc-hero__dust {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.vc-dust-mote {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--vc-gold-bright) 0%, rgba(217, 178, 98, 0) 75%);
+  opacity: 0.38;
+}
+
+/* Band 5: Transient opening liquid-gold pulse (vanishes cleanly after drop) */
+.vc-hero__pulse-track {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.vc-hero__spine-pulse {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20vh;
+  transform: translate(-50%, -120%);
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(240, 217, 163, 0.95) 55%,
+    transparent 100%
+  );
+  opacity: 0;
+}
+
+/* Band 6: Foreground Masthead, Filament & Live Gold Captions */
+.vc-hero__content {
+  position: relative;
+  z-index: 6;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 58rem;
+  min-width: 0;
+  margin-inline: auto;
+  padding: max(3.9rem, env(safe-area-inset-top)) 1.15rem max(1.6rem, env(safe-area-inset-bottom));
+  gap: 1.25rem;
+}
+
+.vc-hero__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 1.1s var(--vc-ease) 0.4s,
+    transform 1.1s var(--vc-ease) 0.4s;
+}
+
+.vc-hero[data-entered] .vc-hero__header {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Short segmented top thread stopping cleanly ABOVE the invocation */
+.vc-hero__top-thread {
+  display: block;
+  width: 1px;
+  height: 22px;
+  margin-bottom: 0.2rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(217, 178, 98, 0.72) 100%);
+}
+
+.vc-hero__invocation {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--vc-gold-label);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.vc-hero__witness {
+  margin: 0;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.82rem;
+  color: var(--vc-sage);
+}
+
+.vc-hero__witness-tag {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-hero__witness-name {
+  color: var(--vc-ivory);
+  font-weight: 500;
+}
+
+/* Pushes the names & vow card gently lower so the couple's portrait glows unobstructed above */
+.vc-hero__lower {
+  width: 100%;
+  min-width: 0;
+  margin-top: auto;
+  padding-top: clamp(7.5rem, 21vh, 13.5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.vc-hero__title-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.vc-mask-reveal {
+  overflow: hidden;
+  padding-inline: 0.25em;
+}
+
+.vc-hero__names {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.65rem, 9.2vw, 5.4rem);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  opacity: 0;
+  transform: translateY(100%);
+  transition:
+    transform 1.45s var(--vc-ease) 0.8s,
+    opacity 1.1s ease 0.8s;
+}
+
+.vc-hero__names--hi {
+  font-family: var(--vc-font-deva-display);
+  font-size: clamp(2.35rem, 8.4vw, 4.6rem);
+  line-height: 1.32;
+}
+
+.vc-hero[data-entered] .vc-hero__names {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.vc-hero__amp {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.vc-hero__deva,
+.vc-hero__sub-names {
+  margin: 0;
+  opacity: 0;
+  transform: translateY(100%);
+  transition:
+    transform 1.3s var(--vc-ease) 1.25s,
+    opacity 1s ease 1.25s;
+}
+
+.vc-hero__deva {
+  font-family: var(--vc-font-deva-display);
+  font-size: clamp(1.2rem, 3.4vw, 1.75rem);
+  font-weight: 400;
+}
+
+.vc-hero__sub-names {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.05rem, 2.8vw, 1.45rem);
+  color: var(--vc-gold-label);
+  opacity: 0;
+}
+
+.vc-hero[data-entered] .vc-hero__deva,
+.vc-hero[data-entered] .vc-hero__sub-names {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.vc-hero__deva-sep {
+  opacity: 0.85;
+  font-size: 0.84em;
+}
+
+.vc-hero__meta {
+  margin: 0.25rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  row-gap: 0.2rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vc-sage);
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 1.1s var(--vc-ease) 1.65s,
+    transform 1.1s var(--vc-ease) 1.65s;
+}
+
+.vc-hero[data-entered] .vc-hero__meta {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Acoustic Gold Filament & Timed Captions ---------- */
+.vc-hero__vow-stage {
+  width: 100%;
+  max-width: 40rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.1rem 1.15rem;
+  border-radius: 14px;
+  background: var(--vc-card);
+  border: 1px solid var(--vc-gold-line);
+  box-shadow:
+    inset 0 1px 0 rgba(240, 217, 163, 0.14),
+    0 20px 44px -24px rgba(0, 0, 0, 0.78);
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 1.2s var(--vc-ease) 2.1s,
+    transform 1.2s var(--vc-ease) 2.1s;
+}
+
+.vc-hero[data-entered] .vc-hero__vow-stage {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .vc-hero__vow-stage,
+  .vc-silk-card {
+    background: rgba(18, 36, 33, 0.74);
+    backdrop-filter: blur(10px);
+  }
+}
+
+.vc[data-elder="true"] .vc-hero__vow-stage,
+.vc[data-elder="true"] .vc-silk-card {
+  background: var(--vc-card-solid);
+  backdrop-filter: none;
+}
+
+.vc-filament {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.vc-filament__svg {
+  width: 100%;
+  max-width: 100%;
+  height: 40px;
+  display: block;
+}
+
+.vc-caption-stage {
+  width: 100%;
+  min-height: 4.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+}
+
+.vc-caption-stage__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.74rem;
+}
+
+.vc-caption-stage__speaker {
+  color: var(--vc-gold-bright);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.vc-caption-stage__note {
+  color: var(--vc-sage);
+  font-size: 0.72rem;
+}
+
+.vc-caption-stage__line {
+  margin: 0;
+  font-family: var(--vc-font-display);
+  font-style: italic;
+  font-size: clamp(1.06rem, 3vw, 1.34rem);
+  line-height: 1.48;
+  color: var(--vc-ivory);
+  max-width: 36ch;
+  transition: color 360ms ease;
+}
+
+.vc-caption-stage[lang="hi"] .vc-caption-stage__line {
+  font-family: var(--vc-font-deva-display);
+  font-style: normal;
+  line-height: 1.65;
+}
+
+.vc-caption-stage__line.is-speaking {
+  color: var(--vc-gold-bright);
+}
+
+.vc-hero__audio-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.vc-cue-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.vc-cue-dot {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.vc-cue-dot::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(217, 178, 98, 0.52);
+  background: rgba(217, 178, 98, 0.12);
+  transition:
+    transform 240ms var(--vc-ease),
+    background-color 240ms ease;
+}
+
+.vc-cue-dot.is-active::before {
+  background: var(--vc-gold-bright);
+  transform: scale(1.25);
+}
+
+.vc-hero__scroll-cue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 1s ease 4s,
+    transform 1s var(--vc-ease) 4s;
+}
+
+.vc-hero[data-entered] .vc-hero__scroll-cue {
+  opacity: 0.88;
+  transform: translateY(0);
+}
+
+.vc-hero__scroll-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vc-gold-label);
+}
+
+.vc-hero__scroll-thread {
+  display: block;
+  width: 1px;
+  height: 34px;
+  background: linear-gradient(180deg, var(--vc-gold-bright) 0%, transparent 100%);
+  transform-origin: top;
+}
+
+/* ==========================================================================
+   MOTION & IDLE LOOPS (Gated by prefers-reduced-motion & LoopZone [data-offscreen])
+   ========================================================================== */
+@keyframes vc-sheen-drift {
+  0% {
+    transform: translate3d(-16%, -6%, 0);
+  }
+  50% {
+    transform: translate3d(16%, 6%, 0);
+  }
+  100% {
+    transform: translate3d(-16%, -6%, 0);
+  }
+}
+
+@keyframes vc-aura-breathe {
+  0%,
+  100% {
+    opacity: 0.74;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes vc-dust-rise {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.52;
+  }
+  80% {
+    opacity: 0.38;
+  }
+  100% {
+    transform: translate3d(12px, -38vh, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes vc-knot-glow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes vc-ring-pulse {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.14);
+  }
+}
+
+@keyframes vc-spine-drop {
+  0% {
+    transform: translate(-50%, -110%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, 520%);
+    opacity: 0;
+  }
+}
+
+@keyframes vc-foil-once {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes vc-scroll-thread {
+  0%,
+  100% {
+    transform: scaleY(0.65);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes vc-eq-bar {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .vc:not([data-elder="true"]) .vc-gate__sheen,
+  .vc:not([data-elder="true"]) .vc-silk-sheen {
+    animation: vc-sheen-drift 18s ease-in-out infinite;
+  }
+
+  .vc:not([data-elder="true"]) .vc-hero__aura {
+    animation: vc-aura-breathe 9.5s ease-in-out infinite;
+  }
+
+  .vc:not([data-elder="true"]) .vc-dust-mote {
+    animation: vc-dust-rise 16s linear infinite;
+  }
+
+  .vc:not([data-elder="true"]) .vc-knot__halo {
+    animation: vc-knot-glow 6.5s ease-in-out infinite;
+  }
+
+  .vc:not([data-elder="true"]) .vc-play-ring::after {
+    animation: vc-ring-pulse 3.8s ease-in-out infinite;
+  }
+
+  .vc:not([data-elder="true"]) .vc-hero[data-entered] .vc-hero__spine-pulse {
+    animation: vc-spine-drop 1.35s var(--vc-ease) 0.05s 1 forwards;
+  }
+
+  .vc:not([data-elder="true"]) .vc-hero[data-entered] .vc-gold-foil--hero {
+    background-size: 220% 100%;
+    animation: vc-foil-once 1.8s var(--vc-ease) 1.05s 1 both;
+  }
+
+  .vc:not([data-elder="true"]) .vc-hero__scroll-thread {
+    animation: vc-scroll-thread 3.2s ease-in-out infinite;
+  }
+
+  .vc:not([data-elder="true"]) .vc-pill__eq[data-on] i:nth-child(1) {
+    animation: vc-eq-bar 1.1s ease-in-out infinite;
+  }
+  .vc:not([data-elder="true"]) .vc-pill__eq[data-on] i:nth-child(2) {
+    animation: vc-eq-bar 0.85s ease-in-out 0.15s infinite;
+  }
+  .vc:not([data-elder="true"]) .vc-pill__eq[data-on] i:nth-child(3) {
+    animation: vc-eq-bar 1.25s ease-in-out 0.3s infinite;
+  }
+}
+
+/* Core LoopZone pauses all nested animations off-screen */
+[data-offscreen] .vc-silk-sheen,
+[data-offscreen] .vc-hero__aura,
+[data-offscreen] .vc-dust-mote,
+[data-offscreen] .vc-hero__scroll-thread,
+[data-offscreen] .vc-countdown__ring svg {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vc-hero__portrait-frame,
+  .vc-hero__header,
+  .vc-hero__names,
+  .vc-hero__deva,
+  .vc-hero__sub-names,
+  .vc-hero__meta,
+  .vc-hero__vow-stage,
+  .vc-hero__scroll-cue {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  .vc-hero__portrait-frame {
+    opacity: 0.82 !important;
+  }
+}
+
+/* ---------- Responsive (390 / 768 / 1440) ---------- */
+@media (min-width: 768px) {
+  .vc-hero__content {
+    padding-top: 3.4rem;
+    padding-bottom: 2rem;
+  }
+  .vc-hero__vow-stage {
+    padding: 1.25rem 1.75rem 1.35rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .vc-hero__content {
+    max-width: 66rem;
+  }
+  .vc-hero__names {
+    font-size: clamp(3.9rem, 5.8vw, 5.5rem);
+  }
+}

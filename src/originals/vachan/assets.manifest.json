@@ -1,0 +1,150 @@
+{
+  "silkTexture": "/o/vachan/textures/silk-weave.webp",
+  "silkSource": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/crepe_satin/crepe_satin_diff_1k.jpg",
+  "photos": {
+    "hero": {
+      "base": "/o/vachan/placeholder/hero",
+      "width": 2000,
+      "height": 1335,
+      "widths": [480, 960, 1600],
+      "alt": "Kavya and Siddharth standing close in warm evening light surrounded by golden bokeh",
+      "focus": [0.5, 0.36]
+    },
+    "partner-a": {
+      "base": "/o/vachan/placeholder/partner-a",
+      "width": 1276,
+      "height": 1467,
+      "widths": [480, 960, 1276],
+      "alt": "Kavya in ceremonial gold-embroidered attire seated in warm low light",
+      "focus": [0.68, 0.42]
+    },
+    "partner-b": {
+      "base": "/o/vachan/placeholder/partner-b",
+      "width": 1106,
+      "height": 2000,
+      "widths": [480, 960, 1106],
+      "alt": "Siddharth in traditional ceremonial ivory and gold attire beneath a carved arch",
+      "focus": [0.5, 0.28]
+    },
+    "story-1": {
+      "base": "/o/vachan/placeholder/story-1",
+      "width": 1264,
+      "height": 848,
+      "widths": [480, 960, 1264],
+      "alt": "Kavya and Siddharth laughing together on a Mumbai terrace at blue hour",
+      "focus": [0.54, 0.44]
+    },
+    "story-2": {
+      "base": "/o/vachan/placeholder/story-2",
+      "width": 2000,
+      "height": 1334,
+      "widths": [480, 960, 1600],
+      "alt": "Both families gathered warmly in joyful celebration",
+      "focus": [0.5, 0.35]
+    },
+    "story-3": {
+      "base": "/o/vachan/placeholder/story-3",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "A quiet lakeside pavilion in Udaipur at golden twilight",
+      "focus": [0.6, 0.55]
+    },
+    "event-mehendi": {
+      "base": "/o/vachan/placeholder/event-mehendi",
+      "width": 2000,
+      "height": 1500,
+      "widths": [480, 960, 1600],
+      "alt": "Intricate mehendi hands resting in warm golden courtyard light",
+      "focus": [0.58, 0.45]
+    },
+    "event-sangeet": {
+      "base": "/o/vachan/placeholder/event-sangeet",
+      "width": 2000,
+      "height": 1334,
+      "widths": [480, 960, 1600],
+      "alt": "Couple dancing beneath warm amber evening lights",
+      "focus": [0.46, 0.5]
+    },
+    "event-haldi": {
+      "base": "/o/vachan/placeholder/event-haldi",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Marigold petals falling in warm sunlight during the Haldi ritual",
+      "focus": [0.5, 0.36]
+    },
+    "event-wedding": {
+      "base": "/o/vachan/placeholder/event-wedding",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Ceremonial portrait beneath a sheer embroidered veil in candlelit gold",
+      "focus": [0.44, 0.38]
+    },
+    "event-reception": {
+      "base": "/o/vachan/placeholder/event-reception",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "The couple embracing quietly in ceremonial silk attire",
+      "focus": [0.5, 0.3]
+    },
+    "venue": {
+      "base": "/o/vachan/placeholder/venue",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Lakeside heritage haveli arches overlooking Udaipur waters",
+      "focus": [0.65, 0.58]
+    },
+    "gallery-1": {
+      "base": "/o/vachan/placeholder/gallery-1",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Couple standing close with foreheads nearly touching",
+      "focus": [0.5, 0.35]
+    },
+    "gallery-2": {
+      "base": "/o/vachan/placeholder/gallery-2",
+      "width": 2000,
+      "height": 1334,
+      "widths": [480, 960, 1600],
+      "alt": "Mehendi hands adorned with antique gold jewellery and bangles",
+      "focus": [0.5, 0.5]
+    },
+    "gallery-3": {
+      "base": "/o/vachan/placeholder/gallery-3",
+      "width": 2000,
+      "height": 1334,
+      "widths": [480, 960, 1600],
+      "alt": "Couple holding hands with floral garlands during the ceremony",
+      "focus": [0.5, 0.35]
+    },
+    "gallery-4": {
+      "base": "/o/vachan/placeholder/gallery-4",
+      "width": 2000,
+      "height": 1334,
+      "widths": [480, 960, 1600],
+      "alt": "Couple celebrating beneath evening string lights on the lawn",
+      "focus": [0.5, 0.5]
+    },
+    "gallery-5": {
+      "base": "/o/vachan/placeholder/gallery-5",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Close-up of fine bridal henna work in warm light",
+      "focus": [0.5, 0.45]
+    },
+    "gallery-6": {
+      "base": "/o/vachan/placeholder/gallery-6",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Warm candid portrait of Kavya and Siddharth smiling together",
+      "focus": [0.5, 0.4]
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "$comment": "Photo sources for Vachan. Swap art by editing `src` (URL or repo-relative file) and re-running `bun src/originals/vachan/pipeline/photos.ts`. Keys are what the template uses; never rename them.",
+  "outDir": "placeholder",
+  "photos": [
+    {
+      "key": "hero",
+      "src": "https://images.pexels.com/photos/35635687/pexels-photo-35635687.jpeg",
+      "page": "https://www.pexels.com/photo/elegant-indian-wedding-couple-portrait-35635687/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Kavya and Siddharth standing close in warm evening light surrounded by golden bokeh",
+      "focus": [0.5, 0.36],
+      "grade": "candlelit",
+      "exposure": 1.05
+    },
+    {
+      "key": "partner-a",
+      "src": "https://images.pexels.com/photos/13661845/pexels-photo-13661845.jpeg",
+      "page": "https://www.pexels.com/photo/woman-in-a-bridal-lehenga-13661845/",
+      "author": "Gursher Gill",
+      "licence": "Pexels License",
+      "alt": "Kavya in ceremonial gold-embroidered attire seated in warm low light",
+      "focus": [0.68, 0.42],
+      "crop": [0.42, 0, 0.58, 1],
+      "grade": "candlelit"
+    },
+    {
+      "key": "partner-b",
+      "src": "https://images.pexels.com/photos/12713394/pexels-photo-12713394.jpeg",
+      "page": "https://www.pexels.com/photo/indian-man-in-traditional-clothing-12713394/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Siddharth in traditional ceremonial ivory and gold attire beneath a carved arch",
+      "focus": [0.5, 0.28],
+      "grade": "candlelit"
+    },
+    {
+      "key": "story-1",
+      "src": "originals/research/assets/shootout/agy-plus/06-rooftop-couple.webp",
+      "page": "originals/research/assets/shootout/agy-plus/results.md (prompt 6)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated asset",
+      "alt": "Kavya and Siddharth laughing together on a Mumbai terrace at blue hour",
+      "focus": [0.54, 0.44],
+      "grade": "twilight",
+      "exposure": 1.06
+    },
+    {
+      "key": "story-2",
+      "src": "https://images.pexels.com/photos/7669990/pexels-photo-7669990.jpeg",
+      "page": "https://www.pexels.com/photo/happy-couple-on-their-wedding-day-7669990/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Both families gathered warmly in joyful celebration",
+      "focus": [0.5, 0.35],
+      "grade": "warm"
+    },
+    {
+      "key": "story-3",
+      "src": "https://images.pexels.com/photos/31029995/pexels-photo-31029995.jpeg",
+      "page": "https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "A quiet lakeside pavilion in Udaipur at golden twilight",
+      "focus": [0.6, 0.55],
+      "grade": "twilight"
+    },
+    {
+      "key": "event-mehendi",
+      "src": "https://images.pexels.com/photos/12872538/pexels-photo-12872538.jpeg",
+      "page": "https://www.pexels.com/photo/a-hands-decorated-with-mehndi-12872538/",
+      "author": "Tauseef Khaliq",
+      "licence": "Pexels License",
+      "alt": "Intricate mehendi hands resting in warm golden courtyard light",
+      "focus": [0.58, 0.45],
+      "grade": "warm"
+    },
+    {
+      "key": "event-sangeet",
+      "src": "https://images.pexels.com/photos/26558731/pexels-photo-26558731.jpeg",
+      "page": "https://www.pexels.com/photo/the-bride-and-groom-dancing-at-the-reception-26558731/",
+      "author": "Love Deep",
+      "licence": "Pexels License",
+      "alt": "Couple dancing beneath warm amber evening lights",
+      "focus": [0.46, 0.5],
+      "grade": "candlelit"
+    },
+    {
+      "key": "event-haldi",
+      "src": "https://images.pexels.com/photos/33508493/pexels-photo-33508493.jpeg",
+      "page": "https://www.pexels.com/photo/joyful-haldi-ceremony-with-flower-petals-33508493/",
+      "author": "The Visionary Vows",
+      "licence": "Pexels License",
+      "alt": "Marigold petals falling in warm sunlight during the Haldi ritual",
+      "focus": [0.5, 0.36],
+      "grade": "warm"
+    },
+    {
+      "key": "event-wedding",
+      "src": "https://images.pexels.com/photos/19230329/pexels-photo-19230329.jpeg",
+      "page": "https://www.pexels.com/photo/young-couple-at-an-indian-wedding-19230329/",
+      "author": "Ashraful Raj",
+      "licence": "Pexels License",
+      "alt": "Ceremonial portrait beneath a sheer embroidered veil in candlelit gold",
+      "focus": [0.44, 0.38],
+      "grade": "candlelit"
+    },
+    {
+      "key": "event-reception",
+      "src": "https://images.pexels.com/photos/8565495/pexels-photo-8565495.jpeg",
+      "page": "https://www.pexels.com/photo/couple-in-traditional-wedding-dress-8565495/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "The couple embracing quietly in ceremonial silk attire",
+      "focus": [0.5, 0.3],
+      "grade": "warm"
+    },
+    {
+      "key": "venue",
+      "src": "https://images.pexels.com/photos/31029995/pexels-photo-31029995.jpeg",
+      "page": "https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Lakeside heritage haveli arches overlooking Udaipur waters",
+      "focus": [0.65, 0.58],
+      "grade": "twilight"
+    },
+    {
+      "key": "gallery-1",
+      "src": "https://images.pexels.com/photos/19733687/pexels-photo-19733687.jpeg",
+      "page": "https://www.pexels.com/photo/portrait-of-indian-wedding-couple-19733687/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Couple standing close with foreheads nearly touching",
+      "focus": [0.5, 0.35],
+      "grade": "candlelit"
+    },
+    {
+      "key": "gallery-2",
+      "src": "https://images.pexels.com/photos/34245192/pexels-photo-34245192.jpeg",
+      "page": "https://www.pexels.com/photo/34245192/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Mehendi hands adorned with antique gold jewellery and bangles",
+      "focus": [0.5, 0.5],
+      "grade": "candlelit"
+    },
+    {
+      "key": "gallery-3",
+      "src": "https://images.pexels.com/photos/6685151/pexels-photo-6685151.jpeg",
+      "page": "https://www.pexels.com/photo/happy-indian-couple-on-tradition-wedding-ceremony-6685151/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Couple holding hands with floral garlands during the ceremony",
+      "focus": [0.5, 0.35],
+      "grade": "warm"
+    },
+    {
+      "key": "gallery-4",
+      "src": "https://images.pexels.com/photos/30992968/pexels-photo-30992968.jpeg",
+      "page": "https://www.pexels.com/photo/couple-dancing-at-outdoor-wedding-night-ceremony-30992968/",
+      "author": "Legacy Shots",
+      "licence": "Pexels License",
+      "alt": "Couple celebrating beneath evening string lights on the lawn",
+      "focus": [0.5, 0.5],
+      "grade": "candlelit"
+    },
+    {
+      "key": "gallery-5",
+      "src": "https://images.pexels.com/photos/32029488/pexels-photo-32029488.jpeg",
+      "page": "https://www.pexels.com/photo/close-up-of-mehndi-design-on-bridal-hands-32029488/",
+      "author": "Rina Islam",
+      "licence": "Pexels License",
+      "alt": "Close-up of fine bridal henna work in warm light",
+      "focus": [0.5, 0.45],
+      "grade": "warm"
+    },
+    {
+      "key": "gallery-6",
+      "src": "https://images.pexels.com/photos/4312847/pexels-photo-4312847.jpeg",
+      "page": "https://www.pexels.com/photo/happy-young-indian-couple-looking-at-camera-4312847/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Warm candid portrait of Kavya and Siddharth smiling together",
+      "focus": [0.5, 0.4],
+      "grade": "warm"
+    }
+  ]
+}
