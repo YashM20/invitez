@@ -1,0 +1,1040 @@
+/*
+ * T2 · Opening Credits. "Edit, don't animate": hard cuts, slow dissolves, slow push-ins, stepped grain.
+ * Palette: projection black, film white, tungsten, safelight red, silver.
+ * Motion is transform/opacity only; idle loops pause off-screen (core LoopZone) and under reduced motion.
+ */
+
+/* ───────────────────────── tokens and base ───────────────────────── */
+.oc {
+  --oc-black: #0e0d0c;
+  --oc-ink: #14110f;
+  --oc-white: #ede8df;
+  --oc-paper: #f1e7d6;
+  --oc-tungsten: #d9a441;
+  --oc-red: #b8402a;
+  --oc-silver: #8c8a86;
+  --oc-line: rgb(237 232 223 / 0.16);
+  --oc-display: "Bodoni Moda", "Bodoni 72", Didot, serif;
+  --oc-deva: "Rozha One", "Bodoni Moda", serif;
+  --oc-sans: "Anek Latin", "Anek Devanagari", system-ui, sans-serif;
+  --oc-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --oc-cut: cubic-bezier(0.7, 0, 0.3, 1);
+  --bar-h: clamp(36px, calc((100svh - 100vw / 2.39) / 2), 15svh);
+
+  position: relative;
+  min-height: 100svh;
+  background: var(--oc-black);
+  color: var(--oc-white);
+  font-family: var(--oc-sans);
+  font-size: 18px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html:has(.oc) {
+  background: #0e0d0c;
+  color-scheme: dark;
+}
+
+.oc *,
+.oc *::before,
+.oc *::after {
+  box-sizing: border-box;
+}
+
+.oc :where(h1, h2, h3, h4, p, ul, ol, dl, dd, figure) {
+  margin: 0;
+  padding: 0;
+}
+
+.oc :where(button) {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.oc :where(a) {
+  color: inherit;
+}
+
+.oc :focus-visible {
+  outline: 2px solid var(--oc-tungsten);
+  outline-offset: 3px;
+}
+
+.oc img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Small caps-style credit lines: Anek condensed. The tracking is Latin-only (core zeroes it on Indic). */
+.oc-credit {
+  font-family: var(--oc-sans);
+  font-stretch: 78%;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1.3;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+/* ───────────────────────── film primitives ───────────────────────── */
+.oc-grain {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0.3;
+}
+
+.oc-grain__tile {
+  position: absolute;
+  inset: -50%;
+  background-size: 256px 256px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .oc-grain__tile {
+    animation: oc-grain 0.3333s steps(1, end) infinite;
+    will-change: transform;
+  }
+}
+
+@keyframes oc-grain {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  12.5% {
+    transform: translate3d(-61px, 37px, 0);
+  }
+  25% {
+    transform: translate3d(23px, -88px, 0);
+  }
+  37.5% {
+    transform: translate3d(-104px, -19px, 0);
+  }
+  50% {
+    transform: translate3d(71px, 113px, 0);
+  }
+  62.5% {
+    transform: translate3d(-37px, 141px, 0);
+  }
+  75% {
+    transform: translate3d(129px, -53px, 0);
+  }
+  87.5% {
+    transform: translate3d(-89px, -127px, 0);
+  }
+}
+
+.oc-bars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.oc-bars__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: var(--bar-h);
+  background: var(--oc-black);
+  transform: scaleY(0);
+}
+
+.oc-bars__bar--top {
+  top: 0;
+  transform-origin: 50% 0;
+}
+
+.oc-bars__bar--bottom {
+  bottom: 0;
+  transform-origin: 50% 100%;
+}
+
+.oc-tc {
+  display: inline-flex;
+  font-family: var(--oc-sans);
+  font-stretch: 80%;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  color: var(--oc-silver);
+}
+
+.oc-tc__digit {
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+}
+
+.oc-tc__strip {
+  display: flex;
+  flex-direction: column;
+}
+
+.oc-tc__strip > span {
+  display: block;
+  height: 1em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-rolling] .oc-tc__strip {
+    animation: oc-tc var(--period) steps(var(--n), end) infinite;
+  }
+}
+
+@keyframes oc-tc {
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+/* ───────────────────────── gate ───────────────────────── */
+.oc-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  background: var(--oc-black);
+  padding: 24px;
+  text-align: center;
+}
+
+.oc-gate__inner {
+  display: grid;
+  justify-items: center;
+  gap: 28px;
+  translate: 0 -2svh;
+}
+
+.oc-gate__guest {
+  font-stretch: 78%;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--oc-silver);
+}
+
+.oc-gate__line,
+.oc-hero__leader {
+  font-family: var(--oc-display);
+  font-style: italic;
+  font-weight: 400;
+  font-variation-settings: "opsz" 28;
+  font-size: clamp(22px, 3vw, 34px);
+  line-height: 1.2;
+  color: var(--oc-white);
+}
+
+.oc-gate__begin {
+  position: relative;
+  min-height: 48px;
+  min-width: 148px;
+  padding: 14px 32px;
+  border: 1px solid rgb(237 232 223 / 0.38);
+  font-stretch: 80%;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  transition:
+    border-color 200ms ease,
+    color 200ms ease,
+    transform 160ms ease-out;
+}
+
+.oc-gate__begin-label {
+  /* Tracking adds trailing space after the last letter; balance it optically. */
+  margin-right: -0.34em;
+}
+
+.oc-gate__begin:active {
+  transform: scale(0.97);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .oc-gate__begin:hover {
+    border-color: var(--oc-tungsten);
+    color: var(--oc-tungsten);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .oc-gate__line {
+    animation: oc-fade 1.4s var(--oc-ease) 0.3s both;
+  }
+  .oc-gate__guest {
+    animation: oc-fade 1s var(--oc-ease) 0.1s both;
+  }
+  .oc-gate__begin {
+    animation: oc-fade 1s var(--oc-ease) 1.1s both;
+  }
+}
+
+@keyframes oc-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ───────────────────────── controls ───────────────────────── */
+.oc-controls {
+  position: fixed;
+  top: 8px;
+  right: 8px;
+  z-index: 40;
+  display: flex;
+  gap: 6px;
+}
+
+.oc-lang {
+  display: flex;
+  background: rgb(14 13 12 / 0.55);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.oc-lang .oc-pill {
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.oc-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 12px;
+  justify-content: center;
+  font-stretch: 82%;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--oc-silver);
+  background: rgb(14 13 12 / 0.55);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transition: color 160ms ease;
+}
+
+.oc-pill.is-active,
+.oc-pill[aria-pressed="true"] {
+  color: var(--oc-white);
+}
+
+.oc-lang .oc-pill {
+  padding: 0 8px;
+}
+
+.oc-lang .oc-pill:first-child {
+  padding-left: 14px;
+}
+
+.oc-lang .oc-pill:last-child {
+  padding-right: 14px;
+}
+
+.oc-lang .oc-pill.is-active {
+  color: var(--oc-tungsten);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .oc-pill:hover {
+    color: var(--oc-tungsten);
+  }
+}
+
+.oc-pill__eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 13px;
+}
+
+.oc-pill__eq i {
+  width: 2px;
+  height: 100%;
+  background: currentColor;
+  transform-origin: 50% 100%;
+  transform: scaleY(0.3);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .oc-pill__eq[data-on] i {
+    animation: oc-eq 1.1s ease-in-out infinite alternate;
+  }
+  .oc-pill__eq[data-on] i:nth-child(2) {
+    animation-duration: 0.8s;
+    animation-delay: -0.3s;
+  }
+  .oc-pill__eq[data-on] i:nth-child(3) {
+    animation-duration: 1.3s;
+    animation-delay: -0.6s;
+  }
+}
+
+@keyframes oc-eq {
+  from {
+    transform: scaleY(0.25);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+/* ───────────────────────── hero: into the letter ───────────────────────── */
+.oc-hero {
+  --name-size: min(17vw, 17svh);
+  --title-y: 43svh;
+  position: relative;
+  height: 380svh;
+  view-timeline: --oc-dive block;
+}
+
+.oc-hero__stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  contain: strict;
+}
+
+.oc-hero__frame {
+  position: absolute;
+  inset: 0;
+}
+
+.oc-hero__field,
+.oc-hero__knock,
+.oc-hero__photo,
+.oc-hero__type,
+.oc-hero__credits,
+.oc-hero__lower {
+  position: absolute;
+  inset: 0;
+}
+
+@media (orientation: portrait) {
+  .oc-hero {
+    --title-y: 38svh;
+  }
+}
+
+/* Band 1: the black field, with the projector's tungsten haze breathing in it. */
+.oc-hero__field {
+  background:
+    radial-gradient(60% 55% at 50% 46%, rgb(217 164 65 / 0.1), transparent 70%), var(--oc-black);
+}
+
+/* Bands 2 and 3: photo behind, knockout type in front, blended in their own group. */
+.oc-hero__knock {
+  isolation: isolate;
+  background: #000;
+}
+
+.oc-hero__photo {
+  transform-origin: var(--ox, 50%) var(--oy, 50%);
+}
+
+.oc-hero__push,
+.oc-hero__push picture {
+  position: absolute;
+  inset: 0;
+}
+
+.oc-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The projector lamp: a warm screen-blended lift on the photo while it is only seen through type. */
+.oc-hero__lamp {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    70% 60% at 50% 45%,
+    rgb(241 214 160 / 0.5),
+    rgb(217 164 65 / 0.18) 70%
+  );
+  mix-blend-mode: screen;
+  opacity: 0.9;
+}
+
+.oc-hero__type {
+  background: #000;
+  mix-blend-mode: multiply;
+  transform-origin: var(--ox, 50%) var(--oy, 50%);
+  will-change: transform, opacity;
+}
+
+.oc-names {
+  position: absolute;
+  left: 50%;
+  top: var(--title-y);
+  translate: -50% -50%;
+  display: grid;
+  width: max-content;
+  font-family: var(--oc-display);
+  font-weight: 800;
+  font-variation-settings: "opsz" 96;
+  font-size: var(--name-size);
+  line-height: 0.84;
+  letter-spacing: -0.012em;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.oc-names__a {
+  justify-self: start;
+  margin-left: -0.04em;
+}
+
+.oc-names__amp {
+  justify-self: center;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 2.15em;
+  line-height: 0.6;
+  margin: 0.03em 0 -0.02em;
+  translate: 0.06em 0;
+}
+
+.oc-names__b {
+  justify-self: end;
+}
+
+/* Band 4: credits under the title (they fly past faster than the type). */
+.oc-hero__credits {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 14px;
+  padding-top: calc(var(--title-y) + 1.62 * var(--name-size) + 3svh);
+  text-align: center;
+  transform-origin: var(--ox, 50%) var(--oy, 50%);
+  pointer-events: none;
+}
+
+.oc-hero__deva {
+  font-family: var(--oc-deva);
+  font-size: clamp(26px, calc(var(--name-size) * 0.4), 52px);
+  line-height: 1.25;
+  color: var(--oc-white);
+}
+
+.oc-hero__deva-amp {
+  color: var(--oc-tungsten);
+}
+
+.oc-hero__date {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 0 16px;
+  row-gap: 6px;
+  gap: 0.9em;
+  font-stretch: 78%;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--oc-silver);
+}
+
+.oc-hero__dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--oc-tungsten);
+}
+
+/* The lower third that lands on the full-bleed photo. */
+.oc-hero__lower {
+  display: grid;
+  align-content: end;
+  gap: 10px;
+  padding: 0 max(6vw, 22px) calc(var(--bar-h) + 5svh);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.oc-hero__lower::before {
+  content: "";
+  position: absolute;
+  inset: 35% 0 0;
+  background: linear-gradient(to top, rgb(14 13 12 / 0.86), rgb(14 13 12 / 0.5) 45%, transparent);
+  z-index: -1;
+}
+
+.oc-hero__host {
+  font-stretch: 78%;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--oc-tungsten);
+}
+
+.oc-hero__request {
+  max-width: 30em;
+  font-family: var(--oc-display);
+  font-variation-settings: "opsz" 24;
+  font-size: clamp(19px, 2.1vw, 26px);
+  line-height: 1.4;
+  color: var(--oc-white);
+  text-wrap: pretty;
+}
+
+.oc-hero__request:lang(hi) {
+  font-family: var(--oc-sans);
+}
+
+.oc-hero__slate,
+.oc-hero__cue {
+  position: absolute;
+  left: max(4vw, 16px);
+  right: max(4vw, 16px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  pointer-events: none;
+}
+
+.oc-hero__slate {
+  top: calc(var(--bar-h) / 2 - 6px);
+  justify-content: flex-start;
+}
+
+.oc-hero__reel {
+  font-stretch: 78%;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--oc-silver);
+}
+
+.oc-hero__cue {
+  bottom: calc(var(--bar-h) / 2 - 18px);
+  top: auto;
+  flex-direction: column;
+  gap: 8px;
+  font-stretch: 78%;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--oc-silver);
+}
+
+.oc-hero__cue-line {
+  width: 1px;
+  height: 22px;
+  background: var(--oc-tungsten);
+  transform-origin: 50% 0;
+}
+
+.oc-hero__leader {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+  translate: 0 calc(-2svh - 38px);
+  background: var(--oc-black);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ── intro: the title sequence, staggered over ~5 s after Begin ── */
+.oc-film:not([data-rolling])
+  :is(.oc-names > span, .oc-hero__deva, .oc-hero__date, .oc-hero__slate, .oc-hero__cue) {
+  opacity: 0;
+}
+
+.oc-film:not([data-rolling]) .oc-hero__leader {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-rolling] .oc-hero__leader {
+    animation: oc-leader 1.5s linear both;
+  }
+  [data-rolling] .oc-names__a {
+    animation: oc-expose 2.2s var(--oc-ease) 0.9s both;
+  }
+  [data-rolling] .oc-names__b {
+    animation: oc-expose 2.2s var(--oc-ease) 1.35s both;
+  }
+  [data-rolling] .oc-names__amp {
+    animation: oc-expose-amp 2.4s var(--oc-ease) 1.9s both;
+  }
+  [data-rolling] .oc-hero__deva {
+    animation: oc-rise 1s var(--oc-ease) 3s both;
+  }
+  [data-rolling] .oc-hero__date {
+    animation: oc-track 1.6s var(--oc-ease) 3.4s both;
+  }
+  [data-rolling] .oc-hero__slate {
+    animation: oc-fade 0.6s ease-out 4.3s both;
+  }
+  [data-rolling] .oc-hero__cue {
+    animation: oc-fade 0.6s ease-out 4.6s both;
+  }
+
+  /* Idle loops. */
+  .oc-hero__push {
+    animation: oc-push 8s ease-in-out infinite alternate;
+  }
+  .oc-hero__field {
+    animation: oc-flicker 3.2s steps(1, end) infinite;
+  }
+  .oc-names {
+    animation: oc-weave 5s steps(1, end) infinite;
+  }
+  .oc-hero__cue-line {
+    animation: oc-cue 3.6s var(--oc-ease) infinite;
+  }
+  .oc-hero__dot {
+    animation: oc-blink 4.4s steps(1, end) infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-rolling] .oc-hero__leader {
+    animation: oc-leader 0.8s linear both;
+  }
+}
+
+@keyframes oc-leader {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Exposure: the lamp comes up through the letters. */
+@keyframes oc-expose {
+  from {
+    opacity: 0;
+    transform: scale(1.035);
+  }
+}
+
+@keyframes oc-expose-amp {
+  from {
+    opacity: 0;
+    transform: scale(0.92) rotate(-2deg);
+  }
+}
+
+@keyframes oc-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* The title tracking reveal (Latin only; core zeroes letter-spacing on Indic text). */
+@keyframes oc-track {
+  from {
+    opacity: 0;
+    letter-spacing: 0.5em;
+  }
+}
+
+@keyframes oc-push {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes oc-flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  31% {
+    opacity: 0.86;
+  }
+  33% {
+    opacity: 1;
+  }
+  64% {
+    opacity: 0.93;
+  }
+  66% {
+    opacity: 1;
+  }
+}
+
+/* Gate weave: the frame never sits perfectly still in the projector. */
+@keyframes oc-weave {
+  0% {
+    transform: translate(0, 0);
+  }
+  20% {
+    transform: translate(0.4px, -0.5px);
+  }
+  40% {
+    transform: translate(-0.3px, 0.3px);
+  }
+  60% {
+    transform: translate(0.2px, 0.6px);
+  }
+  80% {
+    transform: translate(-0.5px, -0.2px);
+  }
+}
+
+@keyframes oc-cue {
+  0% {
+    transform: scaleY(0);
+    opacity: 1;
+  }
+  55% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(1);
+    opacity: 0;
+  }
+}
+
+@keyframes oc-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+/* ── the dive, scroll-linked (native scroll timeline) ── */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .oc-hero[data-native] .oc-hero__type {
+      animation:
+        oc-dive-type linear both,
+        oc-dive-type-fade linear both;
+      animation-timeline: --oc-dive, --oc-dive;
+      animation-range: contain 0% contain 100%;
+    }
+    .oc-hero[data-native] .oc-hero__photo {
+      animation: oc-dive-photo linear both;
+      animation-timeline: --oc-dive;
+      animation-range: contain 0% contain 100%;
+    }
+    .oc-hero[data-native] .oc-hero__lamp {
+      animation: oc-dive-lamp linear both;
+      animation-timeline: --oc-dive;
+      animation-range: contain 0% contain 100%;
+    }
+    .oc-hero[data-native] .oc-hero__credits {
+      animation: oc-dive-credits linear both;
+      animation-timeline: --oc-dive;
+      animation-range: contain 0% contain 100%;
+    }
+    .oc-hero[data-native] .oc-hero__lower {
+      animation: oc-dive-lower linear both;
+      animation-timeline: --oc-dive;
+      animation-range: contain 0% contain 100%;
+    }
+    .oc-hero[data-native] .oc-bars__bar {
+      animation: oc-dive-bars linear both;
+      animation-timeline: --oc-dive;
+      animation-range: contain 0% contain 100%;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .oc-hero[data-native] .oc-hero__type {
+      animation: oc-dive-type-fade linear both;
+      animation-timeline: --oc-dive;
+      animation-range: contain 0% contain 100%;
+    }
+    .oc-hero[data-native] .oc-hero__credits {
+      animation: oc-fade-out-early linear both;
+      animation-timeline: --oc-dive;
+      animation-range: contain 0% contain 100%;
+    }
+    .oc-hero[data-native] .oc-hero__photo {
+      transform: none;
+    }
+    .oc-hero[data-native] .oc-hero__lower {
+      animation: oc-dive-lower linear both;
+      animation-timeline: --oc-dive;
+      animation-range: contain 0% contain 100%;
+    }
+  }
+}
+
+/* A near-exponential fly-in: equal scroll = equal perceived speed. scale = 28^((p - .06) / .72). */
+@keyframes oc-dive-type {
+  0%,
+  6% {
+    transform: scale(1);
+  }
+  15% {
+    transform: scale(1.52);
+  }
+  24% {
+    transform: scale(2.3);
+  }
+  33% {
+    transform: scale(3.49);
+  }
+  42% {
+    transform: scale(5.29);
+  }
+  51% {
+    transform: scale(8.04);
+  }
+  60% {
+    transform: scale(12.2);
+  }
+  69% {
+    transform: scale(18.5);
+  }
+  78%,
+  100% {
+    transform: scale(28);
+  }
+}
+
+@keyframes oc-dive-type-fade {
+  0%,
+  46% {
+    opacity: 1;
+  }
+  66%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes oc-dive-photo {
+  0%,
+  6% {
+    transform: scale(1);
+  }
+  78%,
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes oc-dive-lamp {
+  0%,
+  4% {
+    opacity: 0.9;
+  }
+  40%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes oc-dive-credits {
+  0%,
+  2% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  20%,
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes oc-fade-out-early {
+  0%,
+  2% {
+    opacity: 1;
+  }
+  20%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes oc-dive-lower {
+  0%,
+  78% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  88%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes oc-dive-bars {
+  0%,
+  50% {
+    transform: scaleY(0);
+  }
+  74%,
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+/* ── the dive, JS fallback: core's scroll hub writes --p (0..1) on .oc-hero ── */
+@media (prefers-reduced-motion: no-preference) {
+  .oc-hero:not([data-native]) .oc-hero__type {
+    transform: scale(pow(28, clamp(0, (var(--p, 0) - 0.06) / 0.72, 1)));
+    opacity: clamp(0, (0.66 - var(--p, 0)) / 0.2, 1);
+  }
+  .oc-hero:not([data-native]) .oc-hero__photo {
+    transform: scale(calc(1 + 0.1 * clamp(0, (var(--p, 0) - 0.06) / 0.72, 1)));
+  }
+  .oc-hero:not([data-native]) .oc-hero__lamp {
+    opacity: calc(0.9 * clamp(0, (0.4 - var(--p, 0)) / 0.36, 1));
+  }
+  .oc-hero:not([data-native]) .oc-hero__credits {
+    transform: scale(calc(1 + 1.2 * clamp(0, (var(--p, 0) - 0.02) / 0.18, 1)));
+    opacity: clamp(0, (0.2 - var(--p, 0)) / 0.18, 1);
+  }
+  .oc-hero:not([data-native]) .oc-bars__bar {
+    transform: scaleY(clamp(0, (var(--p, 0) - 0.5) / 0.24, 1));
+  }
+}
+
+.oc-hero:not([data-native]) .oc-hero__lower {
+  opacity: clamp(0, (var(--p, 0) - 0.78) / 0.1, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .oc-hero:not([data-native]) .oc-hero__type {
+    opacity: clamp(0, (0.66 - var(--p, 0)) / 0.2, 1);
+  }
+  .oc-hero:not([data-native]) .oc-hero__photo {
+    transform: none;
+  }
+}

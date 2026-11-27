@@ -1,0 +1,141 @@
+{
+  "grain": "/o/opening-credits/grain.png",
+  "photos": {
+    "hero": {
+      "base": "/o/opening-credits/placeholder/hero",
+      "width": 1264,
+      "height": 848,
+      "widths": [480, 960, 1264],
+      "alt": "Kavya and Siddharth laughing together on a city rooftop at blue hour",
+      "focus": [0.56, 0.5]
+    },
+    "star-a": {
+      "base": "/o/opening-credits/placeholder/star-a",
+      "width": 1392,
+      "height": 1600,
+      "widths": [480, 960, 1392],
+      "alt": "Kavya in a bridal lehenga, seated by a dark window",
+      "focus": [0.72, 0.45]
+    },
+    "star-b": {
+      "base": "/o/opening-credits/placeholder/star-b",
+      "width": 1106,
+      "height": 2000,
+      "widths": [480, 960, 1106],
+      "alt": "Siddharth in an ivory sherwani and turban under a stone arch",
+      "focus": [0.5, 0.3]
+    },
+    "scene-mehendi": {
+      "base": "/o/opening-credits/placeholder/scene-mehendi",
+      "width": 2000,
+      "height": 1500,
+      "widths": [480, 960, 1600],
+      "alt": "Hands with fresh mehendi held against a dark background",
+      "focus": [0.6, 0.45]
+    },
+    "scene-sangeet": {
+      "base": "/o/opening-credits/placeholder/scene-sangeet",
+      "width": 2000,
+      "height": 1333,
+      "widths": [480, 960, 1600],
+      "alt": "A couple dancing under stage lights at night",
+      "focus": [0.45, 0.55]
+    },
+    "scene-haldi": {
+      "base": "/o/opening-credits/placeholder/scene-haldi",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "A laughing bride showered with marigold petals at a haldi",
+      "focus": [0.5, 0.35]
+    },
+    "scene-wedding": {
+      "base": "/o/opening-credits/placeholder/scene-wedding",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "A bride in profile beneath a sheer red veil",
+      "focus": [0.4, 0.4]
+    },
+    "scene-reception": {
+      "base": "/o/opening-credits/placeholder/scene-reception",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "The couple embracing in pale wedding clothes",
+      "focus": [0.5, 0.3]
+    },
+    "location": {
+      "base": "/o/opening-credits/placeholder/location",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "A lakeside pavilion in Udaipur on a misty morning",
+      "focus": [0.65, 0.6]
+    },
+    "story-1": {
+      "base": "/o/opening-credits/placeholder/story-1",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Two faces close together, smiling",
+      "focus": [0.5, 0.4]
+    },
+    "story-2": {
+      "base": "/o/opening-credits/placeholder/story-2",
+      "width": 2000,
+      "height": 1335,
+      "widths": [480, 960, 1600],
+      "alt": "A couple in a quiet moment among fairy lights",
+      "focus": [0.5, 0.4]
+    },
+    "story-3": {
+      "base": "/o/opening-credits/placeholder/story-3",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "A couple standing close, foreheads nearly touching",
+      "focus": [0.5, 0.35]
+    },
+    "story-4": {
+      "base": "/o/opening-credits/placeholder/story-4",
+      "width": 2000,
+      "height": 1334,
+      "widths": [480, 960, 1600],
+      "alt": "Mehendi-covered hands with bangles and gold jewellery",
+      "focus": [0.5, 0.5]
+    },
+    "story-5": {
+      "base": "/o/opening-credits/placeholder/story-5",
+      "width": 2000,
+      "height": 1333,
+      "widths": [480, 960, 1600],
+      "alt": "A couple holding hands at their ceremony, wearing garlands",
+      "focus": [0.5, 0.35]
+    },
+    "story-6": {
+      "base": "/o/opening-credits/placeholder/story-6",
+      "width": 2000,
+      "height": 1333,
+      "widths": [480, 960, 1600],
+      "alt": "Garlands exchanged among family at a wedding",
+      "focus": [0.5, 0.35]
+    },
+    "story-7": {
+      "base": "/o/opening-credits/placeholder/story-7",
+      "width": 2000,
+      "height": 1333,
+      "widths": [480, 960, 1600],
+      "alt": "A couple dancing on a lawn under string lights",
+      "focus": [0.5, 0.55]
+    },
+    "story-8": {
+      "base": "/o/opening-credits/placeholder/story-8",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Open palms with bridal mehendi",
+      "focus": [0.5, 0.45]
+    }
+  }
+}

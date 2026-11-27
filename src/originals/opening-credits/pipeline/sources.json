@@ -1,0 +1,177 @@
+{
+  "$comment": "Photo sources for Opening Credits. Swap art by editing `src` (URL or repo-relative file) and re-running `bun src/originals/opening-credits/pipeline/photos.ts`. Keys are what the template uses; never rename them.",
+  "photos": [
+    {
+      "key": "hero",
+      "src": "originals/research/assets/shootout/agy-plus/06-rooftop-couple.webp",
+      "page": "originals/research/assets/shootout/agy-plus/results.md (prompt 6)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated asset",
+      "alt": "Kavya and Siddharth laughing together on a city rooftop at blue hour",
+      "focus": [0.56, 0.5],
+      "grade": "dusk",
+      "exposure": 1.2
+    },
+    {
+      "key": "star-a",
+      "src": "https://images.pexels.com/photos/13661845/pexels-photo-13661845.jpeg",
+      "page": "https://www.pexels.com/photo/woman-in-a-bridal-lehenga-13661845/",
+      "author": "Gursher Gill",
+      "licence": "Pexels License",
+      "alt": "Kavya in a bridal lehenga, seated by a dark window",
+      "focus": [0.72, 0.45],
+      "crop": [0.42, 0, 0.58, 1],
+      "grade": "night"
+    },
+    {
+      "key": "star-b",
+      "src": "https://images.pexels.com/photos/12713394/pexels-photo-12713394.jpeg",
+      "page": "https://www.pexels.com/photo/indian-man-in-traditional-clothing-12713394/",
+      "author": "Pexels contributor (name on source page)",
+      "licence": "Pexels License",
+      "alt": "Siddharth in an ivory sherwani and turban under a stone arch",
+      "focus": [0.5, 0.3],
+      "grade": "night"
+    },
+    {
+      "key": "scene-mehendi",
+      "src": "https://images.pexels.com/photos/12872538/pexels-photo-12872538.jpeg",
+      "page": "https://www.pexels.com/photo/a-hands-decorated-with-mehndi-12872538/",
+      "author": "Tauseef Khaliq",
+      "licence": "Pexels License",
+      "alt": "Hands with fresh mehendi held against a dark background",
+      "focus": [0.6, 0.45],
+      "grade": "day"
+    },
+    {
+      "key": "scene-sangeet",
+      "src": "https://images.pexels.com/photos/26558731/pexels-photo-26558731.jpeg",
+      "page": "https://www.pexels.com/photo/the-bride-and-groom-dancing-at-the-reception-26558731/",
+      "author": "Love Deep",
+      "licence": "Pexels License",
+      "alt": "A couple dancing under stage lights at night",
+      "focus": [0.45, 0.55],
+      "grade": "night"
+    },
+    {
+      "key": "scene-haldi",
+      "src": "https://images.pexels.com/photos/33508493/pexels-photo-33508493.jpeg",
+      "page": "https://www.pexels.com/photo/joyful-haldi-ceremony-with-flower-petals-33508493/",
+      "author": "The Visionary Vows",
+      "licence": "Pexels License",
+      "alt": "A laughing bride showered with marigold petals at a haldi",
+      "focus": [0.5, 0.35],
+      "grade": "morning"
+    },
+    {
+      "key": "scene-wedding",
+      "src": "https://images.pexels.com/photos/19230329/pexels-photo-19230329.jpeg",
+      "page": "https://www.pexels.com/photo/young-couple-at-an-indian-wedding-19230329/",
+      "author": "Ashraful Raj",
+      "licence": "Pexels License",
+      "alt": "A bride in profile beneath a sheer red veil",
+      "focus": [0.4, 0.4],
+      "grade": "dusk"
+    },
+    {
+      "key": "scene-reception",
+      "src": "https://images.pexels.com/photos/8565495/pexels-photo-8565495.jpeg",
+      "page": "https://www.pexels.com/photo/couple-in-traditional-wedding-dress-8565495/",
+      "author": "Pexels contributor (name on source page)",
+      "licence": "Pexels License",
+      "alt": "The couple embracing in pale wedding clothes",
+      "focus": [0.5, 0.3],
+      "grade": "day"
+    },
+    {
+      "key": "location",
+      "src": "https://images.pexels.com/photos/31029995/pexels-photo-31029995.jpeg",
+      "page": "https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/",
+      "author": "Pexels contributor (name on source page)",
+      "licence": "Pexels License",
+      "alt": "A lakeside pavilion in Udaipur on a misty morning",
+      "focus": [0.65, 0.6],
+      "grade": "morning"
+    },
+    {
+      "key": "story-1",
+      "src": "https://images.pexels.com/photos/4312847/pexels-photo-4312847.jpeg",
+      "page": "https://www.pexels.com/photo/happy-young-indian-couple-looking-at-camera-4312847/",
+      "author": "Pexels contributor (name on source page)",
+      "licence": "Pexels License",
+      "alt": "Two faces close together, smiling",
+      "focus": [0.5, 0.4],
+      "grade": "day"
+    },
+    {
+      "key": "story-2",
+      "src": "https://images.pexels.com/photos/35635687/pexels-photo-35635687.jpeg",
+      "page": "https://www.pexels.com/photo/elegant-indian-wedding-couple-portrait-35635687/",
+      "author": "Pexels contributor (name on source page)",
+      "licence": "Pexels License",
+      "alt": "A couple in a quiet moment among fairy lights",
+      "focus": [0.5, 0.4],
+      "grade": "night"
+    },
+    {
+      "key": "story-3",
+      "src": "https://images.pexels.com/photos/19733687/pexels-photo-19733687.jpeg",
+      "page": "https://www.pexels.com/photo/portrait-of-indian-wedding-couple-19733687/",
+      "author": "Pexels contributor (name on source page)",
+      "licence": "Pexels License",
+      "alt": "A couple standing close, foreheads nearly touching",
+      "focus": [0.5, 0.35],
+      "grade": "day"
+    },
+    {
+      "key": "story-4",
+      "src": "https://images.pexels.com/photos/34245192/pexels-photo-34245192.jpeg",
+      "page": "https://www.pexels.com/photo/34245192/",
+      "author": "Pexels contributor (name on source page)",
+      "licence": "Pexels License",
+      "alt": "Mehendi-covered hands with bangles and gold jewellery",
+      "focus": [0.5, 0.5],
+      "grade": "dusk"
+    },
+    {
+      "key": "story-5",
+      "src": "https://images.pexels.com/photos/6685151/pexels-photo-6685151.jpeg",
+      "page": "https://www.pexels.com/photo/happy-indian-couple-on-tradition-wedding-ceremony-6685151/",
+      "author": "Pexels contributor (name on source page)",
+      "licence": "Pexels License",
+      "alt": "A couple holding hands at their ceremony, wearing garlands",
+      "focus": [0.5, 0.35],
+      "grade": "day"
+    },
+    {
+      "key": "story-6",
+      "src": "https://images.pexels.com/photos/7669990/pexels-photo-7669990.jpeg",
+      "page": "https://www.pexels.com/photo/happy-couple-on-their-wedding-day-7669990/",
+      "author": "Pexels contributor (name on source page)",
+      "licence": "Pexels License",
+      "alt": "Garlands exchanged among family at a wedding",
+      "focus": [0.5, 0.35],
+      "grade": "dusk"
+    },
+    {
+      "key": "story-7",
+      "src": "https://images.pexels.com/photos/30992968/pexels-photo-30992968.jpeg",
+      "page": "https://www.pexels.com/photo/couple-dancing-at-outdoor-wedding-night-ceremony-30992968/",
+      "author": "Legacy Shots",
+      "licence": "Pexels License",
+      "alt": "A couple dancing on a lawn under string lights",
+      "focus": [0.5, 0.55],
+      "grade": "night"
+    },
+    {
+      "key": "story-8",
+      "src": "https://images.pexels.com/photos/32029488/pexels-photo-32029488.jpeg",
+      "page": "https://www.pexels.com/photo/close-up-of-mehndi-design-on-bridal-hands-32029488/",
+      "author": "Rina Islam",
+      "licence": "Pexels License",
+      "alt": "Open palms with bridal mehendi",
+      "focus": [0.5, 0.45],
+      "grade": "morning"
+    }
+  ]
+}

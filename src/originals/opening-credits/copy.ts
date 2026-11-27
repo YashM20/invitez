@@ -1,0 +1,55 @@
+/**
+ * Opening Credits' own interface copy (the cinema grammar). Couple content comes from the config;
+ * these are the template's fixed words, in every language it supports.
+ */
+import type { Localized } from "../core";
+
+export const OC = {
+  production: { en: "A {a} × {b} production", hi: "{a} × {b} प्रस्तुति" },
+  begin: { en: "Begin", hi: "आरंभ करें" },
+  scroll: { en: "Scroll", hi: "स्क्रॉल करें" },
+  reel: { en: "Reel", hi: "रील" },
+  starring: { en: "Starring", hi: "मुख्य भूमिका में" },
+  as: { en: "as", hi: "भूमिका" },
+  with: { en: "with", hi: "साथ में" },
+  scene: { en: "Scene", hi: "दृश्य" },
+  wardrobe: { en: "Wardrobe", hi: "पोशाक" },
+  call: { en: "Call", hi: "समय" },
+  location: { en: "Location", hi: "स्थान" },
+  note: { en: "Note", hi: "टिप्पणी" },
+  addToCalendar: { en: "Add to calendar", hi: "कैलेंडर में जोड़ें" },
+  map: { en: "Map", hi: "नक्शा" },
+  rsvpScene: { en: "RSVP for this scene", hi: "इस दृश्य के लिए उत्तर दें" },
+  premieresIn: { en: "Premieres in", hi: "प्रीमियर में" },
+  tonight: { en: "Tonight", hi: "आज रात" },
+  today: { en: "Today", hi: "आज" },
+  nowShowing: { en: "Now showing", hi: "अब प्रदर्शित" },
+  marriedDays: { en: "Married {n} days", hi: "विवाह के {n} दिन" },
+  locations: { en: "Locations", hi: "स्थान" },
+  gettingThere: { en: "Getting there", hi: "कैसे पहुँचें" },
+  stay: { en: "Stay", hi: "ठहरना" },
+  weather: { en: "Weather", hi: "मौसम" },
+  unitDesk: { en: "Hospitality desk", hi: "आतिथ्य डेस्क" },
+  contactSheet: { en: "Contact sheet", hi: "कॉन्टैक्ट शीट" },
+  contactHint: {
+    en: "Circled frames are the picks. Tap any frame.",
+    hi: "घेरे गए फ़्रेम चुने हुए हैं। किसी भी फ़्रेम पर टैप करें।",
+  },
+  callSheet: { en: "Call sheet", hi: "कॉल शीट" },
+  endCredits: { en: "End credits", hi: "अंत" },
+  andIntroducing: { en: "and introducing", hi: "और प्रस्तुत हैं" },
+  families: { en: "Families", hi: "परिवार" },
+  specialThanks: { en: "Special thanks", hi: "विशेष आभार" },
+  specialThanksLine: {
+    en: "Everyone who travelled, cooked, sang, danced and stayed up late",
+    hi: "हर उस व्यक्ति को जिसने यात्रा की, पकाया, गाया, नाचा और देर रात तक साथ रहा",
+  },
+  music: { en: "Music", hi: "संगीत" },
+  theBeginning: { en: "The beginning.", hi: "शुरुआत।" },
+  close: { en: "Close", hi: "बंद करें" },
+  frame: { en: "Frame", hi: "फ़्रेम" },
+  mute: { en: "Sound off", hi: "आवाज़ बंद" },
+  unmute: { en: "Sound on", hi: "आवाज़ चालू" },
+  language: { en: "Language", hi: "भाषा" },
+  storyTitle: { en: "Previously", hi: "अब तक" },
+} satisfies Record<string, Localized>;
