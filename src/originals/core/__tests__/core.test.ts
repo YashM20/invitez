@@ -10,7 +10,7 @@ import {
   type LangFontStacks,
 } from "../fonts/langFonts";
 import { fontFaceCss, parseGoogleCss } from "../fonts/selfhost";
-import { langAttrs } from "../i18n";
+import { langAttrs, MEAL_LABELS, t, UI } from "../i18n";
 import { clampVolume, fadeVolume } from "../sections/AudioGate";
 import { decodeGuestToken, encodeGuestToken, resolveGuest, visibleEvents } from "../guest";
 import { mapLinks } from "../maps";
@@ -428,5 +428,14 @@ describe("audio fade", () => {
     expect(fadeVolume(100, 0, 0.6)).toBe(0.6);
     expect(fadeVolume(5000, 1500, 1.4)).toBe(1);
     expect(clampVolume(Number.NaN)).toBe(0);
+  });
+});
+
+describe("Marathi UI strings", () => {
+  test("every core UI string and meal label has Marathi", () => {
+    for (const [key, text] of Object.entries(UI))
+      expect([key, text.mr]).not.toContainEqual(undefined);
+    for (const text of Object.values(MEAL_LABELS)) expect(text.mr).toBeTruthy();
+    expect(t(UI.submit, "mr")).toBe("उत्तर पाठवा");
   });
 });

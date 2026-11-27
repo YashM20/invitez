@@ -110,13 +110,16 @@ export function whatsappText(config: InviteConfig, sub: RsvpSubmission, lang: La
   const lines = sub.responses.map((r) => {
     const event = config.events.find((e) => e.id === r.eventId);
     const title = event ? t(event.title, lang) : r.eventId;
-    if (lang === "hi") return r.attending ? `✓ ${title}: ${r.count}` : `✗ ${title}`;
+    if (lang === "hi" || lang === "mr")
+      return r.attending ? `✓ ${title}: ${r.count}` : `✗ ${title}`;
     return r.attending ? `✓ ${title}: ${r.count} attending` : `✗ ${title}: can't make it`;
   });
   const head =
     lang === "hi"
       ? `${couple} के विवाह के लिए RSVP — ${sub.name}`
-      : `RSVP for ${couple}'s wedding — ${sub.name}`;
+      : lang === "mr"
+        ? `${couple} यांच्या विवाहासाठी उत्तर — ${sub.name}`
+        : `RSVP for ${couple}'s wedding — ${sub.name}`;
   return [head, ...lines, sub.note ? `\n${sub.note}` : ""].join("\n").trim();
 }
 
