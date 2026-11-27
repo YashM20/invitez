@@ -43,3 +43,17 @@ proposals, the user **locked**:
 Not chosen: Glass (frosted cards over slow-motion video) and Studio (a 3D invitation card,
 product-reveal style). Next: full write-ups of Stories and Monogram, plus a search for more modern
 concepts.
+
+## Round 3: more modern concepts locked (2026-11-27)
+
+Write-ups are in [`../research/new-concepts/modern.md`](../research/new-concepts/modern.md). The user
+also locked:
+
+- **Weekend:** a sunlit, Aman-style hospitality guide to the wedding weekend, with a day-to-night switch
+  and a live horizon (47/50).
+- **Issue:** a contemporary culture magazine (Vogue/Cereal): cover, contents, family interviews, events as
+  features (46/50).
+- **Atelier:** a sunlit photography exhibition with a private viewing for each guest family and wall
+  plaques (45/50).
+
+**Locked queue to build:** Stories, Monogram, Weekend, Issue, Atelier. Not chosen: Soundtrack, Reel.
