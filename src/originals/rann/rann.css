@@ -1,0 +1,226 @@
+/* Rann: base tokens, type and shared pieces (buttons, stitches, patches). */
+
+.rann {
+  --indigo: #1b2140;
+  --indigo-deep: #10142b;
+  --salt: #f2eee4;
+  --salt-shadow: #c9ced8;
+  --madder: #b3262e;
+  --marigold: #e3a21a;
+  --leaf: #2f7d5b;
+  --mud: #a9785a;
+  --mirror: #d8dde6;
+  --ink: #241a17;
+
+  --f-display: "Eczar", "Rasa", Georgia, serif;
+  --f-body: "Rasa", "Mukta", Georgia, serif;
+  --f-accent: "Shrikhand", "Eczar", Georgia, serif;
+  --f-ui: "Mukta", system-ui, sans-serif;
+
+  --ease-thread: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-cloth: cubic-bezier(0.65, 0, 0.18, 1);
+  /* Spring with one small settle (stiffness 70, damping 14, mass 1.2), sampled. */
+  --ease-spring: linear(
+    0,
+    0.032 2.6%,
+    0.125 5.4%,
+    0.423 11.9%,
+    0.705 18.7%,
+    0.889 25%,
+    0.996 31.6%,
+    1.046 37.8%,
+    1.059 43.5%,
+    1.044 50.6%,
+    1.014 60.6%,
+    0.998 71.1%,
+    1
+  );
+  --grain: url("/o/rann/placeholder/grain-256.webp");
+
+  position: relative;
+  isolation: isolate;
+  background: var(--indigo-deep);
+  color: var(--salt);
+  font-family: var(--f-body);
+  font-size: 18px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+.rann *,
+.rann *::before,
+.rann *::after {
+  box-sizing: border-box;
+}
+
+.rann :is(h1, h2, h3, h4, p, figure, ul, ol) {
+  margin: 0;
+}
+
+.rann img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.rann i {
+  font-style: normal;
+}
+
+.rann [lang="hi"] {
+  font-family: "Eczar", "Mukta", serif;
+}
+
+/* Cloth grain on every surface (a 256 px woven-noise tile, soft-light). */
+.rann-cloth {
+  position: relative;
+}
+
+.rann-cloth::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--grain);
+  background-size: 256px;
+  mix-blend-mode: soft-light;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.rann-cloth > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Section headings: Eczar with a running-stitch rule. */
+.rann-kicker {
+  font-family: var(--f-ui);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--marigold);
+}
+
+.rann-kicker[data-script="indic"] {
+  text-transform: none;
+  font-size: 15px;
+}
+
+.rann-h2 {
+  font-family: var(--f-display);
+  font-weight: 600;
+  font-size: clamp(34px, 8.4vw, 64px);
+  line-height: 1.05;
+  color: var(--salt);
+  text-wrap: balance;
+}
+
+.rann-stitch-rule {
+  display: block;
+  width: min(220px, 50%);
+  height: 6px;
+  margin: 14px auto 0;
+  background: repeating-linear-gradient(90deg, var(--marigold) 0 9px, transparent 9px 15px) center /
+    100% 2px no-repeat;
+}
+
+/* Buttons: thread-wrapped, 48 px tall (elder-friendly targets). */
+.rann-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 10px 22px;
+  border: 0;
+  border-radius: 999px;
+  font-family: var(--f-ui);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  color: var(--indigo);
+  background: var(--salt);
+  outline: 2px dashed color-mix(in srgb, var(--madder) 70%, transparent);
+  outline-offset: -6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    transform 160ms var(--ease-thread),
+    background-color 200ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.rann-btn:active {
+  transform: scale(0.97);
+}
+
+@media (hover: hover) {
+  .rann-btn:hover {
+    background: #fff;
+  }
+}
+
+.rann-btn:focus-visible {
+  outline: 3px solid var(--marigold);
+  outline-offset: 3px;
+}
+
+.rann-btn--ghost {
+  color: var(--salt);
+  background: transparent;
+  outline-color: color-mix(in srgb, var(--salt) 55%, transparent);
+}
+
+@media (hover: hover) {
+  .rann-btn--ghost:hover {
+    background: color-mix(in srgb, var(--salt) 10%, transparent);
+  }
+}
+
+.rann-btn--mirror {
+  position: relative;
+  overflow: hidden;
+  padding-inline: 28px;
+  min-height: 52px;
+  font-size: 17px;
+}
+
+.rann-btn--mirror::after {
+  content: "";
+  position: absolute;
+  inset: -40% auto -40% -30%;
+  width: 30%;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.9), transparent);
+  transform: translateX(-120%) rotate(20deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rann-btn--mirror::after {
+    animation: rann-sheen 4.2s var(--ease-cloth) 1.2s infinite;
+  }
+}
+
+@keyframes rann-sheen {
+  0%,
+  70% {
+    transform: translateX(-120%) rotate(20deg);
+  }
+  100% {
+    transform: translateX(520%) rotate(20deg);
+  }
+}
+
+/* Mute pill (only when the couple has music). */
+.rann-mute {
+  position: fixed;
+  right: max(14px, env(safe-area-inset-right));
+  bottom: max(14px, env(safe-area-inset-bottom));
+  z-index: 40;
+  min-height: 44px;
+  font-size: 14px;
+}

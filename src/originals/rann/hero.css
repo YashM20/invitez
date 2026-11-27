@@ -1,0 +1,840 @@
+/* Rann hero. Bands live in a sticky, size-contained stage; all lengths are container units. */
+
+.rh {
+  position: relative;
+}
+
+.rh-stage {
+  --hz: 67cqh;
+  --farW: max(100cqw, 135cqh);
+  --moonW: 44cqw;
+  --nameW: min(90cqw, 54cqh);
+  --tw: 104cqw;
+  --drape: max(14px, 4cqw);
+  --px: 0;
+  --py: 0;
+
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  container: rh / size;
+  background: #1c2246;
+  touch-action: pan-y;
+}
+
+@container rh (orientation: landscape) {
+  .rh-sky,
+  .rh-band {
+    --hz: 71cqh;
+    --moonW: min(23cqw, 40cqh);
+    --nameW: min(88cqw, 50cqh);
+  }
+}
+
+@container rh (min-width: 700px) {
+  .rh-band--toran {
+    --tw: min(49cqw, 31cqh * 2.142);
+  }
+}
+
+/* ── band 1: sky (CSS) ─────────────────────────────────── */
+.rh-sky {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #0b0f26 0%,
+    #141a3a 24%,
+    #232856 calc(var(--hz) - 26cqh),
+    #3f3163 calc(var(--hz) - 12cqh),
+    #7a3650 calc(var(--hz) - 4cqh),
+    #c45f37 calc(var(--hz) - 0.6cqh),
+    #1c2246 var(--hz)
+  );
+}
+
+.rh-glow {
+  position: absolute;
+  left: -20%;
+  right: -20%;
+  top: calc(var(--hz) - 30cqh);
+  height: 44cqh;
+  background: radial-gradient(
+    50% 50% at 50% 70%,
+    rgb(227 162 26 / 0.42),
+    rgb(179 38 46 / 0.18) 45%,
+    transparent 72%
+  );
+}
+
+.rh-stars {
+  position: absolute;
+  inset: 0 0 calc(100% - var(--hz) + 10cqh);
+  background-image:
+    radial-gradient(1.3px 1.3px at 23px 41px, #fff 60%, transparent 100%),
+    radial-gradient(1px 1px at 131px 17px, #fff 60%, transparent 100%),
+    radial-gradient(1.6px 1.6px at 77px 113px, #f6e7c4 60%, transparent 100%),
+    radial-gradient(1px 1px at 169px 89px, #fff 60%, transparent 100%);
+  background-size: 190px 150px;
+  -webkit-mask-image: linear-gradient(#000 30%, transparent);
+  mask-image: linear-gradient(#000 30%, transparent);
+}
+
+.rh-stars--b {
+  background-size: 260px 210px;
+  background-position: 70px 40px;
+}
+
+/* ── shared band wrapper ───────────────────────────────── */
+.rh-band {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.rh-band--copy,
+.rh-band--toran {
+  pointer-events: none;
+}
+
+/* ── band 2: moon ──────────────────────────────────────── */
+.rh-moon {
+  position: absolute;
+  width: var(--moonW);
+  aspect-ratio: 720 / 726;
+  right: -7cqw;
+  top: 10cqh;
+}
+
+@container rh (orientation: landscape) {
+  .rh-moon {
+    right: 7cqw;
+    top: 27cqh;
+  }
+}
+
+.rh-moon img {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.rh-moon__halo {
+  position: absolute;
+  inset: -45%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgb(242 238 228 / 0.42) 0%,
+    rgb(216 221 230 / 0.16) 34%,
+    transparent 62%
+  );
+  opacity: 0.7;
+}
+
+/* ── bands 3 + 4: far salt with bhungas, near salt crust ─ */
+.rh-land {
+  position: absolute;
+  width: var(--farW);
+  left: clamp(calc(100cqw - var(--farW)), calc(50cqw - var(--farW) * 0.26), 0px);
+  top: calc(var(--hz) - var(--farW) * 0.0854);
+}
+
+.rh-land--near {
+  top: calc(var(--hz) - var(--farW) * 0.0854 + var(--farW) * 0.2116);
+}
+
+.rh-land img {
+  width: 100%;
+  height: auto;
+}
+
+.rh-shimmer {
+  position: absolute;
+  inset: 0 -120px 0 0;
+  background-image:
+    radial-gradient(1.4px 1.4px at 12px 20px, #fff 55%, transparent 100%),
+    radial-gradient(1px 1px at 64px 51px, #fff 55%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 101px 9px, #fff 55%, transparent 100%);
+  background-size: 120px 64px;
+  mix-blend-mode: plus-lighter;
+  opacity: 0.55;
+  -webkit-mask-image: linear-gradient(transparent 36%, #000 48%, #000 80%, transparent);
+  mask-image: linear-gradient(transparent 36%, #000 48%, #000 80%, transparent);
+}
+
+.rh-shimmer--near {
+  background-size: 160px 90px;
+  opacity: 0.4;
+  -webkit-mask-image: linear-gradient(transparent 10%, #000 30%);
+  mask-image: linear-gradient(transparent 10%, #000 30%);
+}
+
+/* ── copy: invocation, names, date ─────────────────────── */
+.rh-copy {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 27.5cqh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-inline: 5cqw;
+  text-shadow: 0 1px 14px rgb(11 15 38 / 0.6);
+}
+
+@container rh (orientation: landscape) {
+  .rh-copy {
+    top: 31cqh;
+  }
+}
+
+.rh-greeting {
+  font-family: var(--f-ui);
+  font-size: 15px;
+  color: rgb(242 238 228 / 0.85);
+  margin-bottom: 4px;
+}
+
+.rh-invocation {
+  font-size: clamp(14px, 3.6cqw, 19px);
+  color: rgb(227 162 26 / 0.92);
+  margin-bottom: 0.4em;
+}
+
+.rh-dev {
+  font-family: var(--f-display);
+  font-weight: 600;
+  font-size: clamp(22px, 7.2cqw, 44px);
+  line-height: 1.25;
+  color: var(--marigold);
+}
+
+@container rh (orientation: landscape) {
+  .rh-dev {
+    font-size: clamp(22px, 4.6cqh, 46px);
+  }
+}
+
+.rh-dev__amp {
+  font-weight: 500;
+  font-size: 0.72em;
+  opacity: 0.85;
+}
+
+.rh-names {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: var(--nameW);
+  margin-top: 0.5cqh;
+  font-weight: inherit;
+}
+
+.rh-name {
+  text-shadow: none;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 1;
+  overflow: visible;
+}
+
+.rh-name text {
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: 196px;
+}
+
+.rh-name__fill {
+  fill: var(--salt);
+  stroke: var(--salt);
+  stroke-width: 1.5px;
+}
+
+.rh-name__outline {
+  fill: none;
+  stroke: var(--marigold);
+  stroke-width: 8px;
+  stroke-dasharray: 11 8;
+  stroke-linecap: round;
+}
+
+.rh-amp {
+  font-family: var(--f-accent);
+  font-size: calc(var(--nameW) * 0.13);
+  line-height: 1;
+  color: var(--marigold);
+  margin: -0.12em 0 -0.06em;
+}
+
+.rh-date {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 12px;
+  margin-top: 1.6cqh;
+  font-family: var(--f-ui);
+  font-weight: 600;
+  font-size: clamp(13px, 3.5cqw, 17px);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--salt);
+}
+
+@container rh (max-width: 520px) {
+  .rh-date {
+    flex-direction: column;
+    letter-spacing: 0.14em;
+  }
+
+  .rh-date__dot {
+    display: none;
+  }
+}
+
+.rh-date__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff, var(--mirror) 45%, #8a93a8);
+  box-shadow: 0 0 0 2px var(--madder);
+}
+
+/* ── band 5: toran (foreground) + mirrors ──────────────── */
+.rh-band--toran {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 25;
+}
+
+.rh-toran {
+  flex: none;
+  width: var(--tw);
+}
+
+.rh-toran--1 {
+  display: none;
+}
+
+@container rh (min-width: 700px) {
+  .rh-toran--1 {
+    display: block;
+  }
+}
+
+.rh-toran__sway {
+  position: relative;
+  transform-origin: 50% 0;
+}
+
+.rh-toran img {
+  width: 100%;
+  height: auto;
+}
+
+.rh-mirror {
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.rh-mirror__face {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  background: radial-gradient(
+    circle at 34% 30%,
+    rgb(255 255 255 / 0.5),
+    rgb(216 221 230 / 0.14) 46%,
+    rgb(27 33 64 / 0.22) 78%
+  );
+  mix-blend-mode: screen;
+}
+
+.rh-mirror__streak {
+  position: absolute;
+  inset: -30% 32%;
+  background: linear-gradient(90deg, transparent, #fff 50%, transparent);
+  opacity: 0;
+  transform: translateX(-140%) rotate(28deg);
+}
+
+.rh-mirror__bloom {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 360%;
+  aspect-ratio: 1;
+  margin: -180% 0 0 -180%;
+  background:
+    radial-gradient(circle, #fff 0 5%, rgb(255 255 255 / 0.55) 9%, transparent 26%),
+    linear-gradient(90deg, transparent 48%, rgb(255 255 255 / 0.9) 50%, transparent 52%),
+    linear-gradient(0deg, transparent 48.5%, rgb(255 255 255 / 0.9) 50%, transparent 51.5%);
+  -webkit-mask-image: radial-gradient(circle, #000 12%, transparent 58%);
+  mask-image: radial-gradient(circle, #000 12%, transparent 58%);
+  mix-blend-mode: plus-lighter;
+  opacity: 0;
+}
+
+/* ── dupatta curtain ───────────────────────────────────── */
+.rh-curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 51cqw;
+  overflow: hidden;
+  z-index: 20;
+  transform-origin: 50% 0;
+}
+
+.rh-curtain--l {
+  left: 0;
+}
+
+.rh-curtain--r {
+  right: 0;
+}
+
+.rh-curtain picture,
+.rh-curtain img {
+  width: 100%;
+  height: 100%;
+}
+
+.rh-curtain img {
+  object-fit: cover;
+  object-position: 50% 0;
+}
+
+.rh-curtain--r img {
+  transform: scaleX(-1);
+}
+
+.rh-curtain__fold {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, transparent 88%, rgb(10 6 12 / 0.55)),
+    repeating-linear-gradient(
+      90deg,
+      rgb(0 0 0 / 0.26) 0,
+      transparent 5%,
+      rgb(255 255 255 / 0.07) 9%,
+      transparent 13%,
+      rgb(0 0 0 / 0.18) 19%
+    );
+}
+
+.rh-curtain--r .rh-curtain__fold {
+  transform: scaleX(-1);
+}
+
+/* ── CTA ───────────────────────────────────────────────── */
+.rh-cta {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: max(4.5cqh, 24px);
+  display: flex;
+  justify-content: center;
+  z-index: 30;
+}
+
+/* ── the request card scrolls up over the pinned stage ─── */
+.rh-request {
+  position: relative;
+  z-index: 30;
+  width: min(88vw, 560px);
+  margin: 0 auto;
+  padding: 34px 28px 30px;
+  border-radius: 22px;
+  background: var(--salt);
+  color: var(--ink);
+  text-align: center;
+  box-shadow:
+    0 30px 60px -20px rgb(5 8 22 / 0.7),
+    inset 0 0 0 2px rgb(179 38 46 / 0.25);
+}
+
+.rh-request::after {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border-radius: 15px;
+  border: 2px dashed rgb(179 38 46 / 0.55);
+  pointer-events: none;
+}
+
+.rh-request__host {
+  font-family: var(--f-ui);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--madder);
+  margin-bottom: 12px;
+}
+
+.rh-request__host[data-script="indic"] {
+  text-transform: none;
+  font-size: 16px;
+}
+
+.rh-request__body {
+  font-family: var(--f-body);
+  font-size: clamp(19px, 4.8vw, 23px);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.rh-request-wrap {
+  position: relative;
+  z-index: 30;
+  padding: 6svh 0 42svh;
+}
+
+/* ═════════ motion ═════════ */
+@media (prefers-reduced-motion: no-preference) {
+  /* Paused at the first keyframe until the intro starts (and while off-screen, via core). */
+  .rh-stage[data-phase="pre"] * {
+    animation-play-state: paused !important;
+  }
+
+  /* group 1 — sky and moon (0 ms) */
+  .rh-glow {
+    animation: rh-glow-in 2.6s var(--ease-thread) both;
+  }
+
+  .rh-moon {
+    animation: rh-moon-rise 2.2s var(--ease-thread) 0.1s both;
+  }
+
+  .rh-stars--a {
+    animation:
+      rh-fade-in 2s ease 0.2s both,
+      rh-twinkle 3.6s ease-in-out 2.2s infinite alternate;
+  }
+
+  .rh-stars--b {
+    animation:
+      rh-fade-in 2s ease 0.6s both,
+      rh-twinkle 5.3s ease-in-out 2.6s infinite alternate-reverse;
+  }
+
+  .rh-moon__halo {
+    animation: rh-breathe 8s ease-in-out 2s infinite alternate;
+  }
+
+  .rh-moon img {
+    animation: rh-turn 180s linear infinite;
+  }
+
+  /* group 2 — the dupatta parts sideways (300 ms, 2.4 s) */
+  .rh-curtain--l {
+    animation:
+      rh-part-l 2.4s var(--ease-cloth) 0.3s both,
+      rh-drape 7s ease-in-out 2.7s infinite alternate;
+  }
+
+  .rh-curtain--r {
+    animation:
+      rh-part-r 2.4s var(--ease-cloth) 0.3s both,
+      rh-drape 7.6s ease-in-out 2.7s infinite alternate-reverse;
+  }
+
+  /* group 3 — names (1.4 s) */
+  .rh-greeting,
+  .rh-invocation {
+    animation: rh-rise 0.9s var(--ease-thread) 1.35s both;
+  }
+
+  .rh-dev {
+    animation: rh-rise 1.1s var(--ease-thread) 1.45s both;
+  }
+
+  .rh-l--f {
+    stroke-dasharray: 1400;
+    animation:
+      rh-draw 1.5s var(--ease-thread) calc(var(--d) + var(--i) * 60ms) both,
+      rh-fill 0.7s ease calc(var(--d) + var(--i) * 60ms + 850ms) both;
+  }
+
+  .rh-l--o {
+    animation: rh-stitch-in 0.6s ease calc(var(--d) + var(--i) * 60ms + 1000ms) both;
+  }
+
+  .rh-amp {
+    animation: rh-pop 0.9s var(--ease-spring) 2s both;
+  }
+
+  .rh-date {
+    animation: rh-rise 0.9s var(--ease-thread) 3.5s both;
+  }
+
+  /* group 4 — the toran drops (2.2 s), then sways */
+  .rh-toran {
+    animation: rh-drop 1.3s var(--ease-spring) calc(2.2s + var(--k) * 0.12s) both;
+  }
+
+  .rh-toran__sway {
+    animation: rh-sway 6s ease-in-out calc(var(--k) * -2.3s) infinite alternate;
+  }
+
+  .rh-cta {
+    animation: rh-rise 0.9s var(--ease-thread) 4.5s both;
+  }
+
+  /* salt shimmer (20 s drift) */
+  .rh-shimmer--far {
+    animation: rh-drift 20s linear infinite;
+  }
+
+  .rh-shimmer--near {
+    animation: rh-drift 26s linear infinite reverse;
+  }
+
+  /* pointer parallax (desktop): depth-scaled, smoothed */
+  @media (hover: hover) and (pointer: fine) {
+    .rh-band {
+      transition: translate 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .rh-band--moon {
+      translate: calc(var(--px) * -6px) calc(var(--py) * -4px);
+    }
+
+    .rh-band--far {
+      translate: calc(var(--px) * -10px) calc(var(--py) * -3px);
+    }
+
+    .rh-band--near {
+      translate: calc(var(--px) * -18px) calc(var(--py) * -5px);
+    }
+
+    .rh-band--toran {
+      translate: calc(var(--px) * -26px) calc(var(--py) * -6px);
+    }
+  }
+
+  /* scroll parallax while the request card rises over the pinned stage */
+  @supports (animation-timeline: scroll()) {
+    .rh-band--moon {
+      animation: rh-px-moon linear both;
+    }
+
+    .rh-band--far {
+      animation: rh-px-far linear both;
+    }
+
+    .rh-band--near {
+      animation: rh-px-near linear both;
+    }
+
+    .rh-band--copy {
+      animation: rh-px-copy linear both;
+    }
+
+    .rh-band--toran {
+      animation: rh-px-toran linear both;
+    }
+
+    .rh-band--moon,
+    .rh-band--far,
+    .rh-band--near,
+    .rh-band--copy,
+    .rh-band--toran {
+      animation-timeline: scroll(root);
+      animation-range: 0 100svh;
+    }
+  }
+}
+
+/* reduced motion: everything at rest, short fades only, no curtain */
+@media (prefers-reduced-motion: reduce) {
+  .rh-curtain {
+    display: none;
+  }
+
+  .rh-copy,
+  .rh-moon,
+  .rh-toran,
+  .rh-cta {
+    animation: rh-fade-in 0.4s ease both;
+  }
+}
+
+@keyframes rh-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes rh-glow-in {
+  from {
+    opacity: 0.2;
+    transform: translateY(6cqh) scaleY(0.7);
+  }
+}
+
+@keyframes rh-moon-rise {
+  from {
+    opacity: 0;
+    transform: translateY(9cqh) scale(0.94);
+  }
+}
+
+@keyframes rh-twinkle {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.35;
+  }
+}
+
+@keyframes rh-breathe {
+  from {
+    opacity: 0.6;
+  }
+  to {
+    opacity: 0.8;
+  }
+}
+
+@keyframes rh-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rh-part-l {
+  0% {
+    transform: none;
+  }
+  55% {
+    transform: translateX(-62%) rotate(0.8deg);
+  }
+  100% {
+    transform: translateX(calc(-100% + var(--drape)));
+  }
+}
+
+@keyframes rh-part-r {
+  0% {
+    transform: none;
+  }
+  55% {
+    transform: translateX(62%) rotate(-0.8deg);
+  }
+  100% {
+    transform: translateX(calc(100% - var(--drape)));
+  }
+}
+
+@keyframes rh-drape {
+  from {
+    rotate: -0.35deg;
+  }
+  to {
+    rotate: 0.35deg;
+  }
+}
+
+@keyframes rh-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes rh-draw {
+  from {
+    stroke-dashoffset: 1400;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes rh-fill {
+  from {
+    fill-opacity: 0;
+  }
+  to {
+    fill-opacity: 1;
+  }
+}
+
+@keyframes rh-stitch-in {
+  from {
+    stroke-opacity: 0;
+  }
+  to {
+    stroke-opacity: 1;
+  }
+}
+
+@keyframes rh-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.4) rotate(-12deg);
+  }
+}
+
+@keyframes rh-drop {
+  from {
+    transform: translateY(-104%) rotate(-1.2deg);
+  }
+}
+
+@keyframes rh-sway {
+  from {
+    rotate: -1.5deg;
+  }
+  to {
+    rotate: 1.5deg;
+  }
+}
+
+@keyframes rh-drift {
+  to {
+    transform: translateX(-120px);
+  }
+}
+
+@keyframes rh-px-moon {
+  to {
+    transform: translateY(-5cqh);
+  }
+}
+
+@keyframes rh-px-far {
+  to {
+    transform: translateY(-2.5cqh);
+  }
+}
+
+@keyframes rh-px-near {
+  to {
+    transform: translateY(-4cqh);
+  }
+}
+
+@keyframes rh-px-copy {
+  to {
+    transform: translateY(-16cqh);
+    opacity: 0.2;
+  }
+}
+
+@keyframes rh-px-toran {
+  to {
+    transform: translateY(-24cqh);
+  }
+}

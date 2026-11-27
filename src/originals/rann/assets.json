@@ -1,0 +1,310 @@
+{
+  "moon": {
+    "w": 720,
+    "h": 726,
+    "avif": "/o/rann/placeholder/moon-360.avif 360w, /o/rann/placeholder/moon-720.avif 720w",
+    "webp": "/o/rann/placeholder/moon-360.webp 360w, /o/rann/placeholder/moon-720.webp 720w",
+    "src": "/o/rann/placeholder/moon-720.webp",
+    "alt": ""
+  },
+  "heroFar": {
+    "w": 1276,
+    "h": 310,
+    "avif": "/o/rann/placeholder/hero-far-800.avif 800w, /o/rann/placeholder/hero-far-1276.avif 1276w",
+    "webp": "/o/rann/placeholder/hero-far-800.webp 800w, /o/rann/placeholder/hero-far-1276.webp 1276w",
+    "src": "/o/rann/placeholder/hero-far-1276.webp",
+    "alt": ""
+  },
+  "heroNear": {
+    "w": 1276,
+    "h": 220,
+    "avif": "/o/rann/placeholder/hero-near-800.avif 800w, /o/rann/placeholder/hero-near-1276.avif 1276w",
+    "webp": "/o/rann/placeholder/hero-near-800.webp 800w, /o/rann/placeholder/hero-near-1276.webp 1276w",
+    "src": "/o/rann/placeholder/hero-near-1276.webp",
+    "alt": ""
+  },
+  "toran": {
+    "w": 1234,
+    "h": 576,
+    "avif": "/o/rann/placeholder/toran-640.avif 640w, /o/rann/placeholder/toran-1234.avif 1234w",
+    "webp": "/o/rann/placeholder/toran-640.webp 640w, /o/rann/placeholder/toran-1234.webp 1234w",
+    "src": "/o/rann/placeholder/toran-1234.webp",
+    "alt": "",
+    "mirrors": [
+      {
+        "x": 0.0705,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.1556,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.2399,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.3258,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.4133,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.4959,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.5794,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.6653,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.7496,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.8347,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.9182,
+        "y": 0.1788,
+        "r": 0.017
+      },
+      {
+        "x": 0.0689,
+        "y": 0.4167,
+        "r": 0.0146
+      },
+      {
+        "x": 0.0689,
+        "y": 0.5417,
+        "r": 0.0122
+      },
+      {
+        "x": 0.2042,
+        "y": 0.4462,
+        "r": 0.0154
+      },
+      {
+        "x": 0.2042,
+        "y": 0.5729,
+        "r": 0.0154
+      },
+      {
+        "x": 0.3412,
+        "y": 0.4375,
+        "r": 0.0154
+      },
+      {
+        "x": 0.3412,
+        "y": 0.5556,
+        "r": 0.0105
+      },
+      {
+        "x": 0.4619,
+        "y": 0.4392,
+        "r": 0.0154
+      },
+      {
+        "x": 0.53,
+        "y": 0.4392,
+        "r": 0.0154
+      },
+      {
+        "x": 0.4959,
+        "y": 0.5608,
+        "r": 0.0154
+      },
+      {
+        "x": 0.4959,
+        "y": 0.6997,
+        "r": 0.0154
+      },
+      {
+        "x": 0.654,
+        "y": 0.434,
+        "r": 0.0154
+      },
+      {
+        "x": 0.6564,
+        "y": 0.5521,
+        "r": 0.0105
+      },
+      {
+        "x": 0.7885,
+        "y": 0.4514,
+        "r": 0.0154
+      },
+      {
+        "x": 0.7885,
+        "y": 0.5764,
+        "r": 0.0154
+      },
+      {
+        "x": 0.9238,
+        "y": 0.4219,
+        "r": 0.0146
+      }
+    ]
+  },
+  "curtain": {
+    "w": 1087,
+    "h": 1789,
+    "avif": "/o/rann/placeholder/curtain-560.avif 560w, /o/rann/placeholder/curtain-1087.avif 1087w",
+    "webp": "/o/rann/placeholder/curtain-560.webp 560w, /o/rann/placeholder/curtain-1087.webp 1087w",
+    "src": "/o/rann/placeholder/curtain-1087.webp",
+    "alt": ""
+  },
+  "grain": {
+    "w": 256,
+    "h": 256,
+    "avif": "/o/rann/placeholder/grain-256.avif 256w",
+    "webp": "/o/rann/placeholder/grain-256.webp 256w",
+    "src": "/o/rann/placeholder/grain-256.webp",
+    "alt": ""
+  },
+  "roundelA": {
+    "w": 560,
+    "h": 560,
+    "avif": "/o/rann/placeholder/roundel-a-280.avif 280w, /o/rann/placeholder/roundel-a-560.avif 560w",
+    "webp": "/o/rann/placeholder/roundel-a-280.webp 280w, /o/rann/placeholder/roundel-a-560.webp 560w",
+    "src": "/o/rann/placeholder/roundel-a-560.webp",
+    "alt": "Embroidered portrait of the first partner"
+  },
+  "roundelB": {
+    "w": 560,
+    "h": 560,
+    "avif": "/o/rann/placeholder/roundel-b-280.avif 280w, /o/rann/placeholder/roundel-b-560.avif 560w",
+    "webp": "/o/rann/placeholder/roundel-b-280.webp 280w, /o/rann/placeholder/roundel-b-560.webp 560w",
+    "src": "/o/rann/placeholder/roundel-b-560.webp",
+    "alt": "Embroidered portrait of the second partner"
+  },
+  "patch1": {
+    "w": 840,
+    "h": 835,
+    "avif": "/o/rann/placeholder/patch-1-420.avif 420w, /o/rann/placeholder/patch-1-840.avif 840w",
+    "webp": "/o/rann/placeholder/patch-1-420.webp 420w, /o/rann/placeholder/patch-1-840.webp 840w",
+    "src": "/o/rann/placeholder/patch-1-840.webp",
+    "alt": "Embroidered quilt patch"
+  },
+  "patch2": {
+    "w": 840,
+    "h": 401,
+    "avif": "/o/rann/placeholder/patch-2-420.avif 420w, /o/rann/placeholder/patch-2-840.avif 840w",
+    "webp": "/o/rann/placeholder/patch-2-420.webp 420w, /o/rann/placeholder/patch-2-840.webp 840w",
+    "src": "/o/rann/placeholder/patch-2-840.webp",
+    "alt": "Embroidered quilt patch"
+  },
+  "patch3": {
+    "w": 840,
+    "h": 840,
+    "avif": "/o/rann/placeholder/patch-3-420.avif 420w, /o/rann/placeholder/patch-3-840.avif 840w",
+    "webp": "/o/rann/placeholder/patch-3-420.webp 420w, /o/rann/placeholder/patch-3-840.webp 840w",
+    "src": "/o/rann/placeholder/patch-3-840.webp",
+    "alt": "Embroidered quilt patch"
+  },
+  "quilt": {
+    "w": 1200,
+    "h": 747,
+    "avif": "/o/rann/placeholder/quilt-720.avif 720w, /o/rann/placeholder/quilt-1200.avif 1200w",
+    "webp": "/o/rann/placeholder/quilt-720.webp 720w, /o/rann/placeholder/quilt-1200.webp 1200w",
+    "src": "/o/rann/placeholder/quilt-1200.webp",
+    "alt": ""
+  },
+  "garbaRing": {
+    "w": 720,
+    "h": 727,
+    "avif": "/o/rann/placeholder/garba-ring-360.avif 360w, /o/rann/placeholder/garba-ring-720.avif 720w",
+    "webp": "/o/rann/placeholder/garba-ring-360.webp 360w, /o/rann/placeholder/garba-ring-720.webp 720w",
+    "src": "/o/rann/placeholder/garba-ring-720.webp",
+    "alt": ""
+  },
+  "vignetteYoke": {
+    "w": 560,
+    "h": 560,
+    "avif": "/o/rann/placeholder/vignette-yoke-280.avif 280w, /o/rann/placeholder/vignette-yoke-560.avif 560w",
+    "webp": "/o/rann/placeholder/vignette-yoke-280.webp 280w, /o/rann/placeholder/vignette-yoke-560.webp 560w",
+    "src": "/o/rann/placeholder/vignette-yoke-560.webp",
+    "alt": ""
+  },
+  "vignetteMedallion": {
+    "w": 560,
+    "h": 560,
+    "avif": "/o/rann/placeholder/vignette-medallion-280.avif 280w, /o/rann/placeholder/vignette-medallion-560.avif 560w",
+    "webp": "/o/rann/placeholder/vignette-medallion-280.webp 280w, /o/rann/placeholder/vignette-medallion-560.webp 560w",
+    "src": "/o/rann/placeholder/vignette-medallion-560.webp",
+    "alt": ""
+  },
+  "vignetteVarmala": {
+    "w": 640,
+    "h": 643,
+    "avif": "/o/rann/placeholder/vignette-varmala-320.avif 320w, /o/rann/placeholder/vignette-varmala-640.avif 640w",
+    "webp": "/o/rann/placeholder/vignette-varmala-320.webp 320w, /o/rann/placeholder/vignette-varmala-640.webp 640w",
+    "src": "/o/rann/placeholder/vignette-varmala-640.webp",
+    "alt": ""
+  },
+  "gallery1": {
+    "w": 960,
+    "h": 644,
+    "avif": "/o/rann/placeholder/gallery-rooftop-480.avif 480w, /o/rann/placeholder/gallery-rooftop-960.avif 960w",
+    "webp": "/o/rann/placeholder/gallery-rooftop-480.webp 480w, /o/rann/placeholder/gallery-rooftop-960.webp 960w",
+    "src": "/o/rann/placeholder/gallery-rooftop-960.webp",
+    "alt": "The couple laughing on a city rooftop at dusk"
+  },
+  "gallery2": {
+    "w": 560,
+    "h": 560,
+    "avif": "/o/rann/placeholder/gallery-portrait-480.avif 480w, /o/rann/placeholder/gallery-portrait-560.avif 560w",
+    "webp": "/o/rann/placeholder/gallery-portrait-480.webp 480w, /o/rann/placeholder/gallery-portrait-560.webp 560w",
+    "src": "/o/rann/placeholder/gallery-portrait-560.webp",
+    "alt": "Embroidered portrait of the couple"
+  },
+  "gallery3": {
+    "w": 960,
+    "h": 640,
+    "avif": "/o/rann/placeholder/gallery-garba-480.avif 480w, /o/rann/placeholder/gallery-garba-960.avif 960w",
+    "webp": "/o/rann/placeholder/gallery-garba-480.webp 480w, /o/rann/placeholder/gallery-garba-960.webp 960w",
+    "src": "/o/rann/placeholder/gallery-garba-960.webp",
+    "alt": "Garba dancers in mirror-work dress"
+  },
+  "gallery4": {
+    "w": 960,
+    "h": 540,
+    "avif": "/o/rann/placeholder/gallery-whitedesert-480.avif 480w, /o/rann/placeholder/gallery-whitedesert-960.avif 960w",
+    "webp": "/o/rann/placeholder/gallery-whitedesert-480.webp 480w, /o/rann/placeholder/gallery-whitedesert-960.webp 960w",
+    "src": "/o/rann/placeholder/gallery-whitedesert-960.webp",
+    "alt": "The white salt desert of Kutch"
+  },
+  "gallery5": {
+    "w": 560,
+    "h": 560,
+    "avif": "/o/rann/placeholder/gallery-varmala-480.avif 480w, /o/rann/placeholder/gallery-varmala-560.avif 560w",
+    "webp": "/o/rann/placeholder/gallery-varmala-480.webp 480w, /o/rann/placeholder/gallery-varmala-560.webp 560w",
+    "src": "/o/rann/placeholder/gallery-varmala-560.webp",
+    "alt": "Embroidered varmala moment"
+  },
+  "gallery6": {
+    "w": 960,
+    "h": 600,
+    "avif": "/o/rann/placeholder/gallery-saltdesert-480.avif 480w, /o/rann/placeholder/gallery-saltdesert-960.avif 960w",
+    "webp": "/o/rann/placeholder/gallery-saltdesert-480.webp 480w, /o/rann/placeholder/gallery-saltdesert-960.webp 960w",
+    "src": "/o/rann/placeholder/gallery-saltdesert-960.webp",
+    "alt": "Walking out onto the salt flats"
+  }
+}
