@@ -93,3 +93,13 @@ export type { LoopZoneProps } from "./motion/LoopZone";
 export { InviteMeta, inviteMetaTags } from "./meta";
 export type { MetaTag } from "./meta";
 export { usePreloadFonts } from "./fonts/preload";
+export {
+  useLangFonts,
+  fontStacksFor,
+  fontVarsFor,
+  assertMarathiStacks,
+  stackFamilies,
+  NO_MARATHI_FORMS,
+  MARATHI_FONTS,
+} from "./fonts/langFonts";
+export type { LangFontStacks, FontStacks } from "./fonts/langFonts";

@@ -2,7 +2,15 @@ import { describe, expect, test } from "bun:test";
 import { buildIcs, calendarData, googleCalendarUrl, icsEscape, icsFold } from "../calendar";
 import { countdownFor, countdownState } from "../countdown";
 import { demoInvite as cfg } from "../demo";
+import {
+  assertMarathiStacks,
+  fontStacksFor,
+  fontVarsFor,
+  stackFamilies,
+  type LangFontStacks,
+} from "../fonts/langFonts";
 import { fontFaceCss, parseGoogleCss } from "../fonts/selfhost";
+import { langAttrs } from "../i18n";
 import { decodeGuestToken, encodeGuestToken, resolveGuest, visibleEvents } from "../guest";
 import { mapLinks } from "../maps";
 import { inviteMetaTags } from "../meta";
@@ -376,5 +384,37 @@ describe("meta and fonts", () => {
     const rule = fontFaceCss(blocks[1], "/o/rann/fonts");
     expect(rule).toContain("font-display: swap;");
     expect(rule).toContain('url("/o/rann/fonts/mukta-normal-latin-400.woff2")');
+  });
+});
+
+describe("languages and per-language fonts", () => {
+  const stacks: LangFontStacks = {
+    en: { display: '"Eczar", serif', body: '"Mukta", sans-serif' },
+    mr: { display: '"Tiro Devanagari Marathi", serif' },
+  };
+
+  test("mr is a first-class language: lang attrs, Marathi dates, guest tokens", () => {
+    expect(langAttrs("mr")).toEqual({ lang: "mr", "data-script": "indic" });
+    const times = eventTimes(cfg, ev("baraat-pheras"));
+    expect(formatDay(times.start, times.zone, "mr")).toContain("शनिवार");
+    expect(decodeGuestToken(encodeGuestToken({ n: "देशपांडे कुटुंब", i: "d1", l: "mr" }))?.l).toBe("mr");
+  });
+
+  test("stacks fall back to en role by role; mr must be declared", () => {
+    expect(fontVarsFor(stacks, "mr")).toEqual({
+      "--oc-font-display": '"Tiro Devanagari Marathi", serif',
+      "--oc-font-body": '"Mukta", sans-serif',
+    });
+    expect(fontStacksFor(stacks, "hi").display).toBe('"Eczar", serif');
+    expect(() => fontStacksFor({ en: stacks.en }, "mr")).toThrow('no "mr" font stack');
+  });
+
+  test("rejects Marathi stacks led by fonts without Marathi forms", () => {
+    expect(() => assertMarathiStacks({ en: {}, mr: { display: "'Rozha One', serif" } })).toThrow(
+      "Rozha One",
+    );
+    expect(() => assertMarathiStacks({ en: {}, mr: { body: "Hind, sans-serif" } })).toThrow("Hind");
+    expect(() => assertMarathiStacks(stacks)).not.toThrow();
+    expect(stackFamilies(' "Baloo 2" , sans-serif')).toEqual(["Baloo 2", "sans-serif"]);
   });
 });

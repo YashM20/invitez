@@ -112,6 +112,29 @@ default markup. Default markup is semantic and unstyled.
 `src/originals/<slug>/fonts.css` (`font-display: swap`, `unicode-range` per subset). Save each
 family's OFL.txt (the script prints its URL). `usePreloadFonts([...])` preloads only the hero faces.
 
+### Languages and per-language fonts
+
+- Languages: `en`, `hi`, `mr` (Marathi), `gu`, `pa`. A couple offers any of them in
+  `languages.available`; config text falls back to English per string, and so do core UI strings
+  (only en/hi exist so far). To add a language: extend `Lang` (`types.ts`), `LOCALES` (`time.ts`),
+  `LANG_NAMES` and, for Indic scripts, `INDIC_LANGS` (`i18n.ts`), and the guest-token list
+  (`guest.ts`).
+- Put `langAttrs(lang)` on text nodes: `lang="mr"` makes OpenType `locl` pick Marathi letterforms
+  (ल, श, eyelash र), and `data-script="indic"` blocks letter-spacing.
+- Declare a font stack per language and role, then `useLangFonts(FONTS)` sets
+  `--oc-font-<role>` on `<html>` for the current language (roles fall back to `en`):
+
+  ```ts
+  const FONTS: LangFontStacks = {
+    en: { display: '"Eczar", serif', body: '"Mukta", sans-serif' },
+    mr: { display: '"Tiro Devanagari Marathi", serif' },
+  };
+  ```
+
+  `mr` has no fallback: a template that offers Marathi must declare an `mr` stack, and a stack led
+  by a font without Marathi forms (Rozha One, Kalam, Hind, Tiro Devanagari Hindi) throws. Verified
+  for Marathi: Tiro Devanagari Marathi, Mukta, Martel / Martel Sans, Noto Devanagari, Baloo 2.
+
 ## Adding a couple
 
 1. Copy `demo.ts` into a new module and edit it; the
