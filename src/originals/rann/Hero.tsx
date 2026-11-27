@@ -9,6 +9,7 @@
  * only, loops pause off-screen, and reduced motion gets a short fade with no loops.
  */
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
+import { preload } from "react-dom";
 import {
   formatDateSpan,
   langAttrs,
@@ -128,6 +129,15 @@ export function Hero() {
   const { config, events, lang, greeting, guest, t } = useInvite();
   const gate = useAudioGate();
   const reduced = usePrefersReducedMotion();
+  // The closed curtain is the LCP element: preload it (AVIF, the size the <picture> will pick).
+  const curtain = asset("curtain");
+  preload(curtain.src.replace(/\.webp$/, ".avif"), {
+    as: "image",
+    type: "image/avif",
+    imageSrcSet: curtain.avif,
+    imageSizes: "52vw",
+    fetchPriority: "high",
+  });
   const stageRef = useRef<HTMLDivElement>(null);
   const [phase, setPhase] = useState<"pre" | "intro" | "idle">("pre");
   useLoopPause(stageRef, "0px");

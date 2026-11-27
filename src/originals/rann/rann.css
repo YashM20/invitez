@@ -54,7 +54,7 @@
   box-sizing: border-box;
 }
 
-.rann :is(h1, h2, h3, h4, p, figure, ul, ol) {
+.rann :where(h1, h2, h3, h4, p, figure, ul, ol) {
   margin: 0;
 }
 

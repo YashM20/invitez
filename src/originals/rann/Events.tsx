@@ -56,64 +56,111 @@ function moodFor(view: EventView): Mood {
   return "night";
 }
 
+/** Seeded PRNG so each patch keeps the same hand-cut edge on every render. */
+function rng(seed: number) {
+  let a = seed * 2654435761;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/**
+ * A hand-cut appliqué outline: points walk round the box with small inward-only jitter (so text is
+ * never cut), as a CSS `polygon()` and as SVG points for the running stitch (inset `inset` %).
+ */
+function cutEdge(seed: number, inset = 0): { clip: string; points: string } {
+  const r = rng(seed);
+  const pts: [number, number][] = [];
+  const j = (amp: number) => r() * amp;
+  const side = (n: number, f: (k: number) => [number, number]) => {
+    for (let k = 0; k < n; k++) pts.push(f(k / n));
+  };
+  side(10, (k) => [k * 100, j(1.4)]);
+  side(8, (k) => [100 - j(2.2), k * 100]);
+  side(10, (k) => [100 - k * 100, 100 - j(1.4)]);
+  side(8, (k) => [j(2.2), 100 - k * 100]);
+  const s = (100 - 2 * inset) / 100;
+  const ins = pts.map(([x, y]) => [inset + x * s, inset + y * s] as const);
+  return {
+    clip: `polygon(${pts.map(([x, y]) => `${x.toFixed(2)}% ${y.toFixed(2)}%`).join(", ")})`,
+    points: ins.map(([x, y]) => `${x.toFixed(2)},${y.toFixed(2)}`).join(" "),
+  };
+}
+
 function Panel({ view, index }: { view: EventView; index: number }) {
   const { t, lang } = useInvite();
   const mood = moodFor(view);
   const thread = view.event.colour ?? THREAD[mood];
   const art = VIGNETTE[view.event.kind] ?? "vignetteYoke";
+  const top = cutEdge(index * 7 + 3, 2.2);
+  const back = cutEdge(index * 7 + 5);
   return (
     <li className="re-slot" data-mood={mood}>
-      <Patch className="re-panel" radius={22} style={{ "--thread": thread } as CSSProperties}>
-        <div className={`re-vignette${art === "garbaRing" ? " re-vignette--ring" : ""}`}>
-          <Art name={art} alt="" sizes="200px" />
-        </div>
-        <p className="re-day">
-          <span className="re-num">{String(index + 1).padStart(2, "0")}</span>
-          {view.dayLabel}
-        </p>
-        <h3 className="re-title">{view.title}</h3>
-        <p className="re-time">
-          <time dateTime={new Date(view.times.start).toISOString()}>{view.timeLabel}</time>
-        </p>
-        {view.muhurat && <p className="re-muhurat">{view.muhurat}</p>}
-        <p className="re-venue">{view.venueName}</p>
-        {view.subtitle && <p className="re-sub">{view.subtitle}</p>}
-        {view.dressCode && (
-          <p className="re-dress">
-            <span className="re-dress__label">{t(UI.dressCode)}</span>
-            {view.dressCode}
+      <Patch className="re-patch" frame={false} style={{ "--thread": thread } as CSSProperties}>
+        <i className="re-backing" style={{ clipPath: back.clip }} aria-hidden="true" />
+        <div className="re-panel" style={{ clipPath: top.clip }}>
+          <svg
+            className="re-stitch"
+            viewBox="0 0 100 100"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <polygon points={top.points} />
+          </svg>
+          <i className="re-mirror re-mirror--tl" aria-hidden="true" />
+          <i className="re-mirror re-mirror--tr" aria-hidden="true" />
+          <i className="re-mirror re-mirror--bl" aria-hidden="true" />
+          <i className="re-mirror re-mirror--br" aria-hidden="true" />
+          <p className="re-day">
+            <span className="re-num">{String(index + 1).padStart(2, "0")}</span>
+            {view.dayLabel}
           </p>
-        )}
-        {view.etiquetteNote && <p className="re-note">{view.etiquetteNote}</p>}
-        <div className="re-actions" {...langAttrs(lang)}>
-          <AddToCalendar event={view.event}>
-            {(api) => (
-              <button type="button" className="rann-btn re-btn" onClick={api.downloadIcs}>
-                {t(UI.addToCalendar)}
-              </button>
-            )}
-          </AddToCalendar>
-          <MapLink venue={view.venue}>
-            {(links) => (
-              <a
-                className="rann-btn rann-btn--line re-btn"
-                href={links.preferred}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {t(UI.openMap)}
+          <h3 className="re-title">{view.title}</h3>
+          <p className="re-time">
+            <time dateTime={new Date(view.times.start).toISOString()}>{view.timeLabel}</time>
+          </p>
+          {view.muhurat && <p className="re-muhurat">{view.muhurat}</p>}
+          <p className="re-venue">{view.venueName}</p>
+          {view.subtitle && <p className="re-sub">{view.subtitle}</p>}
+          {view.dressCode && (
+            <p className="re-dress">
+              <span className="re-dress__label">{t(UI.dressCode)}</span>
+              {view.dressCode}
+            </p>
+          )}
+          {view.etiquetteNote && <p className="re-note">{view.etiquetteNote}</p>}
+          <div className="re-actions" {...langAttrs(lang)}>
+            <AddToCalendar event={view.event}>
+              {(api) => (
+                <button type="button" className="re-tag re-tag--solid" onClick={api.downloadIcs}>
+                  {t(UI.addToCalendar)}
+                </button>
+              )}
+            </AddToCalendar>
+            <MapLink venue={view.venue}>
+              {(links) => (
+                <a
+                  className="re-tag"
+                  href={links.preferred}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t(UI.openMap)}
+                </a>
+              )}
+            </MapLink>
+            {view.event.rsvp !== false && (
+              <a className="re-tag" href="#rann-rsvp" data-event={view.event.id}>
+                {t(UI.rsvp)}
               </a>
             )}
-          </MapLink>
-          {view.event.rsvp !== false && (
-            <a
-              className="rann-btn rann-btn--line re-btn"
-              href="#rann-rsvp"
-              data-event={view.event.id}
-            >
-              {t(UI.rsvp)}
-            </a>
-          )}
+          </div>
+        </div>
+        <div className={`re-vignette${art === "garbaRing" ? " re-vignette--ring" : ""}`}>
+          <Art name={art} alt="" sizes="200px" />
         </div>
       </Patch>
     </li>

@@ -95,6 +95,28 @@ def circle(img: Image.Image, cx, cy, r, size):
     return c
 
 
+def solo_roundel(img: Image.Image, cx: int, cy: int, r: int, partner_side: str) -> Image.Image:
+    """One person from the shared couple portrait: a tight circle, with the side facing the other
+    partner faded into the portrait's own gold linen ground so only one person reads."""
+    rgb = img.convert("RGB")
+    linen = np.median(np.array(rgb.crop((215, 235, 300, 300))).reshape(-1, 3), axis=0)
+    size = 560
+    c = np.array(rgb.crop((cx - r, cy - r, cx + r, cy + r)).resize((size, size), Image.LANCZOS))
+    x = np.linspace(0, 1, size)[None, :, None]
+    if partner_side == "left":
+        x = 1 - x
+    w = np.clip((x - 0.66) / 0.24, 0, 1) ** 1.6
+    yy, xx = np.mgrid[0:size, 0:size]
+    d = np.hypot(xx - size / 2, yy - size / 2) / (size / 2)
+    w = np.maximum(w, (np.clip((d - 0.82) / 0.18, 0, 1) ** 2)[..., None] * 0.55)
+    out = c * (1 - w) + linen[None, None, :] * w
+    res = Image.fromarray(out.clip(0, 255).astype(np.uint8))
+    m = Image.new("L", (size * 4, size * 4), 0)
+    ImageDraw.Draw(m).ellipse((0, 0, size * 4 - 1, size * 4 - 1), fill=255)
+    res.putalpha(m.resize((size, size), Image.LANCZOS))
+    return res
+
+
 def panorama(out: str) -> dict:
     im = Image.open(os.path.join(SHOOT, "02-rann-panorama.jpg")).convert("RGB")
     scene = im.crop((50, 92, 1326, 672))  # inside the stitched frame
@@ -222,8 +244,8 @@ def main() -> None:
         os.path.join(out, "garba-ring.png")
     )
     couple = Image.open(os.path.join(SHOOT, "04-couple-portrait.jpg"))
-    circle(couple, 385, 500, 200, 560).save(os.path.join(out, "roundel-a.png"))
-    circle(couple, 635, 455, 200, 560).save(os.path.join(out, "roundel-b.png"))
+    solo_roundel(couple, 372, 478, 168, "right").save(os.path.join(out, "roundel-a.png"))
+    solo_roundel(couple, 652, 448, 168, "left").save(os.path.join(out, "roundel-b.png"))
     varmala = Image.open(os.path.join(SHOOT, "07-couple-varmala.jpg"))
     key_magenta(varmala).save(os.path.join(out, "vignette-varmala.png"))
     # gallery
