@@ -179,7 +179,7 @@ export interface Rsvp {
   deadline?: ZonedTime;
   /** Apps Script / Worker endpoint. Required for `form` and `both`. */
   endpoint?: string;
-  /** Cloudflare Turnstile site key (public). Optional hardening, see rsvp-and-delivery.md §5. */
+  /** Cloudflare Turnstile site key (public). Optional hardening, see rsvp-and-delivery.md §4. */
   turnstileSiteKey?: string;
   /** E.164 number the WhatsApp message goes to, e.g. "+919800000000". Required for `whatsapp`/`both`. */
   whatsappTo?: string;
@@ -329,7 +329,7 @@ export interface InviteConfig {
  * recipient is the only person who has the link.
  *
  * Why in the query and not the fragment: a Worker can optionally read `?g=` to personalise the
- * OG card (rsvp-and-delivery.md §6). Sent by the generator CLI from a CSV of guests.
+ * OG card (rsvp-and-delivery.md §5.1). Sent by the generator CLI from a CSV of guests.
  */
 export interface GuestPayload {
   /** Display name, or the group line: "Aarav & family". Max 60 chars. */

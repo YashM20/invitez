@@ -58,7 +58,7 @@ couples/<slug>/invite.json  ──validate (Valibot/Zod, build only)──►  N
 ```
 
 - Config is JSON on disk, typed by `content-schema.ts` (draft in this folder). The build validates with a schema library **that never ships to the browser** (Valibot is ~1 KB tree-shaken but the point is zero runtime validation).
-- Per-couple build over runtime-fetched config (decision in [`rsvp-and-delivery.md`](rsvp-and-delivery.md) §7): the page is fully static, OG tags exist in the HTML for the WhatsApp crawler, unused sections/languages/fonts are tree-shaken out, and there is no extra network request in front of LCP.
+- Per-couple build over runtime-fetched config (decision in [`rsvp-and-delivery.md`](rsvp-and-delivery.md) §6.2): the page is fully static, OG tags exist in the HTML for the WhatsApp crawler, unused sections/languages/fonts are tree-shaken out, and there is no extra network request in front of LCP.
 - `NormalizedInvite` stores the **precomputed UTC epoch** for every event (§2.3), so the runtime has no date parser and no timezone library.
 
 ### 1.2 One shared source for scroll and visibility
@@ -103,7 +103,7 @@ URL: `https://<host>/<slug>/?g=<token>`. Token = `base64url(JSON.stringify(Guest
 - The generator is a CLI: `bun run links <slug> guests.csv` → writes `links.csv` with each guest's URL and a ready-to-paste WhatsApp message. The couple never sees JSON.
 - **Why self-contained payload instead of an opaque token + roster:** a roster shipped to the client leaks every guest's name to every guest; a roster behind an API needs a backend. A self-contained payload exposes only that guest's own data to that guest. Optional 6-character MAC suffix catches accidental truncation when links get mangled by chat apps. **It is not a security feature**: names in a URL are readable by anyone holding the link, which is the same threat model as every WhatsApp invite today.
 - **Visibility is presentation, not access control.** `Audience.tags|listed` hides events in the UI, but the config is public in the page. If a couple needs a truly private event (e.g. a family-only ceremony they do not want others to see at all), the supported answers are: (a) send those guests a separate link to a separate per-guest build that includes the event, (b) later, an optional Worker that injects the private event from KV only when a valid MAC is presented (see risks §9). The README for couples states this plainly.
-- Where the token lives: **query string, not fragment**, so an optional Cloudflare Worker can read it to personalise the OG card (`rsvp-and-delivery.md` §6). Because the query is sent to the host, use `Referrer-Policy: strict-origin-when-cross-origin` and `<meta name="robots" content="noindex">` so tokens do not leak through outbound links or search.
+- Where the token lives: **query string, not fragment**, so an optional Cloudflare Worker can read it to personalise the OG card (`rsvp-and-delivery.md` §5.1). Because the query is sent to the host, use `Referrer-Policy: strict-origin-when-cross-origin` and `<meta name="robots" content="noindex">` so tokens do not leak through outbound links or search.
 - Clean-up: after the wedding the canonical page can be replaced with a "Thank you" scene; per-guest URLs keep working but stop collecting RSVPs.
 
 ### 2.5 i18n, Indic scripts, font subsetting
