@@ -3,11 +3,40 @@
  * Mounted at /o/rann by the originals core route (inside <InviteProvider>).
  */
 import { useEffect } from "react";
-import { AudioGate, langAttrs, useInvite, UI } from "../core";
+import { AudioGate, demoInvite, langAttrs, useInvite, UI, type InviteConfig } from "../core";
+import { asset } from "./assets";
+import { CountdownRoundel } from "./CountdownRoundel";
+import { Couple } from "./Couple";
+import { Events } from "./Events";
+import { Footer } from "./Footer";
+import { GallerySection } from "./GallerySection";
+import { Hero } from "./Hero";
+import { Rsvp } from "./Rsvp";
+import { Story } from "./Story";
+import { Venue } from "./Venue";
 import "./fonts.css";
 import "./rann.css";
 import "./hero.css";
-import { Hero } from "./Hero";
+import "./sections.css";
+
+/**
+ * Demo couple plus Rann's demo gallery. A gallery `image.src` is a key in ./assets.json; the
+ * lightbox `full` image is the resolved URL.
+ */
+const GALLERY_KEYS = ["gallery1", "gallery2", "gallery3", "gallery4", "gallery5", "gallery6"];
+export const config: InviteConfig = {
+  ...demoInvite,
+  gallery: {
+    heading: { en: "Moments", hi: "पल" },
+    items: GALLERY_KEYS.map((key) => {
+      const a = asset(key);
+      return {
+        image: { src: key, alt: { en: a.alt }, width: a.w, height: a.h },
+        full: { src: a.src, alt: { en: a.alt }, width: a.w, height: a.h },
+      };
+    }),
+  },
+};
 
 export default function Rann() {
   const { lang, t } = useInvite();
@@ -37,6 +66,14 @@ export default function Rann() {
     >
       <main {...langAttrs(lang)}>
         <Hero />
+        <Couple />
+        <Story />
+        <Events />
+        <CountdownRoundel />
+        <Venue />
+        <GallerySection />
+        <Rsvp />
+        <Footer />
       </main>
     </AudioGate>
   );

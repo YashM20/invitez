@@ -81,6 +81,7 @@ def main():
                 save(page, os.path.join(OUT, f"hero-request-{w}{suffix}.jpg"))
             if args.only in ("all", "sections"):
                 page.goto(args.base, wait_until="load")
+                page.wait_for_selector("#rann-footer", state="attached", timeout=120_000)
                 time.sleep(1)
                 for sec in SECTIONS:
                     sel = f"#rann-{sec}"
