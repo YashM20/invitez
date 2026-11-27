@@ -71,4 +71,17 @@ _Judged against `originals/research/new-concepts/concepts-b.md` (Concept 5 · Va
 
 ---
 
-_Waiting for Round 2 shots (updated Gate/Hero + below-the-fold sections: Vows, Elders' Witness, Celebrations, Gallery, RSVP & Keepsake Witness Card, Footer)._
+## Round 1b — Urgent Regression Catch (`2026-11-27`, `14:27` re-shot)
+
+**Reviewed updated shot:** `originals/plan/shots/vachan/390-hero.jpg` (re-captured at `14:27`).
+
+### [P0 · SEVERE REGRESSION] Horizontal overflow clips the entire 390 px Hero off the right edge
+
+- **What happened:** In the `14:27` capture of `390-hero.jpg`, the entire Hero (`|| SHRI GANESHAYA...`, `Kavya & Sid...`, the vow card, and `FOLLOW THE GOLDE...`) is pushed/clipped past the right edge of the 390 px viewport (an element—either the wide vow filament SVG or a newly added below-the-fold section—is wider than `390px` and expanding document width).
+- **Fix immediately:**
+  1. Audit every section and inline `<svg>` for fixed pixel widths (`min-width` / `width` > `100%`) and add `overflow-x: clip;` on the template root `.vc` wrapper (never `overflow-x: hidden` if using `position: sticky`).
+  2. Confirm `document.documentElement.scrollWidth <= window.innerWidth` at `390px` in `shots.py` before capturing Round 2.
+
+---
+
+_Waiting for Round 2 shots (overflow fixed + Round 1 polish + below-the-fold sections: Vows, Elders' Witness, Celebrations, Gallery, RSVP & Keepsake Witness Card, Footer)._
