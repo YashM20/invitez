@@ -1,0 +1,136 @@
+{
+  "textures": {
+    "silk": "/o/tana-bana/textures/silk-weave.webp",
+    "tussar": "/o/tana-bana/textures/tussar-weave.webp"
+  },
+  "photos": {
+    "hero": {
+      "base": "/o/tana-bana/placeholder/hero",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Kavya and Siddharth standing close in traditional bridal attire, foreheads nearly touching",
+      "focus": [0.5, 0.34]
+    },
+    "story-1": {
+      "base": "/o/tana-bana/placeholder/story-1",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "The couple smiling together during their early years in Mumbai",
+      "focus": [0.5, 0.36]
+    },
+    "partner-b": {
+      "base": "/o/tana-bana/placeholder/partner-b",
+      "width": 1106,
+      "height": 2000,
+      "widths": [480, 960, 1106],
+      "alt": "Siddharth in a handloom ivory sherwani and turban beneath a stone archway",
+      "focus": [0.5, 0.28]
+    },
+    "partner-a": {
+      "base": "/o/tana-bana/placeholder/partner-a",
+      "width": 1440,
+      "height": 1600,
+      "widths": [480, 960, 1440],
+      "alt": "Kavya in a heritage crimson bridal lehenga seated beside a carved window",
+      "focus": [0.7, 0.42]
+    },
+    "event-mehendi": {
+      "base": "/o/tana-bana/placeholder/event-mehendi",
+      "width": 2000,
+      "height": 1500,
+      "widths": [480, 960, 1600],
+      "alt": "Hands adorned with intricate bridal mehendi",
+      "focus": [0.58, 0.46]
+    },
+    "event-sangeet": {
+      "base": "/o/tana-bana/placeholder/event-sangeet",
+      "width": 2000,
+      "height": 1333,
+      "widths": [480, 960, 1600],
+      "alt": "Couple dancing under warm chandelier and stage lights",
+      "focus": [0.46, 0.5]
+    },
+    "story-2": {
+      "base": "/o/tana-bana/placeholder/story-2",
+      "width": 2000,
+      "height": 1335,
+      "widths": [480, 960, 1600],
+      "alt": "Kavya and Siddharth sharing a quiet evening surrounded by warm lights",
+      "focus": [0.5, 0.38]
+    },
+    "story-3": {
+      "base": "/o/tana-bana/placeholder/story-3",
+      "width": 2000,
+      "height": 1333,
+      "widths": [480, 960, 1600],
+      "alt": "The couple holding hands wearing floral garlands by the water",
+      "focus": [0.5, 0.35]
+    },
+    "venue": {
+      "base": "/o/tana-bana/placeholder/venue",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Lakeside sandstone haveli pavilion in Udaipur at morning light",
+      "focus": [0.62, 0.56]
+    },
+    "event-wedding": {
+      "base": "/o/tana-bana/placeholder/event-wedding",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Bride in profile beneath a translucent crimson zari veil",
+      "focus": [0.42, 0.38]
+    },
+    "event-reception": {
+      "base": "/o/tana-bana/placeholder/event-reception",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Couple embracing in ivory and gold wedding attire",
+      "focus": [0.5, 0.32]
+    },
+    "event-haldi": {
+      "base": "/o/tana-bana/placeholder/event-haldi",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Joyful haldi celebration with a shower of marigold petals",
+      "focus": [0.5, 0.35]
+    },
+    "gallery-2": {
+      "base": "/o/tana-bana/placeholder/gallery-2",
+      "width": 2000,
+      "height": 1333,
+      "widths": [480, 960, 1600],
+      "alt": "Exchange of garlands surrounded by celebrating family",
+      "focus": [0.5, 0.35]
+    },
+    "gallery-3": {
+      "base": "/o/tana-bana/placeholder/gallery-3",
+      "width": 2000,
+      "height": 1333,
+      "widths": [480, 960, 1600],
+      "alt": "Couple dancing together on an evening courtyard lawn under warm lights",
+      "focus": [0.5, 0.5]
+    },
+    "gallery-1": {
+      "base": "/o/tana-bana/placeholder/gallery-1",
+      "width": 2000,
+      "height": 1334,
+      "widths": [480, 960, 1600],
+      "alt": "Bridal hands with antique gold bangles and zari trim",
+      "focus": [0.5, 0.5]
+    },
+    "gallery-4": {
+      "base": "/o/tana-bana/placeholder/gallery-4",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "Open palms patterned with bridal henna",
+      "focus": [0.5, 0.45]
+    }
+  }
+}
