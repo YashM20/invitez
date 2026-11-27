@@ -293,6 +293,16 @@ html:has(.oc) {
   z-index: 40;
   display: flex;
   gap: 6px;
+  transition: transform 320ms var(--oc-ease);
+}
+
+.oc-controls[data-hidden] {
+  transform: translateY(calc(-100% - 12px));
+}
+
+/* Devanagari has no italic: never let a Latin italic style synthesise one. */
+.oc :lang(hi) {
+  font-style: normal;
 }
 
 .oc-lang {

@@ -1,6 +1,13 @@
 /* Opening Credits: everything after the hero. Same rules: transform/opacity/clip-path only. */
 
 /* ───────────────────────── shared ───────────────────────── */
+/* Off-screen sections skip style, layout and paint until they come near. */
+.oc-section,
+.oc-scene {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 100svh;
+}
+
 .oc-section {
   position: relative;
   padding: clamp(80px, 13svh, 150px) max(6vw, 20px);

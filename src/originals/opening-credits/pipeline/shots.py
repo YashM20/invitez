@@ -108,7 +108,7 @@ def main():
                     print(f"skip {name}: {str(e).splitlines()[0]}")
                     continue
                 page.evaluate(f"window.scrollTo(0, {y})")
-                time.sleep(1.4)
+                time.sleep(2.2)
                 save(page, name, width)
             if errors:
                 print("PAGE ERRORS:", *errors, sep="\n  ")
