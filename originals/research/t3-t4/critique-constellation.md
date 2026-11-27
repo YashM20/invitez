@@ -76,3 +76,49 @@ Reviewed all 8 Round 1 screenshots in `originals/plan/shots/constellation/`:
   (`rises at 7:30 PM`, `.ics`, map), **Orbit Countdown** (before / day-of / after),
   **Telescope-eyepiece Gallery**, **RSVP adding a named guest star** (mock mode), **Footer full sky
   with guest stars**, and **`prefers-reduced-motion`** static sky.
+
+---
+
+## Round 2 (Hero Polish Check · `2026-11-27`)
+
+Reviewed the 6 updated hero shots (`390-hero.jpg`, `390-hero-mid.jpg`, `390-hero-merged.jpg`,
+`1440-hero.jpg`, `1440-hero-mid.jpg`, `1440-hero-merged.jpg`).
+
+### Resolved Since Round 1
+
+- **Top header collision fixed on both 390 and 1440:** `KS · 6748 · RA 10H 53M · DEC +44°35'` now
+  sits cleanly top-left on desktop, `|| Shri Ganeshaya Namah ||` is set cleanly in serif on its own
+  row on mobile, and `EN | हि` + audio sits unobstructed top-right.
+- **Hero text legibility fixed:** Moving the two lights into the upper sky band on `390-hero.jpg`
+  and framing the names on `1440-hero.jpg` completely eliminated the flare washout over `ONE`, `21`,
+  and `&`. The hero opener now looks genuinely editorial.
+
+### Remaining Ranked Fixes (Before / With Full-Page Round 3)
+
+#### P0 — Must Fix
+
+1. **Mobile conjunction bloom still fogs out the sky (`390-hero-merged.jpg`):**
+   - `1440-hero-merged.jpg` looks balanced, but on `390px` portrait the outer halo still turns the
+     entire upper half of the screen into flat dusty grey (`#5c5c5d`), washing out the midnight-navy
+     sky and weakening contrast behind `|| Shri Ganeshaya Namah ||`.
+   - **Fix:** Normalize flare radius to `min(uRes.x, uRes.y)` and steepen the outer exponential
+     falloff (`exp(-d * 9.0)`) with a warmer gold-ivory tint so the merged star stays compact and
+     luminous on narrow phones while keeping deep `#050814` navy around it.
+
+#### P1 — Polish
+
+2. **Trailing orphan dot on mobile date (`390-hero.jpg`):** `19 – 21 FEBRUARY 2027 ·` still leaves a
+   dangling `·` at the end of line 1 above `UDAIPUR, RAJASTHAN`. Hide the dot on `< 640px`.
+3. **Keep mute/language controls reachable while scrolled (`hero-mid` / `hero-merged`):** The
+   top-right `EN | हि` + audio bar disappears once scrolled past the top of the hero. Keep a light
+   fixed audio/lang control visible (and add `EN | हि` to the Gate) so guests can mute or switch
+   languages anywhere.
+4. **Conjunction card copy & opacity (`390-hero-merged.jpg`, `1440-hero-merged.jpg`):** Capitalize
+   `"We warmly invite you..."` (or join the host + invite sentence cleanly) and raise card backdrop
+   opacity slightly (`0.93`) so background stars don't dot through the body text.
+
+#### P2 — Round 3 Full-Page Checklist
+
+- Ready to review all remaining sections once captured: Hindi (`?lang=hi`) + guest link, Story SVG
+  constellation, Events sky chart + tapped glass card, Orbit Countdown, Telescope Gallery, RSVP
+  guest-star addition, Footer full sky, and `prefers-reduced-motion`.
