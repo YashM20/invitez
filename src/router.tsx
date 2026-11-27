@@ -10,6 +10,8 @@ import {
 import { TemplateFrame } from "./shell/TemplateFrame";
 
 const Gallery = lazy(() => import("./shell/Gallery").then((m) => ({ default: m.Gallery })));
+// Original templates (src/originals/): their own lazy chunk, no TemplateFrame/TemplateChrome.
+const OriginalsRoute = lazy(() => import("./originals/core/route"));
 
 const TEMPLATE_IMPORTERS: Record<string, () => Promise<{ default: ComponentType }>> = {
   ayodhya: () => import("./templates/ayodhya"),
@@ -32,11 +34,20 @@ const TEMPLATE_LOADERS: Record<string, LazyExoticComponent<ComponentType>> = Obj
   Object.entries(TEMPLATE_IMPORTERS).map(([slug, loader]) => [slug, lazy(loader)]),
 );
 
-function parseRoute(pathname: string): { kind: "gallery" } | { kind: "template"; slug: string } {
+type Route =
+  | { kind: "gallery" }
+  | { kind: "template"; slug: string }
+  | { kind: "original"; slug: string };
+
+function parseRoute(pathname: string): Route {
   const clean = pathname.replace(/\/+$/, "") || "/";
   const match = /^\/t\/([a-z0-9-]+)$/i.exec(clean);
   if (match) {
     return { kind: "template", slug: match[1] };
+  }
+  const original = /^\/o\/([a-z0-9-]+)$/i.exec(clean);
+  if (original) {
+    return { kind: "original", slug: original[1].toLowerCase() };
   }
   return { kind: "gallery" };
 }
@@ -62,6 +73,14 @@ export function AppRouter() {
   }, []);
 
   const route = parseRoute(pathname);
+
+  if (route.kind === "original") {
+    return (
+      <Suspense fallback={<div style={{ minHeight: "100svh" }} />}>
+        <OriginalsRoute key={route.slug} slug={route.slug} />
+      </Suspense>
+    );
+  }
 
   if (route.kind === "template") {
     return (

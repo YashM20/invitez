@@ -34,6 +34,12 @@ function nextMotionMode(mode: ReducedMotionOverride): ReducedMotionOverride {
   return MOTION_CYCLE[(idx + 1) % MOTION_CYCLE.length] ?? "system";
 }
 
+/** Our own templates (src/originals/), served at /o/<slug> without the recreation chrome. */
+const ORIGINALS = [
+  { slug: "rann", name: "Rann" },
+  { slug: "opening-credits", name: "Opening Credits" },
+] as const;
+
 const CARD_SIZES =
   "(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 44px), 380px";
 
@@ -201,6 +207,27 @@ export function Gallery({ onNavigate, onPrefetch }: GalleryProps) {
             </a>
           )}
         </div>
+
+        <nav
+          aria-label="Original templates"
+          className="mb-6 flex flex-wrap items-center gap-2 text-xs text-shell-ink-secondary"
+        >
+          <span>Originals:</span>
+          {ORIGINALS.map((o) => (
+            <a
+              key={o.slug}
+              href={`/o/${o.slug}`}
+              onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+                e.preventDefault();
+                onNavigate(`/o/${o.slug}`);
+              }}
+              className="shell-focus rounded-full border border-shell-border bg-shell-surface px-3 py-1.5 transition-colors duration-150 hover:border-shell-border-strong hover:text-shell-ink"
+            >
+              {o.name}
+            </a>
+          ))}
+        </nav>
 
         <main aria-label="Template gallery">
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
