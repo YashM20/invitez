@@ -155,3 +155,35 @@ Reviewed all 20 updated 390px and 1440px full-page screenshots (`gate`, `hero`, 
   corner-straddling passport-stamp fix from P1 #3 applies to `390-gallery-guest-hi.jpg`.)
 - Still needed for final sign-off: desktop gate notch fix (`1440-gate.jpg`), actual confirmed RSVP
   boarding-pass shots (`390` + `1440`), and `prefers-reduced-motion`.
+
+---
+
+## Round 3 (Polish Verification · `2026-11-27`)
+
+Reviewed all 10 updated Round 3 screenshots (`1440-gate`, `1440-story`, `1440-gallery`, `1440-rsvp`,
+`1440-rsvp-confirmed`, `390-story`, `390-countdown`, `390-gallery`, `390-rsvp`,
+`390-rsvp-confirmed`).
+
+### Resolved Since Round 2 (Ship-Ready Quality!)
+
+- **Desktop Gate (`1440-gate.jpg`):** Completely fixed — crisp top/bottom semicircular notches,
+  clean vertical dashed tear line, single-line `CHECK IN & BOARD ✈`, balanced 70/30 layout.
+- **Confirmed RSVP Boarding Pass (`1440-rsvp-confirmed.jpg`, `390-rsvp-confirmed.jpg`):** Looks
+  terrific — `Mehta Family`, `BOOKING REF KS2F29`, `CHECKED IN · CONFIRMED`, meal choice, flight
+  tag, PDF417 barcode, and `SAVE BOARDING PASS (PNG)` / `.ICS` / WhatsApp buttons all in view.
+- **Desktop RSVP (`1440-rsvp.jpg`), Route Map (`story.jpg`), Countdown (`390-countdown.jpg`), and
+  Mobile Translucent Stamps (`390-gallery.jpg`):** All four Round 2 fixes landed cleanly; the
+  corner-straddling translucent stamp on `PG 01` looks genuinely inked onto passport paper.
+
+### Remaining Micro-Polish (Optional Final Tweaks)
+
+1. **Desktop Gallery reveal & stamp visibility (`1440-gallery.jpg`):** `"Stamped Moments"` heading
+   appears dim (~15% opacity) and all 6 stamps had not yet triggered in the desktop capture; loosen
+   the `useInView` trigger threshold/margin so desktop scroll lands with stamps visible, and give
+   translucent stamps a faint cream wash (`rgba(244,239,227,0.22)`) so dark-corner photos like
+   `PG 02` keep their ink legible.
+2. **Prevent flight badge wrapping on mobile RSVP (`390-rsvp.jpg`):** Add `white-space: nowrap;
+   flex-shrink: 0` to the yellow flight-code pills (`MEH 101` / `SNG 204` currently wrap onto 2
+   lines while `HLD 308` stays 1 line).
+3. **PDF417 aspect on desktop (`1440-rsvp-confirmed.jpg`):** Slightly increase column density or cap
+   barcode width (`max-width: 360px`) so the 2D modules stay crisp instead of wide horizontal bars.
