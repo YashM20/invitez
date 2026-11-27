@@ -52,7 +52,7 @@ Fallback if the team wants a plain SPA anyway: keep React but (a) prerender the 
 couples/<slug>/invite.json  ──validate (Valibot/Zod, build only)──►  NormalizedInvite
         │                                                                │
         │   fonts subset by the couple's own text (§2.5)                 │ inlined as <script type=application/json>
-        │   images → AVIF/WebP ladders + manifest (§4)                   │ OG image + .ics + QR (SVG) emitted
+        │   images → AVIF/WebP ladders + manifest (animation-stack.md §6)                   │ OG image + .ics + QR (SVG) emitted
         ▼                                                                ▼
    tools/build-couple.ts  ───────────────────────────────►  dist/<slug>/index.html + assets/*
 ```
@@ -146,7 +146,7 @@ originals/app/src/
 A section component renders **semantic HTML with stable `data-*` hooks and named slots** (`<Section id="events" data-scene="…">`), reads data through the `core` selectors, and contains no visual styling beyond layout-neutral defaults. A template then provides, per section:
 
 - a **layout recipe** (CSS: grid/flow/snap, spacing scale),
-- a **scene** (the art layers and which `ParallaxLayer`s sit behind/before the content, §4),
+- a **scene** (the art layers and which `ParallaxLayer`s sit behind/before the content, animation-stack.md §6),
 - optional **replacement components** for any section (T2 may replace `Events` completely instead of skinning it).
 
 This is the "headless + skin + slot override" pattern: sections guarantee behaviour and accessibility (heading levels, landmark roles, focus order, `aria-live` on the countdown), skins decide appearance. T1 and T2 share ~70 % of the code (everything in `core/` and `primitives/`) and ~0 % of the look.
