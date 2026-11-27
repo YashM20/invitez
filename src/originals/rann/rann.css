@@ -224,3 +224,8 @@
   min-height: 44px;
   font-size: 14px;
 }
+
+.rann-below-pending {
+  min-height: 100svh;
+  background: var(--indigo);
+}

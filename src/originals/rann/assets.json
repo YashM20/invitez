@@ -2,8 +2,8 @@
   "moon": {
     "w": 720,
     "h": 726,
-    "avif": "/o/rann/placeholder/moon-360.avif 360w, /o/rann/placeholder/moon-720.avif 720w",
-    "webp": "/o/rann/placeholder/moon-360.webp 360w, /o/rann/placeholder/moon-720.webp 720w",
+    "avif": "/o/rann/placeholder/moon-360.avif 360w, /o/rann/placeholder/moon-480.avif 480w, /o/rann/placeholder/moon-720.avif 720w",
+    "webp": "/o/rann/placeholder/moon-360.webp 360w, /o/rann/placeholder/moon-480.webp 480w, /o/rann/placeholder/moon-720.webp 720w",
     "src": "/o/rann/placeholder/moon-720.webp",
     "alt": ""
   },
@@ -26,8 +26,8 @@
   "toran": {
     "w": 1234,
     "h": 576,
-    "avif": "/o/rann/placeholder/toran-640.avif 640w, /o/rann/placeholder/toran-1234.avif 1234w",
-    "webp": "/o/rann/placeholder/toran-640.webp 640w, /o/rann/placeholder/toran-1234.webp 1234w",
+    "avif": "/o/rann/placeholder/toran-640.avif 640w, /o/rann/placeholder/toran-900.avif 900w, /o/rann/placeholder/toran-1234.avif 1234w",
+    "webp": "/o/rann/placeholder/toran-640.webp 640w, /o/rann/placeholder/toran-900.webp 900w, /o/rann/placeholder/toran-1234.webp 1234w",
     "src": "/o/rann/placeholder/toran-1234.webp",
     "alt": "",
     "mirrors": [

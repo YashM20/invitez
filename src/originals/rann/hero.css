@@ -8,9 +8,8 @@
   --hz: 67cqh;
   --farW: max(100cqw, 135cqh);
   --moonW: 44cqw;
-  --nameW: min(90cqw, 54cqh);
+  --nameW: min(90cqw, 44cqh);
   --tw: 104cqw;
-  --drape: max(14px, 4cqw);
   --px: 0;
   --py: 0;
 
@@ -350,11 +349,10 @@
   overflow: hidden;
   background: radial-gradient(
     circle at 34% 30%,
-    rgb(255 255 255 / 0.5),
-    rgb(216 221 230 / 0.14) 46%,
-    rgb(27 33 64 / 0.22) 78%
+    rgb(255 255 255 / 0.42),
+    rgb(216 221 230 / 0.1) 46%,
+    transparent 78%
   );
-  mix-blend-mode: screen;
 }
 
 .rh-mirror__streak {
@@ -365,6 +363,7 @@
   transform: translateX(-140%) rotate(28deg);
 }
 
+/* A four-point flare: radial core plus two thin rays, plain alpha (no blend modes or masks). */
 .rh-mirror__bloom {
   position: absolute;
   left: 50%;
@@ -373,12 +372,9 @@
   aspect-ratio: 1;
   margin: -180% 0 0 -180%;
   background:
-    radial-gradient(circle, #fff 0 5%, rgb(255 255 255 / 0.55) 9%, transparent 26%),
-    linear-gradient(90deg, transparent 48%, rgb(255 255 255 / 0.9) 50%, transparent 52%),
-    linear-gradient(0deg, transparent 48.5%, rgb(255 255 255 / 0.9) 50%, transparent 51.5%);
-  -webkit-mask-image: radial-gradient(circle, #000 12%, transparent 58%);
-  mask-image: radial-gradient(circle, #000 12%, transparent 58%);
-  mix-blend-mode: plus-lighter;
+    radial-gradient(circle, #fff 0 5%, rgb(255 255 255 / 0.55) 9%, transparent 24%),
+    radial-gradient(50% 3% at 50% 50%, rgb(255 255 255 / 0.9), transparent),
+    radial-gradient(3% 50% at 50% 50%, rgb(255 255 255 / 0.9), transparent);
   opacity: 0;
 }
 
@@ -678,14 +674,14 @@
 @keyframes rh-glow-in {
   from {
     opacity: 0.2;
-    transform: translateY(6cqh) scaleY(0.7);
+    transform: translateY(14%) scaleY(0.7);
   }
 }
 
 @keyframes rh-moon-rise {
   from {
     opacity: 0;
-    transform: translateY(9cqh) scale(0.94);
+    transform: translateY(40%) scale(0.94);
   }
 }
 
@@ -721,7 +717,7 @@
     transform: translateX(-62%) rotate(0.8deg);
   }
   100% {
-    transform: translateX(calc(-100% + var(--drape)));
+    transform: translateX(-92%);
   }
 }
 
@@ -733,7 +729,7 @@
     transform: translateX(62%) rotate(-0.8deg);
   }
   100% {
-    transform: translateX(calc(100% - var(--drape)));
+    transform: translateX(92%);
   }
 }
 
@@ -810,31 +806,31 @@
 
 @keyframes rh-px-moon {
   to {
-    transform: translateY(-5cqh);
+    transform: translateY(-5%);
   }
 }
 
 @keyframes rh-px-far {
   to {
-    transform: translateY(-2.5cqh);
+    transform: translateY(-2.5%);
   }
 }
 
 @keyframes rh-px-near {
   to {
-    transform: translateY(-4cqh);
+    transform: translateY(-4%);
   }
 }
 
 @keyframes rh-px-copy {
   to {
-    transform: translateY(-16cqh);
+    transform: translateY(-16%);
     opacity: 0.2;
   }
 }
 
 @keyframes rh-px-toran {
   to {
-    transform: translateY(-24cqh);
+    transform: translateY(-24%);
   }
 }

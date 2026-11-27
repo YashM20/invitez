@@ -59,7 +59,7 @@ def main():
             suffix = "-reduced" if args.reduced else ""
             if args.only in ("all", "hero"):
                 page.goto(args.base, wait_until="domcontentloaded")
-                page.wait_for_selector('.rh-stage[data-phase="intro"]', timeout=120_000)
+                page.wait_for_selector('.rh-stage:not([data-phase="pre"])', state="attached", timeout=120_000)
                 # Let the real intro reach the mirror wave, then seek every document-timeline
                 # animation to each sample time (screenshots are too slow to sample live).
                 time.sleep(4.2)

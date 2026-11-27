@@ -2,22 +2,17 @@
  * T1 · Rann — a Kutchi wedding stitched in mirror-work on the white salt desert, dusk to dawn.
  * Mounted at /o/rann by the originals core route (inside <InviteProvider>).
  */
-import { useEffect } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { AudioGate, demoInvite, langAttrs, useInvite, UI, type InviteConfig } from "../core";
 import { asset } from "./assets";
-import { CountdownRoundel } from "./CountdownRoundel";
-import { Couple } from "./Couple";
-import { Events } from "./Events";
-import { Footer } from "./Footer";
-import { GallerySection } from "./GallerySection";
 import { Hero } from "./Hero";
-import { Rsvp } from "./Rsvp";
-import { Story } from "./Story";
-import { Venue } from "./Venue";
 import "./fonts.css";
 import "./rann.css";
 import "./hero.css";
-import "./sections.css";
+
+/** Everything below the hero: its own chunk, mounted once the hero has painted. */
+const loadBelow = () => import("./Below");
+const Below = lazy(loadBelow);
 
 /**
  * Demo couple plus Rann's demo gallery. A gallery `image.src` is a key in ./assets.json; the
@@ -40,6 +35,26 @@ export const config: InviteConfig = {
 
 export default function Rann() {
   const { lang, t } = useInvite();
+  const [rest, setRest] = useState(false);
+
+  // Mount the rest after the intro has had the main thread (or at once if the guest scrolls).
+  useEffect(() => {
+    void loadBelow();
+    let idle = 0;
+    const mount = () => setRest(true);
+    const timer = window.setTimeout(() => {
+      idle = window.requestIdleCallback
+        ? window.requestIdleCallback(mount, { timeout: 1500 })
+        : window.setTimeout(mount, 0);
+    }, 3000);
+    window.addEventListener("scroll", mount, { once: true, passive: true });
+    return () => {
+      clearTimeout(timer);
+      if (window.cancelIdleCallback) window.cancelIdleCallback(idle);
+      else clearTimeout(idle);
+      window.removeEventListener("scroll", mount);
+    };
+  }, []);
 
   useEffect(() => {
     const prev = document.documentElement.lang;
@@ -66,14 +81,9 @@ export default function Rann() {
     >
       <main {...langAttrs(lang)}>
         <Hero />
-        <Couple />
-        <Story />
-        <Events />
-        <CountdownRoundel />
-        <Venue />
-        <GallerySection />
-        <Rsvp />
-        <Footer />
+        <Suspense fallback={<div className="rann-below-pending" />}>
+          {rest ? <Below /> : <div className="rann-below-pending" />}
+        </Suspense>
       </main>
     </AudioGate>
   );

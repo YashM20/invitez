@@ -51,7 +51,7 @@ export function Art({ name, priority, alt, sizes = "100vw", ...rest }: ImgProps)
         height={a.h}
         alt={alt ?? a.alt}
         loading={priority ? "eager" : "lazy"}
-        decoding={priority ? "sync" : "async"}
+        decoding="async"
         fetchPriority={priority ? "high" : undefined}
         draggable={false}
         {...rest}
