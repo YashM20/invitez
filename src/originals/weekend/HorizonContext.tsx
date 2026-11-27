@@ -5,10 +5,17 @@
  * - Manual selection locks the horizon so scroll never fights the guest's choice.
  * - Clicking "Reset" (or choosing Auto) re-enables gentle scroll-follow across gatherings.
  */
-import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import type { HorizonPhase } from "./config";
-
-const PHASES: readonly HorizonPhase[] = ["morning", "golden", "evening"];
+import { PHASES } from "./horizon";
 
 function initialPhase(): HorizonPhase {
   if (typeof window === "undefined") return "morning";
@@ -48,8 +55,11 @@ export function HorizonProvider({ children }: { children: ReactNode }) {
     }
   }, []);
 
+  const lockedRef = useRef(locked);
+  lockedRef.current = locked;
+
   const followPhase = useCallback((next: HorizonPhase) => {
-    setPhase((prev) => (prev === next ? prev : next));
+    if (!lockedRef.current) setPhase(next);
   }, []);
 
   const unlockFollow = useCallback(() => {

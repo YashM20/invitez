@@ -9,16 +9,14 @@ import { SCORE_URL } from "./assets";
 export type HorizonPhase = "morning" | "golden" | "evening";
 
 export interface EventHospitalityMeta {
-  /** Which ambient horizon mood matches this gathering. */
-  horizon: HorizonPhase;
+  /** Override the horizon light; by default it follows the start hour (see `horizon.ts`). */
+  horizon?: HorizonPhase;
   /** Manifest photo key (optional — omits cleanly for weak-photo colour-field fallback). */
   photo?: string;
   /** 3 tactile fabric colour swatches for the dress-code strip. */
   swatches: [string, string, string];
   /** Short concierge arrival / shuttle line. */
   shuttle?: Localized;
-  /** Short daytime/evening chapter label ("Day 01 · Afternoon"). */
-  dayTag: Localized;
 }
 
 export interface WeekendDayMeta {
@@ -42,10 +40,16 @@ export interface WeekendConfig {
     nightLowC: number;
     condition: Localized;
   };
+  /** One panorama per light; the morning one is the LCP image. */
   heroPhotos: Record<HorizonPhase, string>;
+  /** Couple portrait inset over the hero panorama. */
+  portrait: string;
   welcomePhoto: string;
   conciergePhoto: string;
-  storyPhotos: string[];
+  /** Photo per `config.story.beats[].id`. */
+  storyPhotos: Record<string, string>;
+  /** Venue coordinates line for captions. */
+  coordinates: string;
   days: WeekendDayMeta[];
   eventsMeta: Record<string, EventHospitalityMeta>;
   packingList: PackingNote[];
@@ -75,9 +79,11 @@ export const demo: WeekendConfig = {
     golden: "hero-golden",
     evening: "hero-evening",
   },
-  welcomePhoto: "welcome-couple",
+  portrait: "portrait",
+  welcomePhoto: "welcome",
   conciergePhoto: "concierge-lake",
-  storyPhotos: ["story-1", "story-2", "story-3"],
+  storyPhotos: { bandra: "story-2022", families: "story-2024", "fateh-sagar": "story-2026" },
+  coordinates: "24.60° N · 73.67° E",
   days: [
     {
       dateKey: "2027-02-19",
@@ -88,66 +94,56 @@ export const demo: WeekendConfig = {
     {
       dateKey: "2027-02-20",
       dayNumber: "02",
-      theme: { en: "Haldi & The Vows", hi: "हल्दी एवं शुभ विवाह" },
+      theme: { en: "Haldi & the Wedding", hi: "हल्दी एवं शुभ विवाह" },
       defaultHorizon: "golden",
     },
     {
       dateKey: "2027-02-21",
       dayNumber: "03",
-      theme: { en: "Farewell Brunch", hi: "स्वागत एवं विदाई ब्रंच" },
+      theme: { en: "Reception & Farewell", hi: "स्वागत समारोह एवं विदाई" },
       defaultHorizon: "evening",
     },
   ],
   eventsMeta: {
     "welcome-mehendi": {
-      horizon: "morning",
       photo: "event-mehendi",
       swatches: ["#E8DEC8", "#B7C3AE", "#D9A88F"],
       shuttle: {
         en: "Complimentary UDR airport shuttles run 9:00 am – 5:00 pm; luggage check-in opens at 12:00 pm.",
         hi: "एयरपोर्ट से निःशुल्क शटल सुबह 9:00 से शाम 5:00 बजे तक उपलब्ध हैं।",
       },
-      dayTag: { en: "Day 01 · Afternoon", hi: "पहला दिन · दोपहर" },
     },
     "sangeet-cocktail": {
-      horizon: "evening",
       photo: "event-sangeet",
       swatches: ["#2E3E36", "#7D3338", "#C8A462"],
       shuttle: {
         en: "Partner hotel shuttles depart Aravalli Suites every 15 minutes from 7:00 pm onwards.",
         hi: "अरावली सुइट्स से शाम 7:00 बजे से हर 15 मिनट पर शटल चलेंगी।",
       },
-      dayTag: { en: "Day 01 · Evening", hi: "पहला दिन · संध्या" },
     },
     "haldi-chooda": {
-      horizon: "morning",
       photo: "event-haldi",
       swatches: ["#E8B73B", "#D98A2B", "#F5EFE1"],
       shuttle: {
         en: "A sunlit poolside breakfast counter opens at 9:30 am before rituals begin.",
         hi: "रस्म शुरू होने से पहले सुबह 9:30 बजे पूल किनारे हल्का जलपान रहेगा।",
       },
-      dayTag: { en: "Day 02 · Morning", hi: "दूसरा दिन · प्रातः" },
     },
     "baraat-pheras": {
-      horizon: "golden",
       photo: "event-wedding",
       swatches: ["#A84632", "#D5A856", "#EFE4D0"],
       shuttle: {
         en: "Baraat assembles at the South Courtyard Gate at 4:45 pm sharp; golf carts available for elders.",
         hi: "बारात शाम 4:45 बजे साउथ कोर्टयार्ड गेट पर एकत्र होगी; बुजुर्गों हेतु गोल्फ़ कार्ट उपलब्ध हैं।",
       },
-      dayTag: { en: "Day 02 · Golden Hour", hi: "दूसरा दिन · सूर्यास्त" },
     },
     "farewell-reception": {
-      horizon: "morning",
       photo: "event-reception",
       swatches: ["#EFE8DA", "#C9B09A", "#7A8C78"],
       shuttle: {
         en: "Late check-out until 2:00 pm; airport departure transfers run 2:00 pm – 6:00 pm.",
         hi: "दोपहर 2:00 बजे तक चेक-आउट; एयरपोर्ट ड्रॉप शटल 2:00 से 6:00 बजे तक उपलब्ध हैं।",
       },
-      dayTag: { en: "Day 03 · Morning", hi: "तीसरा दिन · प्रातः" },
     },
   },
   packingList: [
@@ -182,40 +178,34 @@ export const demo: WeekendConfig = {
   ],
   gallery: [
     {
-      photo: "welcome-couple",
-      caption: { en: "Quiet laughter before the weekend begins", hi: "उत्सव से पहले की मुस्कान" },
+      photo: "portrait",
+      caption: { en: "Kavya & Siddharth", hi: "काव्या एवं सिद्धार्थ" },
       span: "tall",
     },
     {
       photo: "hero-morning",
-      caption: { en: "Morning calm across the lakes of Udaipur", hi: "उदयपुर की झील पर शांत सुबह" },
+      caption: { en: "Morning on the lake, Udaipur", hi: "उदयपुर की झील पर सुबह" },
       span: "wide",
     },
+    { photo: "event-mehendi", caption: { en: "Mehendi and kulhad chai", hi: "मेहंदी और कुल्हड़ चाय" } },
+    { photo: "story-2022", caption: { en: "Blue hour in Mumbai", hi: "मुंबई की एक शाम" } },
     {
-      photo: "story-1",
-      caption: { en: "Blue hour on a Mumbai terrace", hi: "मुंबई की छत पर एक शाम" },
-    },
-    {
-      photo: "event-mehendi",
-      caption: { en: "Fresh mehendi and steaming kulhad chai", hi: "ताज़ा मेहंदी और कुल्हड़ चाय" },
-      span: "tall",
-    },
-    {
-      photo: "story-3",
-      caption: { en: "Sandstone lanes at dusk", hi: "सूर्यास्त में पुरानी गलियाँ" },
+      photo: "welcome",
+      caption: { en: "The old city at dusk", hi: "शाम की पुरानी गलियाँ" },
       span: "wide",
     },
     {
       photo: "event-sangeet",
-      caption: { en: "Mid-twirl under courtyard string lights", hi: "संगीत की जगमगाती रात" },
+      caption: { en: "Mid-twirl at the sangeet", hi: "संगीत की रात" },
+      span: "tall",
     },
     {
       photo: "hero-golden",
-      caption: { en: "Golden hour along the haveli waterfront", hi: "झील किनारे सुनहरी शाम" },
+      caption: { en: "Golden hour on the waterfront", hi: "झील किनारे सुनहरी शाम" },
     },
     {
       photo: "hero-evening",
-      caption: { en: "Under the evening garden lanterns", hi: "बाग़ में रोशनी के नीचे" },
+      caption: { en: "Under the lawn lights", hi: "रोशनी के नीचे" },
       span: "wide",
     },
   ],

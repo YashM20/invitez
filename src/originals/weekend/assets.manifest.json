@@ -3,18 +3,18 @@
   "photos": {
     "hero-morning": {
       "base": "/o/weekend/photos/hero-morning",
-      "width": 1920,
-      "height": 1218,
+      "width": 2000,
+      "height": 1125,
       "widths": [480, 960, 1600],
-      "alt": "Sunlit white marble and sandstone lakeside palace floating on calm morning water in Udaipur",
-      "focus": [0.5, 0.48]
+      "alt": "Sunlit sandstone palace rising over a calm Udaipur lake under a clear morning sky",
+      "focus": [0.55, 0.5]
     },
     "hero-golden": {
       "base": "/o/weekend/photos/hero-golden",
       "width": 1800,
       "height": 1536,
       "widths": [480, 960, 1600],
-      "alt": "Udaipur lakeside sandstone havelis and lit lanterns reflected on calm water beneath an apricot sunset sky",
+      "alt": "Lakeside havelis with lit lanterns reflected on calm water beneath an apricot sunset sky",
       "focus": [0.5, 0.54]
     },
     "hero-evening": {
@@ -22,87 +22,95 @@
       "width": 1264,
       "height": 848,
       "widths": [480, 960, 1264],
-      "alt": "Kavya and Siddharth holding hands on an evening courtyard lawn beneath glowing warm string lights",
-      "focus": [0.5, 0.44]
+      "alt": "Kavya and Siddharth holding hands on an evening lawn beneath warm string lights",
+      "focus": [0.5, 0.5]
     },
-    "welcome-couple": {
-      "base": "/o/weekend/photos/welcome-couple",
+    "portrait": {
+      "base": "/o/weekend/photos/portrait",
       "width": 848,
       "height": 1264,
       "widths": [480, 848],
-      "alt": "Close-up candid portrait of Kavya and Siddharth laughing warmly together, foreheads nearly touching",
-      "focus": [0.5, 0.36]
+      "alt": "Kavya and Siddharth laughing together, foreheads nearly touching",
+      "focus": [0.62, 0.36]
     },
-    "story-1": {
-      "base": "/o/weekend/photos/story-1",
+    "welcome": {
+      "base": "/o/weekend/photos/welcome",
       "width": 1264,
       "height": 848,
       "widths": [480, 960, 1264],
-      "alt": "Kavya and Siddharth smiling together on a Mumbai rooftop terrace at twilight",
-      "focus": [0.52, 0.38]
+      "alt": "Kavya and Siddharth walking hand in hand down a lantern-lit sandstone lane",
+      "focus": [0.5, 0.5]
     },
-    "story-2": {
-      "base": "/o/weekend/photos/story-2",
-      "width": 1800,
-      "height": 1012,
-      "widths": [480, 960, 1600],
-      "alt": "Sunlit sandstone architecture of Udaipur rising over golden lake waters",
-      "focus": [0.52, 0.46]
-    },
-    "story-3": {
-      "base": "/o/weekend/photos/story-3",
+    "story-2022": {
+      "base": "/o/weekend/photos/story-2022",
       "width": 1264,
       "height": 848,
       "widths": [480, 960, 1264],
-      "alt": "Kavya and Siddharth walking hand in hand down a lantern-lit sandstone heritage lane",
-      "focus": [0.5, 0.44]
+      "alt": "Kavya and Siddharth smiling on a Mumbai rooftop at blue hour",
+      "focus": [0.55, 0.4]
+    },
+    "story-2024": {
+      "base": "/o/weekend/photos/story-2024",
+      "width": 1264,
+      "height": 848,
+      "widths": [480, 960, 1264],
+      "alt": "Kavya and Siddharth dancing as both families gather around them",
+      "focus": [0.55, 0.4]
+    },
+    "story-2026": {
+      "base": "/o/weekend/photos/story-2026",
+      "width": 1333,
+      "height": 2000,
+      "widths": [480, 960, 1333],
+      "alt": "A sandstone lakeside pavilion in Udaipur in soft morning haze",
+      "focus": [0.64, 0.62]
     },
     "event-mehendi": {
       "base": "/o/weekend/photos/event-mehendi",
       "width": 848,
       "height": 1264,
       "widths": [480, 848],
-      "alt": "Kavya cradling a steaming clay kulhad of masala chai with freshly painted bridal mehendi",
-      "focus": [0.5, 0.46]
+      "alt": "Kavya holding a clay cup of chai, her hands freshly painted with mehendi",
+      "focus": [0.5, 0.5]
     },
     "event-sangeet": {
       "base": "/o/weekend/photos/event-sangeet",
       "width": 1264,
       "height": 848,
       "widths": [480, 960, 1264],
-      "alt": "Kavya and Siddharth dancing mid-twirl at the evening sangeet surrounded by applauding family",
-      "focus": [0.48, 0.36]
+      "alt": "Kavya and Siddharth mid-twirl at the sangeet as family applauds",
+      "focus": [0.4, 0.4]
     },
     "event-haldi": {
       "base": "/o/weekend/photos/event-haldi",
       "width": 1333,
       "height": 2000,
       "widths": [480, 960, 1333],
-      "alt": "A joyful morning Haldi ceremony showered in sunlit marigold petals",
-      "focus": [0.5, 0.36]
+      "alt": "A bride laughing under a shower of marigold petals at a morning haldi",
+      "focus": [0.5, 0.32]
     },
     "event-wedding": {
       "base": "/o/weekend/photos/event-wedding",
-      "width": 1112,
-      "height": 746,
-      "widths": [480, 960, 1112],
-      "alt": "Kavya and Siddharth standing together in warm golden lantern light on the lakeside lawn",
-      "focus": [0.5, 0.45]
+      "width": 1116,
+      "height": 1200,
+      "widths": [480, 960, 1116],
+      "alt": "Lantern-lit lakeside steps glowing at sunset",
+      "focus": [0.45, 0.6]
     },
     "event-reception": {
       "base": "/o/weekend/photos/event-reception",
-      "width": 1333,
-      "height": 2000,
-      "widths": [480, 960, 1333],
-      "alt": "A tranquil sandstone lakeside pavilion in Udaipur bathed in soft morning light",
-      "focus": [0.64, 0.62]
+      "width": 1920,
+      "height": 755,
+      "widths": [480, 960, 1600],
+      "alt": "A white lake palace floating on calm late-morning water in Udaipur",
+      "focus": [0.4, 0.45]
     },
     "concierge-lake": {
       "base": "/o/weekend/photos/concierge-lake",
       "width": 2000,
       "height": 1380,
       "widths": [480, 960, 1600],
-      "alt": "Panoramic view of a serene sunlit sandstone pavilion overlooking calm Udaipur lake waters",
+      "alt": "A sunlit sandstone pavilion overlooking calm Udaipur lake waters",
       "focus": [0.64, 0.56]
     }
   }

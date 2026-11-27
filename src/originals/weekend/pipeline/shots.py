@@ -94,18 +94,16 @@ def main():
                 save(page, "hero-morning", width)
             if not only or "hero-golden" in only:
                 page.click("[data-horizon-btn='golden']")
-                time.sleep(1.1)
+                time.sleep(1.7)
                 save(page, "hero-golden", width)
             if not only or "hero-evening" in only:
                 page.click("[data-horizon-btn='evening']")
-                time.sleep(1.1)
+                time.sleep(1.7)
                 save(page, "hero-evening", width)
             # Reset to morning & unlock scroll-follow before capturing sections
             if not only or any(n in only for n, _ in SECTION_STOPS):
                 page.click("[data-horizon-btn='morning']")
-                reset = page.query_selector(".wk-link-btn")
-                if reset:
-                    reset.click()
+                page.click(".wk-switch__auto")
                 time.sleep(0.9)
 
             for name, expr in SECTION_STOPS:

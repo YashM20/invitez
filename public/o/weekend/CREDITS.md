@@ -8,18 +8,19 @@ palettes and exported as AVIF + WebP at 480/960/1600 px wide (long edge ≤ 2000
 
 | key | source | author | licence | grade |
 | --- | --- | --- | --- | --- |
-| `hero-morning` | [source](https://commons.wikimedia.org/wiki/File:Lake_Palace,_Lake_Pichola,_Udaipur.jpg) | Clément Bardot (Wikimedia Commons) | CC BY-SA 4.0 | morning |
-| `hero-golden` | [source](https://unsplash.com/photos/1695956353120-54ce5e91632b) | Unsplash contributor | Unsplash License | golden |
+| `hero-morning` | [source](https://images.unsplash.com/photo-1589901164570-f9de6556e1c1) | Unsplash contributor (name not recorded; verify on Unsplash) | Unsplash License | morning |
+| `hero-golden` | [source](https://images.unsplash.com/photo-1695956353120-54ce5e91632b) | Unsplash contributor (name not recorded; verify on Unsplash) | Unsplash License | golden |
 | `hero-evening` | `originals/research/assets/shootout/agy-work-oc/raw/03-farmhouse-lawn-night.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | evening |
-| `welcome-couple` | `originals/research/assets/shootout/agy-work-oc/raw/04-laughing-closeup.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | warm-couple |
-| `story-1` | `originals/research/assets/shootout/agy-work-oc/raw/01-rooftop-blue-hour.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | warm-couple |
-| `story-2` | [source](https://unsplash.com/photos/1589901164570-f9de6556e1c1) | Unsplash contributor | Unsplash License | morning |
-| `story-3` | `originals/research/assets/shootout/agy-work-oc/raw/05-old-city-lane.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | golden |
+| `portrait` | `originals/research/assets/shootout/agy-work-oc/raw/04-laughing-closeup.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | warm-couple |
+| `welcome` | `originals/research/assets/shootout/agy-work-oc/raw/05-old-city-lane.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | golden |
+| `story-2022` | `originals/research/assets/shootout/agy-work-oc/raw/01-rooftop-blue-hour.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | warm-couple |
+| `story-2024` | `originals/research/assets/shootout/agy-work-oc/raw/06-sangeet-dancing-v1.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | evening |
+| `story-2026` | [source](https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/) | Pexels contributor | Pexels License | morning |
 | `event-mehendi` | `originals/research/assets/shootout/agy-work-oc/raw/02-mehendi-chai.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | warm-couple |
 | `event-sangeet` | `originals/research/assets/shootout/agy-work-oc/raw/06-sangeet-dancing.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | evening |
 | `event-haldi` | [source](https://www.pexels.com/photo/joyful-haldi-ceremony-with-flower-petals-33508493/) | The Visionary Vows (Pexels) | Pexels License | morning |
-| `event-wedding` | `originals/research/assets/shootout/agy-work-oc/raw/03-farmhouse-lawn-night.jpg` | Generated with agy (Gemini) for this project | Own generated demo asset | golden |
-| `event-reception` | [source](https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/) | Pexels contributor | Pexels License | morning |
+| `event-wedding` | [source](https://images.unsplash.com/photo-1695956353120-54ce5e91632b) | Unsplash contributor (name not recorded; verify on Unsplash) | Unsplash License | golden |
+| `event-reception` | [source](https://commons.wikimedia.org/wiki/File:Lake_Palace,_Lake_Pichola,_Udaipur.jpg) | Clément Bardot (Wikimedia Commons) | CC BY-SA 4.0 | morning |
 | `concierge-lake` | [source](https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/) | Pexels contributor | Pexels License | morning |
 
 ## Music
