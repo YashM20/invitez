@@ -64,7 +64,7 @@ At ~310 guests a ₹3,999 website is about ₹13 per guest, roughly a cheap prin
 | Upsell | Seen at | Price | Note for us |
 |---|---|---|---|
 | **Save-the-date** | MP 1,999; InviteVibes 999; Saath includes in package | 999–1,999 | Cheap to make from the main template; sell as a bundle |
-| **WhatsApp video / teaser** | Saath 499–1,999 (≈ 899–1,499 sale); WedMeGood 500–6,999; Riwaaz from 299 | 299–7,000 | Highest attach rate; couples still want a 30–60 s video for the family group |
+| **WhatsApp video / teaser** | Saath 499 / 799 / 1,499 (struck-through list 999 / 1,499 / 1,999); WedMeGood 500–6,999; Riwaaz from 299 | 299–7,000 | Highest attach rate; couples still want a 30–60 s video for the family group |
 | **PDF of the invite** | Saath | 100–199 | For print shops and grandparents |
 | **Second family / bride + groom side versions** | Invifest add-on; Saath included | add-on or free | A named pain point; "an add-on for the groom's side isn't cheap" [S3] |
 | **Guest-specific links** | Freelancer +1,000 [S20]; MyShaadhi `?to=`; Saath included | 0–1,000 | Include a base number free, charge for bulk or personalised media |
