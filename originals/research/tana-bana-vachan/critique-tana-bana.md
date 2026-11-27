@@ -67,4 +67,40 @@ _Judged against `originals/research/new-concepts/concepts-a.md` (Concept 2 · Ta
 
 ---
 
-_Waiting for Round 2 shots (updated Gate/Hero + below-the-fold sections: Two Threads / Family Blessings on Tussar Ivory, Our Weave, Celebrations Itinerary, Countdown, Travel, Gallery, RSVP, Closing Fold, plus colourway check)._
+## Round 2 — Gate & Hero Polish Check (`2026-11-27`, `14:36–14:37`)
+
+**Reviewed shots:** `originals/plan/shots/tana-bana/`: `390-gate.jpg`, `1440-gate.jpg`, `390-hero-mid.jpg`, `1440-hero-mid.jpg`, `390-hero.jpg`, `1440-hero.jpg`.
+
+### Huge Leap From Round 1
+
+- **`1440-hero.jpg` is genuinely couture:** Removing the hard dark box and moving the controls into the outer garnet silk margin transformed desktop Hero into a _Sabyasachi_ / _Vogue India_ frame—both faces glow in warm candlelight and `Kavya & Siddharth` sits gracefully in the lower third.
+- **Mobile Gate concept clarity (`390-gate.jpg`):** Adding the symmetric two-column `TANA · WARP / Kulkarni / PUNE | BANA · WEFT / Bhatia / CHANDIGARH` lockup brings the "Two Threads, One Weave" story straight onto phones.
+- **Clean details fixed:** Symmetric `◈─ ॥ Shri Ganeshaya Namah ॥ ─◈` with authentic Unicode `॥`, dangling `♦` removed from `390-hero.jpg` date, and the strikethrough over `Bhatia` on `1440-gate.jpg` is gone.
+
+### Remaining Improvements (For Round 3)
+
+#### 1. [P0 · Visual Artifact] Sharp-edged vertical sheen strip cuts across the portrait on 390 px
+
+- **Where:** `390-hero-mid.jpg` (very visible vertical band across Siddharth's cheek/chest) and faintly visible vertical seam down the right-of-centre axis in `390-hero.jpg`.
+- **What's wrong:** The animated silk/zari sheen strip has abrupt left/right opacity edges, reading as a translucent rectangular bar rather than soft reflected light.
+- **Fix:** Feather both edges of the sheen `linear-gradient` cleanly to `transparent` (`transparent 0%, rgba(237, 214, 163, 0.14) 50%, transparent 100%`) with zero sharp edges or clip seams across the photo.
+
+#### 2. [P1 · Residual Asymmetric Line] Stray right-only horizontal gold rule on `1440-gate.jpg`
+
+- **Where:** `1440-gate.jpg`, below `CHANDIGARH` (running from the central card's lower-right edge to the right selvedge border).
+- **What's wrong:** There is no matching horizontal line on the left fold under `PUNE`, making the desktop Gate look accidentally lopsided.
+- **Fix:** Either mirror the weft hairline symmetrically on the left fold or remove it cleanly.
+
+#### 3. [P1 · Silk Drape Realism] Soften vertical fold stripes on Gate
+
+- **Where:** `390-gate.jpg`, `1440-gate.jpg`.
+- **What's wrong:** The repeating vertical light/dark shadow bands add lustre, but at current contrast they read slightly like pleated theatre curtains rather than two folded silk panels meeting at a handloom seam.
+- **Fix:** Dial back the vertical fold gradient contrast ~35–40% and use broader, softer directional light catching gently near the centre seam so the surface reads unmistakably as handwoven _katan_ silk.
+
+#### 4. [P2 · Portfolio Distinctiveness] Shared hero photo with _Vachan_
+
+- **Note:** Both _Tana Bana_ and _Vachan_ currently use the exact same placeholder couple portrait in the Hero. Before final gallery sign-off, swap one template's hero portrait in `sources.json` so the two flagship invites feel visually distinct side by side.
+
+---
+
+_Waiting for Round 3 shots: full below-the-fold sections (`390` + `1440` + `hi` + colourway preview): Two Threads on Tussar Ivory, Our Weave, Celebrations Itinerary, Countdown, Travel, Gallery, RSVP & Confirmation Card, Closing Fold._
