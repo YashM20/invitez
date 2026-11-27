@@ -167,7 +167,7 @@ export interface RsvpFormProps {
  */
 export function RsvpForm({ children, className, classNames: c = {} }: RsvpFormProps) {
   const api = useRsvpForm();
-  const { lang } = useInvite();
+  const { lang, config } = useInvite();
   if (children) return <>{children(api)}</>;
   const { draft, errors, status } = api;
 
@@ -296,15 +296,17 @@ export function RsvpForm({ children, className, classNames: c = {} }: RsvpFormPr
           onChange={(e) => api.setField("phone", e.currentTarget.value)}
         />
       </label>
-      <label className={c.field}>
-        <span className={c.label}>{t(UI.note, lang)}</span>
-        <textarea
-          className={c.input}
-          value={draft.note}
-          rows={3}
-          onChange={(e) => api.setField("note", e.currentTarget.value)}
-        />
-      </label>
+      {config.rsvp.collectNote && (
+        <label className={c.field}>
+          <span className={c.label}>{t(UI.note, lang)}</span>
+          <textarea
+            className={c.input}
+            value={draft.note}
+            rows={3}
+            onChange={(e) => api.setField("note", e.currentTarget.value)}
+          />
+        </label>
+      )}
       {status === "error" && (
         <p className={c.error} role="alert">
           {api.errorMessage}{" "}

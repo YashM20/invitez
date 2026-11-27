@@ -26,6 +26,8 @@ export const ORIGINAL_TEMPLATES = [
 ] as const;
 
 function loaderFor(slug: string): (() => Promise<TemplateModule>) | undefined {
+  // `/o/core`: the unstyled reference page with every core section.
+  if (slug === "core") return () => import("./DemoPage");
   return MODULES[`../${slug}/index.tsx`];
 }
 

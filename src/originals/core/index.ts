@@ -88,3 +88,8 @@ export { Reveal } from "./motion/Reveal";
 export type { RevealProps, RevealEffect } from "./motion/Reveal";
 export { LoopZone } from "./motion/LoopZone";
 export type { LoopZoneProps } from "./motion/LoopZone";
+
+// Meta and fonts
+export { InviteMeta, inviteMetaTags } from "./meta";
+export type { MetaTag } from "./meta";
+export { usePreloadFonts } from "./fonts/preload";

@@ -65,8 +65,7 @@ export function EventList({ children, renderEvent, className, classNames = {} }:
             )}
             {view.etiquetteNote && <p className={classNames.note}>{view.etiquetteNote}</p>}
             <div className={classNames.actions}>
-              <MapLink venue={view.venue} />
-              <AddToCalendar event={view.event} />
+              <MapLink venue={view.venue} /> <AddToCalendar event={view.event} />
             </div>
           </li>
         ),
