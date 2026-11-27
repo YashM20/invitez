@@ -148,5 +148,10 @@ Reviewed all 20 updated 390px and 1440px full-page screenshots (`gate`, `hero`, 
 
 #### P2 — Round 3 Verification
 
-- Re-capture updated `390-gate-guest-hi.jpg` and `390-hero-guest-hi.jpg` (still from Round 1),
-  verify the confirmed RSVP boarding pass (`390` + `1440`), and confirm `prefers-reduced-motion`.
+- Updated Hindi guest shots (`390-gate-guest-hi.jpg`, `390-hero-guest-hi.jpg`,
+  `390-flights-guest-hi.jpg`, `390-gallery-guest-hi.jpg`) now verified: `काव्या एवं सिद्धार्थ`
+  unification, full-line Devanagari slats, and untruncated 2-line Hindi hero rows all look crisp!
+  (Tiny polish: `COURTYARD` / `DARBAR` beside `गेट G01` can stay or localize; same translucent
+  corner-straddling passport-stamp fix from P1 #3 applies to `390-gallery-guest-hi.jpg`.)
+- Still needed for final sign-off: desktop gate notch fix (`1440-gate.jpg`), actual confirmed RSVP
+  boarding-pass shots (`390` + `1440`), and `prefers-reduced-motion`.
