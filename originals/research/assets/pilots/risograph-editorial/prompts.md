@@ -3,6 +3,7 @@
 **Status:** Prompts authored, model-agnostic, and aligned with `originals/research/design/concepts.md` (`T2-B Two Inks` risograph zine + `T2-A Opening Credits` photo-led editorial night). **Execution deferred** due to Antigravity `generate_image` rolling quota exhaustion (`RESOURCE_EXHAUSTED 429 — 4h50m0s reset` after ~11 calls in Style A). Ready for immediate execution in a post-reset Antigravity session or head-to-head run via OpenAI `gpt-image-1` (Codex CLI).
 
 **Why this style matters for T2:**
+
 - `concepts.md` recommends **T2-A (`Opening Credits`)** as primary T2 (photo-led, zero illustrations, synthetic AI demo photos to eliminate Unsplash/Pexels model-release risk) and **T2-B (`Two Inks`)** as the bold graphic alternative (fluorescent pink `#FF48B0` + riso blue `#0078BF` overprint zine).
 - Risograph spot-ink stickers are an ideal test case for both **colour-reduced SVG vectorisation** (`vtracer`) and **two-plate parallax/registration snapping**!
 
@@ -11,18 +12,21 @@
 ## 1. Consistency Series (3+ Images — Risograph Editorial Zine)
 
 ### `riso-couple-01-cover` (Master Style & Couple Reference)
+
 - **Aspect ratio:** `3:4`
 - **Reference images:** None
 - **Prompt:**
   > Contemporary two-color risograph zine cover illustration of a joyful modern Indian couple clinking brass chai glasses, rendered strictly in two spot inks—fluorescent pink (#FF48B0) and riso cobalt blue (#0078BF), with deep violet emerging only where the two inks overprint—on warm off-white newsprint paper (#F5F0E6). Bold graphic mid-century editorial shapes, subtle halftone dot grain, slight authentic 2-pixel print misregistration, playful minimalist faces, generous paper margin around the couple. No text, no borders, no traditional wedding clichés.
 
 ### `riso-couple-02-dance` (Reference-Conditioned Variation 1)
+
 - **Aspect ratio:** `3:4`
 - **Reference images:** `["riso-couple-01-cover"]`
 - **Prompt:**
   > Using the exact same stylized modern Indian couple (same haircuts, glasses/features, simplified graphic attire), exact two-color fluorescent pink (#FF48B0) and riso cobalt blue (#0078BF) spot-ink palette, halftone grain, and slight print misregistration from the reference image, illustrate the couple mid-dance at a sangeet celebration surrounded by floating geometric music notes and stars, isolated on flat warm off-white paper (#F5F0E6). No text, no border.
 
 ### `riso-couple-03-scooter` (Reference-Conditioned Variation 2)
+
 - **Aspect ratio:** `16:9`
 - **Reference images:** `["riso-couple-01-cover"]`
 - **Prompt:**
@@ -33,12 +37,14 @@
 ## 2. Parallax / Two-Plate Layer Separation
 
 ### `riso-layer-pink-plate` (Spot Ink Plate 1 — for CSS `mix-blend-mode: multiply` registration snap)
+
 - **Aspect ratio:** `16:9`
 - **Reference images:** None
 - **Prompt:**
   > Single-ink risograph print plate in pure fluorescent pink (#FF48B0) ONLY on completely flat solid pure white (#FFFFFF) background: playful scattered celebratory Indian wedding zine motifs (two stylized brass dhol drums, fireworks bursts, and scalloped ticket stars) with halftone dot shading, arranged around the left and right edges leaving the center empty for typography. Strictly monochrome pink on pure white so it can be layered with CSS multiply blend mode. No blue ink, no text.
 
 ### `riso-layer-blue-plate` (Spot Ink Plate 2 — for CSS `mix-blend-mode: multiply`)
+
 - **Aspect ratio:** `16:9`
 - **Reference images:** `["riso-layer-pink-plate"]`
 - **Prompt:**
@@ -50,6 +56,7 @@
 ## 3. Vectorisation Target (SVG Sticker via `vtracer`)
 
 ### `riso-motif-mithai`
+
 - **Aspect ratio:** `1:1`
 - **Reference images:** None
 - **Prompt:**
@@ -60,6 +67,7 @@
 ## 4. Seamless Texture (Newsprint / Risograph Grain)
 
 ### `riso-tex-newsprint`
+
 - **Aspect ratio:** `1:1`
 - **Reference images:** None
 - **Prompt:**
@@ -70,6 +78,7 @@
 ## 5. Small Loop Frames (6-Frame Risograph Spark / Stamp Loop)
 
 ### `riso-sprite-spark`
+
 - **Aspect ratio:** `16:9`
 - **Reference images:** None
 - **Prompt:**

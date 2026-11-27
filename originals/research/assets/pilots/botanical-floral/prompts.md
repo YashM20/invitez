@@ -3,6 +3,7 @@
 **Status:** Prompts authored, model-agnostic, and aligned with `originals/research/design/concepts.md` (`T1-A Rann` / `T1-B Alpona` craft grammar + 2026 pressed-flower/vellum stationery trend). **Execution deferred** due to Antigravity `generate_image` rolling quota exhaustion (`RESOURCE_EXHAUSTED 429 — 4h50m0s reset` after ~11 calls in Style A). Ready for immediate execution in a post-reset Antigravity session or head-to-head run via OpenAI `gpt-image-1` (Codex CLI).
 
 **Key lesson carried from Style A & `concepts.md`:**
+
 - Avoid chroma-green (`#00FF00`) on botanical foliage (green spill contaminates sage/mango/betel leaves). Use **`#FFFFFF` pure white** for dark-outlined gouache assets, or **`#FF00FF` pure magenta** for white-edged florals (mogra jasmine blossoms, white alpona/conch shells) when keying without `rembg`.
 - Keep all prompts model-agnostic so Antigravity and OpenAI outputs can be compared side-by-side.
 
@@ -11,18 +12,21 @@
 ## 1. Motif Consistency Series (3+ Images)
 
 ### `botanical-crest-01` (Master Motif Reference)
+
 - **Aspect ratio:** `1:1`
 - **Reference images:** None
 - **Prompt:**
   > Delicate Indian botanical gouache and pressed-flower illustration of a symmetrical circular wedding crest: intertwined stems of white mogra jasmine blossoms, soft blush-pink lotus petals, two tender sage-green mango leaves, and two tiny burnt-saffron marigold buds tied at the base with a fine antique-gold silk ribbon. Crisp fine botanical watercolor-and-gouache detailing, centered on a completely flat pure solid white (#FFFFFF) background with generous white margin. No shadow, no text, no monogram letters.
 
 ### `botanical-crest-02-arch` (Reference-Conditioned Variation 1)
+
 - **Aspect ratio:** `3:4`
 - **Reference images:** `["botanical-crest-01"]`
 - **Prompt:**
   > Using the exact same botanical gouache painting style, flower species, and muted sage, blush-pink, cream, and burnt-saffron pigment palette from the reference image, paint an open arched doorway garland made from the same white mogra jasmine blossoms, blush lotus petals, sage mango leaves, and antique-gold silk ribbon bows framing the top and sides of a vertical 3:4 invitation frame. Keep the entire central interior and outer margin completely flat solid pure white (#FFFFFF) with crisp outer edges. No shadow, no text.
 
 ### `botanical-crest-03-divider` (Reference-Conditioned Variation 2)
+
 - **Aspect ratio:** `16:9`
 - **Reference images:** `["botanical-crest-01"]`
 - **Prompt:**
@@ -33,12 +37,14 @@
 ## 2. Parallax Layer Separation (Mobile 9:16 Stack)
 
 ### `botanical-hero-bg` (Background Layer)
+
 - **Aspect ratio:** `9:16`
 - **Reference images:** None
 - **Prompt:**
   > Vertical 9:16 mobile wedding-invitation background in delicate Indian botanical gouache style: warm translucent vellum and pale cream handmade cotton paper sky with soft atmospheric morning mist, delicate distant silhouettes of botanical neem and banyan branches softly painted along the very bottom third in muted sage and warm olive wash, leaving the upper two-thirds airy and light for typography. Fine natural paper grain, quiet luxury. No people, no text, no border.
 
 ### `botanical-fg-garland` (Foreground Alpha Layer)
+
 - **Aspect ratio:** `9:16`
 - **Reference images:** `["botanical-crest-01"]`
 - **Prompt:**
@@ -49,6 +55,7 @@
 ## 3. Vectorisation Target (SVG via `vtracer`)
 
 ### `botanical-motif-sprig`
+
 - **Aspect ratio:** `4:3`
 - **Reference images:** None
 - **Prompt:**
@@ -59,6 +66,7 @@
 ## 4. Seamless Texture (Cotton Paper / Vellum)
 
 ### `botanical-tex-cotton`
+
 - **Aspect ratio:** `1:1`
 - **Reference images:** None
 - **Prompt:**
@@ -70,6 +78,7 @@
 ## 5. Small Loop Frames (6-Frame Swaying Flower Test)
 
 ### `botanical-sprite-sway`
+
 - **Aspect ratio:** `16:9`
 - **Reference images:** None
 - **Prompt:**
