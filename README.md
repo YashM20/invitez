@@ -12,3 +12,13 @@ A small Vite + React app of animated wedding-invite templates.
 
 See [`GOAL.md`](GOAL.md) for scope, [`DESIGN.md`](DESIGN.md) for design notes and [`docs/plan/`](docs/plan/)
 for the build plan.
+
+## Getting started
+
+```sh
+bun install
+bun run dev      # start the dev server
+bun run build    # production build
+bun run check    # oxlint + oxfmt check + tsc
+bun run verify   # visual diffs against the reference captures
+```
