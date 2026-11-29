@@ -3,7 +3,7 @@
  * from morning linen to golden sandstone to evening espresso with the gathering in view.
  * Mounted at /o/weekend (?g=<token>, ?lang=en|hi, ?horizon=morning|golden|evening).
  */
-import { useEffect, useRef, type CSSProperties } from "react";
+import { startTransition, useEffect, useRef, useState, type CSSProperties } from "react";
 import {
   AudioGate,
   observeInView,
@@ -55,9 +55,30 @@ const FONTS: LangFontStacks = {
 
 const GRAIN_STYLE = { "--wk-grain-url": `url(${LINEN_GRAIN_URL})` } as CSSProperties;
 
+/**
+ * The hero paints alone; everything below the fold mounts right after in an interruptible
+ * transition (time-sliced, so no long task competes with the first paint). A deep link
+ * (#wk-rsvp…) is honoured once the sections exist.
+ */
+function useBelowFold(): boolean {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let raf = requestAnimationFrame(() => {
+      raf = requestAnimationFrame(() => startTransition(() => setReady(true)));
+    });
+    return () => cancelAnimationFrame(raf);
+  }, []);
+  useEffect(() => {
+    if (!ready || !location.hash) return;
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }, [ready]);
+  return ready;
+}
+
 function Shell({ cfg }: { cfg: WeekendConfig }) {
   const { phase } = useHorizon();
   const root = useRef<HTMLDivElement>(null);
+  const rest = useBelowFold();
   useLangFonts(FONTS);
   usePreloadFonts(HERO_FONTS);
 
@@ -82,17 +103,21 @@ function Shell({ cfg }: { cfg: WeekendConfig }) {
         <Ribbon cfg={cfg} />
         <main>
           <Hero cfg={cfg} />
-          <Welcome cfg={cfg} />
-          <Glance cfg={cfg} />
-          <Gatherings cfg={cfg} />
-          <CountdownBand />
-          <Concierge cfg={cfg} />
-          <Story cfg={cfg} />
-          <GalleryBand cfg={cfg} />
-          <Faq />
-          <Rsvp />
+          {rest && (
+            <>
+              <Welcome cfg={cfg} />
+              <Glance cfg={cfg} />
+              <Gatherings cfg={cfg} />
+              <CountdownBand />
+              <Concierge cfg={cfg} />
+              <Story cfg={cfg} />
+              <GalleryBand cfg={cfg} />
+              <Faq />
+              <Rsvp />
+            </>
+          )}
         </main>
-        <Footer />
+        {rest && <Footer />}
       </AudioGate>
       <div className="wk-grain" aria-hidden="true" />
     </div>

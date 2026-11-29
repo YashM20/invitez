@@ -5,6 +5,17 @@
 
 /* Registered so the whole palette interpolates when the light changes (inherited, so one
    transition on .wk drives every token user). Backgrounds crossfade separately on fixed layers. */
+/* Devanagari-only alias for the hero's bilingual line, so its spaces fall back to the already
+   loaded Newsreader instead of pulling Tiro's Latin file into the first view. */
+@font-face {
+  font-family: "WK Tiro Deva";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/o/weekend/fonts/tiro-devanagari-marathi-normal-devanagari-400.woff2") format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+25CC, U+A8E0-A8FF;
+}
+
 @property --wk-ink {
   syntax: "<color>";
   inherits: true;
@@ -572,8 +583,8 @@
   line-height: 1.3;
 }
 
+/* Upright on purpose: the italic face (144 KB) stays out of the first view. */
 .wk-hero__amp {
-  font-style: italic;
   font-weight: 300;
   color: var(--wk-accent);
 }

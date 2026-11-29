@@ -72,7 +72,7 @@ export function Photo({
         alt={decorative ? "" : (alt ?? a.alt)}
         aria-hidden={decorative || undefined}
         loading={priority ? "eager" : "lazy"}
-        decoding={priority ? "sync" : "async"}
+        decoding="async"
         fetchPriority={priority ? "high" : undefined}
         draggable={false}
         className={className}

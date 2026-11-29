@@ -143,21 +143,70 @@ Compositor-friendly crossfades (`opacity` on pre-layered atmospheric sky/light b
 
 ---
 
-## Implementation Notes & Assets
+## Build notes (as built)
+
+**Status (2026-11-29):** every section in the spec is built, with an entrance on each. It is bilingual (en/hi), scoped per guest by `?g=`, and responsive at 390, 768 and 1440. A Weekend entry in core's `first-paint.json` has been requested and is not yet added.
+
+### Files
+
+| file                                                                                                                                             | what                                                                                           |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
+| `index.tsx`                                                                                                                                      | shell: wash layers, grain, ribbon, hero first, then the other sections mounted in a transition |
+| `HorizonContext.tsx`, `horizon.ts`                                                                                                               | light state (`?horizon=` locks it), hour→light rule, day grouping                              |
+| `Ribbon.tsx`                                                                                                                                     | sticky status ribbon, EN/हि, sound, horizon dock (a floating pill on phones)                   |
+| `Hero.tsx`                                                                                                                                       | names, solar arc, three crossfading panoramas, inset portrait, light switcher                  |
+| `Welcome.tsx`, `Glance.tsx`, `Gatherings.tsx`, `CountdownBand.tsx`, `Concierge.tsx`, `Story.tsx` (story, gallery, FAQ), `Rsvp.tsx`, `Footer.tsx` | the sections                                                                                   |
+| `wk.css` / `sections.css`                                                                                                                        | tokens, the three lights, hero and motion / sections                                           |
+| `config.ts`, `copy.ts`, `assets.tsx`, `assets.manifest.json`                                                                                     | couple data, en/hi UI copy, photo manifest                                                     |
+
+### How the light works
+
+- **Choosing the light:** each gathering's light comes from its start hour: before 15:00 is morning, 15:00–18:29 is golden, from 18:30 is evening. `eventsMeta[id].horizon` overrides it.
+- **Following the schedule:** while "Follow the schedule" is on, the event card crossing the middle of the screen sets the light (`observeInView`, -48% margins). A tap on any light control locks it, and the toggle or "Auto" unlocks it.
+- **The transition:** colour tokens are registered `@property <color>` values, so one transition on `.wk` interpolates every user (900 ms). The page background is three fixed wash layers that crossfade by opacity.
+- **The sun:** it rides a true circle (r = 0.784w, centre 0.594w below the horizon, in `cqw`) by `rotate()` alone, and at evening it sinks behind the panorama.
+- **Reduced motion:** with `prefers-reduced-motion`, every change is instant.
+
+### Motion
+
+- **Intro:** about 4.8 s (arc → greeting → names → portrait → switcher).
+- **Seven idle loops:** panorama Ken Burns, orb shimmer, sky breathe, scroll cue, countdown ring (CSS), status beacon, and the sound bars while music plays. All run inside `LoopZone`s, gated by `no-preference`.
+- **Entrances:** each section uses core `Reveal`.
+
+### Media and credits
+
+- Our six generated couple photos (`agy-work-oc/raw`, including the `06` variant v1) plus Unsplash, Pexels and Wikimedia stock. The lead image is the sunlit City Palace (Unsplash), not the Tana Bana / Vachan hero.
+- `public/o/weekend/CREDITS.md` marks every stock row `COPYRIGHTED — replace before selling`. The footer carries the visible credit.
+- The two Unsplash authors were not recorded by the earlier agent; verify them on Unsplash.
 
 ### Pipeline
 
 ```sh
-bun src/originals/weekend/pipeline/photos.ts            # build all photos + manifest + CREDITS.md
-bun src/originals/weekend/pipeline/photos.ts --only=hero-morning
+bun src/originals/weekend/pipeline/photos.ts            # photos + manifest + CREDITS.md
+bun src/originals/weekend/pipeline/sheet.ts out.jpg a.webp b.webp   # contact sheet (W/H/COLS env)
+uv run --with playwright --with pillow python src/originals/weekend/pipeline/shots.py   --base http://127.0.0.1:5110 --widths 390,768,1440 [--query "lang=hi&g=sharma-family" --tag hi]
 ```
 
-### Screenshots
-
-```sh
-uv run --with playwright --with pillow python src/originals/weekend/pipeline/shots.py --base http://127.0.0.1:5110 --widths 390,1440
-```
+Shots: `originals/plan/shots/weekend/` (390, 768 and 1440; `-hi` and `-rohan` variants). Take them from `vite preview`: other agents' edits make the dev server reload mid-shot.
 
 ### Performance (Lighthouse mobile)
 
-_To be measured after full build on `bun run build` + `bunx vite preview --port 5110 --strictPort`._
+Lighthouse 12, mobile preset (Moto G Power, 4× CPU, Slow 4G), on `vite build` + `bunx vite preview --port 5110`, route `/o/weekend`, 2026-11-29. The first-paint entry was not yet in place.
+
+| metric               | run 1  | run 2  | budget     |
+| -------------------- | ------ | ------ | ---------- |
+| Performance score    | 73     | 74     | —          |
+| FCP                  | 4.0 s  | 4.0 s  | —          |
+| LCP (hero panorama)  | 4.8 s  | 4.6 s  | ≤ 2.5 s ✗  |
+| TBT                  | 40 ms  | 10 ms  | ≤ 50 ms ✓  |
+| CLS                  | 0      | 0      | ≤ 0.02 ✓   |
+| Total transfer       | 787 KB | 787 KB | ≤ 2.5 MB ✓ |
+| JS transferred (all) | 118 KB | 118 KB | —          |
+
+Before the fixes, the score was 64, with LCP 5.5 s and TBT 220 ms. Three changes brought it here:
+
+- The sections below the fold now mount in a time-sliced `startTransition` after the first paint.
+- The hero image decodes asynchronously.
+- The 144 KB italic face and Tiro's Latin file were taken out of the first view.
+
+The rest of the LCP is load delay: the hero image is found only after JS runs. A `preload` in core's first-paint entry would remove most of it (requested).
