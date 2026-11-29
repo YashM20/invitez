@@ -4,6 +4,10 @@ Every external and generated asset bundled under `public/o/monogram/` is listed 
 All bundled fonts, audio, and stock photos use free/open licences (SIL OFL 1.1, CC BY 4.0, Pexels License),
 and demo-couple portraits are our own generated assets.
 
+**COPYRIGHTED — replace before selling.** Stock photos are third-party work used as demo
+placeholders. The same marker and a short credit line are shown visibly in the invitation's
+colophon (footer).
+
 ## Typography (Self-Hosted Google Fonts)
 
 - **Fraunces** — Undercase Type — [Google Fonts](https://fonts.google.com/specimen/Fraunces) — **SIL OFL 1.1**

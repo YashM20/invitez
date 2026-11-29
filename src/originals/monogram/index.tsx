@@ -2,7 +2,7 @@
  * Monogram — The Couple as a Modern Fashion House.
  * Route: /o/monogram (?g=<token>, ?lang=en|hi|mr, ?palette=bone|terracotta|noir, ?sheet=1).
  */
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import {
   AudioGate,
   LANG_NAMES,
@@ -156,6 +156,15 @@ function HouseHeader({
   );
 }
 
+/**
+ * Below-the-fold sections mount only once the gate is open: while it is closed the guest sees
+ * the gate and nothing else, so the first load lays out the gate and the hero (behind it) only.
+ */
+function AfterGate({ children }: { children: ReactNode }) {
+  const { opened } = useAudioGate();
+  return opened ? <>{children}</> : null;
+}
+
 function Atelier({ cfg }: { cfg: MonogramConfig }) {
   const [palette, setPalette] = useState<MonogramPalette>(() => initialPalette(cfg.defaultPalette));
   const [sheetOpen, setSheetOpen] = useState<boolean>(() => initialSheetMode());
@@ -218,23 +227,27 @@ function Atelier({ cfg }: { cfg: MonogramConfig }) {
             mode={cfg.monogramMode}
             onLockChange={setHeaderLocked}
           />
-          <Couple photos={cfg.couple} />
-          <Houses />
-          <Story photos={cfg.storyPhotos} places={cfg.storyPlaces} />
-          <Schedule editions={cfg.events} />
-          <CountdownBand year={cfg.year} mode={cfg.monogramMode} />
-          <Concierge venuePhoto={cfg.venuePhoto} venueTitle={cfg.venueTitle} />
-          <Lookbook frames={cfg.lookbook} />
-          <GuestCard year={cfg.year} mode={cfg.monogramMode} passStyle={exportStyle} />
-          <Keepsake year={cfg.year} mode={cfg.monogramMode} exportStyle={exportStyle} />
+          <AfterGate>
+            <Couple photos={cfg.couple} />
+            <Houses />
+            <Story photos={cfg.storyPhotos} places={cfg.storyPlaces} />
+            <Schedule editions={cfg.events} />
+            <CountdownBand year={cfg.year} mode={cfg.monogramMode} />
+            <Concierge venuePhoto={cfg.venuePhoto} venueTitle={cfg.venueTitle} />
+            <Lookbook frames={cfg.lookbook} />
+            <GuestCard year={cfg.year} mode={cfg.monogramMode} passStyle={exportStyle} />
+            <Keepsake year={cfg.year} mode={cfg.monogramMode} exportStyle={exportStyle} />
+          </AfterGate>
         </main>
-        <Colophon
-          year={cfg.year}
-          mode={cfg.monogramMode}
-          palette={palette}
-          onPalette={handlePalette}
-          onSpecimen={() => toggleSheet(true)}
-        />
+        <AfterGate>
+          <Colophon
+            year={cfg.year}
+            mode={cfg.monogramMode}
+            palette={palette}
+            onPalette={handlePalette}
+            onSpecimen={() => toggleSheet(true)}
+          />
+        </AfterGate>
       </AudioGate>
     </div>
   );

@@ -1432,3 +1432,11 @@
   font-weight: 500;
   color: var(--mg-foot-fg);
 }
+
+/* Tablet: keep single-column photos from towering. */
+@media (min-width: 600px) and (max-width: 899px) {
+  .mg-edition__media,
+  .mg-founder__media {
+    width: min(100%, 520px);
+  }
+}

@@ -333,20 +333,20 @@
 
 /* ── Intro (after the gate): portrait wipes up, initials arrive from the edges ── */
 @media (prefers-reduced-motion: no-preference) {
-  .mg-hero__portrait {
+  .mg-hero[data-open] .mg-hero__portrait {
     animation: mg-hero-wipe 1100ms var(--mg-ease) 150ms both;
   }
-  .mg-kin--ink {
+  .mg-hero[data-open] .mg-kin--ink {
     animation: mg-hero-arrive 1300ms var(--mg-ease) 450ms both;
   }
-  .mg-kin--ivory {
+  .mg-hero[data-open] .mg-kin--ivory {
     animation: mg-fade 1300ms var(--mg-ease) 450ms both;
   }
-  .mg-hero__bar,
-  .mg-hero__band {
+  .mg-hero[data-open] .mg-hero__bar,
+  .mg-hero[data-open] .mg-hero__band {
     animation: mg-fade 900ms ease 900ms both;
   }
-  .mg-hero__drift {
+  .mg-hero[data-open] .mg-hero__drift {
     animation: mg-hero-drift 20s ease-in-out 1.2s infinite alternate;
   }
 }

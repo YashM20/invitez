@@ -19,6 +19,7 @@ import {
   langAttrs,
   supportsScrollTimeline,
   useInvite,
+  useAudioGate,
   usePrefersReducedMotion,
   useScrollProgress,
 } from "../core";
@@ -82,6 +83,7 @@ export function Hero({
   const { config, t, lang, events, greeting } = useInvite();
   const sectionRef = useRef<HTMLElement>(null);
   const reduced = usePrefersReducedMotion();
+  const { opened } = useAudioGate();
   const lockedRef = useRef(false);
 
   const aFull = t(config.partnerA.displayName);
@@ -118,6 +120,7 @@ export function Hero({
       id="mg-hero"
       className="mg-hero"
       data-native={NATIVE ? "" : undefined}
+      data-open={opened ? "" : undefined}
       data-reduced={reduced ? "" : undefined}
       data-script={layout.script === "devanagari" ? "indic" : "latin"}
       data-mode={layout.mode}
