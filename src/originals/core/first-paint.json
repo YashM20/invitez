@@ -96,6 +96,26 @@
           "href": "/o/monogram/fonts/fraunces-normal-latin-300_600.woff2"
         }
       ]
+    },
+    "atelier": {
+      "background": "#f8f7f4",
+      "color": "#161513",
+      "colorScheme": "light",
+      "font": "400 clamp(36px, 10vw, 72px)/1.1 Georgia, 'Times New Roman', serif",
+      "title": "Kavya & Siddharth",
+      "preload": [
+        {
+          "as": "image",
+          "type": "image/avif",
+          "imagesrcset": "/o/atelier/photos/plate-1-480.avif 480w, /o/atelier/photos/plate-1-960.avif 960w, /o/atelier/photos/plate-1-1264.avif 1264w",
+          "imagesizes": "(min-width: 1024px) 620px, 92vw"
+        },
+        {
+          "as": "font",
+          "type": "font/woff2",
+          "href": "/o/atelier/fonts/cormorant-garamond-normal-latin-400.woff2"
+        }
+      ]
     }
   }
 }
