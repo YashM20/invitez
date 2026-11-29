@@ -76,6 +76,26 @@
           "imagesizes": "(min-width: 1360px) 1280px, (min-width: 700px) 94vw, 100vw"
         }
       ]
+    },
+    "monogram": {
+      "background": "#f6f2eb",
+      "color": "#181614",
+      "colorScheme": "light",
+      "font": "400 clamp(36px, 10vw, 72px)/1.1 Georgia, 'Times New Roman', serif",
+      "title": "Kavya & Siddharth",
+      "preload": [
+        {
+          "as": "image",
+          "type": "image/avif",
+          "imagesrcset": "/o/monogram/photos/hero-480.avif 480w, /o/monogram/photos/hero-848.avif 848w",
+          "imagesizes": "(min-width: 900px) 420px, 74vw"
+        },
+        {
+          "as": "font",
+          "type": "font/woff2",
+          "href": "/o/monogram/fonts/fraunces-normal-latin-300_600.woff2"
+        }
+      ]
     }
   }
 }
