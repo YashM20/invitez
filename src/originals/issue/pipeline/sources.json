@@ -1,0 +1,161 @@
+{
+  "$comment": "Photo sources for Issue (/o/issue). Swap couple art by editing `src` and re-running `bun src/originals/issue/pipeline/photos.ts`. Keys are stable; code reads only assets.manifest.json.",
+  "outDir": "photos",
+  "photos": [
+    {
+      "key": "cover",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/05-old-city-lane.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#5)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth walking hand-in-hand down a lantern-lit sandstone lane at dusk",
+      "focus": [0.5, 0.44],
+      "grade": "cover",
+      "exposure": 1.04
+    },
+    {
+      "key": "toc-feature",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/01-rooftop-blue-hour.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#1)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth smiling at each other on a city rooftop terrace at blue hour",
+      "focus": [0.52, 0.34],
+      "grade": "editorial",
+      "exposure": 1.05
+    },
+    {
+      "key": "partner-a",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/02-mehendi-chai.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#2)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya smiling gently over a clay cup of masala chai, hands adorned with fresh bridal mehendi",
+      "focus": [0.5, 0.36],
+      "grade": "editorial",
+      "exposure": 1.05
+    },
+    {
+      "key": "partner-b",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/01-rooftop-blue-hour.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#1)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Siddharth in a charcoal linen bandhgala smiling warmly at dusk",
+      "focus": [0.46, 0.32],
+      "crop": [0.46, 0.04, 0.44, 0.92],
+      "grade": "editorial",
+      "exposure": 1.06
+    },
+    {
+      "key": "story-1",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/04-laughing-closeup.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#4)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth leaning close mid-laugh in warm evening light",
+      "focus": [0.52, 0.34],
+      "grade": "editorial",
+      "exposure": 1.05
+    },
+    {
+      "key": "story-2",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/06-sangeet-dancing.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#6)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya twirling mid-dance with Siddharth under warm courtyard string lights as friends applaud",
+      "focus": [0.48, 0.38],
+      "grade": "evening",
+      "exposure": 1.04
+    },
+    {
+      "key": "story-3",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/03-farmhouse-lawn-night.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#3)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth holding hands on a quiet garden lawn beneath glowing string lights",
+      "focus": [0.52, 0.44],
+      "grade": "evening",
+      "exposure": 1.06
+    },
+    {
+      "key": "event-mehendi",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/02-mehendi-chai.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#2)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Bridal hands patterned with fresh mehendi holding a warm clay cup of chai",
+      "focus": [0.5, 0.56],
+      "grade": "sunlit",
+      "exposure": 1.06
+    },
+    {
+      "key": "event-sangeet",
+      "src": "originals/research/assets/shootout/agy-work-oc/raw/06-sangeet-dancing.jpg",
+      "page": "originals/research/assets/shootout/agy-work-oc/results.md (#6)",
+      "author": "Generated with agy (Gemini) for this project",
+      "licence": "Own generated demo asset",
+      "alt": "Kavya and Siddharth dancing beneath string lights during the sangeet evening",
+      "focus": [0.46, 0.38],
+      "grade": "evening",
+      "exposure": 1.05
+    },
+    {
+      "key": "event-haldi",
+      "src": "https://images.pexels.com/photos/33508493/pexels-photo-33508493.jpeg",
+      "page": "https://www.pexels.com/photo/joyful-haldi-ceremony-with-flower-petals-33508493/",
+      "author": "The Visionary Vows",
+      "licence": "Pexels License",
+      "alt": "Sunlit marigold petals falling during a joyful morning Haldi ceremony",
+      "focus": [0.5, 0.35],
+      "grade": "sunlit",
+      "exposure": 1.03
+    },
+    {
+      "key": "event-wedding",
+      "src": "https://images.pexels.com/photos/19230329/pexels-photo-19230329.jpeg",
+      "page": "https://www.pexels.com/photo/young-couple-at-an-indian-wedding-19230329/",
+      "author": "Ashraful Raj",
+      "licence": "Pexels License",
+      "alt": "Ceremonial sunset wedding portrait framed beneath a sheer crimson silk veil",
+      "focus": [0.44, 0.36],
+      "grade": "editorial",
+      "exposure": 1.05
+    },
+    {
+      "key": "event-reception",
+      "src": "https://images.pexels.com/photos/8565495/pexels-photo-8565495.jpeg",
+      "page": "https://www.pexels.com/photo/couple-in-traditional-wedding-dress-8565495/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Couple embracing in breezy ivory and champagne formal festive wear",
+      "focus": [0.5, 0.32],
+      "grade": "sunlit",
+      "exposure": 1.03
+    },
+    {
+      "key": "venue-udaipur",
+      "src": "https://images.pexels.com/photos/31029995/pexels-photo-31029995.jpeg",
+      "page": "https://www.pexels.com/photo/serene-morning-at-lake-pichola-udaipur-31029995/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Sunlit sandstone lakeside arches overlooking calm waters in Udaipur",
+      "focus": [0.6, 0.54],
+      "grade": "sunlit",
+      "exposure": 1.03
+    },
+    {
+      "key": "essay-bangles",
+      "src": "https://images.pexels.com/photos/34245192/pexels-photo-34245192.jpeg",
+      "page": "https://www.pexels.com/photo/34245192/",
+      "author": "Pexels contributor",
+      "licence": "Pexels License",
+      "alt": "Bridal hands adorned with antique gold bangles and woven zari border",
+      "focus": [0.5, 0.48],
+      "grade": "editorial",
+      "exposure": 1.04
+    }
+  ]
+}
