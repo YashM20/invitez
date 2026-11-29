@@ -116,6 +116,21 @@
           "href": "/o/atelier/fonts/cormorant-garamond-normal-latin-400.woff2"
         }
       ]
+    },
+    "issue": {
+      "background": "#141210",
+      "color": "#f5f1e9",
+      "colorScheme": "dark",
+      "font": "400 clamp(36px, 10vw, 72px)/1.1 Georgia, 'Times New Roman', serif",
+      "title": "Kavya & Siddharth",
+      "preload": [
+        {
+          "as": "image",
+          "type": "image/avif",
+          "imagesrcset": "/o/issue/photos/cover-480.avif 480w, /o/issue/photos/cover-960.avif 960w, /o/issue/photos/cover-1264.avif 1264w",
+          "imagesizes": "100vw"
+        }
+      ]
     }
   }
 }
