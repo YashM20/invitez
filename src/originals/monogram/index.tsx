@@ -2,7 +2,7 @@
  * Monogram — The Couple as a Modern Fashion House.
  * Route: /o/monogram (?g=<token>, ?lang=en|hi|mr, ?palette=bone|terracotta|noir, ?sheet=1).
  */
-import { useState } from "react";
+import { useRef, useState } from "react";
 import {
   AudioGate,
   LANG_NAMES,
@@ -18,12 +18,24 @@ import {
 import { demo, type MonogramConfig, type MonogramPalette } from "./config";
 import { MG } from "./copy";
 import { Gate } from "./Gate";
+import { Colophon } from "./Colophon";
+import { Concierge } from "./Concierge";
+import { CountdownBand } from "./CountdownBand";
+import { Couple } from "./Couple";
+import { GuestCard } from "./GuestCard";
 import { Hero } from "./Hero";
+import { Houses } from "./Houses";
+import { Keepsake } from "./Keepsake";
+import { Lookbook } from "./Lookbook";
+import type { ExportStyle } from "./monogramExport";
+import { Schedule } from "./Schedule";
+import { Story } from "./Story";
 import { MonogramMark } from "./MonogramMark";
 import { SpecimenSheet } from "./SpecimenSheet";
 import "./fonts.css";
 import "./monogram.css";
 import "./hero.css";
+import "./sections.css";
 
 /** Only hero Latin faces preloaded; Devanagari loads lazily on demand via unicode-range. */
 const HERO_FONTS = [
@@ -148,33 +160,41 @@ function Atelier({ cfg }: { cfg: MonogramConfig }) {
   const [palette, setPalette] = useState<MonogramPalette>(() => initialPalette(cfg.defaultPalette));
   const [sheetOpen, setSheetOpen] = useState<boolean>(() => initialSheetMode());
   const [headerLocked, setHeaderLocked] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
 
   useLangFonts(MONOGRAM_FONTS);
   usePreloadFonts(HERO_FONTS);
 
   const handlePalette = (next: MonogramPalette) => {
     setPalette(next);
-    if (typeof window !== "undefined") {
-      const u = new URL(window.location.href);
-      u.searchParams.set("palette", next);
-      window.history.replaceState(null, "", u);
-    }
+    const u = new URL(window.location.href);
+    u.searchParams.set("palette", next);
+    window.history.replaceState(null, "", u);
   };
 
   const toggleSheet = (open: boolean) => {
     setSheetOpen(open);
-    if (typeof window !== "undefined") {
-      const u = new URL(window.location.href);
-      if (open) u.searchParams.set("sheet", "1");
-      else u.searchParams.delete("sheet");
-      window.history.replaceState(null, "", u);
-      window.scrollTo({ top: 0 });
-    }
+    const u = new URL(window.location.href);
+    if (open) u.searchParams.set("sheet", "1");
+    else u.searchParams.delete("sheet");
+    window.history.replaceState(null, "", u);
+    window.scrollTo({ top: 0 });
+  };
+
+  /** The active palette's ink and canvas, read at click time for exports. */
+  const exportStyle = (): ExportStyle => {
+    const root = rootRef.current;
+    if (!root) throw new Error("[monogram] root not mounted");
+    const cs = getComputedStyle(root);
+    const ink = cs.getPropertyValue("--mg-ink").trim();
+    const bg = cs.getPropertyValue("--mg-canvas").trim();
+    if (!ink || !bg) throw new Error("[monogram] palette tokens missing");
+    return { ink, bg };
   };
 
   if (sheetOpen) {
     return (
-      <div className="mg" data-palette={palette}>
+      <div className="mg" data-palette={palette} ref={rootRef}>
         <SpecimenSheet
           palette={palette}
           onSelectPalette={handlePalette}
@@ -185,7 +205,7 @@ function Atelier({ cfg }: { cfg: MonogramConfig }) {
   }
 
   return (
-    <div className="mg" data-palette={palette}>
+    <div className="mg" data-palette={palette} ref={rootRef}>
       <AudioGate
         gate={(api) => <Gate api={api} year={cfg.year} mode={cfg.monogramMode} />}
         muteButton={null}
@@ -198,7 +218,23 @@ function Atelier({ cfg }: { cfg: MonogramConfig }) {
             mode={cfg.monogramMode}
             onLockChange={setHeaderLocked}
           />
+          <Couple photos={cfg.couple} />
+          <Houses />
+          <Story photos={cfg.storyPhotos} places={cfg.storyPlaces} />
+          <Schedule editions={cfg.events} />
+          <CountdownBand year={cfg.year} mode={cfg.monogramMode} />
+          <Concierge venuePhoto={cfg.venuePhoto} venueTitle={cfg.venueTitle} />
+          <Lookbook frames={cfg.lookbook} />
+          <GuestCard year={cfg.year} mode={cfg.monogramMode} passStyle={exportStyle} />
+          <Keepsake year={cfg.year} mode={cfg.monogramMode} exportStyle={exportStyle} />
         </main>
+        <Colophon
+          year={cfg.year}
+          mode={cfg.monogramMode}
+          palette={palette}
+          onPalette={handlePalette}
+          onSpecimen={() => toggleSheet(true)}
+        />
       </AudioGate>
     </div>
   );

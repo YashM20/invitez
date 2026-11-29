@@ -3,7 +3,7 @@
  * Wraps core's `demoInvite` with Monogram's editorial casting, colour-blocked event tones,
  * fabric swatch palettes, and Marathi-safe multilingual support (en / hi / mr).
  */
-import { demoInvite, type InviteConfig } from "../core";
+import { demoInvite, type InviteConfig, type Localized } from "../core";
 import type { PhotoKey } from "./assets";
 import type { MonogramModePreference } from "./monogramEngine";
 
@@ -36,13 +36,19 @@ export interface MonogramConfig {
   storyPhotos: Record<string, PhotoKey>;
   events: Record<string, EventEditionSpec>;
   venuePhoto: PhotoKey;
+  venueTitle: Localized;
+  /** Where each story beat happened, for the date stamp ("2022 · Mumbai"). */
+  storyPlaces: Record<string, Localized>;
   lookbook: LookbookFrame[];
 }
 
 const inviteWithAudioAndMarathi: InviteConfig = {
   ...demoInvite,
   slug: "kavya-siddharth-monogram",
-  languages: { available: ["en", "hi", "mr"], default: "en" },
+  // en/hi: the demo's events, story and FAQ exist in both. Marathi is fully supported by the
+  // template (Marathi-safe font stack, `lang="mr"` locl, MG copy); a Marathi couple adds "mr"
+  // here together with Marathi content.
+  languages: { available: ["en", "hi"], default: "en" },
   partnerA: {
     ...demoInvite.partnerA,
     firstName: { en: "Kavya", hi: "काव्या", mr: "काव्या" },
@@ -143,6 +149,16 @@ export const demo: MonogramConfig = {
     },
   },
   venuePhoto: "venue",
+  venueTitle: {
+    en: "Surya Vilas Haveli, Fateh Sagar",
+    hi: "सूर्य विलास हवेली, फ़तेह सागर",
+    mr: "सूर्य विलास हवेली, फतेह सागर",
+  },
+  storyPlaces: {
+    bandra: { en: "Mumbai", hi: "मुंबई", mr: "मुंबई" },
+    families: { en: "Pune", hi: "पुणे", mr: "पुणे" },
+    "fateh-sagar": { en: "Udaipur", hi: "उदयपुर", mr: "उदयपूर" },
+  },
   lookbook: [
     {
       photo: "story-1",

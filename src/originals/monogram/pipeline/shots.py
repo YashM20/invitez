@@ -46,8 +46,11 @@ STOPS = [
     ("gallery", "__at('#mg-gallery', 0)"),
     ("rsvp", "__at('#mg-rsvp', 0)"),
     ("keepsake", "__at('#mg-keepsake', 0)"),
-    ("footer", "__at('#mg-footer', 0)"),
+    ("footer", "document.documentElement.scrollHeight"),
 ]
+
+
+SUFFIX = ""
 
 
 def save(page, name, width, full_page=False):
@@ -58,7 +61,7 @@ def save(page, name, width, full_page=False):
     if full_page and img.height > 2600:
         ratio = 2600 / img.height
         img = img.resize((int(img.width * ratio), 2600), Image.Resampling.LANCZOS)
-    path = os.path.join(OUT, f"{width}-{name}.jpg")
+    path = os.path.join(OUT, f"{width}-{name}{SUFFIX}.jpg")
     for q in (84, 76, 68, 60, 52, 44):
         buf = io.BytesIO()
         img.save(buf, "JPEG", quality=q, optimize=True, progressive=True)
@@ -76,7 +79,10 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--query", default="")
     ap.add_argument("--sheet", action="store_true")
+    ap.add_argument("--suffix", default="", help="appended to file names, e.g. -hi")
     args = ap.parse_args()
+    global SUFFIX
+    SUFFIX = args.suffix
     os.makedirs(OUT, exist_ok=True)
     only = set(filter(None, args.only.split(",")))
     sizes = {390: (390, 844, 2), 768: (768, 1024, 1), 1440: (1440, 900, 1)}
@@ -125,7 +131,7 @@ def main():
                         print(f"skip {name}: {str(e).splitlines()[0]}")
                         continue
                     page.evaluate(f"window.scrollTo(0, {y})")
-                    time.sleep(0.9)
+                    time.sleep(1.6)
                     save(page, name, width)
 
             if errors:

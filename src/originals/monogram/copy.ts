@@ -227,7 +227,7 @@ export const MG = {
 
   // Colophon / Footer
   colophonCredit: {
-    en: "Photography: Generated Demo Couple & Pexels Editorial · Music: “Infinite Perspective” by Kevin MacLeod (CC BY 4.0) · Fonts: Fraunces, DM Sans, IBM Plex Mono, Tiro Devanagari Marathi & Noto Sans Devanagari (SIL OFL 1.1).",
+    en: "Photography: our generated demo couple; event, venue and detail photos from Pexels (The Visionary Vows, Ashraful Raj and others; see CREDITS.md) · Music: “Infinite Perspective” by Kevin MacLeod (CC BY 4.0) · Fonts: Fraunces, DM Sans, IBM Plex Mono, Tiro Devanagari Marathi & Noto Sans Devanagari (SIL OFL 1.1).",
     hi: "छायाचित्र: डेमो युगल एवं पेक्सेल्स · संगीत: केविन मैकलियोड “Infinite Perspective” (CC BY 4.0) · फ़ॉन्ट्स: Fraunces, DM Sans, Tiro Devanagari Marathi एवं Noto Sans Devanagari (SIL OFL 1.1)।",
     mr: "छायाचित्रे: डेमो युगल व पेक्सेल्स · संगीत: केव्हिन मॅक्लिओड “Infinite Perspective” (CC BY 4.0) · फॉन्ट्स: Fraunces, DM Sans, Tiro Devanagari Marathi व Noto Sans Devanagari (SIL OFL 1.1).",
   },
@@ -240,5 +240,29 @@ export const MG = {
     en: "← Return to Invitation",
     hi: "← निमंत्रण पर लौटें",
     mr: "← निमंत्रणाकडे परत जा",
+  },
+  // Added for the full build
+  siblings: { en: "Siblings", hi: "भाई-बहन", mr: "भावंडे" },
+  timeLabel: { en: "Time", hi: "समय", mr: "वेळ" },
+  venueLabel: { en: "Venue", hi: "स्थान", mr: "स्थळ" },
+  rsvpThis: { en: "RSVP", hi: "उत्तर दें", mr: "उत्तर द्या" },
+  copy: { en: "Copy", hi: "कॉपी करें", mr: "कॉपी करा" },
+  copied: { en: "Copied", hi: "कॉपी हो गया", mr: "कॉपी झाले" },
+  deskHello: {
+    en: "Hello! A question about Kavya & Siddharth's wedding weekend:",
+    hi: "नमस्ते! काव्या और सिद्धार्थ के विवाह के बारे में एक प्रश्न:",
+    mr: "नमस्कार! काव्या आणि सिद्धार्थ यांच्या लग्नाबद्दल एक प्रश्न:",
+  },
+  byAir: { en: "By air", hi: "हवाई मार्ग", mr: "विमानाने" },
+  weatherLabel: { en: "Weather", hi: "मौसम", mr: "हवामान" },
+  passTitle: { en: "CONFIRMED GUEST PASS", hi: "पुष्ट अतिथि पास", mr: "निश्चित अतिथी पास" },
+  modeAuto: { en: "House default", hi: "मूल शैली", mr: "मूळ शैली" },
+  scriptLabel: { en: "Script", hi: "लिपि", mr: "लिपी" },
+  lockupLabel: { en: "Lockup", hi: "संयोजन", mr: "रचना" },
+  groundLabel: { en: "Ground", hi: "पृष्ठभूमि", mr: "पार्श्वभूमी" },
+  copyrightFlag: {
+    en: "COPYRIGHTED — replace before selling.",
+    hi: "कॉपीराइट सामग्री — बिक्री से पहले बदलें।",
+    mr: "कॉपीराइट साहित्य — विक्रीपूर्वी बदला.",
   },
 } satisfies Record<string, Localized | Record<string, Localized>>;

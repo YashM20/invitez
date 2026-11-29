@@ -370,7 +370,7 @@ export function computeMonogramLayout(input: MonogramInput): MonogramLayout {
           y: round(yB + botB + stampGap - 6),
           text: yearStamp,
           anchor: "middle",
-          size: 20,
+          size: 24,
           tracking: 0,
         },
       };
@@ -384,7 +384,7 @@ export function computeMonogramLayout(input: MonogramInput): MonogramLayout {
       rails: rail.rails,
       rules: rail.rules,
       bindu: rail.bindu,
-      stamp: { x: 200, y: rail.stampY, text: yearStamp, anchor: "middle", size: 20, tracking: 0 },
+      stamp: { x: 200, y: rail.stampY, text: yearStamp, anchor: "middle", size: 24, tracking: 0 },
     };
   }
 
@@ -476,8 +476,8 @@ export function computeMonogramLayout(input: MonogramInput): MonogramLayout {
       y: 340,
       text: `${glyphA} / ${glyphB} · ${yearShort}`,
       anchor: "middle",
-      size: 18,
-      tracking: 4.6,
+      size: 22,
+      tracking: 5,
     },
   };
 }

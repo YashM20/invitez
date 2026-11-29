@@ -26,8 +26,8 @@
 }
 
 .mg-hero[data-mode="vertical-seal"] {
-  --M: calc(var(--pw) * 0.62);
-  --lock-y: calc(var(--ph) * 0.17);
+  --M: calc(var(--pw) * 0.56);
+  --lock-y: calc(var(--ph) * 0.25);
 }
 
 @media (min-width: 900px) {
