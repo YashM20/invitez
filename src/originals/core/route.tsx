@@ -26,6 +26,11 @@ export const ORIGINAL_TEMPLATES = [
   { slug: "opening-credits", name: "Opening Credits" },
   { slug: "tana-bana", name: "Tana Bana" },
   { slug: "vachan", name: "Vachan" },
+  { slug: "stories", name: "Stories" },
+  { slug: "monogram", name: "Monogram" },
+  { slug: "weekend", name: "Weekend" },
+  { slug: "issue", name: "Issue" },
+  { slug: "atelier", name: "Atelier" },
 ] as const;
 
 function loaderFor(slug: string): (() => Promise<TemplateModule>) | undefined {

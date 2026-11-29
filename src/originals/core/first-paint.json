@@ -46,6 +46,21 @@
       "font": "400 clamp(34px, 9vw, 66px)/1.2 Georgia, 'Times New Roman', serif",
       "title": "Kavya & Siddharth",
       "preload": []
+    },
+    "stories": {
+      "background": "#0e0d0c",
+      "color": "#f3ece1",
+      "colorScheme": "dark",
+      "font": "400 clamp(36px, 10vw, 72px)/1.1 Georgia, 'Times New Roman', serif",
+      "title": "Kavya & Siddharth",
+      "preload": [
+        {
+          "as": "image",
+          "type": "image/avif",
+          "imagesrcset": "/o/stories/photos/cover-540.avif 540w, /o/stories/photos/cover-960.avif 960w, /o/stories/photos/cover-1264.avif 1264w",
+          "imagesizes": "(min-width: 768px) 520px, 100vw"
+        }
+      ]
     }
   }
 }
