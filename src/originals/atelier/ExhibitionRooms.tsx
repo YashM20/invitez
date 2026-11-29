@@ -113,6 +113,7 @@ function RoomCard({
               {casting && (
                 <span
                   className="at-swatches"
+                  role="img"
                   aria-label={t(casting.swatchLabel)}
                   title={t(casting.swatchLabel)}
                 >

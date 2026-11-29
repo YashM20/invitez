@@ -121,6 +121,8 @@ def main():
 
             page.goto(url, wait_until="networkidle")
             page.wait_for_selector(".at-pv-card__names")
+            page.evaluate("() => window.dispatchEvent(new Event('scroll'))")
+            page.wait_for_selector("#colophon", timeout=5000)
             wait_images(page)
             time.sleep(0.9)
 

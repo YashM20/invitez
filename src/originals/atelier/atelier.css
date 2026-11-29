@@ -15,7 +15,13 @@
   --at-dark: #141311;
   --at-dark-ink: #f5f3ee;
 
-  --at-font-display: var(--oc-font-display, "Cormorant Garamond", Georgia, serif);
+  --at-font-display: var(
+    --oc-font-display,
+    "Cormorant Garamond",
+    "Cormorant Fallback",
+    Georgia,
+    serif
+  );
   --at-font-body: var(--oc-font-body, "Work Sans", system-ui, -apple-system, sans-serif);
   --at-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 

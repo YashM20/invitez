@@ -34,7 +34,8 @@ export function GalleryHeader({ year }: { year: string }) {
           type="button"
           className="at-header__brand"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          aria-label={`${aFirst} & ${bFirst}`}
+          aria-label={`${config.monogram} — ${aFirst} & ${bFirst}`}
+          title={`${aFirst} & ${bFirst}`}
         >
           <span className="at-header__mark" {...langAttrs(lang)}>
             {config.monogram}
@@ -64,7 +65,7 @@ export function GalleryHeader({ year }: { year: string }) {
                     type="button"
                     className={code === activeLang ? "at-lang-btn is-active" : "at-lang-btn"}
                     aria-pressed={code === activeLang}
-                    aria-label={LANG_NAMES[code]}
+                    title={LANG_NAMES[code]}
                     onClick={() => setLang(code)}
                     {...langAttrs(code)}
                   >

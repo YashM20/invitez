@@ -29,15 +29,17 @@ const HERO_FONTS = [
 /** Marathi-verified font stacks (Tiro Devanagari Marathi + Noto Sans Devanagari carry MAR locl). */
 const ATELIER_FONTS: LangFontStacks = {
   en: {
-    display: '"Cormorant Garamond", Georgia, serif',
+    display: '"Cormorant Garamond", "Cormorant Fallback", Georgia, serif',
     body: '"Work Sans", system-ui, -apple-system, sans-serif',
   },
   hi: {
-    display: '"Tiro Devanagari Marathi", "Cormorant Garamond", Georgia, serif',
+    display:
+      '"Tiro Devanagari Marathi", "Cormorant Garamond", "Cormorant Fallback", Georgia, serif',
     body: '"Noto Sans Devanagari", "Work Sans", system-ui, sans-serif',
   },
   mr: {
-    display: '"Tiro Devanagari Marathi", "Cormorant Garamond", Georgia, serif',
+    display:
+      '"Tiro Devanagari Marathi", "Cormorant Garamond", "Cormorant Fallback", Georgia, serif',
     body: '"Noto Sans Devanagari", "Work Sans", system-ui, sans-serif',
   },
 };
@@ -46,19 +48,21 @@ function Exhibition({ cfg }: { cfg: AtelierConfig }) {
   useLangFonts(ATELIER_FONTS);
   usePreloadFonts(HERO_FONTS);
 
-  // Defer below-the-fold rooms by one idle slice so first paint & LCP stay unblocked.
+  // Mount below-the-fold walk & rooms on first scroll/interaction or idle so first load stays light.
   const [roomsMounted, setRoomsMounted] = useState(
     () => typeof window !== "undefined" && Boolean(window.location.hash),
   );
 
   useEffect(() => {
     if (roomsMounted) return;
-    if ("requestIdleCallback" in window) {
-      const id = window.requestIdleCallback(() => setRoomsMounted(true), { timeout: 120 });
-      return () => window.cancelIdleCallback(id);
-    }
-    const timer = globalThis.setTimeout(() => setRoomsMounted(true), 16);
-    return () => globalThis.clearTimeout(timer);
+    const mount = () => setRoomsMounted(true);
+    const events = ["scroll", "pointerdown", "keydown", "touchstart"] as const;
+    for (const ev of events) window.addEventListener(ev, mount, { once: true, passive: true });
+    const timer = globalThis.setTimeout(mount, 1800);
+    return () => {
+      for (const ev of events) window.removeEventListener(ev, mount);
+      globalThis.clearTimeout(timer);
+    };
   }, [roomsMounted]);
 
   return (
@@ -66,7 +70,7 @@ function Exhibition({ cfg }: { cfg: AtelierConfig }) {
       <AudioGate gate={() => null} muteButton={null}>
         <GalleryHeader year={cfg.year} />
         <main>
-          <PrivateViewing plates={cfg.walkPlates} year={cfg.year} />
+          <PrivateViewing plates={cfg.walkPlates} year={cfg.year} showWalk={roomsMounted} />
           {roomsMounted && (
             <>
               <ExhibitionStatement storyPhotos={cfg.storyPhotos} />

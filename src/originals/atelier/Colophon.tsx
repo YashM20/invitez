@@ -57,7 +57,7 @@ export function Colophon({ year }: { year: string }) {
                         type="button"
                         className={code === activeLang ? "at-lang-btn is-active" : "at-lang-btn"}
                         aria-pressed={code === activeLang}
-                        aria-label={LANG_NAMES[code]}
+                        title={LANG_NAMES[code]}
                         onClick={() => setLang(code)}
                         {...langAttrs(code)}
                       >

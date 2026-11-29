@@ -64,7 +64,15 @@ function GalleryBay({ plate }: { plate: WalkPlate }) {
   );
 }
 
-export function PrivateViewing({ plates, year }: { plates: WalkPlate[]; year: string }) {
+export function PrivateViewing({
+  plates,
+  year,
+  showWalk = true,
+}: {
+  plates: WalkPlate[];
+  year: string;
+  showWalk?: boolean;
+}) {
   const { config, guest, events, greeting, t, lang } = useInvite();
   const { opened, muted, open, toggleMute, hasMusic } = useAudioGate();
 
@@ -213,29 +221,31 @@ export function PrivateViewing({ plates, year }: { plates: WalkPlate[]; year: st
       </section>
 
       {/* Scroll-driven Private Viewing Walk — Plates II & III gliding onto sunlit walls */}
-      <section className="at-walk" id="gallery-walk" aria-labelledby="at-walk-heading">
-        <div className="at-container">
-          <div className="at-walk__header">
-            <div>
-              <p className="at-eyebrow" {...langAttrs(lang)}>
-                {t(AT.walkEyebrow)}
+      {showWalk && (
+        <section className="at-walk" id="gallery-walk" aria-labelledby="at-walk-heading">
+          <div className="at-container">
+            <div className="at-walk__header">
+              <div>
+                <p className="at-eyebrow" {...langAttrs(lang)}>
+                  {t(AT.walkEyebrow)}
+                </p>
+                <h2 className="at-h2" id="at-walk-heading" {...langAttrs(lang)}>
+                  {aFirst} &amp; {bFirst}
+                </h2>
+              </div>
+              <p className="at-walk__count">
+                01 — 0{plates.length} · {year}
               </p>
-              <h2 className="at-h2" id="at-walk-heading" {...langAttrs(lang)}>
-                {aFirst} &amp; {bFirst}
-              </h2>
             </div>
-            <p className="at-walk__count">
-              01 — 0{plates.length} · {year}
-            </p>
-          </div>
 
-          <div className="at-walk__corridor">
-            {corridorPlates.map((plate) => (
-              <GalleryBay key={plate.id} plate={plate} />
-            ))}
+            <div className="at-walk__corridor">
+              {corridorPlates.map((plate) => (
+                <GalleryBay key={plate.id} plate={plate} />
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
     </>
   );
 }
