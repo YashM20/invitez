@@ -1,0 +1,116 @@
+{
+  "photos": {
+    "plate-3": {
+      "base": "/o/atelier/photos/plate-3",
+      "width": 848,
+      "height": 1264,
+      "widths": [480, 848],
+      "alt": "Kavya and Siddharth leaning close together mid-laugh in warm evening light",
+      "focus": [0.5, 0.34]
+    },
+    "partner-a": {
+      "base": "/o/atelier/photos/partner-a",
+      "width": 848,
+      "height": 1264,
+      "widths": [480, 848],
+      "alt": "Kavya smiling over a warm clay kulhad of chai, hands adorned with fresh bridal mehendi",
+      "focus": [0.5, 0.36]
+    },
+    "plate-2": {
+      "base": "/o/atelier/photos/plate-2",
+      "width": 1264,
+      "height": 848,
+      "widths": [480, 960, 1264],
+      "alt": "Kavya and Siddharth smiling at each other on a rooftop terrace at blue hour",
+      "focus": [0.5, 0.36]
+    },
+    "plate-1": {
+      "base": "/o/atelier/photos/plate-1",
+      "width": 1264,
+      "height": 848,
+      "widths": [480, 960, 1264],
+      "alt": "Kavya and Siddharth walking hand-in-hand down a sandstone old city lane lit by doorway lanterns at dusk",
+      "focus": [0.5, 0.44]
+    },
+    "partner-b": {
+      "base": "/o/atelier/photos/partner-b",
+      "width": 556,
+      "height": 780,
+      "widths": [480, 556],
+      "alt": "Siddharth in a charcoal linen bandhgala smiling warmly on a rooftop terrace at dusk",
+      "focus": [0.46, 0.3]
+    },
+    "room-mehendi": {
+      "base": "/o/atelier/photos/room-mehendi",
+      "width": 848,
+      "height": 1264,
+      "widths": [480, 848],
+      "alt": "Bridal mehendi hands cradling a terracotta cup of steaming masala chai",
+      "focus": [0.5, 0.56]
+    },
+    "story-lawn": {
+      "base": "/o/atelier/photos/story-lawn",
+      "width": 1264,
+      "height": 848,
+      "widths": [480, 960, 1264],
+      "alt": "Kavya and Siddharth holding hands on a quiet garden lawn beneath glowing string lights",
+      "focus": [0.5, 0.48]
+    },
+    "room-sangeet": {
+      "base": "/o/atelier/photos/room-sangeet",
+      "width": 1264,
+      "height": 848,
+      "widths": [480, 960, 1264],
+      "alt": "Kavya and Siddharth spinning mid-dance under courtyard string lights as friends applaud",
+      "focus": [0.48, 0.38]
+    },
+    "venue-udaipur": {
+      "base": "/o/atelier/photos/venue-udaipur",
+      "width": 1600,
+      "height": 1344,
+      "widths": [480, 960, 1440],
+      "alt": "Sunlit sandstone lakeside haveli pavilion overlooking calm waters in Udaipur",
+      "focus": [0.62, 0.56]
+    },
+    "room-reception": {
+      "base": "/o/atelier/photos/room-reception",
+      "width": 1067,
+      "height": 1600,
+      "widths": [480, 960, 1067],
+      "alt": "Couple embracing in pale ivory and champagne festive daywear",
+      "focus": [0.5, 0.32]
+    },
+    "room-wedding": {
+      "base": "/o/atelier/photos/room-wedding",
+      "width": 1067,
+      "height": 1600,
+      "widths": [480, 960, 1067],
+      "alt": "Ceremonial wedding portrait framed in warm sheer silk and golden evening light",
+      "focus": [0.44, 0.38]
+    },
+    "room-haldi": {
+      "base": "/o/atelier/photos/room-haldi",
+      "width": 1067,
+      "height": 1600,
+      "widths": [480, 960, 1067],
+      "alt": "Sunlit marigold petals falling during a joyful morning Haldi ceremony",
+      "focus": [0.5, 0.35]
+    },
+    "gallery-bangles": {
+      "base": "/o/atelier/photos/gallery-bangles",
+      "width": 1600,
+      "height": 1067,
+      "widths": [480, 960, 1440],
+      "alt": "Close-up study of bridal hands adorned with antique gold bangles and woven zari",
+      "focus": [0.5, 0.48]
+    },
+    "gallery-garlands": {
+      "base": "/o/atelier/photos/gallery-garlands",
+      "width": 1600,
+      "height": 1066,
+      "widths": [480, 960, 1440],
+      "alt": "Couple exchanging floral garlands surrounded by family in warm light",
+      "focus": [0.5, 0.34]
+    }
+  }
+}

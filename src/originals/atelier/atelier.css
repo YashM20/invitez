@@ -1,0 +1,497 @@
+/* Atelier — Sunlit Contemporary Photography Exhibition
+   Global gallery tokens, typography, museum matting, wall plaques, and sticky header. */
+
+.at {
+  --at-wall: #f8f7f4;
+  --at-alcove: #f1efea;
+  --at-mat: #ffffff;
+  --at-ink: #161513;
+  --at-muted: #59554e;
+  --at-subtle: #78736a;
+  --at-brass: #8c6b43;
+  --at-brass-soft: rgba(140, 107, 67, 0.24);
+  --at-rule: rgba(22, 21, 19, 0.12);
+  --at-rule-strong: rgba(22, 21, 19, 0.24);
+  --at-dark: #141311;
+  --at-dark-ink: #f5f3ee;
+
+  --at-font-display: var(--oc-font-display, "Cormorant Garamond", Georgia, serif);
+  --at-font-body: var(--oc-font-body, "Work Sans", system-ui, -apple-system, sans-serif);
+  --at-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --at-frame-shadow:
+    0 34px 68px -28px rgba(22, 21, 19, 0.22), 0 12px 26px -14px rgba(22, 21, 19, 0.1),
+    0 2px 6px rgba(22, 21, 19, 0.05);
+  --at-plinth-shadow: 0 20px 44px -22px rgba(22, 21, 19, 0.14), 0 2px 8px rgba(22, 21, 19, 0.04);
+
+  --at-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --at-container: 1180px;
+
+  background-color: var(--at-wall);
+  color: var(--at-ink);
+  font-family: var(--at-font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100svh;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.at *,
+.at *::before,
+.at *::after {
+  box-sizing: border-box;
+}
+
+/* Strict Devanagari & Indic rules: zero letter-spacing, zero uppercase distortion, generous line height */
+.at [data-script="indic"] {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  font-feature-settings: "locl" 1;
+}
+
+:where(.at) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.at button,
+.at a,
+.at summary,
+.at input,
+.at select,
+.at textarea {
+  font-family: inherit;
+}
+
+.at :focus-visible {
+  outline: 2px solid var(--at-brass);
+  outline-offset: 3px;
+}
+
+.at-container {
+  width: 100%;
+  max-width: var(--at-container);
+  margin-inline: auto;
+  padding-inline: clamp(20px, 5vw, 56px);
+}
+
+.at-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.at-picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ── Sticky Museum Header ── */
+.at-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(248, 247, 244, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--at-rule);
+}
+
+.at-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 60px;
+  max-width: var(--at-container);
+  margin-inline: auto;
+  padding-inline: clamp(16px, 4vw, 56px);
+}
+
+.at-header__brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  background: none;
+  border: 0;
+  padding: 6px 0;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--at-ink);
+  text-align: left;
+}
+
+.at-header__mark {
+  font-family: var(--at-font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.at-header__tag {
+  font-family: var(--at-font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--at-muted);
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .at-header__tag {
+    display: inline;
+  }
+}
+
+.at-header__nav {
+  display: none;
+  align-items: center;
+  gap: 24px;
+}
+
+@media (min-width: 960px) {
+  .at-header__nav {
+    display: flex;
+  }
+}
+
+.at-header__link {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--at-muted);
+  padding: 8px 2px;
+  transition: color 220ms ease;
+}
+
+.at-header__link:hover {
+  color: var(--at-ink);
+}
+
+.at-header__tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.at-lang-group {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--at-rule-strong);
+  border-radius: 999px;
+  padding: 2px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.at-lang-btn {
+  min-width: 38px;
+  min-height: 36px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--at-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+
+.at-lang-btn.is-active {
+  background: var(--at-ink);
+  color: var(--at-wall);
+}
+
+.at-sound-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--at-rule-strong);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--at-ink);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    border-color 200ms ease,
+    background-color 200ms ease;
+}
+
+.at-sound-btn:hover {
+  border-color: var(--at-ink);
+  background: var(--at-mat);
+}
+
+.at-sound-btn__label {
+  display: none;
+}
+
+@media (min-width: 520px) {
+  .at-sound-btn__label {
+    display: inline;
+  }
+}
+
+.at-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+  width: 12px;
+}
+
+.at-eq i {
+  display: block;
+  width: 2px;
+  height: 100%;
+  background: var(--at-brass);
+  transform-origin: bottom;
+  transform: scaleY(0.32);
+}
+
+.at-eq i:nth-child(2) {
+  transform: scaleY(0.55);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .at-eq[data-on] i {
+    animation: at-eq-bar 1.05s ease-in-out infinite alternate;
+  }
+  .at-eq[data-on] i:nth-child(2) {
+    animation-delay: 0.25s;
+  }
+  .at-eq[data-on] i:nth-child(3) {
+    animation-delay: 0.52s;
+  }
+}
+
+@keyframes at-eq-bar {
+  0% {
+    transform: scaleY(0.25);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+.at-rsvp-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--at-ink);
+  color: var(--at-wall);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: opacity 200ms ease;
+}
+
+.at-rsvp-pill:hover {
+  opacity: 0.86;
+}
+
+/* ── Shared Gallery Typography & Section Rhythm ── */
+.at-section {
+  position: relative;
+  padding-block: clamp(64px, 10vw, 128px);
+}
+
+.at-section--alcove {
+  background-color: var(--at-alcove);
+  border-top: 1px solid var(--at-rule);
+  border-bottom: 1px solid var(--at-rule);
+}
+
+.at-section--lazy {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+
+.at-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--at-font-mono);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--at-brass);
+  margin: 0 0 14px;
+}
+
+.at-eyebrow[data-script="indic"] {
+  font-family: var(--at-font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.at-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: var(--at-brass);
+  flex-shrink: 0;
+}
+
+.at-h2 {
+  font-family: var(--at-font-display);
+  font-size: clamp(2.1rem, 4.6vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: var(--at-ink);
+  margin: 0;
+}
+
+.at-h2[data-script="indic"] {
+  line-height: 1.3;
+  font-size: clamp(1.75rem, 3.8vw, 2.75rem);
+}
+
+.at-lead {
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.7;
+  color: var(--at-muted);
+  max-width: 58ch;
+  margin: 16px 0 0;
+}
+
+/* ── Museum Frame & Cotton-Rag Matting ── */
+.at-frame {
+  position: relative;
+  background: var(--at-mat);
+  padding: clamp(12px, 2.4vw, 26px);
+  border: 1px solid rgba(22, 21, 19, 0.08);
+  box-shadow: var(--at-frame-shadow);
+}
+
+.at-frame__inner {
+  position: relative;
+  overflow: hidden;
+  background: #eae6de;
+  box-shadow: inset 0 0 0 1px rgba(22, 21, 19, 0.08);
+}
+
+/* ── Minimalist Museum Wall Plaque ── */
+.at-plaque {
+  position: relative;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--at-rule-strong);
+  max-width: 340px;
+}
+
+.at-plaque__code {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--at-font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--at-brass);
+  margin: 0 0 6px;
+}
+
+.at-plaque__title {
+  font-family: var(--at-font-display);
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--at-ink);
+  margin: 0 0 4px;
+}
+
+.at-plaque__title[data-script="indic"] {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.at-plaque__meta {
+  font-size: 0.8125rem;
+  color: var(--at-muted);
+  margin: 0 0 8px;
+}
+
+.at-plaque__caption {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--at-muted);
+  margin: 0;
+}
+
+/* ── Gallery Buttons ── */
+.at-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid var(--at-rule-strong);
+  background: var(--at-mat);
+  color: var(--at-ink);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease,
+    color 220ms ease;
+}
+
+.at-btn:hover {
+  border-color: var(--at-ink);
+  background: var(--at-wall);
+}
+
+.at-btn--primary {
+  background: var(--at-ink);
+  border-color: var(--at-ink);
+  color: var(--at-wall);
+}
+
+.at-btn--primary:hover {
+  background: #2b2926;
+  border-color: #2b2926;
+  color: var(--at-wall);
+}
+
+.at-btn--ghost {
+  background: transparent;
+}
+
+.at-btn--sm {
+  min-height: 40px;
+  padding: 0 14px;
+  font-size: 0.75rem;
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  .at * {
+    scroll-behavior: auto !important;
+  }
+}

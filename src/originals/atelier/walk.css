@@ -1,0 +1,664 @@
+/* Atelier — Entrance Wall, Private Viewing Invitation Card & Scroll-Driven Gallery Walk */
+
+/* ── 1. Sunlit White-Cube Entrance Wall ── */
+.at-entrance {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(32px, 5vw, 64px) 0 clamp(44px, 6vw, 80px);
+  background:
+    radial-gradient(
+      ellipse 85% 58% at 50% -6%,
+      rgba(255, 253, 248, 0.96) 0%,
+      rgba(248, 247, 244, 0) 70%
+    ),
+    radial-gradient(
+      ellipse 46% 42% at 18% 8%,
+      rgba(239, 232, 220, 0.55) 0%,
+      rgba(248, 247, 244, 0) 68%
+    ),
+    radial-gradient(
+      ellipse 46% 42% at 82% 10%,
+      rgba(241, 235, 224, 0.5) 0%,
+      rgba(248, 247, 244, 0) 68%
+    ),
+    linear-gradient(180deg, #faf9f6 0%, #f8f7f4 58%, #f3f1ec 100%);
+  border-bottom: 1px solid var(--at-rule);
+  overflow: clip;
+}
+
+/* Depth band 2: Overhead clerestory daylight breath */
+.at-skylight {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(
+      ellipse 68% 48% at 50% 0%,
+      rgba(255, 252, 245, 0.9) 0%,
+      rgba(255, 252, 245, 0) 72%
+    ),
+    linear-gradient(
+      115deg,
+      rgba(255, 255, 255, 0.42) 0%,
+      rgba(255, 255, 255, 0) 36%,
+      rgba(220, 211, 198, 0.14) 100%
+    );
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .at-skylight {
+    animation: at-skylight-drift 18s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes at-skylight-drift {
+  0% {
+    opacity: 0.72;
+    transform: translate3d(-1.5%, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(1.5%, 0, 0);
+  }
+}
+
+/* Depth band 3: Architectural gallery picture rail */
+.at-rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: clamp(18px, 3vw, 28px);
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(22, 21, 19, 0.11) 12%,
+    rgba(22, 21, 19, 0.14) 50%,
+    rgba(22, 21, 19, 0.11) 88%,
+    transparent 100%
+  );
+  transform-origin: center;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .at-rail {
+    animation: at-rail-draw 1.2s var(--at-ease) both;
+  }
+}
+
+@keyframes at-rail-draw {
+  from {
+    transform: scaleX(0.35);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+.at-entrance__grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(32px, 5vw, 56px);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .at-entrance__grid {
+    grid-template-columns: minmax(340px, 0.88fr) minmax(0, 1.12fr);
+    gap: clamp(40px, 5vw, 72px);
+    min-height: min(740px, calc(100svh - 110px));
+  }
+}
+
+/* ── Private Viewing Invitation Card ── */
+.at-pv-card {
+  position: relative;
+  background: var(--at-mat);
+  border: 1px solid rgba(22, 21, 19, 0.12);
+  padding: clamp(26px, 4.2vw, 46px);
+  box-shadow: var(--at-plinth-shadow);
+  overflow: hidden;
+}
+
+/* Inner archival letterpress rule */
+.at-pv-card::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(22, 21, 19, 0.07);
+  pointer-events: none;
+}
+
+/* Subtle idle brass sheen along top edge of the card */
+.at-pv-sheen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 44%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--at-brass), transparent);
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .at-pv-sheen {
+    animation: at-sheen-glide 8s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes at-sheen-glide {
+  0% {
+    transform: translate3d(-20%, 0, 0);
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate3d(150%, 0, 0);
+    opacity: 0.3;
+  }
+}
+
+.at-invocation {
+  font-family: var(--at-font-display);
+  font-size: 0.9375rem;
+  color: var(--at-brass);
+  text-align: left;
+  margin: 0 0 18px;
+  letter-spacing: 0.06em;
+}
+
+.at-pv-card__kicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--at-font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--at-muted);
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--at-rule);
+  margin: 0 0 22px;
+}
+
+.at-pv-card__kicker[data-script="indic"] {
+  font-family: var(--at-font-body);
+  font-size: 0.8125rem;
+}
+
+.at-pv-card__year {
+  font-family: var(--at-font-mono);
+  color: var(--at-brass);
+  letter-spacing: 0.14em;
+}
+
+.at-pv-card__names {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.22em;
+  row-gap: 0.04em;
+  font-family: var(--at-font-display);
+  font-size: clamp(2.25rem, 3.8vw, 3.4rem);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.012em;
+  color: var(--at-ink);
+  margin: 0 0 16px;
+}
+
+.at-pv-card__names[data-script="indic"] {
+  font-size: clamp(1.95rem, 3.4vw, 2.85rem);
+  line-height: 1.28;
+}
+
+.at-pv-card__amp {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--at-brass);
+}
+
+.at-pv-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  font-size: 0.875rem;
+  color: var(--at-muted);
+  margin: 0 0 26px;
+}
+
+.at-pv-card__dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--at-brass);
+}
+
+/* Personalised ?g= Household Admission Strip */
+.at-admit {
+  background: var(--at-wall);
+  border: 1px solid var(--at-rule);
+  border-left: 2px solid var(--at-brass);
+  padding: 16px 18px;
+  margin: 0 0 24px;
+}
+
+.at-admit__label {
+  font-family: var(--at-font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--at-brass);
+  margin: 0 0 4px;
+}
+
+.at-admit__label[data-script="indic"] {
+  font-family: var(--at-font-body);
+  font-size: 0.78rem;
+}
+
+.at-admit__guest {
+  font-family: var(--at-font-display);
+  font-size: clamp(1.35rem, 2.5vw, 1.65rem);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--at-ink);
+  margin: 0 0 8px;
+}
+
+.at-admit__guest[data-script="indic"] {
+  font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+  line-height: 1.42;
+}
+
+.at-admit__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-family: var(--at-font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--at-muted);
+}
+
+.at-admit__badges[data-script="indic"] {
+  font-family: var(--at-font-body);
+  font-size: 0.8rem;
+}
+
+.at-pv-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+}
+
+/* Staggered entrance animations (zero LCP delay on card/title/plate-1) */
+@media (prefers-reduced-motion: no-preference) {
+  .at-intro-1 {
+    animation: at-calm-rise 0.9s var(--at-ease) 0.12s both;
+  }
+  .at-intro-2 {
+    animation: at-calm-rise 0.95s var(--at-ease) 0.35s both;
+  }
+  .at-intro-3 {
+    animation: at-calm-rise 1s var(--at-ease) 0.65s both;
+  }
+}
+
+@keyframes at-calm-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* ── Lead Plate I Mounted Beside the Entrance Card ── */
+.at-lead-hang {
+  position: relative;
+}
+
+/* Overhead museum track-light cone cast gently above Plate I */
+.at-tracklight {
+  position: absolute;
+  top: -42px;
+  left: 50%;
+  width: min(560px, 110%);
+  height: 180px;
+  transform: translateX(-50%);
+  background: radial-gradient(
+    ellipse 55% 65% at 50% 10%,
+    rgba(255, 250, 238, 0.95) 0%,
+    rgba(244, 234, 216, 0.34) 48%,
+    rgba(248, 247, 244, 0) 78%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .at-tracklight {
+    animation: at-spot-breathe 11s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes at-spot-breathe {
+  0% {
+    opacity: 0.68;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.at-lead-hang__frame {
+  position: relative;
+  z-index: 1;
+}
+
+.at-lead-hang__frame .at-frame__inner {
+  aspect-ratio: 3 / 2;
+}
+
+/* Idle subtle breathing drift inside fixed cotton mat */
+@media (prefers-reduced-motion: no-preference) {
+  .at-ken-burns img {
+    animation: at-plate-breath 22s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+}
+
+@keyframes at-plate-breath {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.032);
+  }
+}
+
+.at-lead-hang__plaque {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--at-rule-strong);
+}
+
+.at-lead-hang__plaque-main {
+  max-width: 44ch;
+}
+
+.at-walk-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--at-font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--at-muted);
+  margin-top: 18px;
+}
+
+.at-walk-cue__line {
+  display: inline-block;
+  width: 1px;
+  height: 26px;
+  background: var(--at-brass);
+  transform-origin: top;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .at-walk-cue__line {
+    animation: at-cue-glide 2.6s ease-in-out infinite;
+  }
+}
+
+@keyframes at-cue-glide {
+  0% {
+    transform: scaleY(0.25);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(0.25);
+    opacity: 0.35;
+  }
+}
+
+/* ── 2. The Private Viewing Walk (Scroll-Driven Wall Plates II & III) ── */
+.at-walk {
+  position: relative;
+  padding-block: clamp(64px, 9vw, 120px);
+  background:
+    radial-gradient(
+      ellipse 72% 45% at 50% 0%,
+      rgba(255, 253, 249, 0.85) 0%,
+      rgba(248, 247, 244, 0) 70%
+    ),
+    var(--at-wall);
+}
+
+.at-walk__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 32px;
+  margin-bottom: clamp(44px, 7vw, 84px);
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--at-rule);
+}
+
+.at-walk__count {
+  font-family: var(--at-font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--at-muted);
+  margin: 0;
+}
+
+.at-walk__corridor {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(64px, 10vw, 128px);
+}
+
+/* Each exhibition wall bay driven by scroll progress `--walk` (0..1) */
+.at-bay {
+  --walk: 0.5;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(22px, 4vw, 48px);
+  align-items: end;
+}
+
+@media (min-width: 900px) {
+  .at-bay--right {
+    grid-template-columns: minmax(240px, 0.42fr) minmax(0, 1fr);
+  }
+  .at-bay--right .at-bay__work {
+    order: 2;
+  }
+  .at-bay--right .at-bay__plaque {
+    order: 1;
+    justify-self: end;
+    text-align: right;
+  }
+  .at-bay--right .at-plaque__code {
+    flex-direction: row-reverse;
+  }
+
+  .at-bay--left {
+    grid-template-columns: minmax(0, 0.72fr) minmax(260px, 0.52fr);
+    align-items: center;
+  }
+}
+
+.at-bay__work {
+  position: relative;
+  will-change: transform, opacity;
+}
+
+.at-bay__plaque {
+  will-change: transform, opacity;
+}
+
+/* Compositor-only scroll-driven glide onto the gallery wall:
+   Native CSS animation-timeline: view() primary path, with core useScrollProgress (--walk) fallback. */
+@media (prefers-reduced-motion: no-preference) {
+  .at-bay--right .at-bay__work {
+    --glide-x: 34px;
+  }
+
+  .at-bay--left .at-bay__work {
+    --glide-x: -34px;
+  }
+
+  .at-bay__work {
+    --arrive: clamp(0, calc(var(--walk) * 2.8), 1);
+    --inv: calc(1 - var(--arrive));
+    opacity: calc(0.28 + 0.72 * var(--arrive));
+    transform: translate3d(calc(var(--glide-x, 28px) * var(--inv)), calc(22px * var(--inv)), 0)
+      scale(calc(0.958 + 0.042 * var(--arrive)));
+  }
+
+  .at-bay__plaque {
+    --arrive-p: clamp(0, calc((var(--walk) - 0.05) * 2.8), 1);
+    --inv-p: calc(1 - var(--arrive-p));
+    opacity: calc(0.25 + 0.75 * var(--arrive-p));
+    transform: translate3d(0, calc(16px * var(--inv-p)), 0);
+  }
+
+  @supports (animation-timeline: view()) {
+    .at-bay__work {
+      opacity: 1;
+      transform: none;
+      animation: at-bay-glide linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 82%;
+    }
+
+    .at-bay__plaque {
+      opacity: 1;
+      transform: none;
+      animation: at-plaque-glide linear both;
+      animation-timeline: view();
+      animation-range: entry 8% entry 90%;
+    }
+  }
+}
+
+@keyframes at-bay-glide {
+  from {
+    opacity: 0.25;
+    transform: translate3d(var(--glide-x, 28px), 24px, 0) scale(0.955);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes at-plaque-glide {
+  from {
+    opacity: 0.2;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.at-bay--landscape .at-frame__inner {
+  aspect-ratio: 3 / 2;
+}
+
+.at-bay--portrait .at-bay__work {
+  width: 100%;
+  max-width: 490px;
+}
+
+.at-bay--portrait .at-frame__inner {
+  aspect-ratio: 4 / 5;
+}
+
+/* Soft overhead wash per bay */
+.at-bay__wash {
+  position: absolute;
+  top: -32px;
+  left: 10%;
+  right: 10%;
+  height: 120px;
+  background: radial-gradient(
+    ellipse 60% 70% at 50% 0%,
+    rgba(255, 251, 242, 0.92) 0%,
+    rgba(248, 247, 244, 0) 75%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.at-bay__work .at-frame {
+  position: relative;
+  z-index: 1;
+}
+
+/* Brass progress accent bar on top of each wall plaque */
+.at-plaque__bar {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 56px;
+  height: 2px;
+  background: var(--at-brass);
+  transform-origin: left;
+  transform: scaleX(clamp(0.25, calc(var(--walk, 1) * 2.2), 1));
+}
+
+@media (min-width: 900px) {
+  .at-bay--right .at-plaque__bar {
+    left: auto;
+    right: 0;
+    transform-origin: right;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .at-bay__work,
+  .at-bay__plaque {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .at-plaque__bar {
+    transform: scaleX(1) !important;
+  }
+}
