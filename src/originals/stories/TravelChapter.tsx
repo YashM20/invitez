@@ -5,7 +5,7 @@
  * concierge WhatsApp button, optional livestream card, and expandable Q&As.
  */
 import { useState } from "react";
-import { langAttrs, MapLink, useInvite, whatsappUrl } from "../core";
+import { fill, langAttrs, MapLink, useInvite, whatsappUrl } from "../core";
 import { StoryPhoto } from "./assets";
 import { ST } from "./copy";
 
@@ -51,7 +51,7 @@ export function TravelChapter({ photo, active, onOpenGuide }: TravelChapterProps
             {config.travel?.stays && config.travel.stays.length > 0 && (
               <div>
                 <dt>{t(ST.staysLabel)}</dt>
-                <dd>{config.travel.stays.map((s) => t(s.name)).join(" · ")}</dd>
+                <dd>{fill(t(ST.staysSummary), { n: config.travel.stays.length })}</dd>
               </div>
             )}
           </dl>

@@ -522,6 +522,8 @@ export function StoryEngine({
               const isNext = i === index + 1;
               const isPrev = i === index - 1;
               if (!isCurrent && !isNext && !isPrev) return null;
+              // Before "Open Invitation" only the cover is mounted (cheap first paint).
+              if (!opened && !isCurrent) return null;
               return (
                 <div
                   key={ch.id}

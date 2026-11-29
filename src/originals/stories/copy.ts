@@ -122,6 +122,10 @@ export const ST = {
   airportLabel: { en: "Nearest Airport", hi: "निकटतम एयरपोर्ट" },
   staysLabel: { en: "Recommended Stays", hi: "होटल एवं कमरे" },
   roomCode: { en: "Room code", hi: "रूम कोड" },
+  staysSummary: {
+    en: "{n} partner hotels, room-block codes inside",
+    hi: "{n} सहयोगी होटल, रूम कोड गाइड में",
+  },
   weatherLabel: { en: "February Weather", hi: "फ़रवरी का मौसम" },
   conciergeLabel: { en: "Hospitality Desk", hi: "अतिथि सहायता" },
   whatsappDesk: { en: "Message Hospitality Desk", hi: "व्हाट्सऐप पर संपर्क करें" },
