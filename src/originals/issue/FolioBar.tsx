@@ -46,7 +46,8 @@ export function FolioBar({ visible, issueNumber, activeSection, onJump }: FolioB
             /
           </span>
           <span className="is-folio-bar__names" {...langAttrs(lang)}>
-            {t(config.partnerA.firstName)} &amp; {t(config.partnerB.firstName)}
+            {t(config.partnerA.firstName)} {lang === "en" ? "&" : "एवं"}{" "}
+            {t(config.partnerB.firstName)}
           </span>
         </button>
 

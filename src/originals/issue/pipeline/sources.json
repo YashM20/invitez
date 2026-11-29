@@ -43,7 +43,7 @@
       "licence": "Own generated demo asset",
       "alt": "Siddharth in a charcoal linen bandhgala smiling warmly at dusk",
       "focus": [0.46, 0.32],
-      "crop": [0.46, 0.04, 0.44, 0.92],
+      "crop": [0.51, 0.04, 0.43, 0.92],
       "grade": "editorial",
       "exposure": 1.06
     },
@@ -142,7 +142,7 @@
       "author": "Pexels contributor",
       "licence": "Pexels License",
       "alt": "Sunlit sandstone lakeside arches overlooking calm waters in Udaipur",
-      "focus": [0.6, 0.54],
+      "focus": [0.55, 0.74],
       "grade": "sunlit",
       "exposure": 1.03
     },

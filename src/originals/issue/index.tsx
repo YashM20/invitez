@@ -1,6 +1,17 @@
 /**
  * Issue — The Contemporary Editorial Magazine (/o/issue).
- * Checkpoint 1: Cover, Cover-to-Contents Fold, Pinned Folio Bar, and "In This Issue" Contents.
+ *
+ * Full edition running order (strictly filtered by `?g=` guest events, bilingual en / hi):
+ * - Cover (`05-old-city-lane`, masthead, cover lines, personal edition stamp, Cover-to-Contents fold)
+ * - In This Issue (Table of Contents + Editors' Letter)
+ * - Feature 01 · The Couple & Our Story (partner profiles + 3-beat monograph)
+ * - Feature 02 · The Families Speak (short Q&A interviews with parents, grandparents & siblings)
+ * - Feature 03 · The Weekend Features (guest-scoped ceremonies as asymmetric magazine features)
+ * - Feature 04 · The Date Folio (obsidian countdown supporting before / day-of / after)
+ * - Feature 05 · Field Notes: Udaipur (arrivals, copyable stay block codes, weather, concierge, FAQ)
+ * - Feature 06 · Photo Essay (8-plate Kinfolk portfolio + accessible core `<Gallery>` lightbox)
+ * - Feature 07 · Subscription & Reply Card (perforated per-event RSVP with subscriber pass + .ics)
+ * - Colophon (gifting note, sign-off, visible photography/font/audio credits)
  */
 import { useCallback, useEffect, useState } from "react";
 import {
@@ -10,13 +21,22 @@ import {
   usePreloadFonts,
   usePrefersReducedMotion,
 } from "../core";
+import { Colophon } from "./Colophon";
 import { Contents } from "./Contents";
+import { CountdownFolio } from "./CountdownFolio";
 import { Cover } from "./Cover";
+import { FamilyInterviews } from "./FamilyInterviews";
 import { FolioBar } from "./FolioBar";
+import { PhotoEssay } from "./PhotoEssay";
+import { RsvpSubscriptionCard } from "./RsvpSubscriptionCard";
+import { ScheduleFeatures } from "./ScheduleFeatures";
+import { StoryFeature } from "./StoryFeature";
+import { TravelFieldNotes } from "./TravelFieldNotes";
 import { issueDemo, type IssueConfig } from "./config";
 import { HERO_PRELOAD_FONTS, ISSUE_FONTS } from "./copy";
 import "./fonts.css";
 import "./issue.css";
+import "./sections.css";
 
 function IssueMagazine({ cfg }: { cfg: IssueConfig }) {
   useLangFonts(ISSUE_FONTS);
@@ -27,18 +47,40 @@ function IssueMagazine({ cfg }: { cfg: IssueConfig }) {
   const [folding, setFolding] = useState(false);
   const [showFolio, setShowFolio] = useState(false);
   const [activeSection, setActiveSection] = useState("contents");
+  const [mountedBody, setMountedBody] = useState(false);
+
+  // Mount below-the-fold spreads on the first idle slice to keep initial TBT near zero.
+  useEffect(() => {
+    if (mountedBody) return;
+    const w = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    if (w.requestIdleCallback) {
+      const id = w.requestIdleCallback(() => setMountedBody(true), { timeout: 220 });
+      return () => w.cancelIdleCallback?.(id);
+    }
+    const id = window.setTimeout(() => setMountedBody(true), 120);
+    return () => window.clearTimeout(id);
+  }, [mountedBody]);
 
   const jumpTo = useCallback(
     (id: string) => {
-      const el = document.getElementById(id);
-      if (!el) return;
-      el.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+      if (!mountedBody) setMountedBody(true);
+      const scrollNow = () => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+      };
+      if (document.getElementById(id)) scrollNow();
+      else window.requestAnimationFrame(scrollNow);
     },
-    [reduced],
+    [mountedBody, reduced],
   );
 
   const handleOpenIssue = useCallback(() => {
     open();
+    if (!mountedBody) setMountedBody(true);
     if (reduced) {
       jumpTo("contents");
       return;
@@ -48,7 +90,7 @@ function IssueMagazine({ cfg }: { cfg: IssueConfig }) {
       jumpTo("contents");
       window.setTimeout(() => setFolding(false), 380);
     }, 480);
-  }, [open, reduced, jumpTo]);
+  }, [open, mountedBody, reduced, jumpTo]);
 
   useEffect(() => {
     const coverEl = document.getElementById("cover");
@@ -66,6 +108,7 @@ function IssueMagazine({ cfg }: { cfg: IssueConfig }) {
   }, []);
 
   useEffect(() => {
+    if (!mountedBody) return;
     const ids = [
       "contents",
       "story",
@@ -86,11 +129,11 @@ function IssueMagazine({ cfg }: { cfg: IssueConfig }) {
           if (e.isIntersecting) setActiveSection(e.target.id);
         }
       },
-      { rootMargin: "-30% 0px -55% 0px" },
+      { rootMargin: "-28% 0px -56% 0px" },
     );
     for (const el of els) io.observe(el);
     return () => io.disconnect();
-  }, []);
+  }, [mountedBody]);
 
   return (
     <div className="is-root">
@@ -110,7 +153,21 @@ function IssueMagazine({ cfg }: { cfg: IssueConfig }) {
         />
 
         <Contents tocPhoto={cfg.tocPhoto} issueNumber={cfg.issueNumber} onJump={jumpTo} />
+
+        {mountedBody && (
+          <>
+            <StoryFeature partnerPhotos={cfg.partnerPhotos} storyPhotos={cfg.storyPhotos} />
+            <FamilyInterviews interviews={cfg.interviews} />
+            <ScheduleFeatures metaByEvent={cfg.events} onJumpToRsvp={() => jumpTo("rsvp")} />
+            <CountdownFolio />
+            <TravelFieldNotes venuePhoto={cfg.venuePhoto} />
+            <PhotoEssay plates={cfg.essay} />
+            <RsvpSubscriptionCard issueNumber={cfg.issueNumber} />
+          </>
+        )}
       </main>
+
+      {mountedBody && <Colophon issueNumber={cfg.issueNumber} onJump={jumpTo} />}
     </div>
   );
 }

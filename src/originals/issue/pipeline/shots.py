@@ -113,15 +113,17 @@ def main():
                 if not loc.count():
                     continue
                 loc.scroll_into_view_if_needed()
-                page.evaluate(
-                    """(id) => {
-                      const el = document.getElementById(id);
-                      if (el) el.scrollIntoView({ behavior: 'instant', block: 'start' });
-                      window.scrollBy(0, -56);
-                    }""",
-                    sid,
-                )
-                time.sleep(0.75)
+                for _ in range(2):
+                    page.evaluate(
+                        """(id) => {
+                          const el = document.getElementById(id);
+                          if (el) el.scrollIntoView({ behavior: 'instant', block: 'start' });
+                          window.scrollBy(0, -64);
+                        }""",
+                        sid,
+                    )
+                    time.sleep(0.25)
+                time.sleep(0.65)
                 wait_images(page)
                 save(page, f"{section_idx:02d}-{sid}", width, args.prefix)
                 section_idx += 1

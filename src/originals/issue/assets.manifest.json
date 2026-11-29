@@ -2,9 +2,9 @@
   "photos": {
     "partner-b": {
       "base": "/o/issue/photos/partner-b",
-      "width": 556,
+      "width": 544,
       "height": 780,
-      "widths": [480, 556],
+      "widths": [480, 544],
       "alt": "Siddharth in a charcoal linen bandhgala smiling warmly at dusk",
       "focus": [0.46, 0.32]
     },
@@ -102,7 +102,7 @@
       "height": 1600,
       "widths": [480, 960, 1067],
       "alt": "Sunlit sandstone lakeside arches overlooking calm waters in Udaipur",
-      "focus": [0.6, 0.54]
+      "focus": [0.55, 0.74]
     },
     "essay-bangles": {
       "base": "/o/issue/photos/essay-bangles",
