@@ -137,6 +137,7 @@ export function Cover({ photo, issueNumber, folding, onOpenIssue }: CoverProps) 
                       : "is-sound-pill is-sound-pill--cover"
                   }
                   aria-pressed={soundActive}
+                  aria-label={t(soundActive ? IS.soundOn : IS.soundOff)}
                   onClick={handleSound}
                 >
                   <LoopZone className="is-eq" aria-hidden="true">

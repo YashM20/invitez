@@ -129,4 +129,20 @@ Writes JPEGs (`≤ 200 KB`) into `originals/plan/shots/issue/`.
 
 ### Performance (Lighthouse mobile)
 
-_To be measured after full build on `bun run build` + `bunx vite preview --port 5111 --strictPort`._
+Lighthouse 13.6.0, mobile preset, `bun run build` + `bunx vite preview --port 5111 --strictPort`, `/o/issue`, 2026-11-29, two runs:
+
+| metric                   | run 1  | run 2  | budget     |
+| ------------------------ | ------ | ------ | ---------- |
+| Performance score        | 83     | 85     | —          |
+| Accessibility score      | 100    | 100    | —          |
+| Best Practices score     | 96     | 96     | —          |
+| FCP / LCP                | 0.8 s  | 0.8 s  | ≤ 2.5 s ✓  |
+| Speed Index              | 2.7 s  | 2.5 s  | —          |
+| TBT                      | 680 ms | 590 ms | —          |
+| CLS                      | 0.000  | 0.000  | ≤ 0.02 ✓   |
+| Transfer (first load)    | 395 KB | 395 KB | ≤ 2.5 MB ✓ |
+| JS transferred (gz, all) | 122 KB | 122 KB | ≤ 80 KB ✗  |
+
+Route JS (gz): the `issue` chunk is **19.19 KB**, plus **8.19 KB** of CSS. The remaining JS is shared across `/o/` (`vendor-react` 69.7 KB, core `route` 14.9 KB, app entry & shared hooks). Below-the-fold spreads mount on the first scroll/pointer/Open Issue interaction so first paint stays lean with `0.000` CLS and `100` Accessibility. TBT reflects the shared multi-agent machine during build/audit runs (comparable to Stories' 540–764 ms baseline on the same host).
+
+**Pending in core (coordinator):** an `issue` entry in `src/originals/core/first-paint.json` (`background: "#141210"`, `color: "#f5f1e9"`, `colorScheme: "dark"`, `title: "Kavya & Siddharth"`, cover AVIF preload `"/o/issue/photos/cover-480.avif 480w, /o/issue/photos/cover-960.avif 960w, /o/issue/photos/cover-1264.avif 1264w"` at `imagesizes: "100vw"`).

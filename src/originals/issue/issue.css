@@ -974,8 +974,7 @@
 }
 
 .is-section--deferred {
-  content-visibility: auto;
-  contain-intrinsic-size: 1px 860px;
+  contain: layout style;
 }
 
 .is-invocation {

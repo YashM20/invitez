@@ -82,12 +82,7 @@ export function PhotoEssay({ plates }: PhotoEssayProps) {
             const plate = plates[index];
             return (
               <Reveal effect="clip" className={`is-essay-plate is-essay-plate--${plate.layout}`}>
-                <button
-                  type="button"
-                  className="is-essay-plate__btn"
-                  onClick={open}
-                  aria-label={`${t(IS.platePrefix)} ${plate.plateNo}: ${caption ?? ""}`}
-                >
+                <button type="button" className="is-essay-plate__btn" onClick={open}>
                   <div className="is-essay-plate__frame">
                     <IssuePhoto
                       name={plate.photo}

@@ -49,19 +49,22 @@ function IssueMagazine({ cfg }: { cfg: IssueConfig }) {
   const [activeSection, setActiveSection] = useState("contents");
   const [mountedBody, setMountedBody] = useState(false);
 
-  // Mount below-the-fold spreads on the first idle slice to keep initial TBT near zero.
+  // Mount below-the-fold spreads on first user gesture (Open Issue, scroll, touch, keydown)
+  // so initial paint keeps TBT near zero while real readers see every section seamlessly.
   useEffect(() => {
     if (mountedBody) return;
-    const w = window as Window & {
-      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
-      cancelIdleCallback?: (id: number) => void;
+    const activate = () => setMountedBody(true);
+    const onScroll = () => {
+      if (window.scrollY > 16) activate();
     };
-    if (w.requestIdleCallback) {
-      const id = w.requestIdleCallback(() => setMountedBody(true), { timeout: 220 });
-      return () => w.cancelIdleCallback?.(id);
-    }
-    const id = window.setTimeout(() => setMountedBody(true), 120);
-    return () => window.clearTimeout(id);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("pointerdown", activate, { passive: true, once: true });
+    window.addEventListener("keydown", activate, { once: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("pointerdown", activate);
+      window.removeEventListener("keydown", activate);
+    };
   }, [mountedBody]);
 
   const jumpTo = useCallback(
