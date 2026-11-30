@@ -71,6 +71,6 @@ research summaries your part needs before you start.
 - **Browser:** one headless browser at a time per agent. Screenshots at 390 and 1440 go in
   `originals/plan/shots/<template>/` (JPEG ≤ 200 KB) for review.
 - **Commits:** commit at every checkpoint. Use `git add <specific paths>` only (never `git add -A`,
-  stash, reset or checkout), write the message to a file, and pass it with `git commit -F`. Claude agents
-  end the message with their Co-Authored-By line.
+  stash, reset or checkout), write the message to a file, and pass it with `git commit -F`. Never add
+  co-author, "generated with" or AI signature lines.
 - **No subagents.**

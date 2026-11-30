@@ -97,7 +97,7 @@ the guest-link generator UI). Those come in stage 4, after the templates.
   - **agy** (Antigravity, Gemini): good style lock with reference images, but only about 11 images per
     5 hours, roughly 1 MP, with no alpha.
   - **Codex CLI:** OpenAI image generation, enabled on this machine.
-  - Claude can't generate images, and no local GPU is usable.
+  - The coding agents can't generate images, and no local GPU is usable.
 - **Proven pipeline:** generate → `rembg` (portraits) or colour key (frames) for alpha →
   Real-ESRGAN 2× (19 s on this iGPU) → `vtracer` + `svgo` for flat motifs → `sharp` AVIF/WebP 1x/2x →
   `PROVENANCE.md` entry per asset.
